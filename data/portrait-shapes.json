@@ -174,5 +174,13 @@
   "rancho-santa-margarita": {
     "ratio": 0.73529,
     "imageCount": 5
+  },
+  "aliso-viejo": {
+    "ratio": 0.80002,
+    "imageCount": 5
+  },
+  "laguna-hills": {
+    "ratio": 0.78583,
+    "imageCount": 4
   }
 }

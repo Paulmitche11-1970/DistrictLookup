@@ -50,6 +50,33 @@ export function districtName(agency: AgencyLabelSource, id: string) {
   return `${agencyLabels(agency).district} ${id}`;
 }
 
+/** Full agency names keep invitation headings readable without internal abbreviations. */
+export function agencyLookupHeadings(
+  agency: AgencyLabelSource & Pick<Agency, 'name'>,
+) {
+  const labels = agencyLabels(agency);
+  const name = agency.name
+    .replace(/^City of\s+/i, '')
+    .replace(/,\s*(?:CA|California)$/i, '');
+  const memberName =
+    agency.memberName ||
+    (agency.kind === 'college' ? 'trustee' : labels.member);
+  const member = memberName.replace(/\b\w/g, (letter) => letter.toUpperCase());
+  const memberAgency =
+    agency.kind === 'college' ? name.replace(/\s+District$/i, '') : name;
+  const body =
+    agency.kind === 'city' || !agency.kind
+      ? `${name} City Council`
+      : name.toLowerCase().endsWith(labels.body.toLowerCase())
+        ? name
+        : `${name} ${agency.kind === 'college' ? 'Board' : labels.body}`;
+  return {
+    concierge: `Find Your ${memberAgency} ${member}`,
+    browse: `Or Browse the ${body}`,
+    explorer: `Find your ${member}`,
+  };
+}
+
 /** Reword design-gallery copy for agencies whose governing body is not a council. */
 export function agencyDesignCopy(text: string, agency: AgencyLabelSource) {
   if (!agency.kind || agency.kind === 'city') return text;

@@ -18,19 +18,22 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/aliso-viejo",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "anaheim",
@@ -361,19 +364,24 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain Scott Miller’s headshot and city email addresses for incoming Harry Huggins and Scott Miller.",
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of the mixed district/at-large display, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Obtain Scott Miller’s headshot and city email addresses for incoming Harry Huggins and Scott Miller.",
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of the mixed district/at-large display, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/laguna-hills",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — portrait pending"
     },
     {
       "id": "laguna-niguel",

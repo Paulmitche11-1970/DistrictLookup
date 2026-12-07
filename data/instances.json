@@ -941,5 +941,51 @@
     "previewDirectory": "/design-previews/rancho-santa-margarita",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "aliso-viejo",
+    "name": "City of Aliso Viejo",
+    "shortName": "Aliso Viejo",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/aliso-viejo",
+    "bounds": [
+      -117.76710934254548,
+      33.534231533409766,
+      -117.6908234203287,
+      33.6188493277102
+    ],
+    "logo": "/branding/agencies/aliso-viejo.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Argonaut 200",
+    "addressNote": "Search addresses within Aliso Viejo city limits.",
+    "previewDirectory": "/design-previews/aliso-viejo",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "laguna-hills",
+    "name": "City of Laguna Hills",
+    "shortName": "Laguna Hills",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/laguna-hills",
+    "bounds": [
+      -117.75632048255842,
+      33.54737052502416,
+      -117.66334754096378,
+      33.64123403611623
+    ],
+    "logo": "/branding/agencies/laguna-hills.webp",
+    "addressMode": "local",
+    "sampleAddress": "12129 Del Lago Dr",
+    "addressNote": "Search addresses within Laguna Hills city limits.",
+    "previewDirectory": "/design-previews/laguna-hills",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

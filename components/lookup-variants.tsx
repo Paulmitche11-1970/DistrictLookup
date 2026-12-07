@@ -4,7 +4,7 @@ import { ArrowRight, Compass, MapPin } from 'lucide-react';
 import type { Content } from '@/lib/model';
 import { ManagementProfiles } from './management-profiles';
 import { colorFor } from '@/lib/model';
-import { agencyLabels } from '@/lib/agency-labels';
+import { agencyLabels, agencyLookupHeadings } from '@/lib/agency-labels';
 import { portraitStyle } from '@/lib/portrait-shape';
 import {
   atLargeOfficials,
@@ -37,6 +37,7 @@ export default function LookupVariant({
 }) {
   const lookup = useDistrictLookup(content, preview);
   const labels = agencyLabels(content.agency);
+  const headings = agencyLookupHeadings(content.agency);
   const answer = useRef<HTMLDivElement>(null);
   const officials = [
     ...atLargeOfficials(content),
@@ -103,9 +104,7 @@ export default function LookupVariant({
       {design === 'concierge' && (
         <main className="concierge-main">
           <div className="concierge-intro">
-            <h1>
-              Your address. <em>Your {labels.districtLower}.</em>
-            </h1>
+            <h1>{headings.concierge}</h1>
             <p>{lookup.intro}</p>
           </div>
           <div className="concierge-workspace">
@@ -141,9 +140,7 @@ export default function LookupVariant({
             className="concierge-roster"
             aria-label={`Browse ${labels.districtsLower}`}
           >
-            <div className="concierge-roster-label">
-              Or browse your {labels.bodyShort}
-            </div>
+            <div className="concierge-roster-label">{headings.browse}</div>
             <div className="concierge-roster-items">
               {officials.map((official) => (
                 <button
@@ -188,7 +185,7 @@ export default function LookupVariant({
                 <span className="eyebrow">
                   Explore {content.agency.shortName}
                 </span>
-                <h1>Find your {labels.districtLower}.</h1>
+                <h1>{headings.explorer}</h1>
               </div>
             </div>
           </section>
@@ -207,7 +204,7 @@ export default function LookupVariant({
                     One {labels.place}. {content.map.features.length}{' '}
                     {labels.districtsLower}.
                   </span>
-                  <h2>Where do you fit in?</h2>
+                  <h2>{headings.explorer}</h2>
                   <p>
                     Search your address for your representative, or choose a{' '}
                     {labels.districtLower} to explore.

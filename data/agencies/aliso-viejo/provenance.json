@@ -1,0 +1,211 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://avcity.org/222/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming council for January 2027: Max Duncan won District 2; Marie Tsasaan won the District 3 partial term through 2028; Tiffany Ackley was appointed as the sole qualified District 4 nominee on August 19, 2026. Tim Zandbergen and Mike Munzing continue through 2028. City profile spelling Tsasaan is used; county results spell the surname Tsaasan. No additional at-large seat.",
+  "profileSources": [
+    {
+      "name": "Tim Zandbergen",
+      "url": "https://avcity.org/291/Councilmember-Tim-Zandbergen"
+    },
+    {
+      "name": "Max Duncan",
+      "url": "https://avcity.org/294/Mayor-Max-Duncan"
+    },
+    {
+      "name": "Marie Tsasaan",
+      "url": "https://avcity.org/295/Councilmember-Marie-Tsasaan"
+    },
+    {
+      "name": "Tiffany Ackley",
+      "url": "https://avcity.org/293/Councilmember-Tiffany-Ackley"
+    },
+    {
+      "name": "Mike Munzing",
+      "url": "https://avcity.org/292/Mayor-Pro-Tem-Mike-Munzing"
+    }
+  ],
+  "contactSource": "https://avcity.org/222/City-Council",
+  "electionSource": "https://avcity.org/156/Elections",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://services9.arcgis.com/BMNzM85wEtX7LHzh/arcgis/rest/services/VotingDistrict/FeatureServer/0",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://avcity.org/395/Districting-Establishing-2023-Voter-Dist",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://services9.arcgis.com/BMNzM85wEtX7LHzh/arcgis/rest/services/VotingDistrict/FeatureServer/0",
+    "field": "DISTRICT",
+    "comparison": [
+      {
+        "district": "1",
+        "overlapPercent": 97.9159455046375,
+        "hausdorffMeters": 52.451640031425164,
+        "symmetricDifferenceM2": 102488.33544478867
+      },
+      {
+        "district": "2",
+        "overlapPercent": 98.0658186427735,
+        "hausdorffMeters": 41.738549159945514,
+        "symmetricDifferenceM2": 67989.42126516627
+      },
+      {
+        "district": "5",
+        "overlapPercent": 99.48618535437164,
+        "hausdorffMeters": 20.188006218895467,
+        "symmetricDifferenceM2": 20414.18423464554
+      },
+      {
+        "district": "4",
+        "overlapPercent": 98.5185210725582,
+        "hausdorffMeters": 26.525174692946635,
+        "symmetricDifferenceM2": 45408.4917991241
+      },
+      {
+        "district": "3",
+        "overlapPercent": 96.93394058455021,
+        "hausdorffMeters": 41.38280709473042,
+        "symmetricDifferenceM2": 80541.62650944955
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 21871,
+    "byDistrict": {
+      "4": 4500,
+      "5": 5108,
+      "2": 3110,
+      "1": 4307,
+      "3": 4846
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "958af69051019c0f478236a5241ddac98d5009c2dbe6b75702bb285c33cbeea8",
+    "samples": [
+      {
+        "label": "1 Argonaut 200",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7258729,
+        "lat": 33.5946176,
+        "district": "1",
+        "id": "930a064a9671de797a2c"
+      },
+      {
+        "label": "1 Amador Way",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7359288,
+        "lat": 33.5805544,
+        "district": "2",
+        "id": "08cc63410ceda7216b2b"
+      },
+      {
+        "label": "1 Beacon Way",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7274534,
+        "lat": 33.579494,
+        "district": "3",
+        "id": "6125f73584b63d412dd2"
+      },
+      {
+        "label": "1 Abbeywood Ln",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7109113,
+        "lat": 33.5747503,
+        "district": "4",
+        "id": "f118355422f61610a596"
+      },
+      {
+        "label": "1 Barbados Dr",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7194708,
+        "lat": 33.5715914,
+        "district": "5",
+        "id": "2ddce099cf0eba91adc1"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "aliso-viejo",
+      "id": "logo",
+      "path": "/branding/agencies/aliso-viejo.webp",
+      "source": "https://ecode360.com/attachment/338025/AL4336-1.04.010_2.tif.SM.png",
+      "sourceSize": [
+        251,
+        217
+      ]
+    },
+    {
+      "agency": "aliso-viejo",
+      "id": "tim-zandbergen",
+      "path": "/portraits/aliso-viejo/tim-zandbergen.webp",
+      "source": "https://avcity.org/ImageRepository/Document?documentID=4053",
+      "sourceSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "aliso-viejo",
+      "id": "max-duncan",
+      "path": "/portraits/aliso-viejo/max-duncan.webp",
+      "source": "https://avcity.org/ImageRepository/Document?documentID=4118",
+      "sourceSize": [
+        1200,
+        1501
+      ]
+    },
+    {
+      "agency": "aliso-viejo",
+      "id": "marie-tsasaan",
+      "path": "/portraits/aliso-viejo/marie-tsasaan.webp",
+      "source": "https://avcity.org/ImageRepository/Document?documentID=5167",
+      "sourceSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "aliso-viejo",
+      "id": "tiffany-ackley",
+      "path": "/portraits/aliso-viejo/tiffany-ackley.webp",
+      "source": "https://avcity.org/ImageRepository/Document?documentID=456",
+      "sourceSize": [
+        350,
+        437
+      ]
+    },
+    {
+      "agency": "aliso-viejo",
+      "id": "mike-munzing",
+      "path": "/portraits/aliso-viejo/mike-munzing.webp",
+      "source": "https://avcity.org/ImageRepository/Document?documentID=4054",
+      "sourceSize": [
+        1200,
+        1500
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ]
+}

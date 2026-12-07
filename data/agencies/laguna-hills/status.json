@@ -1,0 +1,27 @@
+{
+  "slug": "laguna-hills",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — portrait pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Scott Miller"
+  ],
+  "addressCount": 14614,
+  "pending": [
+    "Obtain Scott Miller’s headshot and city email addresses for incoming Harry Huggins and Scott Miller.",
+    "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+    "Agency approval of the mixed district/at-large display, portrait framing and contact details is required before public launch."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "fullyComplete": false
+}

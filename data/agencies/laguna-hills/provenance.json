@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://lagunahillsca.gov/129/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming council for January 2027: Harry Huggins won District 1, Joshua Sweeney was appointed to District 2 as the sole nominee, and Scott Miller won District 4. Don Caskey and Jared Mathis continue to represent all residents at large through 2028. Districts 3 and 5 first elect a district representative in 2028. Adopted Map 108, Ordinance 2025-7, December 9, 2025.",
+  "profileSources": [
+    {
+      "name": "Harry Huggins",
+      "url": "https://www.harryforlagunahills.com/about"
+    },
+    {
+      "name": "Joshua Sweeney",
+      "url": "https://lagunahillsca.gov/234/Joshua-Sweeney"
+    },
+    {
+      "name": "Scott Miller",
+      "url": "https://lagunahillsca.gov/431/Elections"
+    },
+    {
+      "name": "Don Caskey",
+      "url": "https://lagunahillsca.gov/527/Don-Caskey-Mayor"
+    },
+    {
+      "name": "Jared Mathis",
+      "url": "https://lagunahillsca.gov/447/Jared-Mathis-Mayor-Pro-Tempore"
+    }
+  ],
+  "contactSource": "https://lagunahillsca.gov/129/City-Council",
+  "electionSource": "https://lagunahillsca.gov/431/Elections",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://ndcresearch.maps.arcgis.com/apps/webappviewer/index.html?id=bee77bb0e2914eecbe60324c3293aabc",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://maplh.org/draft-maps/",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://maplh.org/draft-maps/",
+    "field": "DISTRICT",
+    "comparison": [
+      {
+        "district": "3",
+        "overlapPercent": 98.15717711345108,
+        "hausdorffMeters": 18.951262006895217,
+        "symmetricDifferenceM2": 32530.10464319431
+      },
+      {
+        "district": "1",
+        "overlapPercent": 96.03887732909936,
+        "hausdorffMeters": 37.19906783909989,
+        "symmetricDifferenceM2": 151793.63316960237
+      },
+      {
+        "district": "4",
+        "overlapPercent": 95.98626230565284,
+        "hausdorffMeters": 125.76909658432194,
+        "symmetricDifferenceM2": 119346.04280685808
+      },
+      {
+        "district": "5",
+        "overlapPercent": 98.62409913945245,
+        "hausdorffMeters": 125.76909658432194,
+        "symmetricDifferenceM2": 86391.34316074212
+      },
+      {
+        "district": "2",
+        "overlapPercent": 97.6130094564699,
+        "hausdorffMeters": 20.681823876415713,
+        "symmetricDifferenceM2": 59587.88183405465
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 14614,
+    "byDistrict": {
+      "3": 2316,
+      "4": 2775,
+      "1": 5014,
+      "2": 2391,
+      "5": 2118
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "cdddc31785e4d31d71b1373ff103a7ab405259390345fb9188554e7be3a15d55",
+    "samples": [
+      {
+        "label": "12129 Del Lago Dr",
+        "city": "Laguna Hills",
+        "zip": "92653",
+        "lon": -117.7278407,
+        "lat": 33.6253767,
+        "district": "1",
+        "id": "0bfefa864d6875aa5af1"
+      },
+      {
+        "label": "24422 Avenida De La Carlota Ste 100",
+        "city": "Laguna Hills",
+        "zip": "92653",
+        "lon": -117.6998316,
+        "lat": 33.6084172,
+        "district": "2",
+        "id": "ba0c4067b6df00a714f0"
+      },
+      {
+        "label": "1 Ash Creek Ln",
+        "city": "Laguna Hills",
+        "zip": "92653",
+        "lon": -117.7080093,
+        "lat": 33.5886746,
+        "district": "3",
+        "id": "6ca1f8edeb7acc50fbb7"
+      },
+      {
+        "label": "1 Tierra Vista",
+        "city": "Laguna Hills",
+        "zip": "92653",
+        "lon": -117.683831,
+        "lat": 33.5914844,
+        "district": "4",
+        "id": "9cd8fedf7d8daedc631a"
+      },
+      {
+        "label": "24732 Nellie Gail Rd",
+        "city": "Laguna Hills",
+        "zip": "92653",
+        "lon": -117.6983941,
+        "lat": 33.5697602,
+        "district": "5",
+        "id": "0f6089fb7f39988fbed4"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "laguna-hills",
+      "id": "logo",
+      "path": "/branding/agencies/laguna-hills.webp",
+      "source": "https://lagunahillsca.gov/ImageRepository/Document?documentId=6238",
+      "sourceSize": [
+        259,
+        274
+      ]
+    },
+    {
+      "agency": "laguna-hills",
+      "id": "harry-huggins",
+      "path": "/portraits/laguna-hills/harry-huggins.webp",
+      "source": "https://static.wixstatic.com/media/cb82de_9564e6a1560046d984937799e8dbf434~mv2.jpg",
+      "sourceSize": [
+        2000,
+        3000
+      ]
+    },
+    {
+      "agency": "laguna-hills",
+      "id": "joshua-sweeney",
+      "path": "/portraits/laguna-hills/joshua-sweeney.webp",
+      "source": "https://lagunahillsca.gov/ImageRepository/Document?documentID=7623",
+      "sourceSize": [
+        1200,
+        1527
+      ]
+    },
+    {
+      "agency": "laguna-hills",
+      "id": "don-caskey",
+      "path": "/portraits/laguna-hills/don-caskey.webp",
+      "source": "https://lagunahillsca.gov/ImageRepository/Document?documentID=6613",
+      "sourceSize": [
+        1200,
+        1527
+      ]
+    },
+    {
+      "agency": "laguna-hills",
+      "id": "jared-mathis",
+      "path": "/portraits/laguna-hills/jared-mathis.webp",
+      "source": "https://lagunahillsca.gov/ImageRepository/Document?documentID=8874",
+      "sourceSize": [
+        1200,
+        1500
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain Scott Miller’s headshot and city email addresses for incoming Harry Huggins and Scott Miller.",
+    "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
+    "Agency approval of the mixed district/at-large display, portrait framing and contact details is required before public launch."
+  ]
+}

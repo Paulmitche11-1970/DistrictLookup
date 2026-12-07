@@ -751,5 +751,23 @@
     "status": "in-progress",
     "website": "https://www.cityofrsm.org",
     "logo": "/branding/agencies/rancho-santa-margarita.webp"
+  },
+  {
+    "id": "aliso-viejo",
+    "name": "City of Aliso Viejo",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://avcity.org",
+    "logo": "/branding/agencies/aliso-viejo.webp"
+  },
+  {
+    "id": "laguna-hills",
+    "name": "City of Laguna Hills",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://lagunahillsca.gov",
+    "logo": "/branding/agencies/laguna-hills.webp"
   }
 ]

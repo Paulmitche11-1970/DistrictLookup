@@ -21,6 +21,8 @@ for (const [id, prefix, districts] of [
   ['mission-viejo', 'MISSIONVIEJO', 5],
   ['los-alamitos', 'LOSALAMITOS', 5],
   ['rancho-santa-margarita', 'RSM', 4],
+  ['aliso-viejo', 'ALISOVIEJO', 5],
+  ['laguna-hills', 'LAGUNAHILLS', 5],
 ] as const) {
   void test(`${id}: incoming roster and local address index agree with council geography`, () => {
     const c = seed(id);
@@ -49,7 +51,13 @@ for (const [id, prefix, districts] of [
       assert.equal(locate(c.map, a), a.district);
       assert.equal(
         representativesFor(c, a.district).length,
-        ['stanton', 'rancho-santa-margarita'].includes(id) ? 2 : 1,
+        id === 'laguna-hills'
+          ? ['3', '5'].includes(a.district)
+            ? 2
+            : 3
+          : ['stanton', 'rancho-santa-margarita'].includes(id)
+            ? 2
+            : 1,
       );
     }
     for (const disputed of p.addressDisagreements) {
@@ -67,6 +75,44 @@ for (const [id, prefix, districts] of [
     );
   });
 }
+void test('Laguna Hills keeps the continuing at-large members visible throughout its district transition', () => {
+  const c = seed('laguna-hills');
+  for (const district of ['3', '5']) {
+    assert.equal(c.districtElections?.[district].status, 'transition');
+    assert.equal(c.districtElections?.[district].firstElection, '2028-11');
+    assert.deepEqual(
+      representativesFor(c, district).map((o) => o.name),
+      ['Don Caskey', 'Jared Mathis'],
+    );
+    assert.ok(!c.officials.some((o) => o.district === district));
+  }
+  assert.deepEqual(
+    representativesFor(c, '1').map((o) => o.name),
+    ['Harry Huggins', 'Don Caskey', 'Jared Mathis'],
+  );
+  assert.deepEqual(
+    representativesFor(c, '4').map((o) => o.name),
+    ['Scott Miller', 'Don Caskey', 'Jared Mathis'],
+  );
+  assert.equal(
+    c.officials.find((o) => o.district === '2')?.selectionMethod,
+    'appointed',
+  );
+});
+void test('Aliso Viejo preserves the partial District 3 term and uncontested District 4 appointment', () => {
+  const c = seed('aliso-viejo');
+  assert.equal(
+    c.officials.find((o) => o.district === '3')?.name,
+    'Marie Tsasaan',
+  );
+  assert.equal(c.officials.find((o) => o.district === '3')?.termEnd, '2028-11');
+  assert.equal(
+    c.officials.find((o) => o.district === '4')?.selectionMethod,
+    'appointed',
+  );
+  assert.equal(c.officials.find((o) => o.district === '4')?.termEnd, '2030-11');
+  assert.equal(c.officials.filter((o) => o.district === null).length, 0);
+});
 void test('La Palma completes district transition while Stanton retains the citywide mayor', () => {
   const palma = seed('la-palma');
   assert.deepEqual(
