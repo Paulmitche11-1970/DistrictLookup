@@ -15,7 +15,8 @@
     "showPhone": true,
     "showWebsite": true,
     "showTerm": true,
-    "showStaff": false
+    "showStaff": false,
+    "kind": "city"
   },
   "officials": [
     {

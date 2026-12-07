@@ -1,6 +1,6 @@
 {
   "slug": "montara-water-and-sanitary-district",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
@@ -10,8 +10,21 @@
   "addressCount": 2534,
   "portraitCount": 0,
   "pending": [
-    "The agency currently lists three continuing at-large directors and elected directors for Divisions 2 and 4. Confirm installation of the 2026 Division 1, 3 and 5 members and officer titles before public launch.",
-    "Headshots and optional biographies are not published on the agency board pages. Photo display is off until supplied.",
-    "The archived final map differs from the linked RP webmap by 107.28 square meters in Division 2. All 2,534 accepted addresses agree between both maps; request agency confirmation before public launch."
+    "Confirm installation and officer selections at the organizational meeting.",
+    "Optional director headshots remain unavailable; photos are disabled.",
+    "The 107.28-square-meter Division 2 edge discrepancy affects none of the 2,534 accepted addresses; obtain agency boundary signoff before public launch."
+  ],
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "completion": "Incoming roster refreshed; agency review pending",
+  "officialCount": 5,
+  "vacancies": 0,
+  "missingPortraits": [
+    "Bill Softky",
+    "Kathryn Slater-Carter",
+    "Scott Boyd",
+    "Carlysle Ann (Cid) Young",
+    "Virginia “Ginny” McShane"
   ]
 }

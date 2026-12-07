@@ -96,3 +96,22 @@ void test('Rolls back both content and archive if an audit write fails', () => {
     assert.equal(db.prepare("SELECT name FROM sqlite_master WHERE name='prepared_roster_archive'").get(), undefined);
   } finally { db.close(); }
 });
+
+void test('Incoming fully districted boards migrate identities and order without leaving outgoing at-large members', () => {
+  for (const id of ['montara-water-and-sanitary-district', 'belmont-redwood-shores-school-district']) {
+    const change = manifest[id];
+    const migrated = mergePreparedRoster(change.before as Content, change);
+    assert.deepEqual(migrated.conflicts, []);
+    assert.deepEqual(migrated.content, change.after);
+    assert.deepEqual(migrated.content.officials.map(o => o.district), ['1', '2', '3', '4', '5']);
+    const again = mergePreparedRoster(migrated.content, change);
+    assert.equal(again.changed, false);
+    assert.deepEqual(again.conflicts, []);
+    const renamed = Object.entries(change.identityReplacements)[0] as [string, string];
+    const customized = structuredClone(change.before) as Content;
+    customized.officials.find(o => o.id === renamed[0])!.bio = 'Custom outgoing biography';
+    const preserved = mergePreparedRoster(customized, change);
+    assert.ok(preserved.conflicts.includes('official.' + renamed[0] + '.customized-occupant'));
+    assert.ok(!preserved.content.officials.some(o => o.id === renamed[1]));
+  }
+});

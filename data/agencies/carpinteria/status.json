@@ -4,7 +4,7 @@
   "geometryValid": true,
   "districtCount": 5,
   "rosterVerified": true,
-  "portraitCount": 5,
+  "portraitCount": 4,
   "portraitDownloadsPending": false,
   "portraitsInspected": true,
   "addressCount": 4953,
@@ -12,10 +12,26 @@
   "sourceSnapshotComplete": true,
   "currentOfficialBoundaryVerified": true,
   "publishReady": true,
-  "pending": [],
+  "pending": [
+    "Obtain VanAntwerp’s official headshot and city email; agency office contact is shown.",
+    "Confirm mayor and vice mayor after reorganization."
+  ],
   "notes": [
     "Current city GIS geometry is used after explicit district-ID and topology checks against RP final shapefile. Original shapefile source and measured differences are retained in provenance.",
     "Official council roster and all five headshots checked on current city website.",
     "All imported public address points fall strictly inside exactly one current district. Source dataset coverage can differ from all real-world addresses."
+  ],
+  "checkedAt": "2026-12-07",
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "officialCount": 5,
+  "vacancies": 0,
+  "missingPortraits": [
+    "Alexandra “Xy” VanAntwerp"
   ]
 }

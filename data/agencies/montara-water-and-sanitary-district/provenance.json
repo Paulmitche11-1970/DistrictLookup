@@ -117,5 +117,19 @@
     "The agency currently lists three continuing at-large directors and elected directors for Divisions 2 and 4. Confirm installation of the 2026 Division 1, 3 and 5 members and officer titles before public launch.",
     "Headshots and optional biographies are not published on the agency board pages. Photo display is off until supplied.",
     "The archived final map differs from the linked RP webmap by 107.28 square meters in Division 2. All 2,534 accepted addresses agree between both maps; request agency confirmation before public launch."
-  ]
+  ],
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+      "https://www.mwsd.net/board-of-directors"
+    ],
+    "note": "County final candidate roster identifies Bill Softky (Division 1), Scott Boyd (3) and Virginia “Ginny” McShane (5) as the sole qualified candidates, off the ballot. Preview now represents the incoming fully districted board; no more continuing at-large seats. McShane uses the district office contact rather than Leah Champion’s email.",
+    "publicLaunchChecks": [
+      "Confirm installation and officer selections at the organizational meeting.",
+      "Optional director headshots remain unavailable; photos are disabled.",
+      "The 107.28-square-meter Division 2 edge discrepancy affects none of the 2,534 accepted addresses; obtain agency boundary signoff before public launch."
+    ]
+  }
 }

@@ -112,7 +112,7 @@
     "sampleAddress": "621 Magnolia Ave",
     "previewDirectory": "/design-previews/millbrae",
     "districtCount": 5,
-    "officialCount": 4,
+    "officialCount": 5,
     "addressNote": "Map pins show approximate parcel locations. This address list may omit newer buildings or individual units."
   },
   {
@@ -274,7 +274,7 @@
     "addressNote": "Public address points are approximate and may omit newer buildings or individual units.",
     "previewDirectory": "/design-previews/barstow-college",
     "districtCount": 5,
-    "officialCount": 5
+    "officialCount": 4
   },
   {
     "id": "placer-union-high-school",

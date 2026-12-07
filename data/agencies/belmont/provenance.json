@@ -145,5 +145,18 @@
   "branding": {
     "source": "https://www.belmont.gov/Project/Contents/Main/_gfx/cmn/logo.svg",
     "display": "Original white vector logo on a green backplate for contrast; original geometry preserved."
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/elections/november-3-2026-election-results",
+      "https://www.sarahforbelmont.com/"
+    ],
+    "note": "Certified county results confirm Julia Mates and Gina Latimerlo return and Sarah K.M. Delisle succeeds Robin Pang-Maganaris in District 3. Added a sourced portrait and concise biography; removed the outgoing member’s contact details.",
+    "publicLaunchChecks": [
+      "Add Delisle’s city email and official portrait when published; agency office contact is available.",
+      "Confirm the next vice mayor selection and final agency review."
+    ]
   }
 }

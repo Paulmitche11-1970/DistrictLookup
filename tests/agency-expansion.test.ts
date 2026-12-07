@@ -14,7 +14,7 @@ import type { Address, Content } from '../lib/model';
 const launchAgencies = [
   { id: 'san-mateo', addresses: 27832, vacancies: 0 },
   { id: 'burlingame', addresses: 8215, vacancies: 0 },
-  { id: 'millbrae', addresses: 6485, vacancies: 1 },
+  { id: 'millbrae', addresses: 6485, vacancies: 0 },
   { id: 'carpinteria', addresses: 4953, vacancies: 0 },
   { id: 'diamond-bar', addresses: 17975, vacancies: 0 },
   { id: 'butte-county', addresses: 123888, vacancies: 0 },
@@ -255,7 +255,7 @@ for (const expected of launchAgencies) {
   });
 }
 
-void test('Verified northern roster corrections and the Millbrae vacancy survive promotion', () => {
+void test('Incoming northern rosters preserve the correct districts and Millbrae short term', () => {
   const sanMateo = readPackage('san-mateo').content;
   assert.equal(
     sanMateo.officials.find((official) => official.district === '2')?.name,
@@ -263,12 +263,12 @@ void test('Verified northern roster corrections and the Millbrae vacancy survive
   );
   const burlingame = readPackage('burlingame').content;
   assert.equal(
-    burlingame.officials.find((official) => official.district === '3')?.title,
-    'Mayor',
+    burlingame.officials.find((official) => official.district === '3')?.name,
+    'Howard Wettan',
   );
   assert.equal(
     burlingame.officials.find((official) => official.district === '1')?.termEnd,
-    '2026-12',
+    '2030-12',
   );
   const { content: millbrae, addresses } = readPackage('millbrae');
   const cityHall = addresses.find(
@@ -279,7 +279,8 @@ void test('Verified northern roster corrections and the Millbrae vacancy survive
   assert.equal(district, '3');
   assert.equal(
     millbrae.officials.find((official) => official.district === district)
-      ?.vacant,
-    true,
+      ?.name,
+    'Juan Gámez',
   );
+  assert.equal(millbrae.officials.find(o => o.district === '3')?.termEnd, '2028-12');
 });

@@ -122,5 +122,19 @@
     "verifiedPortraits": 5,
     "sourceManifest": "docs/sources/portraits-20260911.json",
     "method": "Official publicly rendered city profiles; images matched to named incumbent and district. Preserves edited or uploaded photos."
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/elections/november-3-2026-election-results",
+      "https://www.burlingame.org/Directory.aspx?did=123",
+      "https://www.howardforburlingame.org/about"
+    ],
+    "note": "Certified county results confirm Howard Wettan succeeds Michael Brownrigg in D3 and Andrea Pappajohn and Peter Stevenson retain D1 and D5. Added a cropped campaign-source portrait and brief factual bio. Outgoing personal phone and email removed.",
+    "publicLaunchChecks": [
+      "Confirm the new mayor/vice mayor and Wettan’s city email.",
+      "Replace the temporary campaign-source portrait with the city portrait when available."
+    ]
   }
 }

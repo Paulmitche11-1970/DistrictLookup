@@ -1,6 +1,6 @@
 {
   "slug": "coastside-county-water-district",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
@@ -10,7 +10,21 @@
   "addressCount": 7702,
   "portraitCount": 0,
   "pending": [
-    "Director headshots and optional biographies remain to be supplied. Photo display is off by default.",
-    "December 8, 2026 agenda schedules Joey P. Silva to replace the Zone 5 incumbent, new terms for Chris Mickelsen and David Dickson, and selection of officers. Update after swearing-in; do not infer officer titles or contact details. Term display is off pending confirmation."
+    "Confirm installation and officers after the December 8 meeting.",
+    "Director headshots are optional and not currently published; preview remains configured without photos.",
+    "Add Silva’s official email when published."
+  ],
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "completion": "Incoming roster refreshed; agency review pending",
+  "officialCount": 5,
+  "vacancies": 0,
+  "missingPortraits": [
+    "David Dickson",
+    "Chris Mickelsen",
+    "Ken Coverdell",
+    "John Muller",
+    "Joey P. Silva"
   ]
 }

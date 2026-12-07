@@ -142,5 +142,21 @@
     "verifiedPortraits": 5,
     "sourceManifest": "docs/sources/portraits-20260911.json",
     "method": "Official publicly rendered city profiles; images matched to named incumbent and district. Preserves edited or uploaded photos."
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/elections/november-3-2026-election-results",
+      "https://www.cityofsanmateo.org/166/Meet-Your-Council",
+      "https://cityofsanmateo.org/4305/City-Council-Candidates",
+      "https://www.seemaforsanmateo.com/about"
+    ],
+    "note": "Certified December 3 results confirm Seema Patel replaces Rob Newsom Jr. in D3; Lisa Diaz Nash and Adam Loraine retain D1 and D5. New photo and concise bio are sourced from Patel’s own site. No personal email or extension is guessed.",
+    "publicLaunchChecks": [
+      "Confirm mayor/deputy mayor after the December 7 organizational meeting.",
+      "Add Patel’s official city email and direct phone when published; the agency contact remains available.",
+      "Replace the campaign-source portrait if the city supplies an official portrait."
+    ]
   }
 }

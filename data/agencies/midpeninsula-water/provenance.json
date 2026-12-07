@@ -90,7 +90,7 @@
     "notes": [
       "Current official agency board page verifies all five directors, division assignments, roles, public office email and November term months. Neela Patel joined Division 3 in March 2026; no stale former incumbent used.",
       "RP master and all eight Finished Results workbook public-office sheets were searched with normalized agency matching; no local incumbent records for this special district were found. The two local special-district CSV files are agency lists, not official rosters. Current official agency roster supplies the missing incumbent data.",
-      "Agency election page identifies Ordinance 122 adopted March 24, 2022 and explicitly selects Plan 2. The source DISTRICT field contains final numbers 1\u20135; NAME is not used. The rendered original shape geometry and numbered arrangement were visually compared with the current official division map image and agree: 1 west, 2 south/center, 3 northwest/center, 4 east/center, 5 northeast. Street descriptions in the current official PDF corroborate this arrangement.",
+      "Agency election page identifies Ordinance 122 adopted March 24, 2022 and explicitly selects Plan 2. The source DISTRICT field contains final numbers 1–5; NAME is not used. The rendered original shape geometry and numbered arrangement were visually compared with the current official division map image and agree: 1 west, 2 south/center, 3 northwest/center, 4 east/center, 5 northeast. Street descriptions in the current official PDF corroborate this arrangement.",
       "The alternative From Parcels map has pre-existing boundary overlap slivers and an unassigned polygon; it is rejected without altering original geometry. Public parcel points are rechecked against the clean adopted line map."
     ]
   },
@@ -144,5 +144,19 @@
     "method": "Visual numbered-boundary comparison of original RP final geometry to the current official map; no label crosswalk needed. Original projected geometry is used without simplification.",
     "shapeField": "DISTRICT",
     "verificationLevel": "adoption-and-current-published-map-visual-comparison"
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+      "https://www.midpeninsulawater.org/board",
+      "https://www.midpeninsulawater.org/legislation"
+    ],
+    "note": "County final candidate roster lists Neela Patel, JoAnn Covington and Charles Cotten as the sole qualified candidates for Divisions 3, 4 and 5, with those contests off the ballot. Prepared incoming four-year terms; all five existing portraits and official contacts retained.",
+    "publicLaunchChecks": [
+      "Confirm the December organizational meeting’s officer titles and installation of unopposed candidates.",
+      "Agency review of address coverage and preferred layout."
+    ]
   }
 }

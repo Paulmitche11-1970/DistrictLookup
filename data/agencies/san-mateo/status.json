@@ -11,10 +11,24 @@
   "addressCount": 27832,
   "addressMethod": "parcel-interior",
   "pending": [
-    "Historical parcel address coverage is approximate, not a complete current rooftop-address dataset; new construction, address ranges and unit-specific addresses may be absent."
+    "Confirm mayor/deputy mayor after the December 7 organizational meeting.",
+    "Add Patel’s official city email and direct phone when published; the agency contact remains available.",
+    "Replace the campaign-source portrait if the city supplies an official portrait."
   ],
   "mapStatus": "valid-no-overlap",
   "rosterStatus": "verified-current-official-website",
-  "sourceCheckedAt": "2026-09-09",
-  "portraitCheckedAt": "2026-09-11"
+  "sourceCheckedAt": "2026-12-07",
+  "portraitCheckedAt": "2026-09-11",
+  "checkedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": []
 }

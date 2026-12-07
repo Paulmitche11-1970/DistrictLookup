@@ -239,5 +239,19 @@
     "validityRepairs": 0,
     "overlapPairs": 0,
     "relationshipToLocalFinal": "Local RP final map was used to locate the agency and check district labels, count, and shape. Small differences measured against current city GIS geometry; current official geometry used for lookup. Local shapefile provenance retained."
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://www.sbcvote.com/Elections/results/2026nov03/results-1.htm",
+      "https://carpinteriaca.gov/city-hall/citycouncil/",
+      "https://carpinteria.granicus.com/MetaViewer.php?event_id=2094&meta_id=104184&view_id=2"
+    ],
+    "note": "Certified county results retain Mónica Solórzano and Julia Mayer in D1 and D3 and elect Alexandra “Xy” VanAntwerp in D5. Removed Al Clark’s portrait and personal contact details.",
+    "publicLaunchChecks": [
+      "Obtain VanAntwerp’s official headshot and city email; agency office contact is shown.",
+      "Confirm mayor and vice mayor after reorganization."
+    ]
   }
 }

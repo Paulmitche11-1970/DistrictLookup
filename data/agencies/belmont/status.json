@@ -13,6 +13,21 @@
   "rosterStatus": "verified-current-official-website",
   "verifiedPortraits": 5,
   "pending": [
-    "Historical approximate parcel address coverage."
-  ]
+    "Add Delisle’s city email and official portrait when published; agency office contact is available.",
+    "Confirm the next vice mayor selection and final agency review."
+  ],
+  "checkedAt": "2026-12-07",
+  "sourceCheckedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "vacancies": 0,
+  "missingPortraits": []
 }

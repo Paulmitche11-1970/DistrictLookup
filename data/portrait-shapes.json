@@ -24,12 +24,12 @@
     "imageCount": 4
   },
   "carpinteria": {
-    "ratio": 0.9005,
-    "imageCount": 5
+    "ratio": 0.92143,
+    "imageCount": 4
   },
   "diamond-bar": {
     "ratio": 0.71429,
-    "imageCount": 5
+    "imageCount": 3
   },
   "butte-county": {
     "ratio": 0.66667,
@@ -88,7 +88,7 @@
     "imageCount": 0
   },
   "belmont-redwood-shores-school-district": {
-    "ratio": 1,
+    "ratio": 1.00151,
     "imageCount": 5
   },
   "san-mateo-county-harbor-district": {

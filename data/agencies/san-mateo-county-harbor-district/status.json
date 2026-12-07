@@ -1,6 +1,6 @@
 {
   "slug": "san-mateo-county-harbor-district",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
@@ -10,8 +10,14 @@
   "addressCount": 256405,
   "portraitCount": 5,
   "pending": [
-    "Confirm the December 2026 installation of commissioners for Districts 2 and 3 and the next officer rotation before public launch.",
-    "Boundary labels and major divisions visually match the Plan E PDF linked by the agency. Agency confirmation of the saved final shapefile remains a public-launch check.",
-    "Optional biographies for Commissioners Zemke and Slater-Carter can be added in the editor."
-  ]
+    "Confirm the organizational meeting’s officer titles and installation of unopposed candidates.",
+    "Agency confirmation of the saved Plan E boundary file before public launch."
+  ],
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "completion": "Incoming roster refreshed; agency review pending",
+  "officialCount": 5,
+  "vacancies": 0,
+  "missingPortraits": []
 }

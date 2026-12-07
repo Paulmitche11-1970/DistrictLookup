@@ -11,10 +11,23 @@
   "addressCount": 7824,
   "addressMethod": "parcel-interior",
   "pending": [
-    "Historical parcel addresses are approximate, not rooftop geocodes; new construction, ranges and unit-specific addresses may be missing."
+    "Confirm the December organizational meeting’s officer titles and installation of unopposed candidates.",
+    "Agency review of address coverage and preferred layout."
   ],
   "mapStatus": "valid-no-overlap",
   "currentBoundaryVerified": true,
   "rosterStatus": "verified-current-official-website",
-  "sourceCheckedAt": "2026-09-11"
+  "sourceCheckedAt": "2026-12-07",
+  "checkedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": []
 }

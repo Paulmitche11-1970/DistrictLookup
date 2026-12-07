@@ -34,7 +34,7 @@ for (const id of priorities) {
     validateRepresentation(content);
     const map = normalizeMap(content.map, 'district', id).map;
     assert.equal(map.features.length, instance.districtCount);
-    assert.equal(content.officials.length, instance.officialCount);
+    assert.equal(content.officials.filter(o => !o.vacant).length, instance.officialCount);
     for (const official of content.officials) {
       officialSchema.parse(official);
       assert.ok(inAgency(id, () => photoInScope(official.photo)));

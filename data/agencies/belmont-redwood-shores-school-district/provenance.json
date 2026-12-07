@@ -207,5 +207,20 @@
     "December 14, 2026 is the reported swearing-in date for Areas 1, 3 and 5. Confirm the installed board and officers, then publish the transition before public launch."
   ],
   "secondaryRosterSource": "https://smcacre.gov/elections/school-offices",
-  "emailCorrection": "Shelley Tang email confirmed by county roster as stang@brssd.org; school page contains a truncated .or link."
+  "emailCorrection": "Shelley Tang email confirmed by county roster as stang@brssd.org; school page contains a truncated .or link.",
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+      "https://www.brssd.org/board-of-trustees",
+      "https://www.brssd.org/board-trustee-area-5-appointment",
+      "https://www.rwcpulse.com/education/2026/10/28/belmont-redwood-shores-school-board-appoints-new-member/"
+    ],
+    "note": "Prepared the incoming five-area board: Charles Shagong Area 1, Anne Dang 2, David Koss 3, Shelley Tang 4, and Rhut Vasavada 5. County roster confirms unopposed Areas 1 and 3; October reporting documents the Area 5 appointment and December 14 oath date. Added the two new district-provided portraits reproduced with attribution by Redwood City Pulse. Old at-large member emails and photos removed.",
+    "publicLaunchChecks": [
+      "Confirm installation and officer titles after the December 14 organizational meeting.",
+      "Add official district emails for Shagong and Vasavada when published; district office contact remains available."
+    ]
+  }
 }

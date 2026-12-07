@@ -255,7 +255,8 @@
     "status": "in-progress",
     "logo": "/branding/agencies/millbrae.webp",
     "logoSource": "",
-    "logoNote": "HTTPError"
+    "logoNote": "HTTPError",
+    "officialCount": 5
   },
   {
     "name": "Ojai",
@@ -525,7 +526,8 @@
     "state": "CA",
     "website": "https://www.barstow.edu",
     "logo": "/branding/agencies/barstow-college.png",
-    "status": "in-progress"
+    "status": "in-progress",
+    "officialCount": 4
   },
   {
     "id": "placer-union-high-school",

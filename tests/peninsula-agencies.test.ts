@@ -21,7 +21,7 @@ const agencies = [
     id: 'belmont-redwood-shores-school-district',
     count: 15534,
     prefix: 'BRSSD',
-    mixed: true,
+    mixed: false,
   },
   {
     id: 'san-mateo-county-harbor-district',
@@ -33,7 +33,7 @@ const agencies = [
     id: 'montara-water-and-sanitary-district',
     count: 2534,
     prefix: 'MWSD',
-    mixed: true,
+    mixed: false,
   },
 ];
 void test('Harbor commissioners use their agency terminology in every shared layout', () => {

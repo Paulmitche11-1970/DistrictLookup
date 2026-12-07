@@ -111,5 +111,20 @@
   "remainingBeforePublicLaunch": [
     "Director headshots and optional biographies remain to be supplied. Photo display is off by default.",
     "December 8, 2026 agenda schedules Joey P. Silva to replace the Zone 5 incumbent, new terms for Chris Mickelsen and David Dickson, and selection of officers. Update after swearing-in; do not infer officer titles or contact details. Term display is off pending confirmation."
-  ]
+  ],
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/elections/november-3-2026-election-results",
+      "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+      "https://coastsidewater.org/board-of-directors/"
+    ],
+    "note": "Certified county results confirm Joey P. Silva in Zone 5. County candidate roster identifies David Dickson’s Zone 1 renewal as a SHORT term (through 2028), and Chris Mickelsen’s Zone 2 term as full (through 2030). Uses district-office contact until Silva’s official details are published.",
+    "publicLaunchChecks": [
+      "Confirm installation and officers after the December 8 meeting.",
+      "Director headshots are optional and not currently published; preview remains configured without photos.",
+      "Add Silva’s official email when published."
+    ]
+  }
 }

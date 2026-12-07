@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { Content, Official } from './model';
 
-type Refresh = { before: Partial<Content>; after: Partial<Content> };
+type Refresh = { before: Partial<Content>; after: Partial<Content>; identityReplacements?: Record<string, string> };
 type Manifest = Record<string, Refresh>;
 let manifest: Manifest | undefined;
 const version = 'prepared-rosters-20261207-v1';
@@ -33,20 +33,31 @@ export function mergePreparedRoster(content: Content, refresh: Refresh) {
     }
   };
   for (const before of refresh.before.officials || []) {
-    const after = refresh.after.officials?.find(o => o.id === before.id);
+    const afterId = refresh.identityReplacements?.[before.id] || before.id;
+    const after = refresh.after.officials?.find(o => o.id === afterId);
     if (!after) throw Error('Roster refresh cannot silently remove a seat.');
+    if (afterId !== before.id && result.officials.some(o => o.id === afterId)) {
+      if (result.officials.some(o => o.id === before.id)) conflicts.push(`official.${before.id}.duplicate-successor`);
+      continue;
+    }
     const index = result.officials.findIndex(o => o.id === before.id);
     if (index < 0) { conflicts.push(`official.${before.id}.missing`); continue; }
     const current = result.officials[index];
     if (equal(current, after)) continue;
     if (!sameSeat(current, before)) { conflicts.push(`official.${before.id}.identity`); continue; }
-    if (before.name !== after.name || before.vacant !== after.vacant) {
+    if (before.id !== after.id || before.name !== after.name || before.vacant !== after.vacant) {
       // Do not combine the outgoing person's custom contact details with a new
       // occupant. A changed person is an atomic replacement of known defaults.
       if (!equal(current, before)) { conflicts.push(`official.${before.id}.customized-occupant`); continue; }
       result.officials[index] = structuredClone(after);
       changed = true;
     } else mergeFields(current as unknown as Record<string, unknown>, before as unknown as Record<string, unknown>, after as unknown as Record<string, unknown>, `official.${before.id}`);
+  }
+  const originalOrder = refresh.before.officials?.map(o => refresh.identityReplacements?.[o.id] || o.id);
+  const newOrder = refresh.after.officials?.map(o => o.id);
+  if (originalOrder && newOrder && !equal(originalOrder, newOrder) && equal(result.officials.map(o => o.id), originalOrder)) {
+    result.officials.sort((a, b) => newOrder.indexOf(a.id) - newOrder.indexOf(b.id));
+    changed = true;
   }
   const before = { ...refresh.before } as Record<string, unknown>;
   const after = { ...refresh.after } as Record<string, unknown>;

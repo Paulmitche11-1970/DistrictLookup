@@ -198,5 +198,18 @@
     "https://www.smharbor.com/commissioner-tom-mattusch",
     "https://www.smharbor.com/commissioner-virginia-chang-kiraly"
   ],
-  "boundaryReview": "Visual comparison of agency-linked Plan E PDF and RP Final Plan Shape: district numbering and major divisions agree. No claim of a coordinate-exact comparison."
+  "boundaryReview": "Visual comparison of agency-linked Plan E PDF and RP Final Plan Shape: district numbering and major divisions agree. No claim of a coordinate-exact comparison.",
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+      "https://www.smharbor.com/harbor-district-board-of-commissioners"
+    ],
+    "note": "County final candidate roster confirms George Domurat and Kathryn Slater-Carter are the sole qualified candidates for D2 and D3, with neither contest on the ballot. Prepared incoming four-year terms; all five portraits and official contacts retained. Added short role-based introductions where longer biographies were unavailable.",
+    "publicLaunchChecks": [
+      "Confirm the organizational meeting’s officer titles and installation of unopposed candidates.",
+      "Agency confirmation of the saved Plan E boundary file before public launch."
+    ]
+  }
 }

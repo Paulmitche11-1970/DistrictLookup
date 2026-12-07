@@ -122,5 +122,21 @@
     "verifiedPortraits": 4,
     "sourceManifest": "docs/sources/portraits-20260911.json",
     "method": "Official publicly rendered city profiles; images matched to named incumbent and district. Preserves edited or uploaded photos."
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://smcacre.gov/elections/november-3-2026-election-results",
+      "https://www.ci.millbrae.ca.us/723/November-3-2026-General-and-Special-Muni",
+      "https://www.juangamez.com/",
+      "https://www.albertyam.com/about"
+    ],
+    "note": "Certified county results fill the D3 vacancy with Juan Gámez, replace Bob Nguyen with Albert Yam in D4, and renew Sissy Riley in D2. The D3 special-election term ends December 2028, not 2030. City Clerk phone retained; old personal emails removed.",
+    "publicLaunchChecks": [
+      "Add official city email addresses for Gámez and Yam after publication.",
+      "Confirm the annual mayor/vice mayor selection.",
+      "Obtain a formal headshot for Albert Yam; available family images do not provide a clean portrait. Initials are displayed."
+    ]
   }
 }
