@@ -8,6 +8,20 @@ import {
 import { readBoundaryMap } from '../lib/boundary-library';
 import { reviewDestination } from '../lib/review-destination';
 import { colorFor } from '../lib/model';
+import { readFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+import { locate, normalizeMap } from '../lib/geo';
+import type { Address } from '../lib/model';
+
+void test('Laguna Niguel preview map passes import validation and locates every prepared address', async () => {
+  const seed = JSON.parse(readFileSync('data/agencies/laguna-niguel/seed.json', 'utf8'));
+  const { map, skipped } = normalizeMap(seed.map, 'district', 'laguna-niguel');
+  assert.equal(skipped, 0);
+  assert.deepEqual(await readBoundaryMap('laguna-niguel'), map);
+  const addresses: Address[] = JSON.parse(gunzipSync(readFileSync('data/agencies/laguna-niguel/addresses.json.gz')).toString('utf8'));
+  assert.equal(addresses.length, 26928);
+  for (const address of addresses) assert.equal(locate(map, address), address.district, address.id);
+});
 
 void test('boundary files match the audited district IDs and carry only district geometry', async () => {
   assert.equal(

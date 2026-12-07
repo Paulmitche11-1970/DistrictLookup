@@ -363,7 +363,7 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Selected the current OC Registrar export after the city GIS failed the application overlap check (1.18 square meters between Districts 1 and 3). The county map passes strict topology validation, differs from city GIS by at most 0.79 m, and gives the same district for all 26,928 prepared addresses. Agency review remains required before public launch."
       ],
       "stage": "client-preview",
       "readyForClientPreview": true,
@@ -377,7 +377,7 @@
         "Check four layouts, editor, biographies and share link"
       ],
       "existingBoundaryPreserved": true,
-      "selectedSource": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "selectedSource": "https://ocvote.gov/bin/maps/shapefiles/zip/City/City_Subdistrict.zip",
       "sendingLink": "https://wheresmydistrict.com/preview/laguna-niguel"
     },
     {

@@ -3549,9 +3549,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
-      "shapefile": "City Council Districts — city GIS",
-      "selectionNote": "Selected city-published map linked from the adopted district elections page. Compared against RP final shapefile and current OC Registrar export.",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/City/City_Subdistrict.zip",
+      "shapefile": "City_Subdistrict — Laguna Niguel",
+      "selectionNote": "Selected the current OC Registrar export after the city GIS failed the application overlap check (1.18 square meters between Districts 1 and 3). The county map passes strict topology validation, differs from city GIS by at most 0.79 m, and gives the same district for all 26,928 prepared addresses. Agency review remains required before public launch.",
       "districts": [
         "1",
         "2",
@@ -3563,7 +3563,7 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "City GIS is the selected source; RP final shapefile has small but real differences. Current county export closely matches the city map, with a maximum measured difference of 0.79 m."
+        "Selected the current OC Registrar export after the city GIS failed the application overlap check (1.18 square meters between Districts 1 and 3). The county map passes strict topology validation, differs from city GIS by at most 0.79 m, and gives the same district for all 26,928 prepared addresses. Agency review remains required before public launch."
       ],
       "localRosterCount": 5,
       "currentAdoptionVerified": true,
@@ -3582,8 +3582,8 @@
         "5": 2
       },
       "overlaps": [],
-      "mapSha256": "c3e4459022d9d17e0d44b8d5b891b686a301ca4fe31a8a0713d579972de3260d",
-      "compressedBytes": 41176
+      "mapSha256": "e7877578613c5f929c4a495e6be7bbf72a58743aafaa39b9a9373499253c1ca8",
+      "compressedBytes": 46817
     },
     {
       "id": "long-beach",

@@ -11,6 +11,6 @@
   "portraitCount": 5,
   "pending": [
     "Agency review of contact details and final layout before public launch.",
-    "City GIS is the selected source; RP final shapefile has small but real differences. Current county export closely matches the city map, with a maximum measured difference of 0.79 m."
+    "Selected the current OC Registrar export after the city GIS failed the application overlap check (1.18 square meters between Districts 1 and 3). The county map passes strict topology validation, differs from city GIS by at most 0.79 m, and gives the same district for all 26,928 prepared addresses. Agency review remains required before public launch."
   ]
 }

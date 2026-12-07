@@ -15,7 +15,7 @@
     "https://www.cityoflagunaniguel.org/DocumentCenter/View/27107/Oddo_for_City_Council_2026_fppc460_201_2024_07_30",
     "https://californiarecord.org/lagunaniguel/meetings/2026-08-18-city-council-aug-18-2026-0168bd23-6d66-429a-af5b-fc86f1a86c0c"
   ],
-  "boundarySource": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "boundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/City/City_Subdistrict.zip",
   "adoptionSource": "https://www.cityoflagunaniguel.org/1591/Transition-to-District-Elections",
   "boundaryComparison": {
     "id": "laguna-niguel",
@@ -216,5 +216,13 @@
   "publicLaunchChecks": [
     "Agency review of contact details and final layout before public launch.",
     "City GIS is the selected source; RP final shapefile has small but real differences. Current county export closely matches the city map, with a maximum measured difference of 0.79 m."
-  ]
+  ],
+  "boundarySelectionNote": "Selected the current OC Registrar export after the city GIS failed the application overlap check (1.18 square meters between Districts 1 and 3). The county map passes strict topology validation, differs from city GIS by at most 0.79 m, and gives the same district for all 26,928 prepared addresses. Agency review remains required before public launch.",
+  "cityGisSource": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "topologyCheck": {
+    "cityGisOverlapSquareMeters": 1.1788072735228103,
+    "countyMapPassesApplicationValidation": true,
+    "addressAssignmentsCompared": 26928,
+    "changedAssignments": 0
+  }
 }
