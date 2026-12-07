@@ -1,0 +1,209 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://sanjuancapistrano.gov/318/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming officials for outreach after mid-December 2026 / January 2027. Results checked against the certified Orange County Registrar results; unopposed SJC Districts 3 and 4 appointments confirmed on the city election page. Annual officer titles are based on the latest published city roster or left unassigned pending reorganization.",
+  "profileSources": [
+    {
+      "name": "",
+      "url": "https://sanjuancapistrano.gov/318/City-Council"
+    },
+    {
+      "name": "Jeff Moore",
+      "url": "https://www.sanjuancapistrano.gov/464/General-Municipal-Election-November-3-20"
+    },
+    {
+      "name": "John Campbell",
+      "url": "https://sanjuancapistrano.gov/m/directory/employee?eid=47"
+    },
+    {
+      "name": "John Taylor",
+      "url": "https://sanjuancapistrano.gov/m/directory/employee?eid=51"
+    },
+    {
+      "name": "Howard Hart",
+      "url": "https://sanjuancapistrano.gov/m/directory/employee?eid=48"
+    }
+  ],
+  "contactSource": "https://sanjuancapistrano.gov/318/City-Council",
+  "electionSource": "https://www.sanjuancapistrano.gov/464/General-Municipal-Election-November-3-20",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://services5.arcgis.com/NUp4yl2gULzlAcEm/arcgis/rest/services/Council_Districts_Public/FeatureServer/0",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://sanjuancapistrano.gov/344/City-Interactive-Maps",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "cityField": "DISTRICT",
+    "countyField": "district",
+    "comparison": [
+      {
+        "district": "1",
+        "symmetricDifferenceM2": 65987.03473911753,
+        "hausdorffMeters": 30.012399358340776,
+        "overlapPercent": 98.45946229126768
+      },
+      {
+        "district": "2",
+        "symmetricDifferenceM2": 141510.62515317008,
+        "hausdorffMeters": 82.18815167412073,
+        "overlapPercent": 98.60012449601278
+      },
+      {
+        "district": "3",
+        "symmetricDifferenceM2": 91574.87469606304,
+        "hausdorffMeters": 43.40961853979015,
+        "overlapPercent": 98.36700139493828
+      },
+      {
+        "district": "4",
+        "symmetricDifferenceM2": 55950.65603717141,
+        "hausdorffMeters": 37.242391558194626,
+        "overlapPercent": 98.68839263412953
+      },
+      {
+        "district": "5",
+        "symmetricDifferenceM2": 94213.38035231152,
+        "hausdorffMeters": 82.18815167412073,
+        "overlapPercent": 99.29188873045523
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 15049,
+    "byDistrict": {
+      "1": 1903,
+      "2": 3529,
+      "3": 3500,
+      "4": 3039,
+      "5": 3078
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "513ced80154f0defc722dba6e3889aff24b8b4bbe391c3b5ee98eeb42a0257f0",
+    "samples": [
+      {
+        "label": "1 Memory Ln",
+        "city": "San Juan Capistrano",
+        "zip": "92675",
+        "lon": -117.6694843,
+        "lat": 33.5394033,
+        "district": "1",
+        "id": "67f2c9f112f0668636d0"
+      },
+      {
+        "label": "1 Palm Hill Dr",
+        "city": "San Juan Capistrano",
+        "zip": "92675",
+        "lon": -117.6386726,
+        "lat": 33.5144599,
+        "district": "2",
+        "id": "1e224e4796d9769b08f2"
+      },
+      {
+        "label": "1 Via Positiva",
+        "city": "San Juan Capistrano",
+        "zip": "92675",
+        "lon": -117.6768384,
+        "lat": 33.4894169,
+        "district": "3",
+        "id": "064c2a77c9f2681d0fca"
+      },
+      {
+        "label": "25711 Calle Aspero",
+        "city": "San Juan Capistrano",
+        "zip": "92675",
+        "lon": -117.6797827,
+        "lat": 33.5022951,
+        "district": "4",
+        "id": "1eba5e7ef95db9e7a84c"
+      },
+      {
+        "label": "26791 Camino Las Ramblas",
+        "city": "San Juan Capistrano",
+        "zip": "92675",
+        "lon": -117.6627259,
+        "lat": 33.4686582,
+        "district": "5",
+        "id": "64299a426c8451f243fa"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "san-juan-capistrano",
+      "id": "logo",
+      "path": "/branding/agencies/san-juan-capistrano.webp",
+      "source": "https://sanjuancapistrano.gov/ImageRepository/Document?documentID=5022",
+      "sourceSize": [
+        824,
+        213
+      ]
+    },
+    {
+      "agency": "san-juan-capistrano",
+      "id": "jeff-moore",
+      "path": "/portraits/san-juan-capistrano/jeff-moore.webp",
+      "source": "https://content.campaignpartner.net/images/156120/CandidateForumFlyerPDF.pdf",
+      "sourceSize": [
+        120,
+        150
+      ]
+    },
+    {
+      "agency": "san-juan-capistrano",
+      "id": "john-campbell",
+      "path": "/portraits/san-juan-capistrano/john-campbell.webp",
+      "source": "https://sanjuancapistrano.gov/ImageRepository/Document?documentID=2882",
+      "sourceSize": [
+        200,
+        199
+      ]
+    },
+    {
+      "agency": "san-juan-capistrano",
+      "id": "john-taylor",
+      "path": "/portraits/san-juan-capistrano/john-taylor.webp",
+      "source": "https://sanjuancapistrano.gov/ImageRepository/Document?documentID=1467",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "san-juan-capistrano",
+      "id": "howard-hart",
+      "path": "/portraits/san-juan-capistrano/howard-hart.webp",
+      "source": "https://sanjuancapistrano.gov/ImageRepository/Document?documentID=1470",
+      "sourceSize": [
+        200,
+        200
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval of the preferred layout, photos and contact details before public launch.",
+    "District 1 is shown vacant because the current city roster has no representative after Sergio Farias’s election to the Assembly. Confirm the vacancy-filling process and update any appointee before public launch.",
+    "Confirm the 2027 mayor and mayor pro tem assignments; the prepared roster uses Councilmember until the city publishes the new appointments.",
+    "Jeff Moore’s temporary portrait is extracted from the named Chamber of Commerce candidate-forum flyer; replace with an approved full-resolution headshot and add his government email when published."
+  ],
+  "vacancyReview": {
+    "source": "https://sanjuancapistrano.gov/318/City-Council",
+    "observed": "Live city council and staff-directory pages omit District 1 / Sergio Farias on December 7. No successor is listed. The prepared post-election preview displays the vacancy and the city office route. Agency confirmation of the filling process is pending."
+  },
+  "incomingBioSource": "https://www.jeffmoore4sanjuan.com/",
+  "incomingPortraitSource": "https://content.campaignpartner.net/images/156120/CandidateForumFlyerPDF.pdf"
+}

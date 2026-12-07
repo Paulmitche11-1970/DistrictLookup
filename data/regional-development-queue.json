@@ -586,6 +586,7 @@
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
+        "Incoming roster identified: Mayor Dan Slater; Brandy Romero D1, Denis Bilodeau D4 and Brendon Moeller D6 through 2030; continuing D2/D3/D5. Official city pages blocked direct retrieval; finish city map comparison, portraits and contact checks before promotion.",
         "Resolve boundary and full-extent checks",
         "Verify current official roster and district assignments",
         "Prepare jurisdiction-limited address index",
@@ -711,19 +712,26 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of the preferred layout, photos and contact details before public launch.",
+        "District 1 is shown vacant because the current city roster has no representative after Sergio Farias’s election to the Assembly. Confirm the vacancy-filling process and update any appointee before public launch.",
+        "Confirm the 2027 mayor and mayor pro tem assignments; the prepared roster uses Councilmember until the city publishes the new appointments.",
+        "Jeff Moore’s temporary portrait is extracted from the named Chamber of Commerce candidate-forum flyer; replace with an approved full-resolution headshot and add his government email when published."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Agency approval of the preferred layout, photos and contact details before public launch.",
+        "District 1 is shown vacant because the current city roster has no representative after Sergio Farias’s election to the Assembly. Confirm the vacancy-filling process and update any appointee before public launch.",
+        "Confirm the 2027 mayor and mayor pro tem assignments; the prepared roster uses Councilmember until the city publishes the new appointments.",
+        "Jeff Moore’s temporary portrait is extracted from the named Chamber of Commerce candidate-forum flyer; replace with an approved full-resolution headshot and add his government email when published."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/san-juan-capistrano",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "santa-ana",
@@ -807,12 +815,20 @@
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
+        "District 1 requires a January 26, 2027 runoff; do not promote the November plurality leader as elected. Confirm interim representation after Joe Kalmick takes the Coast CCD seat.",
+        "Verify District 3 and 5 uncontested appointments against the city resolution.",
         "Resolve boundary and full-extent checks",
         "Verify current official roster and district assignments",
         "Prepare jurisdiction-limited address index",
         "Add official portraits, bios and agency logo",
         "Check four layouts, editor, biographies and share link"
-      ]
+      ],
+      "rosterReview": {
+        "checkedAt": "2026-12-07",
+        "source": "https://www.sunnews.org/city-clarifies-district-1-runoff/",
+        "sourceCredit": "Courtesy of City of Seal Beach, November 25, 2026",
+        "finding": "The city states that its Charter requires a runoff if no candidate wins a majority. Certified county results show Matthew Terry 48.83%, Perla Mendoza 39.10%; neither has won the seat."
+      }
     },
     {
       "id": "stanton",
@@ -867,19 +883,24 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of the preferred layout, photos and contact details before public launch.",
+        "Four county address points lie inside the Registrar’s District 3 but outside the city-published district footprint. These addresses are excluded pending city GIS confirmation; all other indexed addresses agree between both sources.",
+        "Confirm the Mayor Pro Tem title remains current when launching; the city already lists Ryan Gallagher alongside incoming Mayor Letitia Clark."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Agency approval of the preferred layout, photos and contact details before public launch.",
+        "Four county address points lie inside the Registrar’s District 3 but outside the city-published district footprint. These addresses are excluded pending city GIS confirmation; all other indexed addresses agree between both sources.",
+        "Confirm the Mayor Pro Tem title remains current when launching; the city already lists Ryan Gallagher alongside incoming Mayor Letitia Clark."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/tustin",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "westminster",

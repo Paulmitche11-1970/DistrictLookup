@@ -182,5 +182,13 @@
   "laguna-hills": {
     "ratio": 0.78583,
     "imageCount": 5
+  },
+  "san-juan-capistrano": {
+    "ratio": 1.00168,
+    "imageCount": 4
+  },
+  "tustin": {
+    "ratio": 0.66667,
+    "imageCount": 5
   }
 }

@@ -5945,11 +5945,11 @@
       "name": "City of San Juan Capistrano",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5961,10 +5961,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of the preferred layout, photos and contact details before public launch.",
+        "District 1 is shown vacant because the current city roster has no representative after Sergio Farias’s election to the Assembly. Confirm the vacancy-filling process and update any appointee before public launch.",
+        "Confirm the 2027 mayor and mayor pro tem assignments; the prepared roster uses Councilmember until the city publishes the new appointments.",
+        "Jeff Moore’s temporary portrait is extracted from the named Chamber of Commerce candidate-forum flyer; replace with an approved full-resolution headshot and add his government email when published."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -6075,11 +6078,11 @@
       "name": "City of Tustin",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -6090,10 +6093,12 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of the preferred layout, photos and contact details before public launch.",
+        "Four county address points lie inside the Registrar’s District 3 but outside the city-published district footprint. These addresses are excluded pending city GIS confirmation; all other indexed addresses agree between both sources.",
+        "Confirm the Mayor Pro Tem title remains current when launching; the city already lists Ryan Gallagher alongside incoming Mayor Letitia Clark."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 4,

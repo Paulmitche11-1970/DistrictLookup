@@ -1,0 +1,28 @@
+{
+  "slug": "tustin",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming council",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 33292,
+  "pending": [
+    "Agency approval of the preferred layout, photos and contact details before public launch.",
+    "Four county address points lie inside the Registrar’s District 3 but outside the city-published district footprint. These addresses are excluded pending city GIS confirmation; all other indexed addresses agree between both sources.",
+    "Confirm the Mayor Pro Tem title remains current when launching; the city already lists Ryan Gallagher alongside incoming Mayor Letitia Clark."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

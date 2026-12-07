@@ -772,5 +772,23 @@
     "status": "in-progress",
     "website": "https://lagunahillsca.gov",
     "logo": "/branding/agencies/laguna-hills.webp"
+  },
+  {
+    "id": "san-juan-capistrano",
+    "name": "City of San Juan Capistrano",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://sanjuancapistrano.gov",
+    "logo": "/branding/agencies/san-juan-capistrano.webp"
+  },
+  {
+    "id": "tustin",
+    "name": "City of Tustin",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.tustinca.org",
+    "logo": "/branding/agencies/tustin.webp"
   }
 ]

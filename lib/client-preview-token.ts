@@ -49,6 +49,8 @@ const prefixes: Record<string, string> = {
   'rancho-santa-margarita': 'RSM',
   'aliso-viejo': 'ALISOVIEJO',
   'laguna-hills': 'LAGUNAHILLS',
+  'san-juan-capistrano': 'SJC',
+  tustin: 'TUSTIN',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

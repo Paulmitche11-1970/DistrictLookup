@@ -1,0 +1,234 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.tustinca.org/482/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming officials for outreach after mid-December 2026 / January 2027. Results checked against the certified Orange County Registrar results; unopposed SJC Districts 3 and 4 appointments confirmed on the city election page. Annual officer titles are based on the latest published city roster or left unassigned pending reorganization.",
+  "profileSources": [
+    {
+      "name": "Dr. Letitia Clark",
+      "url": "https://www.tustinca.org/499/Mayor-Letitia-Clark"
+    },
+    {
+      "name": "Lee K. Fink",
+      "url": "https://www.tustinca.org/1208/Council-Member-Lee-K-Fink"
+    },
+    {
+      "name": "John Nielsen",
+      "url": "https://www.tustinca.org/493/Council-Member-John-Nielsen"
+    },
+    {
+      "name": "Ray Schnell",
+      "url": "https://www.tustinca.org/1396/Council-Member-Ray-Schnell"
+    },
+    {
+      "name": "Ryan Gallagher",
+      "url": "https://www.tustinca.org/1207/Mayor-Pro-Tem-Ryan-Gallagher"
+    }
+  ],
+  "contactSource": "https://www.tustinca.org/482/City-Council",
+  "electionSource": "https://www.tustinca.org/1296/November-3-2026-General-Municipal-Electi",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://services8.arcgis.com/omhBSxytABi3T0US/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://www.tustinca.org/districtmap",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "cityField": "DISTRICT",
+    "countyField": "district",
+    "comparison": [
+      {
+        "district": "1",
+        "symmetricDifferenceM2": 110124.89553086773,
+        "hausdorffMeters": 247.4942653393531,
+        "overlapPercent": 98.40264405785284
+      },
+      {
+        "district": "2",
+        "symmetricDifferenceM2": 75275.94559524526,
+        "hausdorffMeters": 34.01567402290187,
+        "overlapPercent": 96.69967512679541
+      },
+      {
+        "district": "3",
+        "symmetricDifferenceM2": 131246.23862089176,
+        "hausdorffMeters": 3288.9051130216108,
+        "overlapPercent": 98.51404639973195
+      },
+      {
+        "district": "4",
+        "symmetricDifferenceM2": 88115.26228123896,
+        "hausdorffMeters": 99.59454117947881,
+        "overlapPercent": 99.19992259222053
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "address": "18111 OUTLOOK LN    ",
+      "city": "TUSTIN",
+      "unit": null,
+      "lon": -117.783226,
+      "lat": 33.7521622,
+      "cityDistrict": "outside",
+      "countyDistrict": "3"
+    },
+    {
+      "address": "13331 FOOTHILL BLVD    ",
+      "city": "TUSTIN",
+      "unit": null,
+      "lon": -117.796789,
+      "lat": 33.7690199,
+      "cityDistrict": "outside",
+      "countyDistrict": "3"
+    },
+    {
+      "address": "18500 E 17TH ST    ",
+      "city": "TUSTIN",
+      "unit": null,
+      "lon": -117.8089463,
+      "lat": 33.7593862,
+      "cityDistrict": "outside",
+      "countyDistrict": "3"
+    },
+    {
+      "address": "18602 E 17TH ST    ",
+      "city": "TUSTIN",
+      "unit": null,
+      "lon": -117.8086812,
+      "lat": 33.7593635,
+      "cityDistrict": "outside",
+      "countyDistrict": "3"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 33292,
+    "byDistrict": {
+      "3": 8075,
+      "4": 8473,
+      "2": 6838,
+      "1": 9906
+    },
+    "exclusions": {
+      "deduplicated": 0,
+      "sourceDisagreement": 4
+    },
+    "sha256": "10951d5edf9148d6594d41834bd9f8088270b04d2417a2c53a88036c83535358",
+    "samples": [
+      {
+        "label": "100 N Tustin Ave",
+        "city": "Tustin",
+        "zip": "92780",
+        "lon": -117.8347692,
+        "lat": 33.746083,
+        "district": "1",
+        "id": "109283be66a9dee70c80"
+      },
+      {
+        "label": "1 Buena Vista",
+        "city": "Tustin",
+        "zip": "92780",
+        "lon": -117.8397219,
+        "lat": 33.7405865,
+        "district": "2",
+        "id": "f7f31f4aa9994b32afc3"
+      },
+      {
+        "label": "1 Auto Center Dr",
+        "city": "Tustin",
+        "zip": "92782",
+        "lon": -117.8006016,
+        "lat": 33.7281536,
+        "district": "3",
+        "id": "7282cb27de2bf2c4c661"
+      },
+      {
+        "label": "1 Aviator Ln",
+        "city": "Tustin",
+        "zip": "92782",
+        "lon": -117.8040422,
+        "lat": 33.7028659,
+        "district": "4",
+        "id": "092b7e6db02518dbe420"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "tustin",
+      "id": "logo",
+      "path": "/branding/agencies/tustin.webp",
+      "source": "https://www.tustinca.org/ImageRepository/Document?documentId=8324",
+      "sourceSize": [
+        271,
+        237
+      ]
+    },
+    {
+      "agency": "tustin",
+      "id": "letitia-clark",
+      "path": "/portraits/tustin/letitia-clark.webp",
+      "source": "https://www.tustinca.org/ImageRepository/Document?documentId=21229",
+      "sourceSize": [
+        733,
+        1012
+      ]
+    },
+    {
+      "agency": "tustin",
+      "id": "lee-fink",
+      "path": "/portraits/tustin/lee-fink.webp",
+      "source": "https://www.tustinca.org/ImageRepository/Document?documentID=18996",
+      "sourceSize": [
+        1075,
+        1613
+      ]
+    },
+    {
+      "agency": "tustin",
+      "id": "john-nielsen",
+      "path": "/portraits/tustin/john-nielsen.webp",
+      "source": "https://www.tustinca.org/ImageRepository/Document?documentID=18995",
+      "sourceSize": [
+        1075,
+        1613
+      ]
+    },
+    {
+      "agency": "tustin",
+      "id": "ray-schnell",
+      "path": "/portraits/tustin/ray-schnell.webp",
+      "source": "https://www.tustinca.org/ImageRepository/Document?documentID=8793",
+      "sourceSize": [
+        1303,
+        1613
+      ]
+    },
+    {
+      "agency": "tustin",
+      "id": "ryan-gallagher",
+      "path": "/portraits/tustin/ryan-gallagher.webp",
+      "source": "https://www.tustinca.org/ImageRepository/Document?documentID=21225",
+      "sourceSize": [
+        1075,
+        1613
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval of the preferred layout, photos and contact details before public launch.",
+    "Four county address points lie inside the Registrar’s District 3 but outside the city-published district footprint. These addresses are excluded pending city GIS confirmation; all other indexed addresses agree between both sources.",
+    "Confirm the Mayor Pro Tem title remains current when launching; the city already lists Ryan Gallagher alongside incoming Mayor Letitia Clark."
+  ]
+}

@@ -987,5 +987,51 @@
     "previewDirectory": "/design-previews/laguna-hills",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "san-juan-capistrano",
+    "name": "City of San Juan Capistrano",
+    "shortName": "San Juan Capistrano",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/san-juan-capistrano",
+    "bounds": [
+      -117.69677226191203,
+      33.45650160891499,
+      -117.60081962289303,
+      33.556175563189754
+    ],
+    "logo": "/branding/agencies/san-juan-capistrano.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Memory Ln",
+    "addressNote": "Search addresses within San Juan Capistrano city limits.",
+    "previewDirectory": "/design-previews/san-juan-capistrano",
+    "districtCount": 5,
+    "officialCount": 4
+  },
+  {
+    "id": "tustin",
+    "name": "City of Tustin",
+    "shortName": "Tustin",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/tustin",
+    "bounds": [
+      -117.85466505655876,
+      33.68346695057976,
+      -117.74857151146881,
+      33.78788821016677
+    ],
+    "logo": "/branding/agencies/tustin.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 N Tustin Ave",
+    "addressNote": "Search addresses within Tustin city limits.",
+    "previewDirectory": "/design-previews/tustin",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

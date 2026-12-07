@@ -1,0 +1,29 @@
+{
+  "slug": "san-juan-capistrano",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming council",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 1,
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 4,
+  "portraitCount": 4,
+  "missingPortraits": [],
+  "addressCount": 15049,
+  "pending": [
+    "Agency approval of the preferred layout, photos and contact details before public launch.",
+    "District 1 is shown vacant because the current city roster has no representative after Sergio Farias’s election to the Assembly. Confirm the vacancy-filling process and update any appointee before public launch.",
+    "Confirm the 2027 mayor and mayor pro tem assignments; the prepared roster uses Councilmember until the city publishes the new appointments.",
+    "Jeff Moore’s temporary portrait is extracted from the named Chamber of Commerce candidate-forum flyer; replace with an approved full-resolution headshot and add his government email when published."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
