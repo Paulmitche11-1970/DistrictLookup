@@ -1,0 +1,26 @@
+{
+  "slug": "stanton",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming council",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 14432,
+  "pending": [
+    "Confirm any mayor pro tem assignment after the council organizational meeting.",
+    "Replace Thomas Frazier’s campaign-site portrait and Marlon-Ray Velasco’s portrait from WAVE with official city headshots when available; public crops omit campaign text and endorsement marks.",
+    "Add individual city contact details for the two incoming district members when published.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "fullyComplete": false
+}

@@ -142,5 +142,21 @@
   "fullerton": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "dana-point": {
+    "ratio": 0.94625,
+    "imageCount": 5
+  },
+  "la-palma": {
+    "ratio": 1,
+    "imageCount": 4
+  },
+  "placentia": {
+    "ratio": 0.77917,
+    "imageCount": 4
+  },
+  "stanton": {
+    "ratio": 0.80167,
+    "imageCount": 5
   }
 }

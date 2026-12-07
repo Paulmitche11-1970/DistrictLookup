@@ -1,0 +1,102 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+import { agencySchema, officialSchema } from '../lib/validation';
+import { clientPreviewPassword } from '../lib/client-preview-token';
+import {
+  representativesFor,
+  validateRepresentation,
+} from '../lib/representation';
+import { locate } from '../lib/geo';
+import type { Content, Address } from '../lib/model';
+const seed = (id: string) =>
+  JSON.parse(readFileSync(`data/agencies/${id}/seed.json`, 'utf8')) as Content;
+for (const [id, prefix, districts] of [
+  ['dana-point', 'DANAPOINT', 5],
+  ['la-palma', 'LAPALMA', 5],
+  ['placentia', 'PLACENTIA', 5],
+  ['stanton', 'STANTON', 4],
+] as const) {
+  void test(`${id}: incoming roster and local address index agree with council geography`, () => {
+    const c = seed(id);
+    const p = JSON.parse(
+      readFileSync(`data/agencies/${id}/provenance.json`, 'utf8'),
+    );
+    const addresses = JSON.parse(
+      gunzipSync(
+        readFileSync(`data/agencies/${id}/addresses.json.gz`),
+      ).toString(),
+    ) as Address[];
+    assert.ok(agencySchema.safeParse(c.agency).success);
+    validateRepresentation(c);
+    assert.equal(c.officials.length, 5);
+    assert.equal(c.map.features.length, districts);
+    assert.equal(clientPreviewPassword(id), prefix + 'Preview');
+    assert.equal(addresses.length, p.addressAudit.acceptedCount);
+    assert.equal(new Set(addresses.map((a) => a.id)).size, addresses.length);
+    for (const o of c.officials) {
+      assert.ok(officialSchema.safeParse(o).success, o.name);
+      if (o.photo) assert.ok(existsSync('public' + o.photo));
+      assert.ok(o.bio.length > 80);
+    }
+    for (const a of p.addressAudit.samples as Address[]) {
+      assert.ok(a.district);
+      assert.equal(locate(c.map, a), a.district);
+      assert.equal(
+        representativesFor(c, a.district).length,
+        id === 'stanton' ? 2 : 1,
+      );
+    }
+    for (const disputed of p.addressDisagreements) {
+      assert.ok(
+        !addresses.some(
+          (a) =>
+            Math.abs(a.lon - disputed.lon) < 1e-7 &&
+            Math.abs(a.lat - disputed.lat) < 1e-7,
+        ),
+      );
+    }
+    assert.equal(p.addressDisagreements.length, id === 'dana-point' ? 4 : 0);
+  });
+}
+void test('La Palma completes district transition while Stanton retains the citywide mayor', () => {
+  const palma = seed('la-palma');
+  assert.deepEqual(
+    palma.officials
+      .map((o) => o.district)
+      .sort((a, b) => (a || '').localeCompare(b || '')),
+    ['1', '2', '3', '4', '5'],
+  );
+  assert.equal(
+    palma.officials.find((o) => o.district === '2')?.name,
+    'Andrew Kim',
+  );
+  assert.equal(
+    palma.officials.find((o) => o.district === '4')?.name,
+    'Mary Paningsoro',
+  );
+  const stanton = seed('stanton');
+  assert.deepEqual(
+    representativesFor(stanton, '1').map((o) => o.name),
+    ['Thomas M. Frazier', 'David J. Shawver'],
+  );
+  assert.deepEqual(
+    representativesFor(stanton, '3').map((o) => o.name),
+    ['Marlon-Ray Velasco', 'David J. Shawver'],
+  );
+  assert.equal(
+    stanton.officials.find((o) => o.district === null)?.title,
+    'Mayor',
+  );
+  assert.equal(
+    seed('placentia').officials.find((o) => o.district === '2')?.name,
+    'Matt Waugh',
+  );
+  for (const o of seed('dana-point').officials.filter((o) =>
+    ['1', '2', '3'].includes(o.district || ''),
+  )) {
+    assert.equal(o.selectionMethod, 'appointed');
+    assert.ok(o.termEnd.startsWith('2030'));
+  }
+});

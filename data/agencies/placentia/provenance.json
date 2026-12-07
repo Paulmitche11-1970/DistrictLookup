@@ -1,0 +1,203 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://placentia.org/268/Mayor-City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Matt Waugh replaces Kevin Kirwin in District 2; Chad Wanke was reelected in District 4. Annual mayor and mayor pro tem assignments remain to be confirmed.",
+  "profileSources": [
+    {
+      "name": "Thomas Hummer",
+      "url": "https://placentia.org/721/Councilmember-Thomas-Hummer-District-1"
+    },
+    {
+      "name": "Matt Waugh",
+      "url": "https://ocvote.gov/results/current-election-results"
+    },
+    {
+      "name": "Jeremy B. Yamaguchi",
+      "url": "https://placentia.org/353/Mayor-Pro-Tem-Jeremy-B-Yamaguchi-Distric"
+    },
+    {
+      "name": "Chad P. Wanke",
+      "url": "https://placentia.org/448/Mayor-Chad-P-Wanke-District-4"
+    },
+    {
+      "name": "Ward L. Smith",
+      "url": "https://www.placentia.org/720/Councilmember-Ward-L-Smith-District-5"
+    }
+  ],
+  "contactSource": "https://placentia.org/268/Mayor-City-Council",
+  "electionSource": "https://www.placentia.org/1170/November-3-2026-General-Municipal-Electi",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://services1.arcgis.com/3CyDafKD7aN8Dr8M/arcgis/rest/services/Council_Redistricts_2022/FeatureServer/0",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://placentia.org/268",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://services1.arcgis.com/3CyDafKD7aN8Dr8M/arcgis/rest/services/Council_Redistricts_2022/FeatureServer/0",
+    "field": "DISTRICT",
+    "excludedUnlabeled": [],
+    "comparison": [
+      {
+        "district": "1",
+        "symmetricDifferenceM2": 4330.117637152253,
+        "hausdorffMeters": 4.103099132049972,
+        "overlapPercent": 99.83523766755769
+      },
+      {
+        "district": "2",
+        "symmetricDifferenceM2": 5038.143373877548,
+        "hausdorffMeters": 20.844167126360297,
+        "overlapPercent": 99.85114185802819
+      },
+      {
+        "district": "3",
+        "symmetricDifferenceM2": 7001.832102971959,
+        "hausdorffMeters": 2.2810361507272074,
+        "overlapPercent": 99.81156201062788
+      },
+      {
+        "district": "4",
+        "symmetricDifferenceM2": 6737.945320824879,
+        "hausdorffMeters": 20.86708122370999,
+        "overlapPercent": 99.83120237674022
+      },
+      {
+        "district": "5",
+        "symmetricDifferenceM2": 7845.447180881056,
+        "hausdorffMeters": 4.796144220966229,
+        "overlapPercent": 99.79089851170961
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 19713,
+    "byDistrict": {
+      "2": 3652,
+      "5": 3803,
+      "3": 4348,
+      "1": 3924,
+      "4": 3986
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "8e551e086f84d0d2e9714b319a09facce2f45df9fbdb32d946469bf8960c22fc",
+    "samples": [
+      {
+        "label": "100 W Chapman Ave",
+        "city": "Placentia",
+        "zip": "92870",
+        "lon": -117.8707406,
+        "lat": 33.8721008,
+        "district": "1",
+        "id": "fe6482a8caa49b8fbc18"
+      },
+      {
+        "label": "100 Beggerly Cir",
+        "city": "Placentia",
+        "zip": "92870",
+        "lon": -117.8532813,
+        "lat": 33.8713964,
+        "district": "2",
+        "id": "3d18c97609a9b8ac13e3"
+      },
+      {
+        "label": "100 Eisenhower Way",
+        "city": "Placentia",
+        "zip": "92870",
+        "lon": -117.8271234,
+        "lat": 33.8707259,
+        "district": "3",
+        "id": "88a67d54ae023f3cc087"
+      },
+      {
+        "label": "1000 Marina Dr",
+        "city": "Placentia",
+        "zip": "92870",
+        "lon": -117.8457767,
+        "lat": 33.886419,
+        "district": "4",
+        "id": "21d7f8c9bc1bc59c9072"
+      },
+      {
+        "label": "100 Demmer Dr",
+        "city": "Placentia",
+        "zip": "92870",
+        "lon": -117.8643559,
+        "lat": 33.8897702,
+        "district": "5",
+        "id": "d5365ebcf119f1a47a3f"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "placentia",
+      "id": "logo",
+      "path": "/branding/agencies/placentia.webp",
+      "source": "https://placentia.org/ImageRepository/Document?documentID=7678",
+      "sourceSize": [
+        181,
+        180
+      ]
+    },
+    {
+      "agency": "placentia",
+      "id": "thomas-hummer",
+      "path": "/portraits/placentia/thomas-hummer.webp",
+      "source": "https://www.placentia.org/ImageRepository/Document?documentID=14591",
+      "sourceSize": [
+        2043,
+        2600
+      ]
+    },
+    {
+      "agency": "placentia",
+      "id": "jeremy-yamaguchi",
+      "path": "/portraits/placentia/jeremy-yamaguchi.webp",
+      "source": "https://www.placentia.org/ImageRepository/Document?documentID=7546",
+      "sourceSize": [
+        180,
+        270
+      ]
+    },
+    {
+      "agency": "placentia",
+      "id": "chad-wanke",
+      "path": "/portraits/placentia/chad-wanke.webp",
+      "source": "https://www.placentia.org/ImageRepository/Document?documentID=7616",
+      "sourceSize": [
+        154,
+        230
+      ]
+    },
+    {
+      "agency": "placentia",
+      "id": "ward-smith",
+      "path": "/portraits/placentia/ward-smith.webp",
+      "source": "https://www.placentia.org/ImageRepository/Document?documentID=10077",
+      "sourceSize": [
+        1834,
+        2373
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch.",
+    "Matt Waugh’s official headshot, expanded biography and city email are pending; initials and a brief election biography are shown with the council office contact."
+  ]
+}

@@ -180,19 +180,24 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Four county address points disagree with the city-published map and are excluded from search pending city GIS confirmation: 34622 Calle Naranja; 34161, 34042 and 34032 Crystal Lantern St. See provenance for coordinates and competing assignments."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Four county address points disagree with the city-published map and are excluded from search pending city GIS confirmation: 34622 Calle Naranja; 34161, 34042 and 34032 Crystal Lantern St. See provenance for coordinates and competing assignments."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/dana-point",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — four address exceptions"
     },
     {
       "id": "fullerton",
@@ -318,19 +323,26 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
+        "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
+        "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/la-palma",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — portrait pending"
     },
     {
       "id": "laguna-hills",
@@ -573,19 +585,24 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Matt Waugh’s official headshot, expanded biography and city email are pending; initials and a brief election biography are shown with the council office contact."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Matt Waugh’s official headshot, expanded biography and city email are pending; initials and a brief election biography are shown with the council office contact."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/placentia",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — portrait pending"
     },
     {
       "id": "rancho-santa-margarita",
@@ -783,19 +800,26 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm any mayor pro tem assignment after the council organizational meeting.",
+        "Replace Thomas Frazier’s campaign-site portrait and Marlon-Ray Velasco’s portrait from WAVE with official city headshots when available; public crops omit campaign text and endorsement marks.",
+        "Add individual city contact details for the two incoming district members when published.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm any mayor pro tem assignment after the council organizational meeting.",
+        "Replace Thomas Frazier’s campaign-site portrait and Marlon-Ray Velasco’s portrait from WAVE with official city headshots when available; public crops omit campaign text and endorsement marks.",
+        "Add individual city contact details for the two incoming district members when published.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/stanton",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "tustin",

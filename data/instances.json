@@ -757,5 +757,97 @@
     "previewDirectory": "/design-previews/fullerton",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "dana-point",
+    "name": "City of Dana Point",
+    "shortName": "Dana Point",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/dana-point",
+    "bounds": [
+      -117.74229399547269,
+      33.430280986490985,
+      -117.63457949345316,
+      33.50824647199787
+    ],
+    "logo": "/branding/agencies/dana-point.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Andalucia Dr",
+    "addressNote": "Search addresses within Dana Point city limits.",
+    "previewDirectory": "/design-previews/dana-point",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "la-palma",
+    "name": "City of La Palma",
+    "shortName": "La Palma",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/la-palma",
+    "bounds": [
+      -118.06877130273503,
+      33.825540415426616,
+      -118.01850465602298,
+      33.87605941768841
+    ],
+    "logo": "/branding/agencies/la-palma.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Centerpointe Dr Ste 100",
+    "addressNote": "Search addresses within La Palma city limits.",
+    "previewDirectory": "/design-previews/la-palma",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "placentia",
+    "name": "City of Placentia",
+    "shortName": "Placentia",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/placentia",
+    "bounds": [
+      -117.89503492950712,
+      33.843608728078586,
+      -117.80644422858322,
+      33.92019165295766
+    ],
+    "logo": "/branding/agencies/placentia.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 W Chapman Ave",
+    "addressNote": "Search addresses within Placentia city limits.",
+    "previewDirectory": "/design-previews/placentia",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "stanton",
+    "name": "City of Stanton",
+    "shortName": "Stanton",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/stanton",
+    "bounds": [
+      -118.02819658605411,
+      33.763710569303946,
+      -117.95763646796613,
+      33.825771588005
+    ],
+    "logo": "/branding/agencies/stanton.webp",
+    "addressMode": "local",
+    "sampleAddress": "10120 Beach Blvd",
+    "addressNote": "Search addresses within Stanton city limits.",
+    "previewDirectory": "/design-previews/stanton",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

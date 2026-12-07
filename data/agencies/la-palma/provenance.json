@@ -1,0 +1,204 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.lapalmaca.gov/66/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Andrew Kim and Mary Paningsoro replace the two remaining at-large members. All five seats are by district after the 2026 transition; there is no additional at-large mayor seat.",
+  "profileSources": [
+    {
+      "name": "Debbie S. Baker",
+      "url": "https://www.lapalmaca.gov/714/Debbie-Baker-Mayor-Pro-Tem"
+    },
+    {
+      "name": "Andrew Kim",
+      "url": "https://www.andrewkimforlapalma.com/about-andrew"
+    },
+    {
+      "name": "Vikesh P. Patel",
+      "url": "https://www.lapalmaca.gov/800/Vikesh-Patel-Council-Member"
+    },
+    {
+      "name": "Mary Paningsoro",
+      "url": "https://www.votemarypaningsoro.com/about"
+    },
+    {
+      "name": "Mark I. Waldman",
+      "url": "https://www.lapalmaca.gov/717/Mark-Waldman-Council-Member"
+    }
+  ],
+  "contactSource": "https://www.lapalmaca.gov/66/City-Council",
+  "electionSource": "https://www.lapalmaca.gov/103/Elections",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://experience.arcgis.com/experience/2d82afa2babd425cbf4eed710600252f",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://www.lapalmaca.gov/727/City-Council-Districts",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://www.arcgis.com/sharing/rest/content/items/b96220ecb92f4dac9b15d7d97c6ed184/data",
+    "field": "DISTRICT",
+    "excludedUnlabeled": [],
+    "comparison": [
+      {
+        "district": "1",
+        "symmetricDifferenceM2": 22548.73253763109,
+        "hausdorffMeters": 24.24774248280144,
+        "overlapPercent": 98.2044835888775
+      },
+      {
+        "district": "2",
+        "symmetricDifferenceM2": 14073.310660042624,
+        "hausdorffMeters": 11.532089097229836,
+        "overlapPercent": 98.4451620756441
+      },
+      {
+        "district": "3",
+        "symmetricDifferenceM2": 22141.081940988097,
+        "hausdorffMeters": 10.349175499733564,
+        "overlapPercent": 97.01380443715698
+      },
+      {
+        "district": "4",
+        "symmetricDifferenceM2": 14104.099974670788,
+        "hausdorffMeters": 14.881587863537128,
+        "overlapPercent": 98.25269465619918
+      },
+      {
+        "district": "5",
+        "symmetricDifferenceM2": 12859.30971907479,
+        "hausdorffMeters": 11.244744013736046,
+        "overlapPercent": 98.72250316121342
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 5583,
+    "byDistrict": {
+      "1": 1358,
+      "4": 1006,
+      "5": 1082,
+      "2": 1137,
+      "3": 1000
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "de41dcf63f67d6bf06f7443e79bfcfe26c8b4becb3c08442904b9d2ca5174026",
+    "samples": [
+      {
+        "label": "1 Centerpointe Dr Ste 100",
+        "city": "La Palma",
+        "zip": "90623",
+        "lon": -118.0304229,
+        "lat": 33.8599602,
+        "district": "1",
+        "id": "5c7aafe1f438c6344d66"
+      },
+      {
+        "label": "4741 El Rancho Verde Dr",
+        "city": "La Palma",
+        "zip": "90623",
+        "lon": -118.0503324,
+        "lat": 33.850798,
+        "district": "2",
+        "id": "ab98e9f58ce10aae2471"
+      },
+      {
+        "label": "5001 Juniper Cir",
+        "city": "La Palma",
+        "zip": "90623",
+        "lon": -118.0458369,
+        "lat": 33.8483131,
+        "district": "3",
+        "id": "562ac0ada02da2c8c7f2"
+      },
+      {
+        "label": "4281 Robin Dr",
+        "city": "La Palma",
+        "zip": "90623",
+        "lon": -118.0573882,
+        "lat": 33.8459194,
+        "district": "4",
+        "id": "cff951689dd8faedd04c"
+      },
+      {
+        "label": "4502 Amberwood Ave",
+        "city": "La Palma",
+        "zip": "90623",
+        "lon": -118.0541752,
+        "lat": 33.8435938,
+        "district": "5",
+        "id": "635fbfdb59c8efc7f6d3"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "la-palma",
+      "id": "logo",
+      "path": "/branding/agencies/la-palma.webp",
+      "source": "https://www.lapalmaca.gov/ImageRepository/Document?documentID=12575",
+      "sourceSize": [
+        288,
+        82
+      ]
+    },
+    {
+      "agency": "la-palma",
+      "id": "debbie-baker",
+      "path": "/portraits/la-palma/debbie-baker.webp",
+      "source": "https://www.lapalmaca.gov/ImageRepository/Document?documentId=13972",
+      "sourceSize": [
+        1198,
+        1198
+      ]
+    },
+    {
+      "agency": "la-palma",
+      "id": "vikesh-patel",
+      "path": "/portraits/la-palma/vikesh-patel.webp",
+      "source": "https://www.lapalmaca.gov/ImageRepository/Document?documentId=13426",
+      "sourceSize": [
+        653,
+        653
+      ]
+    },
+    {
+      "agency": "la-palma",
+      "id": "mary-paningsoro",
+      "path": "/portraits/la-palma/mary-paningsoro.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a8de5df2f6a0f371283f1cc/84e4b74d-0705-48e6-b6ae-09baf544eee7/13.png",
+      "sourceSize": [
+        1000,
+        800
+      ]
+    },
+    {
+      "agency": "la-palma",
+      "id": "mark-waldman",
+      "path": "/portraits/la-palma/mark-waldman.webp",
+      "source": "https://www.lapalmaca.gov/ImageRepository/Document?documentId=13973",
+      "sourceSize": [
+        719,
+        719
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch.",
+    "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
+    "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
+  ]
+}

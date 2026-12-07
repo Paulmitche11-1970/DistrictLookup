@@ -1,0 +1,28 @@
+{
+  "slug": "la-palma",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — portrait pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Andrew Kim"
+  ],
+  "addressCount": 5583,
+  "pending": [
+    "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch.",
+    "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
+    "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "fullyComplete": false
+}

@@ -5310,11 +5310,11 @@
       "name": "City of Dana Point",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5326,10 +5326,12 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Four county address points disagree with the city-published map and are excluded from search pending city GIS confirmation: 34622 Calle Naranja; 34161, 34042 and 34032 Crystal Lantern St. See provenance for coordinates and competing assignments."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -5493,11 +5495,11 @@
       "name": "City of La Palma",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5509,10 +5511,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
+        "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -5801,11 +5806,11 @@
       "name": "City of Placentia",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5817,10 +5822,12 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch.",
+        "Matt Waugh’s official headshot, expanded biography and city email are pending; initials and a brief election biography are shown with the council office contact."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -6012,11 +6019,11 @@
       "name": "City of Stanton",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -6027,10 +6034,13 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm any mayor pro tem assignment after the council organizational meeting.",
+        "Replace Thomas Frazier’s campaign-site portrait and Marlon-Ray Velasco’s portrait from WAVE with official city headshots when available; public crops omit campaign text and endorsement marks.",
+        "Add individual city contact details for the two incoming district members when published.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,

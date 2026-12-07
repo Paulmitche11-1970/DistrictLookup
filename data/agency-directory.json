@@ -679,5 +679,41 @@
     "status": "in-progress",
     "website": "https://www.cityoffullerton.com",
     "logo": "/branding/agencies/fullerton.webp"
+  },
+  {
+    "id": "dana-point",
+    "name": "City of Dana Point",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.danapoint.org",
+    "logo": "/branding/agencies/dana-point.webp"
+  },
+  {
+    "id": "la-palma",
+    "name": "City of La Palma",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lapalmaca.gov",
+    "logo": "/branding/agencies/la-palma.webp"
+  },
+  {
+    "id": "placentia",
+    "name": "City of Placentia",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.placentia.org",
+    "logo": "/branding/agencies/placentia.webp"
+  },
+  {
+    "id": "stanton",
+    "name": "City of Stanton",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.stantonca.gov",
+    "logo": "/branding/agencies/stanton.webp"
   }
 ]

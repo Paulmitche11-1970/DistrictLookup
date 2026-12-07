@@ -1,0 +1,261 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.danapoint.org/City-Government/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Districts 1, 2 and 3 were appointed for four-year terms in lieu of an uncontested November 2026 election, Resolution 26-08-17-01. Districts 4 and 5 continue their 2024 terms.",
+  "profileSources": [
+    {
+      "name": "John Gabbard",
+      "url": "https://www.danapoint.org/City-Government/City-Council/John-Gabbard"
+    },
+    {
+      "name": "Matthew Pagano",
+      "url": "https://www.danapoint.org/City-Government/City-Council/Matthew-Pagano"
+    },
+    {
+      "name": "Hydee Riggs",
+      "url": "https://www.danapoint.org/City-Government/City-Council/Hydee-Riggs"
+    },
+    {
+      "name": "Mike Frost",
+      "url": "https://www.danapoint.org/City-Government/City-Council/Mike-Frost"
+    },
+    {
+      "name": "Michael Villar",
+      "url": "https://www.danapoint.org/City-Government/City-Council/Michael-Villar"
+    }
+  ],
+  "contactSource": "https://www.danapoint.org/City-Government/City-Council",
+  "electionSource": "https://www.danapoint.org/City-Government/City-Clerk/Election/Election-2026",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://experience.arcgis.com/experience/3f8f1912efcc43029296f21a74e05bca",
+  "cityDistrictField": "WARD",
+  "boundaryPage": "https://www.danapoint.org/City-Government/City-Clerk/Districting",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://www.arcgis.com/sharing/rest/content/items/7116bd1fad5d42cbb1738670de21a549/data",
+    "field": "WARD",
+    "excludedUnlabeled": [
+      {
+        "id": "5",
+        "areaM2": 0.0
+      },
+      {
+        "id": "6",
+        "areaM2": 0.0
+      }
+    ],
+    "comparison": [
+      {
+        "district": "1",
+        "symmetricDifferenceM2": 75128.24680874914,
+        "hausdorffMeters": 91.35046409721865,
+        "overlapPercent": 98.50297635490726
+      },
+      {
+        "district": "2",
+        "symmetricDifferenceM2": 19002.208038686796,
+        "hausdorffMeters": 28.067446650406517,
+        "overlapPercent": 99.25456051636064
+      },
+      {
+        "district": "3",
+        "symmetricDifferenceM2": 30543.81023088311,
+        "hausdorffMeters": 23.56126596409396,
+        "overlapPercent": 98.97970191726145
+      },
+      {
+        "district": "4",
+        "symmetricDifferenceM2": 141779.42376993631,
+        "hausdorffMeters": 388.7671806517953,
+        "overlapPercent": 95.85977833401158
+      },
+      {
+        "district": "5",
+        "symmetricDifferenceM2": 92495.7426016393,
+        "hausdorffMeters": 45.71830710000106,
+        "overlapPercent": 97.08417461019921
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "address": "34622 CALLE NARANJA    ",
+      "city": "DANA POINT",
+      "unit": null,
+      "lon": -117.6550403,
+      "lat": 33.4601867,
+      "cityDistrict": "outside",
+      "countyDistrict": "5"
+    },
+    {
+      "address": "34161 CRYSTAL LANTERN ST    ",
+      "city": "DANA POINT",
+      "unit": null,
+      "lon": -117.690176,
+      "lat": 33.4667126,
+      "cityDistrict": "3",
+      "countyDistrict": "4"
+    },
+    {
+      "address": "34042 CRYSTAL LANTERN ST    ",
+      "city": "DANA POINT",
+      "unit": null,
+      "lon": -117.6901,
+      "lat": 33.4684922,
+      "cityDistrict": "4",
+      "countyDistrict": "3"
+    },
+    {
+      "address": "34032 CRYSTAL LANTERN ST    ",
+      "city": "DANA POINT",
+      "unit": null,
+      "lon": -117.6901961,
+      "lat": 33.4685824,
+      "cityDistrict": "4",
+      "countyDistrict": "3"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 18114,
+    "byDistrict": {
+      "1": 4112,
+      "2": 3035,
+      "4": 4421,
+      "5": 3171,
+      "3": 3375
+    },
+    "exclusions": {
+      "invalidLabel": 42,
+      "deduplicated": 0,
+      "sourceDisagreement": 4
+    },
+    "sha256": "ec05b8daf64aaf3936df26e509db6cec2f1072fbdf621801093cbc3cf2886de9",
+    "samples": [
+      {
+        "label": "1 Andalucia Dr",
+        "city": "Dana Point",
+        "zip": "92629",
+        "lon": -117.7113059,
+        "lat": 33.4795221,
+        "district": "1",
+        "id": "ca0784ba3a7699f45da6"
+      },
+      {
+        "label": "1 Baycrest Pl",
+        "city": "Dana Point",
+        "zip": "92629",
+        "lon": -117.7012388,
+        "lat": 33.4908144,
+        "district": "2",
+        "id": "ab35e6effda9ea505e15"
+      },
+      {
+        "label": "1 Capistrano By The Sea",
+        "city": "Dana Point",
+        "zip": "92629",
+        "lon": -117.6869336,
+        "lat": 33.4702697,
+        "district": "3",
+        "id": "3490bd5cf6a17c8813e7"
+      },
+      {
+        "label": "1 Beach View Ave",
+        "city": "Dana Point",
+        "zip": "92629",
+        "lon": -117.713653,
+        "lat": 33.4644723,
+        "district": "4",
+        "id": "b371fd1cf06b91fbc2a1"
+      },
+      {
+        "label": "1 Calle Prima",
+        "city": "Dana Point",
+        "zip": "92624",
+        "lon": -117.6530933,
+        "lat": 33.4488111,
+        "district": "5",
+        "id": "99bbfcc048007efa73d0"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "dana-point",
+      "id": "logo",
+      "path": "/branding/agencies/dana-point.webp",
+      "source": "https://www.danapoint.org/files/oc-templates/00000000-0000-0000-0000-000000000000/e43afe65-27e7-4613-b5bc-bc7ffb00444b/v/172/logo-sprite.svg",
+      "sourceSize": [
+        560,
+        182
+      ]
+    },
+    {
+      "agency": "dana-point",
+      "id": "john-gabbard",
+      "path": "/portraits/dana-point/john-gabbard.webp",
+      "source": "https://www.danapoint.org/files/assets/city/v/3/city-council/images/gabbard-2.jpg",
+      "sourceSize": [
+        2750,
+        3147
+      ]
+    },
+    {
+      "agency": "dana-point",
+      "id": "matthew-pagano",
+      "path": "/portraits/dana-point/matthew-pagano.webp",
+      "source": "https://www.danapoint.org/files/assets/city/v/5/city-council/images/pagano-2.jpg",
+      "sourceSize": [
+        2750,
+        2913
+      ]
+    },
+    {
+      "agency": "dana-point",
+      "id": "hydee-riggs",
+      "path": "/portraits/dana-point/hydee-riggs.webp",
+      "source": "https://www.danapoint.org/files/assets/city/v/4/city-council/images/hydee-riggs-11x14.jpg",
+      "sourceSize": [
+        3378,
+        3561
+      ]
+    },
+    {
+      "agency": "dana-point",
+      "id": "mike-frost",
+      "path": "/portraits/dana-point/mike-frost.webp",
+      "source": "https://www.danapoint.org/files/assets/city/v/6/city-council/images/frost-2.jpg",
+      "sourceSize": [
+        3300,
+        3662
+      ]
+    },
+    {
+      "agency": "dana-point",
+      "id": "michael-villar",
+      "path": "/portraits/dana-point/michael-villar.webp",
+      "source": "https://www.danapoint.org/files/assets/city/v/11/city-council/images/villar-3.jpg",
+      "sourceSize": [
+        2215,
+        2176
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch.",
+    "Four county address points disagree with the city-published map and are excluded from search pending city GIS confirmation: 34622 Calle Naranja; 34161, 34042 and 34032 Crystal Lantern St. See provenance for coordinates and competing assignments."
+  ]
+}

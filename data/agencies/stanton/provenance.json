@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.stantonca.gov/government/city_council.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Thomas Frazier and Marlon-Ray Velasco replace Donald Torres and Gary Taylor in Districts 1 and 3. The separately elected citywide mayor remains in addition to four district representatives. The uncontested mayoral election was cancelled under Resolution 2026-34 with the sole qualified candidate David John Shawver appointed for the next term.",
+  "profileSources": [
+    {
+      "name": "David J. Shawver",
+      "url": "https://www.stantonca.gov/government/bio-dshawver.php"
+    },
+    {
+      "name": "Thomas M. Frazier",
+      "url": "https://www.frazier4stanton.com/meet-thomas"
+    },
+    {
+      "name": "Victor Barrios",
+      "url": "https://www.stantonca.gov/government/bio_for_victor_barrios.php"
+    },
+    {
+      "name": "Marlon-Ray Velasco",
+      "url": "https://www.stantonca.gov/departments/administration/city_clerk/election_information_and_voter_services.php"
+    },
+    {
+      "name": "John D. Warren",
+      "url": "https://www.stantonca.gov/government/bio_for_john_d_warren.php"
+    }
+  ],
+  "contactSource": "https://www.stantonca.gov/government/city_council.php",
+  "electionSource": "https://www.stantonca.gov/departments/administration/city_clerk/election_information_and_voter_services.php",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://stanton.geoviewer.io",
+  "cityDistrictField": "district",
+  "boundaryPage": "https://www.stantonca.gov/departments/administration/city_clerk/election_information_and_voter_services.php",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. City webmap edges are generalized; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://stanton.geoviewer.io",
+    "field": "district",
+    "comparison": [
+      {
+        "district": "1",
+        "symmetricDifferenceM2": 13375.892300355079,
+        "hausdorffMeters": 22.331956826635473,
+        "overlapPercent": 99.09962168478128
+      },
+      {
+        "district": "2",
+        "symmetricDifferenceM2": 39491.025118922924,
+        "hausdorffMeters": 22.331956826635473,
+        "overlapPercent": 98.34895101252985
+      },
+      {
+        "district": "3",
+        "symmetricDifferenceM2": 36184.77275781336,
+        "hausdorffMeters": 14.473573187842206,
+        "overlapPercent": 98.48818904032935
+      },
+      {
+        "district": "4",
+        "symmetricDifferenceM2": 28052.620960624095,
+        "hausdorffMeters": 13.08287291776075,
+        "overlapPercent": 98.46231854411121
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 14432,
+    "byDistrict": {
+      "4": 4622,
+      "3": 3325,
+      "1": 3133,
+      "2": 3352
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "ed2a5a2b55a818d7450489f48bd4c5ca296d35c7a65fc4101c0a1408c6f9aeae",
+    "samples": [
+      {
+        "label": "10120 Beach Blvd",
+        "city": "Stanton",
+        "zip": "90680",
+        "lon": -117.9929941,
+        "lat": 33.8152426,
+        "district": "1",
+        "id": "a17b53c32d10e44c4cbe"
+      },
+      {
+        "label": "10131 Magnolia Ave",
+        "city": "Stanton",
+        "zip": "92804",
+        "lon": -117.9760191,
+        "lat": 33.8156262,
+        "district": "2",
+        "id": "aca45b4840924b49a8df"
+      },
+      {
+        "label": "1 Serena Way",
+        "city": "Stanton",
+        "zip": "90680",
+        "lon": -117.9977476,
+        "lat": 33.8025563,
+        "district": "3",
+        "id": "73a635553dcaf57a4fab"
+      },
+      {
+        "label": "1 Bigsby Dr",
+        "city": "Stanton",
+        "zip": "90680",
+        "lon": -117.992083,
+        "lat": 33.7852524,
+        "district": "4",
+        "id": "8fb704172e6f3dc411eb"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "stanton",
+      "id": "logo",
+      "path": "/branding/agencies/stanton.webp",
+      "source": "https://www.stantonca.gov/revize_photo_gallery/Government/City%20Council/Stanton_CitySeal_FullColor.png?t=202506231844120",
+      "sourceSize": [
+        2084,
+        2084
+      ]
+    },
+    {
+      "agency": "stanton",
+      "id": "david-shawver",
+      "path": "/portraits/stanton/david-shawver.webp",
+      "source": "https://www.stantonca.gov/revize_photo_gallery/Government/City%20Council/David%20Shawver.jpg?t=202505230901400",
+      "sourceSize": [
+        470,
+        588
+      ]
+    },
+    {
+      "agency": "stanton",
+      "id": "thomas-frazier",
+      "path": "/portraits/stanton/thomas-frazier.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a6e4c8e26bd427b83eeb87a/75041b0a-996a-408a-830b-5bfee8f4205a/A+lifetime+of+service.png",
+      "sourceSize": [
+        1537,
+        1023
+      ]
+    },
+    {
+      "agency": "stanton",
+      "id": "victor-barrios",
+      "path": "/portraits/stanton/victor-barrios.webp",
+      "source": "https://www.stantonca.gov/V.Barrios.jpg?t=202508251920020",
+      "sourceSize": [
+        573,
+        631
+      ]
+    },
+    {
+      "agency": "stanton",
+      "id": "marlon-ray-velasco",
+      "path": "/portraits/stanton/marlon-ray-velasco.webp",
+      "source": "https://www.wave4all.org/wp-content/uploads/2026/09/Marion-Ray-Velasco_2026.webp",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "stanton",
+      "id": "john-warren",
+      "path": "/portraits/stanton/john-warren.webp",
+      "source": "https://www.stantonca.gov/JDWarren2%20-%20Copy.jpg?t=202505230901480",
+      "sourceSize": [
+        480,
+        597
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm any mayor pro tem assignment after the council organizational meeting.",
+    "Replace Thomas Frazier’s campaign-site portrait and Marlon-Ray Velasco’s portrait from WAVE with official city headshots when available; public crops omit campaign text and endorsement marks.",
+    "Add individual city contact details for the two incoming district members when published.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ],
+  "mayorAppointmentSource": "https://www.stantonca.gov/Document_center/Department/Administration/City clerk/Elections/Resolution - 2026-34 Cancellation (Mayor) 08-18-2026.pdf?t=202608182302380",
+  "mayorAppointmentVerified": "Resolution 2026-34, adopted August 18, 2026: appoints David John Shawver for a full four-year mayoral term and cancels the uncontested November election."
+}
