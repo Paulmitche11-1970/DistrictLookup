@@ -5630,11 +5630,11 @@
       "name": "City of Los Alamitos",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5646,10 +5646,11 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -5673,11 +5674,11 @@
       "name": "City of Mission Viejo",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5689,10 +5690,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+        "Add city-issued emails for the four incoming members when published. The verified council office phone and City Clerk contact are included.",
+        "Replace incoming members’ own-site photographs and Bryan Zahn’s city employee-recognition photograph with official council portraits when available.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -5854,11 +5858,11 @@
       "name": "City of Rancho Santa Margarita",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5869,10 +5873,12 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the mayor pro tempore assignment after the December organizational meeting. The separately elected citywide Mayor L. Anthony Beall continues through 2028.",
+        "Add Josh Bastian’s city-issued email and an official council portrait when published. His own published photograph and a neutral biography summary are included.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,

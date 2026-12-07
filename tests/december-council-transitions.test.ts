@@ -18,6 +18,9 @@ for (const [id, prefix, districts] of [
   ['placentia', 'PLACENTIA', 5],
   ['stanton', 'STANTON', 4],
   ['lake-forest', 'LAKEFOREST', 5],
+  ['mission-viejo', 'MISSIONVIEJO', 5],
+  ['los-alamitos', 'LOSALAMITOS', 5],
+  ['rancho-santa-margarita', 'RSM', 4],
 ] as const) {
   void test(`${id}: incoming roster and local address index agree with council geography`, () => {
     const c = seed(id);
@@ -46,7 +49,7 @@ for (const [id, prefix, districts] of [
       assert.equal(locate(c.map, a), a.district);
       assert.equal(
         representativesFor(c, a.district).length,
-        id === 'stanton' ? 2 : 1,
+        ['stanton', 'rancho-santa-margarita'].includes(id) ? 2 : 1,
       );
     }
     for (const disputed of p.addressDisagreements) {
@@ -120,4 +123,50 @@ void test('Lake Forest uses the incoming five district representatives without a
       ),
     );
   }
+});
+void test('Mission Viejo preserves the two-year 2026 terms for Districts 2 and 4', () => {
+  const c = seed('mission-viejo');
+  assert.deepEqual(
+    c.officials.map((o) => o.name),
+    [
+      'Bob Ruesch',
+      'Saga Conroy',
+      'Bryan Zahn',
+      'James Morrison',
+      'Steven Thornton',
+    ],
+  );
+  for (const o of c.officials) {
+    assert.ok(o.district);
+    assert.equal(representativesFor(c, o.district).length, 1);
+    assert.equal(
+      o.termEnd,
+      ['2', '4'].includes(o.district) ? '2028-12' : '2030-12',
+    );
+  }
+});
+void test('Rancho Santa Margarita completes district transition and retains its elected citywide mayor', () => {
+  const c = seed('rancho-santa-margarita');
+  assert.deepEqual(
+    representativesFor(c, '1').map((o) => o.name),
+    ['Josh Bastian', 'L. Anthony Beall'],
+  );
+  assert.equal(
+    c.officials.find((o) => o.district === null)?.termEnd,
+    '2028-11',
+  );
+  assert.equal(c.officials.find((o) => o.district === '3')?.termEnd, '2028-11');
+  for (const o of c.officials.filter((o) =>
+    ['1', '2', '4'].includes(o.district || ''),
+  ))
+    assert.equal(o.termEnd, '2030-11');
+  const los = seed('los-alamitos');
+  assert.equal(
+    los.officials.find((o) => o.district === '4')?.termEnd,
+    '2030-11',
+  );
+  assert.equal(
+    los.officials.find((o) => o.district === '5')?.termEnd,
+    '2030-11',
+  );
 });

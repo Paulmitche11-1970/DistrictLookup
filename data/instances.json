@@ -872,5 +872,74 @@
     "previewDirectory": "/design-previews/lake-forest",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "mission-viejo",
+    "name": "City of Mission Viejo",
+    "shortName": "Mission Viejo",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/mission-viejo",
+    "bounds": [
+      -117.70588658225944,
+      33.52383361580322,
+      -117.60962590194636,
+      33.682806253849904
+    ],
+    "logo": "/branding/agencies/mission-viejo.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Alegre Dr",
+    "addressNote": "Search addresses within Mission Viejo city limits.",
+    "previewDirectory": "/design-previews/mission-viejo",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "los-alamitos",
+    "name": "City of Los Alamitos",
+    "shortName": "Los Alamitos",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/los-alamitos",
+    "bounds": [
+      -118.10304686106544,
+      33.77123253289261,
+      -118.02277762741919,
+      33.82964408159457
+    ],
+    "logo": "/branding/agencies/los-alamitos.webp",
+    "addressMode": "local",
+    "sampleAddress": "10311 Los Alamitos Blvd Ste",
+    "addressNote": "Search addresses within Los Alamitos city limits.",
+    "previewDirectory": "/design-previews/los-alamitos",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "rancho-santa-margarita",
+    "name": "City of Rancho Santa Margarita",
+    "shortName": "Rancho Santa Margarita",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/rancho-santa-margarita",
+    "bounds": [
+      -117.64744970428195,
+      33.57603957720917,
+      -117.54203299753777,
+      33.67984225737463
+    ],
+    "logo": "/branding/agencies/rancho-santa-margarita.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Bell Canyon Dr",
+    "addressNote": "Search addresses within Rancho Santa Margarita city limits.",
+    "previewDirectory": "/design-previews/rancho-santa-margarita",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

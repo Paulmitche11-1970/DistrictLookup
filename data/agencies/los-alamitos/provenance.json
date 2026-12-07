@@ -1,0 +1,213 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://cityoflosalamitos.org/165/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Shelley Hasselbrink and Emily Hibard were reelected in November 2026 for Districts 4 and 5. Tanya Doby, Gary Loe and Jordan Nefulda continue in Districts 1, 2 and 3 through 2028. The mayor is chosen from the five district representatives; no extra at-large seat.",
+  "profileSources": [
+    {
+      "name": "Tanya Doby",
+      "url": "https://cityoflosalamitos.org/321/Tanya-Doby"
+    },
+    {
+      "name": "Gary Loe",
+      "url": "https://cityoflosalamitos.org/630/Gary-Loe"
+    },
+    {
+      "name": "Jordan Nefulda",
+      "url": "https://cityoflosalamitos.org/323/Jordan-Nefulda"
+    },
+    {
+      "name": "Shelley Hasselbrink",
+      "url": "https://cityoflosalamitos.org/320/Shelley-Hasselbrink"
+    },
+    {
+      "name": "Emily Hibard",
+      "url": "https://cityoflosalamitos.org/496/Emily-Hibard"
+    }
+  ],
+  "contactSource": "https://cityoflosalamitos.org/165/City-Council",
+  "electionSource": "https://www.cityoflosalamitos.org/786/November-3-2026-General-Municipal-Electi",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://ndcresearch.maps.arcgis.com/apps/View/index.html?appid=e85ae21b60ec49dbac57adca021ab491",
+  "cityDistrictField": "DISTRICT",
+  "boundaryPage": "https://cityoflosalamitos.org/188/Elections-Voter-Information",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://ndcresearch.maps.arcgis.com/apps/View/index.html?appid=e85ae21b60ec49dbac57adca021ab491",
+    "field": "DISTRICT",
+    "layer": "Adopted Districts (2022-2031)",
+    "comparison": [
+      {
+        "district": "1",
+        "hausdorffMeters": 23.270389884975106,
+        "symmetricDifferenceM2": 43018.459861993506,
+        "overlapPercent": 97.03412597375326
+      },
+      {
+        "district": "2",
+        "hausdorffMeters": 12.907291797578726,
+        "symmetricDifferenceM2": 18974.860829267433,
+        "overlapPercent": 99.06078025428509
+      },
+      {
+        "district": "3",
+        "hausdorffMeters": 13.686510751940759,
+        "symmetricDifferenceM2": 9703.148716998183,
+        "overlapPercent": 97.92663594916671
+      },
+      {
+        "district": "4",
+        "hausdorffMeters": 36.890944024397335,
+        "symmetricDifferenceM2": 39019.66484547709,
+        "overlapPercent": 97.4631992968393
+      },
+      {
+        "district": "5",
+        "hausdorffMeters": 36.890944024397335,
+        "symmetricDifferenceM2": 72640.36349573375,
+        "overlapPercent": 98.59898739071714
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 6543,
+    "byDistrict": {
+      "2": 1947,
+      "1": 1638,
+      "4": 1109,
+      "3": 918,
+      "5": 931
+    },
+    "exclusions": {
+      "invalidLabel": 1,
+      "deduplicated": 0
+    },
+    "sha256": "70f2c6cf7fd4bf3b543202e9e051f79a9e6beada324c6a59e6841aeb656cfd8e",
+    "samples": [
+      {
+        "label": "10311 Los Alamitos Blvd Ste",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0722704,
+        "lat": 33.812948,
+        "district": "1",
+        "id": "3188c26400f52f078624"
+      },
+      {
+        "label": "10011 Kaylor Ave",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0662786,
+        "lat": 33.8169531,
+        "district": "2",
+        "id": "0682f01603afbdc105fa"
+      },
+      {
+        "label": "11081 Noel St",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0590635,
+        "lat": 33.8015717,
+        "district": "3",
+        "id": "197f137aceae5f342c9c"
+      },
+      {
+        "label": "11002 Saratoga Dr",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0532812,
+        "lat": 33.802909,
+        "district": "4",
+        "id": "a61f5491e33308ca8ff2"
+      },
+      {
+        "label": "11161 Noel St",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0589993,
+        "lat": 33.8005423,
+        "district": "5",
+        "id": "2ff306328be7b79919e6"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "los-alamitos",
+      "id": "logo",
+      "path": "/branding/agencies/los-alamitos.webp",
+      "source": "https://cityoflosalamitos.org/ImageRepository/Document?documentID=66",
+      "sourceSize": [
+        844,
+        230
+      ]
+    },
+    {
+      "agency": "los-alamitos",
+      "id": "tanya-doby",
+      "path": "/portraits/los-alamitos/tanya-doby.webp",
+      "source": "https://cityoflosalamitos.org/ImageRepository/Document?documentID=2386",
+      "sourceSize": [
+        1733,
+        2600
+      ]
+    },
+    {
+      "agency": "los-alamitos",
+      "id": "gary-loe",
+      "path": "/portraits/los-alamitos/gary-loe.webp",
+      "source": "https://cityoflosalamitos.org/ImageRepository/Document?documentID=4436",
+      "sourceSize": [
+        1733,
+        2600
+      ]
+    },
+    {
+      "agency": "los-alamitos",
+      "id": "jordan-nefulda",
+      "path": "/portraits/los-alamitos/jordan-nefulda.webp",
+      "source": "https://cityoflosalamitos.org/ImageRepository/Document?documentID=2384",
+      "sourceSize": [
+        1733,
+        2600
+      ]
+    },
+    {
+      "agency": "los-alamitos",
+      "id": "shelley-hasselbrink",
+      "path": "/portraits/los-alamitos/shelley-hasselbrink.webp",
+      "source": "https://cityoflosalamitos.org/ImageRepository/Document?documentID=2385",
+      "sourceSize": [
+        1733,
+        2600
+      ]
+    },
+    {
+      "agency": "los-alamitos",
+      "id": "emily-hibard",
+      "path": "/portraits/los-alamitos/emily-hibard.webp",
+      "source": "https://cityoflosalamitos.org/ImageRepository/Document?documentID=2388",
+      "sourceSize": [
+        1765,
+        2600
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor / mayor pro tem assignments after the December organizational meeting.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ]
+}

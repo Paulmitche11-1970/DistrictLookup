@@ -464,19 +464,22 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor / mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor / mayor pro tem assignments after the December organizational meeting.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/los-alamitos",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "mission-viejo",
@@ -495,19 +498,26 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+        "Add city-issued emails for the four incoming members when published. The verified council office phone and City Clerk contact are included.",
+        "Replace incoming members’ own-site photographs and Bryan Zahn’s city employee-recognition photograph with official council portraits when available.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+        "Add city-issued emails for the four incoming members when published. The verified council office phone and City Clerk contact are included.",
+        "Replace incoming members’ own-site photographs and Bryan Zahn’s city employee-recognition photograph with official council portraits when available.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/mission-viejo",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "newport-beach",
@@ -627,19 +637,24 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the mayor pro tempore assignment after the December organizational meeting. The separately elected citywide Mayor L. Anthony Beall continues through 2028.",
+        "Add Josh Bastian’s city-issued email and an official council portrait when published. His own published photograph and a neutral biography summary are included.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm the mayor pro tempore assignment after the December organizational meeting. The separately elected citywide Mayor L. Anthony Beall continues through 2028.",
+        "Add Josh Bastian’s city-issued email and an official council portrait when published. His own published photograph and a neutral biography summary are included.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/rancho-santa-margarita",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming council"
     },
     {
       "id": "san-clemente",

@@ -1,0 +1,25 @@
+{
+  "slug": "rancho-santa-margarita",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming council",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 18321,
+  "pending": [
+    "Confirm the mayor pro tempore assignment after the December organizational meeting. The separately elected citywide Mayor L. Anthony Beall continues through 2028.",
+    "Add Josh Bastian’s city-issued email and an official council portrait when published. His own published photograph and a neutral biography summary are included.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "fullyComplete": false
+}

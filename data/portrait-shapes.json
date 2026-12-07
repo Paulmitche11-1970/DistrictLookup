@@ -162,5 +162,17 @@
   "lake-forest": {
     "ratio": 0.79816,
     "imageCount": 5
+  },
+  "mission-viejo": {
+    "ratio": 1.29598,
+    "imageCount": 5
+  },
+  "los-alamitos": {
+    "ratio": 0.66667,
+    "imageCount": 5
+  },
+  "rancho-santa-margarita": {
+    "ratio": 0.73529,
+    "imageCount": 5
   }
 }

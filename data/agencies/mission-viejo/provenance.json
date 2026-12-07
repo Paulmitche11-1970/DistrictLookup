@@ -1,0 +1,246 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.missionviejo.gov/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The November 2026 election renewed all five district seats. Bob Ruesch continues in District 1; Saga Conroy, Bryan Zahn, James Morrison and Steven Thornton enter Districts 2 through 5. Under Ordinance 25-359, Districts 2 and 4 have TWO-year terms ending in 2028; Districts 1, 3 and 5 have four-year terms ending in 2030. There is no separate at-large mayor seat.",
+  "profileSources": [
+    {
+      "name": "Bob Ruesch",
+      "url": "https://www.missionviejo.gov/departments/city-manager/bob-ruesch"
+    },
+    {
+      "name": "Saga Conroy",
+      "url": "https://www.sagaconroy.com/"
+    },
+    {
+      "name": "Bryan Zahn",
+      "url": "https://www.missionviejo.gov/news/bryan-zahn-mission-viejos-2022-employee-year"
+    },
+    {
+      "name": "James Morrison",
+      "url": "https://morrison4mvcouncil.com/meet-james/"
+    },
+    {
+      "name": "Steven Thornton",
+      "url": "https://www.steven-thornton.com/steven"
+    }
+  ],
+  "contactSource": "https://www.missionviejo.gov/government/city-directory",
+  "electionSource": "https://www.missionviejo.gov/departments/city-clerk/election-information",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://missionviejo.geoviewer.io/",
+  "cityDistrictField": "mv_distric",
+  "boundaryPage": "https://www.missionviejo.gov/departments/city-clerk/election-information",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://missionviejo.geoviewer.io/",
+    "field": "mv_distric",
+    "comparison": [
+      {
+        "district": "1",
+        "hausdorffMeters": 30.887672329030128,
+        "symmetricDifferenceM2": 44724.33047679833,
+        "overlapPercent": 99.4547122278793
+      },
+      {
+        "district": "2",
+        "hausdorffMeters": 17.728434373437235,
+        "symmetricDifferenceM2": 77666.74762371779,
+        "overlapPercent": 99.24549256871488
+      },
+      {
+        "district": "3",
+        "hausdorffMeters": 17.728434373437235,
+        "symmetricDifferenceM2": 59083.309242816424,
+        "overlapPercent": 99.41352313594975
+      },
+      {
+        "district": "4",
+        "hausdorffMeters": 33.3905260557304,
+        "symmetricDifferenceM2": 145644.53011739164,
+        "overlapPercent": 98.4646498151959
+      },
+      {
+        "district": "5",
+        "hausdorffMeters": 33.3905260557304,
+        "symmetricDifferenceM2": 92202.83031498162,
+        "overlapPercent": 98.95535294466438
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 38463,
+    "byDistrict": {
+      "2": 7638,
+      "1": 7828,
+      "4": 7743,
+      "3": 8572,
+      "5": 6682
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "f1feda5baa89e5719a442717677ca00e8675f42f7b24249438a7bdcfc5c3cb9f",
+    "samples": [
+      {
+        "label": "1 Alegre Dr",
+        "city": "Mission Viejo",
+        "zip": "92692",
+        "lon": -117.6308784,
+        "lat": 33.6637733,
+        "district": "1",
+        "id": "9e55501ec4b381581fec"
+      },
+      {
+        "label": "1 Altezza Dr",
+        "city": "Mission Viejo",
+        "zip": "92692",
+        "lon": -117.6512974,
+        "lat": 33.5941196,
+        "district": "2",
+        "id": "978513fe254db96544f4"
+      },
+      {
+        "label": "1 The Shops At Mission Viejo",
+        "city": "Mission Viejo",
+        "zip": "92691",
+        "lon": -117.6686006,
+        "lat": 33.5581695,
+        "district": "3",
+        "id": "bfcb01eb63dafe2e07bc"
+      },
+      {
+        "label": "1 Aliso Ridge Loop",
+        "city": "Mission Viejo",
+        "zip": "92691",
+        "lon": -117.6816013,
+        "lat": 33.624051,
+        "district": "4",
+        "id": "f93f5e3ec9a49526f167"
+      },
+      {
+        "label": "21341 La Tortuga",
+        "city": "Mission Viejo",
+        "zip": "92691",
+        "lon": -117.6525247,
+        "lat": 33.6531309,
+        "district": "5",
+        "id": "d3b66e957d5f6a41aba2"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "mission-viejo",
+      "id": "logo",
+      "path": "/branding/agencies/mission-viejo.webp",
+      "source": "https://www.missionviejo.gov/themes/missionviejo/_assets/images/MV_logo_1-color_tree.jpg"
+    },
+    {
+      "agency": "mission-viejo",
+      "id": "bob-ruesch",
+      "path": "/portraits/mission-viejo/bob-ruesch.webp",
+      "source": "https://www.missionviejo.gov/media/11994",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "mission-viejo",
+      "id": "saga-conroy",
+      "path": "/portraits/mission-viejo/saga-conroy.webp",
+      "source": "https://www.sagaconroy.com/uploads/1/3/3/0/133049373/editor/image00021.jpeg?1772698300",
+      "sourceSize": [
+        451,
+        348
+      ]
+    },
+    {
+      "agency": "mission-viejo",
+      "id": "bryan-zahn",
+      "path": "/portraits/mission-viejo/bryan-zahn.webp",
+      "source": "https://www.missionviejo.gov/sites/default/files/styles/large/public/2022-12/mv-employee-of-the-year-22.png.webp?itok=kQuFUzO7",
+      "sourceSize": [
+        480,
+        270
+      ]
+    },
+    {
+      "agency": "mission-viejo",
+      "id": "james-morrison",
+      "path": "/portraits/mission-viejo/james-morrison.webp",
+      "source": "https://morrison4mvcouncil.com/wp-content/uploads/2026/08/James-Morrison-Long-Bio-Page-1-683x1024.jpg",
+      "sourceSize": [
+        683,
+        1024
+      ]
+    },
+    {
+      "agency": "mission-viejo",
+      "id": "steven-thornton",
+      "path": "/portraits/mission-viejo/steven-thornton.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/699a63906c1ca7069008ce71/3b25ec46-f90b-46fb-b2dc-e17b4a2e33cd/Me+with+Flags.jpg",
+      "sourceSize": [
+        640,
+        457
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+    "Add city-issued emails for the four incoming members when published. The verified council office phone and City Clerk contact are included.",
+    "Replace incoming members’ own-site photographs and Bryan Zahn’s city employee-recognition photograph with official council portraits when available.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ],
+  "termLengths": {
+    "1": 4,
+    "2": 2,
+    "3": 4,
+    "4": 2,
+    "5": 4
+  },
+  "termLengthAuthority": "Ordinance 25-359, linked by the City Clerk election page",
+  "electionResults": [
+    {
+      "district": "1",
+      "name": "Bob Ruesch",
+      "votes": 4697
+    },
+    {
+      "district": "2",
+      "name": "Saga Conroy",
+      "votes": 4696
+    },
+    {
+      "district": "3",
+      "name": "Bryan Zahn",
+      "votes": 3715
+    },
+    {
+      "district": "4",
+      "name": "James Morrison",
+      "votes": 3403
+    },
+    {
+      "district": "5",
+      "name": "Steven Thornton",
+      "votes": 6018
+    }
+  ],
+  "resultsPublishedAt": "2026-11-25",
+  "resultsStatus": "OFFICIAL ELECTION RESULTS"
+}

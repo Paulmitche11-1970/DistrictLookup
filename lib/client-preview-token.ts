@@ -44,6 +44,9 @@ const prefixes: Record<string, string> = {
   placentia: 'PLACENTIA',
   stanton: 'STANTON',
   'lake-forest': 'LAKEFOREST',
+  'mission-viejo': 'MISSIONVIEJO',
+  'los-alamitos': 'LOSALAMITOS',
+  'rancho-santa-margarita': 'RSM',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

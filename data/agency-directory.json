@@ -724,5 +724,32 @@
     "status": "in-progress",
     "website": "https://www.lakeforestca.gov",
     "logo": "/branding/agencies/lake-forest.webp"
+  },
+  {
+    "id": "mission-viejo",
+    "name": "City of Mission Viejo",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.missionviejo.gov",
+    "logo": "/branding/agencies/mission-viejo.webp"
+  },
+  {
+    "id": "los-alamitos",
+    "name": "City of Los Alamitos",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://cityoflosalamitos.org",
+    "logo": "/branding/agencies/los-alamitos.webp"
+  },
+  {
+    "id": "rancho-santa-margarita",
+    "name": "City of Rancho Santa Margarita",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofrsm.org",
+    "logo": "/branding/agencies/rancho-santa-margarita.webp"
   }
 ]
