@@ -4,7 +4,7 @@
   "geometryValid": true,
   "districtCount": 5,
   "rosterVerified": true,
-  "portraitCount": 3,
+  "portraitCount": 5,
   "portraitDownloadsPending": false,
   "portraitsInspected": true,
   "addressCount": 17975,
@@ -13,8 +13,8 @@
   "currentOfficialBoundaryVerified": true,
   "publishReady": true,
   "pending": [
-    "City profiles explicitly say the two new headshots are coming soon. Initials are used until city-approved photos are published or supplied.",
-    "Agency review before public launch."
+    "Agency review before public launch.",
+    "Replace the two incoming sourced portraits with city-approved headshots when published."
   ],
   "notes": [
     "Current city GIS geometry is used after explicit district-ID and topology checks against RP final shapefile. Original shapefile source and measured differences are retained in provenance.",
@@ -31,8 +31,6 @@
   "completion": "Incoming roster refreshed; agency review pending",
   "officialCount": 5,
   "vacancies": 0,
-  "missingPortraits": [
-    "Ruben Torres",
-    "Lee Mao"
-  ]
+  "missingPortraits": [],
+  "verifiedPortraits": 5
 }

@@ -261,5 +261,25 @@
       "City profiles explicitly say the two new headshots are coming soon. Initials are used until city-approved photos are published or supplied.",
       "Agency review before public launch."
     ]
-  }
+  },
+  "assets": [
+    {
+      "id": "1",
+      "path": "/portraits/diamond-bar/ruben-torres-2026.webp",
+      "sourcePage": "https://torresfordiamondbar.com/",
+      "checkedAt": "2026-12-07",
+      "note": "Named portrait from the official campaign page (Ruben Torres inline image) or the Diamond Bar Community Foundation team page (Lee Mao); replace with city-approved portrait when available."
+    },
+    {
+      "id": "4",
+      "path": "/portraits/diamond-bar/lee-mao-2026.webp",
+      "sourcePage": "https://www.thedbcf1.org/our-team-1",
+      "checkedAt": "2026-12-07",
+      "note": "Named portrait from the official campaign page (Ruben Torres inline image) or the Diamond Bar Community Foundation team page (Lee Mao); replace with city-approved portrait when available."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency review before public launch.",
+    "Replace the two incoming sourced portraits with city-approved headshots when published."
+  ]
 }
