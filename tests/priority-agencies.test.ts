@@ -38,7 +38,10 @@ for (const id of priorities) {
     for (const official of content.officials) {
       officialSchema.parse(official);
       assert.ok(inAgency(id, () => photoInScope(official.photo)));
-      assert.ok(official.photo && existsSync('public' + official.photo));
+      if (official.vacant) {
+        assert.equal(official.photo, '', 'A vacancy must not retain an outgoing portrait');
+        assert.ok(official.staffEmail || content.agency.contactEmail, 'Vacancies retain an agency contact');
+      } else assert.ok(official.photo && existsSync('public' + official.photo));
     }
     assert.ok(existsSync('public' + instance.logo));
     const addresses = JSON.parse(

@@ -609,5 +609,22 @@
       },
       "localPopulationNote": "Source PPA_POPULA differs by zero to two people per area from the adopted PDF summary; these small aggregate differences are recorded for review, not used to infer boundary validity."
     }
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://sjeccd.edu/discover-sjeccd/board-of-trustees",
+      "https://www.sfchronicle.com/projects/2026/election-results/san-jose-santa-clara-county/",
+      "https://ballotpedia.org/California_election_results%2C_2026",
+      "https://ballotpedia.org/Municipal_elections_in_Santa_Clara_County%2C_California_%282026%29",
+      "https://vote.santaclaracounty.gov/"
+    ],
+    "note": "Seven continuing trustees. Karen Martinez won Area 2; uncontested Areas 4 and 6 retain Maria Fuentes and Jeffrey Lease. The three incoming full terms end December 2030. Current official board page confirms identity, area, email and portraits; the county certified-results app blocked retrieval, so election outcomes are corroborated by Chronicle results and Ballotpedia rather than represented as a directly downloaded certified canvass. Added concise on-site biographies and preserved the existing sourced Tony biography.",
+    "publicLaunchChecks": [
+      "Confirm the new board president and vice president after the organizational meeting; all seven currently display Trustee.",
+      "Agency confirmation of adopted D5 boundaries remains a public-launch check because the earlier linked web display had overlapping edges.",
+      "Confirm address coverage and final layout with the district. Preserve Paul’s free-through-2031 offer."
+    ]
   }
 }

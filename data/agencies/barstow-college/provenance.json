@@ -584,5 +584,25 @@
       },
       "localPopulationNote": "Source PPA_POPULA differs by zero to two people per area from the adopted PDF summary; these small aggregate differences are recorded for review, not used to infer boundary validity."
     }
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://www.barstow.edu/about-bcc/board-trustees",
+      "https://results.rov.sbcounty.gov/Results/20261103",
+      "https://uploads.rov.sbcounty.gov/rov/News/2026/1103/PublicNotice_AppointmentsInLieuSchools.pdf",
+      "https://www.barstow.edu/sites/default/files/media/pdf_document/2026/Application_Trustee.Appointment_Area.B_2026.11.18-1.pdf",
+      "https://www.barstow.edu/directory/yolanda-minor",
+      "https://www.barstow.edu/directory/paul-wilkey",
+      "https://www.barstow.edu/directory/julie-hackbarth-mcintyre",
+      "https://www.barstow.edu/directory/john-gregg"
+    ],
+    "note": "Minor returns in Area A and Hackbarth-McIntyre is appointed in lieu of election in Area D. The live board page removed Sonia Compton-Reay, and the college’s November 18 application schedules an Area B appointment December 9. Area B now displays a real vacancy with the board-office contact, not the outgoing trustee. Added biographies for all four seated trustees.",
+    "publicLaunchChecks": [
+      "Add the Area B appointee, portrait and contact details after the December 9 appointment is officially confirmed.",
+      "Confirm board officer selections at the December 16 organization meeting; seated members currently display Trustee.",
+      "Agency review of map, address coverage and layout before public launch."
+    ]
   }
 }

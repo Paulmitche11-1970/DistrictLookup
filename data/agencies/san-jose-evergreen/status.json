@@ -9,9 +9,23 @@
   "verifiedPortraits": 7,
   "addressCount": 212737,
   "addressMethod": "historical-parcel-interior",
-  "sourceCheckedAt": "2026-09-24",
+  "sourceCheckedAt": "2026-12-07",
   "pending": [
-    "Agency review of the map, current officials, and public address coverage before launch.",
-    "The current linked web display contains overlapping district edges; this preview retains the valid adopted D5 final source instead. Confirm current boundaries with the agency."
-  ]
+    "Confirm the new board president and vice president after the organizational meeting; all seven currently display Trustee.",
+    "Agency confirmation of adopted D5 boundaries remains a public-launch check because the earlier linked web display had overlapping edges.",
+    "Confirm address coverage and final layout with the district. Preserve Paul’s free-through-2031 offer."
+  ],
+  "checkedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "vacancies": 0,
+  "missingPortraits": []
 }

@@ -132,5 +132,20 @@
       }
     ],
     "note": "Biography paragraphs reproduced from the supplied text. Existing titles and term-end months agree with the supplied roster. Formatting normalized to HTML paragraphs. Shared across all four layouts."
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://www.cityofmartinez.org/government/city-clerk/general-election-2026",
+      "https://www.cityofmartinez.org/government/mayor-and-city-council",
+      "https://martinezwire.com/news/s2c5ded98d218/",
+      "https://www.contracosta.ca.gov/DocumentCenter/View/93220/ElectionSummaryReportRPT"
+    ],
+    "note": "Retains all five officials. Howard won the District 1 election; Zorn and McKillop were appointed in lieu of uncontested elections. Renewed terms run through December 2030. City schedules the oath ceremony December 9. County final-result reporting corroborates Howard; the directly accessible county PDF remains an early election-night report and is not labeled certified evidence here.",
+    "publicLaunchChecks": [
+      "Confirm the vice mayor designation after the December 9 reorganization; Malhi is shown as Councilmember until confirmed.",
+      "Agency review of the preferred layout and contact details before public launch."
+    ]
   }
 }

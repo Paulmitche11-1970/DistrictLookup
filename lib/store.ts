@@ -10,6 +10,7 @@ import { backfillOfficialPortraits } from './portrait-backfill';
 import { backfillOfficialBiographies } from './biography-backfill';
 import { isClientPreview } from './client-preview-scope';
 import { correctPreparedBoundary } from './boundary-correction';
+import { refreshPreparedRoster } from './prepared-roster-refresh';
 const databases = new Map<string, DatabaseSync>();
 let postalCodes: Record<string, string> | undefined;
 let portraitShapes: Record<string, { ratio: number }> | undefined;
@@ -235,6 +236,8 @@ export function database() {
   backfillOfficialBiographies(conn, currentAgencyId(), 'client_preview_state');
   correctPreparedBoundary(conn, currentAgencyId());
   correctPreparedBoundary(conn, currentAgencyId(), 'client_preview_state');
+  refreshPreparedRoster(conn, currentAgencyId());
+  refreshPreparedRoster(conn, currentAgencyId(), 'client_preview_state');
   databases.set(dir, conn);
   return conn;
 }

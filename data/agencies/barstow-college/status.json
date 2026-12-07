@@ -9,8 +9,23 @@
   "verifiedPortraits": 5,
   "addressCount": 21928,
   "addressMethod": "public-address-point",
-  "sourceCheckedAt": "2026-09-24",
+  "sourceCheckedAt": "2026-12-07",
   "pending": [
-    "Agency review of the map, current officials, and public address coverage before launch."
-  ]
+    "Add the Area B appointee, portrait and contact details after the December 9 appointment is officially confirmed.",
+    "Confirm board officer selections at the December 16 organization meeting; seated members currently display Trustee.",
+    "Agency review of map, address coverage and layout before public launch."
+  ],
+  "checkedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "vacancies": 1,
+  "missingPortraits": []
 }
