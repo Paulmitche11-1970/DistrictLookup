@@ -441,5 +441,70 @@
     "previewDirectory": "/design-previews/coastside-county-water-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "belmont-redwood-shores-school-district",
+    "name": "Belmont–Redwood Shores School District",
+    "shortName": "Belmont–Redwood Shores",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "seedDirectory": "agencies/belmont-redwood-shores-school-district",
+    "bounds": [
+      -122.344209,
+      37.466280000000005,
+      -122.139811,
+      37.587413999999995
+    ],
+    "logo": "/branding/agencies/belmont-redwood-shores-school-district.png",
+    "addressMode": "local",
+    "sampleAddress": "1 Dionne Ct",
+    "addressNote": "Public agency address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/belmont-redwood-shores-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "san-mateo-county-harbor-district",
+    "name": "San Mateo County Harbor District",
+    "shortName": "San Mateo Harbor",
+    "kind": "special",
+    "districtLabel": "District",
+    "seedDirectory": "agencies/san-mateo-county-harbor-district",
+    "bounds": [
+      -122.535015,
+      37.09299,
+      -122.101237,
+      37.718616999999995
+    ],
+    "logo": "/branding/agencies/san-mateo-county-harbor-district.png",
+    "addressMode": "local",
+    "sampleAddress": "1 Lehning Way",
+    "addressNote": "Public agency address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/san-mateo-county-harbor-district",
+    "districtCount": 5,
+    "officialCount": 5,
+    "bodyName": "Board of Harbor Commissioners",
+    "memberName": "commissioner"
+  },
+  {
+    "id": "montara-water-and-sanitary-district",
+    "name": "Montara Water & Sanitary District",
+    "shortName": "Montara Water & Sanitary",
+    "kind": "special",
+    "districtLabel": "Division",
+    "seedDirectory": "agencies/montara-water-and-sanitary-district",
+    "bounds": [
+      -122.52951,
+      37.485455,
+      -122.46775199999999,
+      37.590503
+    ],
+    "logo": "/branding/agencies/montara-water-and-sanitary-district.png",
+    "addressMode": "local",
+    "sampleAddress": "1004 Acacia St",
+    "addressNote": "Public agency address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/montara-water-and-sanitary-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

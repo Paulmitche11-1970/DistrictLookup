@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://www.smharbor.com/harbor-district-board-of-commissioners",
+  "rosterScope": "Agency-published incumbents as reviewed; do not infer completed swearing-in from election results.",
+  "boundaryAudit": {
+    "rpBoundaryId": "san-mateo-county-harbor-district",
+    "checkedAt": "2026-12-06",
+    "rpValid": true,
+    "rpOverlapsSquareMeters": {}
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceCount": 270948,
+    "acceptedCount": 256405,
+    "byDistrict": {
+      "4": 55600,
+      "1": 39018,
+      "2": 52769,
+      "3": 66053,
+      "5": 42965
+    },
+    "byCity": {
+      "Atherton": 2736,
+      "Belmont": 9041,
+      "Brisbane": 2369,
+      "Brisbane Quarry": 3,
+      "Burlingame": 10201,
+      "Colma": 1926,
+      "Daly City": 26460,
+      "Devonshire": 2,
+      "East Palo Alto": 5516,
+      "El Granada": 2058,
+      "Emerald Hills": 39,
+      "Emerald Lake Hills": 24,
+      "Foster City": 12369,
+      "Half Moon Bay": 5898,
+      "Hillsborough": 4158,
+      "La Honda": 741,
+      "Ladera": 2,
+      "Loma Mar": 95,
+      "Menlo Oaks": 1,
+      "Menlo Park": 14300,
+      "Millbrae": 7707,
+      "Miramar": 18,
+      "Montara": 1119,
+      "Moss Beach": 1349,
+      "North Fair Oaks": 21,
+      "Pacifica": 13042,
+      "Palo Alto": 1,
+      "Palomar Park": 10,
+      "Pescadero": 550,
+      "Portola Valley": 2537,
+      "Princeton": 32,
+      "Redwood City": 32207,
+      "San Bruno": 13902,
+      "San Carlos": 12311,
+      "San Francisco": 29,
+      "San Francisco Airport": 11,
+      "San Francisco International": 46,
+      "San Gregorio": 88,
+      "San Mateo": 48772,
+      "Sky Londa": 1,
+      "South San Francisco": 21873,
+      "West Menlo Park": 2,
+      "Woodside": 2838
+    },
+    "exclusions": {
+      "missingOrAmbiguousAddress": 106,
+      "outsideOrBoundary": 52,
+      "deduplicated": 13222,
+      "distantOrCrossDistrictDuplicate": 1163
+    },
+    "samples": [
+      {
+        "id": "harbor-217242",
+        "label": "1 Lehning Way",
+        "city": "Brisbane",
+        "zip": "94005",
+        "lon": -122.40633720972136,
+        "lat": 37.68103200595718,
+        "district": "1"
+      },
+      {
+        "id": "harbor-236049",
+        "label": "1 Adrian Ct",
+        "city": "Burlingame",
+        "zip": "94010",
+        "lon": -122.37862318994628,
+        "lat": 37.600294032963376,
+        "district": "2"
+      },
+      {
+        "id": "harbor-255298",
+        "label": "780 Wb 92",
+        "city": "Belmont",
+        "zip": "94402",
+        "lon": -122.33182280574475,
+        "lat": 37.511253817712365,
+        "district": "3"
+      },
+      {
+        "id": "harbor-60001",
+        "label": "1 Arroyo View Cir",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.30530359709716,
+        "lat": 37.51075348834273,
+        "district": "4"
+      },
+      {
+        "id": "harbor-129593",
+        "label": "1 Acacia Dr",
+        "city": "Atherton",
+        "zip": "94027",
+        "lon": -122.1803304577092,
+        "lat": 37.46722690020942,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "f8c7daaa7d1a12354b764c43593fa33e5450d5dfe767ee92790b8d6541a6b4e9"
+  },
+  "assets": [
+    {
+      "agency": "san-mateo-county-harbor-district",
+      "type": "logo",
+      "sourcePage": "https://www.smharbor.com/harbor-district-board-of-commissioners",
+      "asset": "branding\\agencies\\san-mateo-county-harbor-district.png",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "agency": "san-mateo-county-harbor-district",
+      "type": "portrait",
+      "id": "george-domurat",
+      "sourceUrl": "https://streamline.imgix.net/99ed39a0-e6c6-4e39-a910-b75f7c073e6c/f3c13c34-044b-49da-96c0-173fbce65398/Picture.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=61641a00919d0c138b2e442fbfd51416",
+      "asset": "portraits\\san-mateo-county-harbor-district\\george-domurat.webp",
+      "width": 655,
+      "height": 720
+    },
+    {
+      "agency": "san-mateo-county-harbor-district",
+      "type": "portrait",
+      "id": "virginia-chang-kiraly",
+      "sourceUrl": "https://streamline.imgix.net/99ed39a0-e6c6-4e39-a910-b75f7c073e6c/86e7c989-5431-4be1-a2a1-4f86cdde623d/Virginia%20Chang%20Kiraly.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=59e923faa821411ec70b44f127a5738a",
+      "asset": "portraits\\san-mateo-county-harbor-district\\virginia-chang-kiraly.webp",
+      "width": 556,
+      "height": 720
+    },
+    {
+      "agency": "san-mateo-county-harbor-district",
+      "type": "portrait",
+      "id": "kathryn-slater-carter",
+      "sourceUrl": "https://streamline.imgix.net/99ed39a0-e6c6-4e39-a910-b75f7c073e6c/51261c01-0d40-487d-83d1-72de69d1ddab/Picture%20Kathryn%20Slater%20Carter.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=bf11dff61c1a8f267f85c2a841a3681a",
+      "asset": "portraits\\san-mateo-county-harbor-district\\kathryn-slater-carter.webp",
+      "width": 283,
+      "height": 640
+    },
+    {
+      "agency": "san-mateo-county-harbor-district",
+      "type": "portrait",
+      "id": "tom-mattusch",
+      "sourceUrl": "https://streamline.imgix.net/99ed39a0-e6c6-4e39-a910-b75f7c073e6c/bf2b6bdd-7580-4523-b236-9ddde6c696bf/Tom%20Mattusch%202.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=82fb11fb5f627932c079900b8ebecabb",
+      "asset": "portraits\\san-mateo-county-harbor-district\\tom-mattusch.webp",
+      "width": 556,
+      "height": 720
+    },
+    {
+      "agency": "san-mateo-county-harbor-district",
+      "type": "portrait",
+      "id": "william-zemke",
+      "sourceUrl": "https://streamline.imgix.net/99ed39a0-e6c6-4e39-a910-b75f7c073e6c/d50051ae-29cb-45e0-8fe9-46cca019a658/Commissioner%20Zemke%20Picture.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=a3910e7fe5bd882f67bd585e5a51ea5a",
+      "asset": "portraits\\san-mateo-county-harbor-district\\william-zemke.webp",
+      "width": 540,
+      "height": 720
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the December 2026 installation of commissioners for Districts 2 and 3 and the next officer rotation before public launch.",
+    "Boundary labels and major divisions visually match the Plan E PDF linked by the agency. Agency confirmation of the saved final shapefile remains a public-launch check.",
+    "Optional biographies for Commissioners Zemke and Slater-Carter can be added in the editor."
+  ],
+  "publishedMapSource": "https://www.smharbor.com/files/b286ba8d6/SMCHD_Plan_E_Showing_City_Boundaries_and_Incumbents.pdf",
+  "profileSources": [
+    "https://www.smharbor.com/commissioner-william-zemke",
+    "https://www.smharbor.com/commissioner-george-domurat",
+    "https://www.smharbor.com/commissioner-kathryn-slater-carter",
+    "https://www.smharbor.com/commissioner-tom-mattusch",
+    "https://www.smharbor.com/commissioner-virginia-chang-kiraly"
+  ],
+  "boundaryReview": "Visual comparison of agency-linked Plan E PDF and RP Final Plan Shape: district numbering and major divisions agree. No claim of a coordinate-exact comparison."
+}

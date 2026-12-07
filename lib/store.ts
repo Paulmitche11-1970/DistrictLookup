@@ -368,6 +368,8 @@ function withInstance(content: Content): Content {
       instanceId: instance.id,
       sourcePhotoAspectRatio: portraitShapes?.[instance.id]?.ratio || 0.8,
       kind: instance.kind,
+      bodyName: instance.bodyName,
+      memberName: instance.memberName,
       districtLabel: instance.districtLabel || 'District',
       logo: instance.logo,
       slogan: instance.slogan,

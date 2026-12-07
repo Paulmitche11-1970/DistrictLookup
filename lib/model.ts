@@ -48,6 +48,8 @@ export type Agency = {
   clientPreview?: boolean;
   instanceId?: string;
   kind?: 'city' | 'county' | 'school' | 'college' | 'special';
+  bodyName?: string;
+  memberName?: string;
   districtLabel?: DistrictLabel;
   logo?: string;
   slogan?: string;

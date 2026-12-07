@@ -1,6 +1,9 @@
 import type { Agency } from './model';
 
-type AgencyLabelSource = Pick<Agency, 'kind' | 'districtLabel'>;
+type AgencyLabelSource = Pick<
+  Agency,
+  'kind' | 'districtLabel' | 'bodyName' | 'memberName'
+>;
 
 /** Public terminology comes from the trusted agency instance, shared by every layout. */
 export function agencyLabels(agency: AgencyLabelSource = {}) {
@@ -9,20 +12,24 @@ export function agencyLabels(agency: AgencyLabelSource = {}) {
   const kind = agency.kind || 'city';
   const city = kind === 'city';
   const county = kind === 'county';
-  const body = city
-    ? 'City Council'
-    : county
-      ? 'Board of Supervisors'
-      : kind === 'special'
-        ? 'Board of Directors'
-        : 'Governing Board';
-  const member = city
-    ? 'councilmember'
-    : county
-      ? 'supervisor'
-      : kind === 'special'
-        ? 'director'
-        : 'board member';
+  const body =
+    agency.bodyName ||
+    (city
+      ? 'City Council'
+      : county
+        ? 'Board of Supervisors'
+        : kind === 'special'
+          ? 'Board of Directors'
+          : 'Governing Board');
+  const member =
+    agency.memberName ||
+    (city
+      ? 'councilmember'
+      : county
+        ? 'supervisor'
+        : kind === 'special'
+          ? 'director'
+          : 'board member');
   return {
     district,
     districts: district + 's',

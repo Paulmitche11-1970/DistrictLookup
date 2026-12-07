@@ -86,5 +86,17 @@
   "coastside-county-water-district": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "belmont-redwood-shores-school-district": {
+    "ratio": 1,
+    "imageCount": 5
+  },
+  "san-mateo-county-harbor-district": {
+    "ratio": 0.77222,
+    "imageCount": 5
+  },
+  "montara-water-and-sanitary-district": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

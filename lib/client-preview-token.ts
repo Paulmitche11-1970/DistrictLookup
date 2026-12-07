@@ -25,6 +25,9 @@ const prefixes: Record<string, string> = {
   'santa-rosa': 'SANTAROSA',
   'imperial-county': 'IMPERIAL',
   'coastside-county-water-district': 'CCWD',
+  'belmont-redwood-shores-school-district': 'BRSSD',
+  'san-mateo-county-harbor-district': 'SMHARBOR',
+  'montara-water-and-sanitary-district': 'MWSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

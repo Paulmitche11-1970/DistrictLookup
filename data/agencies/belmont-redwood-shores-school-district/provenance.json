@@ -1,0 +1,211 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://www.brssd.org/board-of-trustees",
+  "rosterScope": "Agency-published incumbents as reviewed; do not infer completed swearing-in from election results.",
+  "boundaryAudit": {
+    "rpBoundaryId": "belmont-redwood-shores-school-district",
+    "checkedAt": "2026-12-06",
+    "rpValid": true,
+    "rpOverlapsSquareMeters": {},
+    "currentSource": "https://redistrictingpartners.com/wp-content/uploads/2023/11/BRSSD-Final-Plan-2023.html",
+    "currentLabels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "currentValid": true,
+    "currentBounds": {
+      "1": [
+        -122.334209,
+        37.50874799999999,
+        -122.28752599999999,
+        37.528511
+      ],
+      "2": [
+        -122.297556,
+        37.511573999999996,
+        -122.24588399999999,
+        37.530935
+      ],
+      "3": [
+        -122.28892200000001,
+        37.521556,
+        -122.246075,
+        37.54126899999999
+      ],
+      "4": [
+        -122.25846200000001,
+        37.51555,
+        -122.149811,
+        37.577414
+      ],
+      "5": [
+        -122.32586000000002,
+        37.47628,
+        -122.271008,
+        37.51921000000001
+      ]
+    },
+    "differenceSquareMeters": {
+      "1": 7.091746900985335e-06,
+      "2": 8.3141705525941e-06,
+      "3": 5.78042552833264e-06,
+      "4": 1.3598842449150153e-05,
+      "5": 9.758431146716948e-06
+    },
+    "hausdorffMeters": {
+      "1": 3.917709632232171e-09,
+      "2": 3.978299078627172e-09,
+      "3": 3.978299078627172e-09,
+      "4": 4.6864623168861145e-09,
+      "5": 3.534797697632072e-09
+    },
+    "currentOverlapsSquareMeters": {}
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceCount": 100176,
+    "acceptedCount": 15534,
+    "byDistrict": {
+      "5": 2178,
+      "3": 3391,
+      "4": 3187,
+      "2": 3687,
+      "1": 3091
+    },
+    "byCity": {
+      "Belmont": 9031,
+      "Redwood City": 4857,
+      "San Carlos": 364,
+      "San Mateo": 1282
+    },
+    "exclusions": {
+      "outsideOrBoundary": 83539,
+      "missingOrAmbiguousAddress": 1,
+      "deduplicated": 1081,
+      "distantOrCrossDistrictDuplicate": 21
+    },
+    "samples": [
+      {
+        "id": "brssd-180355",
+        "label": "1 Dionne Ct",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.32411671482294,
+        "lat": 37.51842175167602,
+        "district": "1"
+      },
+      {
+        "id": "brssd-81619",
+        "label": "1 Barbara Ln",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.28418693120928,
+        "lat": 37.52411350113468,
+        "district": "2"
+      },
+      {
+        "id": "brssd-135621",
+        "label": "1 N Oxford Ct",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.27383129507508,
+        "lat": 37.528478383589324,
+        "district": "3"
+      },
+      {
+        "id": "brssd-127035",
+        "label": "1 Admiralty Pl",
+        "city": "Redwood City",
+        "zip": "94065",
+        "lon": -122.24877863769396,
+        "lat": 37.533131145181805,
+        "district": "4"
+      },
+      {
+        "id": "brssd-60001",
+        "label": "1 Arroyo View Cir",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.30530359709716,
+        "lat": 37.51075348834273,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "2c5f7a27a18f7ed1d415d6b95f55eb1cfac5aed76e8c69d80c1087de628413b6"
+  },
+  "assets": [
+    {
+      "agency": "belmont-redwood-shores-school-district",
+      "type": "logo",
+      "sourcePage": "https://www.brssd.org/board-of-trustees",
+      "asset": "branding\\agencies\\belmont-redwood-shores-school-district.png",
+      "width": 541,
+      "height": 124
+    },
+    {
+      "agency": "belmont-redwood-shores-school-district",
+      "type": "portrait",
+      "id": "david-koss",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5939b9f6579fb3b8ed971502/6d3be3dc-8650-47e8-9654-a3a64d780d8d/David_Koss_Photo_Crop.jpg",
+      "asset": "portraits\\belmont-redwood-shores-school-district\\david-koss.webp",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "agency": "belmont-redwood-shores-school-district",
+      "type": "portrait",
+      "id": "anne-dang",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5939b9f6579fb3b8ed971502/26d9c1a1-c81a-4e55-a9dd-bd65a26f7ed1/Anne++Dang+profile+12.24.jpg",
+      "asset": "portraits\\belmont-redwood-shores-school-district\\anne-dang.webp",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "agency": "belmont-redwood-shores-school-district",
+      "type": "portrait",
+      "id": "shelley-tang",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5939b9f6579fb3b8ed971502/e2747f6f-e41c-4a85-a676-5ac4cc892a4d/Shelley+Tang+Profile+12.2024.jpg",
+      "asset": "portraits\\belmont-redwood-shores-school-district\\shelley-tang.webp",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "agency": "belmont-redwood-shores-school-district",
+      "type": "portrait",
+      "id": "april-northrup",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5939b9f6579fb3b8ed971502/49c40315-f42d-44bb-8742-a9fc7bc6836b/April_Northrup_Photo_Crop.jpg",
+      "asset": "portraits\\belmont-redwood-shores-school-district\\april-northrup.webp",
+      "width": 1000,
+      "height": 1162
+    },
+    {
+      "agency": "belmont-redwood-shores-school-district",
+      "type": "portrait",
+      "id": "jackee-bruno",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5939b9f6579fb3b8ed971502/8e10ac2a-7963-4672-8c58-9756a49fa2e0/Jackee_Bruno_Photo_Crop.jpg",
+      "asset": "portraits\\belmont-redwood-shores-school-district\\jackee-bruno.webp",
+      "width": 1000,
+      "height": 974
+    }
+  ],
+  "publicLaunchChecks": [
+    "The official roster currently shows three continuing at-large members and trustees in Areas 2 and 4. Preserve this mixed representation until the incoming board is sworn in.",
+    "December 14, 2026 is the reported swearing-in date for Areas 1, 3 and 5. Confirm the installed board and officers, then publish the transition before public launch."
+  ],
+  "secondaryRosterSource": "https://smcacre.gov/elections/school-offices",
+  "emailCorrection": "Shelley Tang email confirmed by county roster as stang@brssd.org; school page contains a truncated .or link."
+}

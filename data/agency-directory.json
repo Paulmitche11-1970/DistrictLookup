@@ -571,5 +571,32 @@
     "website": "https://coastsidewater.org",
     "status": "in-progress",
     "logo": "/branding/agencies/coastside-county-water-district.png"
+  },
+  {
+    "id": "belmont-redwood-shores-school-district",
+    "name": "Belmont–Redwood Shores School District",
+    "type": "schools",
+    "website": "https://www.brssd.org",
+    "state": "CA",
+    "status": "in-progress",
+    "logo": "/branding/agencies/belmont-redwood-shores-school-district.png"
+  },
+  {
+    "id": "san-mateo-county-harbor-district",
+    "name": "San Mateo County Harbor District",
+    "type": "special",
+    "website": "https://www.smharbor.com",
+    "state": "CA",
+    "status": "in-progress",
+    "logo": "/branding/agencies/san-mateo-county-harbor-district.png"
+  },
+  {
+    "id": "montara-water-and-sanitary-district",
+    "name": "Montara Water & Sanitary District",
+    "type": "special",
+    "website": "https://www.mwsd.net",
+    "state": "CA",
+    "status": "in-progress",
+    "logo": "/branding/agencies/montara-water-and-sanitary-district.png"
   }
 ]

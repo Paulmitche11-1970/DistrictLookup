@@ -6,6 +6,8 @@ export type AgencyInstance = {
   shortName: string;
   kind: 'city' | 'county' | 'school' | 'college' | 'special';
   districtLabel?: DistrictLabel;
+  bodyName?: string;
+  memberName?: string;
   seedDirectory: string;
   bounds: number[];
   logo: string;

@@ -1,0 +1,16 @@
+{
+  "slug": "belmont-redwood-shores-school-district",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "geometryValid": true,
+  "districtCount": 5,
+  "addressCount": 15534,
+  "portraitCount": 5,
+  "pending": [
+    "The official roster currently shows three continuing at-large members and trustees in Areas 2 and 4. Preserve this mixed representation until the incoming board is sworn in.",
+    "December 14, 2026 is the reported swearing-in date for Areas 1, 3 and 5. Confirm the installed board and officers, then publish the transition before public launch."
+  ]
+}

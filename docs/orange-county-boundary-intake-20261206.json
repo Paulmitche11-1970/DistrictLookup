@@ -1,0 +1,804 @@
+[
+  {
+    "file": "OC Board_of_Education.zip",
+    "sha256": "72ae976832bed369aa3accbca976a2b2a1207118080a5119b2f79fdc2a63ba9e",
+    "recordCount": 6,
+    "sourceCrs": "('EPSG', '4269')",
+    "lastRecordedProcessDate": "20240725",
+    "invalidGeometryLabels": [],
+    "agencies": [
+      {
+        "agency": "Orange County Board of Education",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Riverside County Office of Education",
+        "districtCount": 1,
+        "labels": [
+          "7"
+        ],
+        "status": "cross-county coverage review required"
+      }
+    ]
+  },
+  {
+    "file": "OC Community_College_Subdistrict.zip",
+    "sha256": "9f87a4aeb522fd8f2794f9e1ec322884fa8bf162357cae8f2f25644eebd43712",
+    "recordCount": 28,
+    "sourceCrs": "('EPSG', '4269')",
+    "lastRecordedProcessDate": "20240725",
+    "invalidGeometryLabels": [
+      "North Orange County Community College District Trustee Area 3"
+    ],
+    "agencies": [
+      {
+        "agency": "Cerritos Community College District",
+        "districtCount": 1,
+        "labels": [
+          "4"
+        ],
+        "status": "cross-county coverage review required"
+      },
+      {
+        "agency": "Coast Community College District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "North Orange County Community College District",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "geometry review required; labels-present; requires agency validation"
+      },
+      {
+        "agency": "Rancho Santiago Community College District",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Riverside County Office of Education",
+        "districtCount": 1,
+        "labels": [
+          "7"
+        ],
+        "status": "misclassified source row; excluded from college queue"
+      },
+      {
+        "agency": "South Orange County Community College District",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "labels-present; requires agency validation"
+      }
+    ]
+  },
+  {
+    "file": "OC Elementary_School_Subdistrict.zip",
+    "sha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+    "recordCount": 59,
+    "sourceCrs": "('EPSG', '3857')",
+    "lastRecordedProcessDate": "20260723",
+    "invalidGeometryLabels": [],
+    "agencies": [
+      {
+        "agency": "Anaheim Elementary School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Buena Park School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Centralia School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Cypress School District",
+        "districtCount": 5,
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Fullerton School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Huntington Beach City School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "La Habra City School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Lowell Joint School District",
+        "districtCount": 4,
+        "labels": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "status": "cross-county coverage review required"
+      },
+      {
+        "agency": "Magnolia School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Ocean View School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Savanna School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Westminster School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      }
+    ]
+  },
+  {
+    "file": "OC High_School_Subdistrict.zip",
+    "sha256": "2af09a90f6147b05dad707048d402982bbc9857548cfb9a8d4199b78bef20bef",
+    "recordCount": 15,
+    "sourceCrs": "('EPSG', '4269')",
+    "lastRecordedProcessDate": "20240725",
+    "invalidGeometryLabels": [
+      "Fullerton Joint Union High School DistricT - Trustee Area 3"
+    ],
+    "agencies": [
+      {
+        "agency": "Anaheim Union High School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Fullerton Joint Union High School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "geometry review required; cross-county coverage review required"
+      },
+      {
+        "agency": "Huntington Beach Union High School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      }
+    ]
+  },
+  {
+    "file": "OC Unified_School_Subdistrict.zip",
+    "sha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+    "recordCount": 63,
+    "sourceCrs": "('EPSG', '4269')",
+    "lastRecordedProcessDate": "20240725",
+    "invalidGeometryLabels": [],
+    "agencies": [
+      {
+        "agency": "ABC Unified School District",
+        "districtCount": 1,
+        "labels": [
+          "7"
+        ],
+        "status": "cross-county coverage review required"
+      },
+      {
+        "agency": "Brea Olinda Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Capistrano Unified School District",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Garden Grove Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Irvine Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Los Alamitos Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "cross-county coverage review required"
+      },
+      {
+        "agency": "Newport-Mesa Unified School District",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Orange Unified School District",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Placentia-Yorba Linda Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Rowland Unified School District",
+        "districtCount": 1,
+        "labels": [
+          "5"
+        ],
+        "status": "cross-county coverage review required"
+      },
+      {
+        "agency": "Saddleback Valley Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Santa Ana Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Tustin Unified School District",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      }
+    ]
+  },
+  {
+    "file": "Orange County City_Subdistrict.zip",
+    "sha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+    "recordCount": 133,
+    "sourceCrs": "('EPSG', '3857')",
+    "lastRecordedProcessDate": "20260220",
+    "invalidGeometryLabels": [],
+    "agencies": [
+      {
+        "agency": "Aliso Viejo",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Anaheim",
+        "districtCount": 6,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Buena Park",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Costa Mesa",
+        "districtCount": 6,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Cypress",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Dana Point",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Fullerton",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Garden Grove",
+        "districtCount": 6,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Irvine",
+        "districtCount": 6,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "La Palma",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Laguna Hills",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Laguna Niguel",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Lake Forest",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Los Alamitos",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Mission Viejo",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Newport Beach",
+        "districtCount": 7,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Orange",
+        "districtCount": 6,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Placentia",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Rancho Santa Margarita",
+        "districtCount": 4,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "San Clemente",
+        "districtCount": 4,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "San Juan Capistrano",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Santa Ana",
+        "districtCount": 6,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Seal Beach",
+        "districtCount": 5,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Stanton",
+        "districtCount": 4,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Tustin",
+        "districtCount": 4,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "labels-present; requires agency validation"
+      },
+      {
+        "agency": "Westminster",
+        "districtCount": 4,
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "labels-present; requires agency validation"
+      }
+    ]
+  }
+]
