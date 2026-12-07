@@ -527,5 +527,74 @@
     "previewDirectory": "/design-previews/laguna-niguel",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "valley-water",
+    "name": "Valley Water",
+    "shortName": "Valley Water",
+    "kind": "special",
+    "districtLabel": "District",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/valley-water",
+    "bounds": [
+      -122.212666135641,
+      36.882980929072005,
+      -121.198190950648,
+      37.4946419600477
+    ],
+    "logo": "/branding/agencies/santa-clara-valley-water-district.svg",
+    "addressMode": "local",
+    "sampleAddress": "102 Monterey Rd",
+    "addressNote": "Public address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/valley-water",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "orange-county-education",
+    "name": "Orange County Board of Education",
+    "shortName": "Orange County Education",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/orange-county-education",
+    "bounds": [
+      -118.12976522499999,
+      33.376936202000074,
+      -117.40282726599996,
+      33.95762974200006
+    ],
+    "logo": "/branding/agencies/orange-county-office-of-education.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Walnut Via",
+    "addressNote": "Public address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/orange-county-education",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "santa-ana",
+    "name": "City of Santa Ana",
+    "shortName": "Santa Ana",
+    "kind": "city",
+    "districtLabel": "Ward",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/santa-ana",
+    "bounds": [
+      -117.953945,
+      33.681939,
+      -117.820257,
+      33.794011999999995
+    ],
+    "logo": "/branding/agencies/santa-ana.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Vienna Dr",
+    "addressNote": "Public address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/santa-ana",
+    "districtCount": 6,
+    "officialCount": 7
   }
 ]

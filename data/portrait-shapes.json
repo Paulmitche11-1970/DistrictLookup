@@ -102,5 +102,17 @@
   "laguna-niguel": {
     "ratio": 0.78576,
     "imageCount": 5
+  },
+  "valley-water": {
+    "ratio": 0.66615,
+    "imageCount": 7
+  },
+  "orange-county-education": {
+    "ratio": 1,
+    "imageCount": 5
+  },
+  "santa-ana": {
+    "ratio": 0.8,
+    "imageCount": 7
   }
 }

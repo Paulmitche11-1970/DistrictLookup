@@ -1,0 +1,192 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://www.santa-ana.org/city-council/",
+  "profileSources": [
+    "https://santa-ana.gov/valerie-amezcua/",
+    "https://santa-ana.gov/thai-phan/",
+    "https://santa-ana.gov/benjamin-vazquez/",
+    "https://santa-ana.gov/jessie-lopez/",
+    "https://santa-ana.gov/phil-bacerra/",
+    "https://santa-ana.gov/johnathan-hernandez/",
+    "https://santa-ana.gov/david-penaloza/"
+  ],
+  "rosterNote": "Current city pages list Amezcua and six current ward representatives; city announces installation of incoming officials on December 8, 2026. Do not replace serving officials before that event.",
+  "boundarySource": "City of Santa Ana/City of Santa Ana Final Submission Folder/City of Santa Ana Final Plan.shp",
+  "boundaryReview": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "method": "Official public Orange County address points, strict district containment",
+      "sourceRecords": 1165670,
+      "localityNote": "Non-readable county locality codes are displayed as Orange County, without guessing a municipality."
+    },
+    "acceptedCount": 104602,
+    "byDistrict": {
+      "1": 15730,
+      "4": 20335,
+      "2": 11762,
+      "6": 17720,
+      "5": 15604,
+      "3": 23451
+    },
+    "exclusions": {
+      "outsideOrBoundary": 1060185,
+      "deduplicated": 0
+    },
+    "sha256": "cbd2aa59ff77e2ce956771239e7d98f7f2a126013eddcc8d2503785c7b112c12",
+    "samples": [
+      {
+        "label": "1 Vienna Dr",
+        "city": "Santa Ana",
+        "zip": "92703",
+        "lon": -117.9070562,
+        "lat": 33.7450402,
+        "district": "1",
+        "id": "ff21c58f1b9856db9a10"
+      },
+      {
+        "label": "100 E Chestnut Ave",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.8670442,
+        "lat": 33.7416769,
+        "district": "2",
+        "id": "e155ebd897fc44eb1956"
+      },
+      {
+        "label": "100 Zoo Ln 100",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.844094,
+        "lat": 33.7443425,
+        "district": "3",
+        "id": "a1939b7c404af7d321d5"
+      },
+      {
+        "label": "1 First American Way",
+        "city": "Santa Ana",
+        "zip": "92707",
+        "lon": -117.8600906,
+        "lat": 33.7020331,
+        "district": "4",
+        "id": "a301398c8f7566462eaf"
+      },
+      {
+        "label": "100 N Ross St 101",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.872651,
+        "lat": 33.746428,
+        "district": "5",
+        "id": "2155b7edbf6112233997"
+      },
+      {
+        "label": "100 E Washington Ave",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.8666015,
+        "lat": 33.755519,
+        "district": "6",
+        "id": "544bd3a52f1025768391"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ]
+  },
+  "assets": [
+    {
+      "agency": "santa-ana",
+      "id": "benjamin-vazquez",
+      "path": "/portraits/santa-ana/benjamin-vazquez.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/2025/05/Benjamin-Vazquez-2025-Portrait-240x300-1.jpg",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "david-penaloza",
+      "path": "/portraits/santa-ana/david-penaloza.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2020/07/David-Penaloza-200x300.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "jessie-lopez",
+      "path": "/portraits/santa-ana/jessie-lopez.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2020/12/Jessie-Lopez-Headshot-240x300.jpg",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "johnathan-hernandez",
+      "path": "/portraits/santa-ana/johnathan-hernandez.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2020/12/Johnathan-Ryan-Hernandez-240x300.png",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "phil-bacerra",
+      "path": "/portraits/santa-ana/phil-bacerra.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/2025/05/Phil-Bacerra-2025-Portrait-240x300-1.jpg",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "thai-phan",
+      "path": "/portraits/santa-ana/thai-phan.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/2025/05/Thai-Viet-Phan-2025-Portrait-240x300-1.jpg",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "valerie-amezcua",
+      "path": "/portraits/santa-ana/valerie-amezcua.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/2026/01/483b1c7c-mayor-amezcua-portrait_updated-january-2026-500x625-1-240x300.jpg",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "santa-ana",
+      "id": "logo",
+      "path": "/branding/agencies/santa-ana.webp",
+      "source": "https://storage.googleapis.com/proudcity/santaanaca/2024/01/logo.png",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Update the mayor and Wards 4 and 6 after the December 8, 2026 swearing-in; confirm Ward 2’s new term and officer assignments. This preview reflects the serving roster on December 6.",
+    "Confirm final layout and contact details before public launch."
+  ],
+  "emailSource": "https://files.ceqanet.lci.ca.gov/321739-2/attachment/fLH9GgtpVRRqw2hEgGWBXr5n1eLxPUtCGonBVWvW4VyVOev28DmbhP5IKs0DaoaLZLiputFBkD5lugCB0",
+  "addressDifferenceAudit": "work/santa-ana-review/address-results.json"
+}

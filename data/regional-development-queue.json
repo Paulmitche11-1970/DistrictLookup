@@ -679,18 +679,16 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "RP and Registrar linework differ, but no public address point was found in the discrepancy areas; 1,253 candidate points checked including a 15 m surrounding buffer. Preserve RP geometry; verify installed council and local addresses before preview."
+        "Update the mayor and Wards 4 and 6 after the December 8, 2026 swearing-in; confirm Ward 2’s new term and officer assignments. This preview reflects the serving roster on December 6.",
+        "Confirm final layout and contact details before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "client-preview",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Update the mayor and Wards 4 and 6 after the December 8, 2026 swearing-in; confirm Ward 2’s new term and officer assignments. This preview reflects the serving roster on December 6.",
+        "Confirm final layout and contact details before public launch."
       ],
       "existingBoundaryPreserved": true,
       "addressImpactReview": {
@@ -718,7 +716,8 @@
           ]
         },
         "byAssignment": {}
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/santa-ana"
     },
     {
       "id": "seal-beach",
@@ -858,18 +857,14 @@
       "sourceCrs": "EPSG:4269",
       "coverageReview": null,
       "warnings": [
-        "Selected current Registrar map through the Orange County Board of Education website Trustee Areas link (ocbe.us → ocvote.gov/maps-and-gis). User confirmed prior RP alternatives related to potential litigation must not control this project. Historical 9B V2 committee link retained as background only."
+        "Confirm preferred layout and optional individual board-member contact details before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "client-preview",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Confirm preferred layout and optional individual board-member contact details before public launch."
       ],
       "existingBoundaryPreserved": true,
       "selectedSource": "https://ocvote.gov/bin/maps/shapefiles/zip/OCBOE/Board_of_Education.zip",
@@ -877,7 +872,8 @@
         "https://www.ocbe.us/",
         "https://ocvote.gov/maps-and-gis",
         "https://ocvote.gov/bin/maps/shapefiles/zip/OCBOE/Board_of_Education.zip"
-      ]
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/orange-county-education"
     },
     {
       "id": "riverside-county-board-of-education",

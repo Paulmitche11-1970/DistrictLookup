@@ -1,0 +1,24 @@
+{
+  "slug": "orange-county-education",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "addressCount": 1164786,
+  "pending": [
+    "Confirm preferred layout and optional individual board-member contact details before public launch."
+  ],
+  "validation": {
+    "automatedSuite": "123 tests passed",
+    "layouts": 4,
+    "districtLookups": "one verified address in every district",
+    "biographies": "all officials verified on internal pages",
+    "mobile": true,
+    "tenantIsolation": true
+  }
+}

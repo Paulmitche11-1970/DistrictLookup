@@ -41,7 +41,7 @@ export type DistrictElection = {
   status: 'district' | 'transition';
   firstElection?: string;
 };
-export type DistrictLabel = 'District' | 'Division' | 'Zone' | 'Trustee Area';
+export type DistrictLabel = 'District' | 'Division' | 'Zone' | 'Trustee Area' | 'Ward';
 export type Agency = {
   // Server-provided navigation for the private incoming-board preview only.
   boardTransition?: { path: string; api: string; demo: boolean };

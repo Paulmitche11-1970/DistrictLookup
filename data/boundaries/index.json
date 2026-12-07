@@ -793,7 +793,7 @@
       "warnings": [
         "Prepare current trustees, district assignments, photos, branding and local address coverage before client preview."
       ],
-      "localRosterCount": 0,
+      "localRosterCount": 5,
       "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "bounds": [
@@ -3296,9 +3296,9 @@
       "category": "Special districts",
       "status": "imported",
       "mapAvailable": true,
-      "source": "Santa Clara Valley Water District/Santa Clara Valley Water Final Folder for Submission/SCVWD Final 2020 Plan/Final Plan Shapefile/Santa Clara Valley Water District Final Plan.shp",
+      "source": "https://services2.arcgis.com/9KdAx8qBsHiGXOEw/arcgis/rest/services/SCVWD_Board_of_Directors_Boundaries/FeatureServer/0",
       "shapefile": "Santa Clara Valley Water District Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Current district-published map compared against RP final plan: all seven areas exceed 99.93% overlap, maximum edge separation 1.285m.",
       "districts": [
         "1",
         "2",
@@ -3312,9 +3312,9 @@
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
         -122.202653,
         36.892976,
@@ -3331,8 +3331,8 @@
         "7": 2
       },
       "overlaps": [],
-      "mapSha256": "5e024205db7d04eeab8289b685f638ab95308dffb75b1e0eb9cebbde48b30ab2",
-      "compressedBytes": 135311
+      "mapSha256": "99ff8c83f3177859112957eefdd34b133f59cbe6f981d22967ffb01a150ff329",
+      "compressedBytes": 272381
     },
     {
       "id": "sequoia-healthcare-district",
@@ -4472,7 +4472,7 @@
       "warnings": [
         "RP and Registrar linework differ, but no public address point was found in the discrepancy areas; 1,253 candidate points checked including a 15 m surrounding buffer. Preserve RP geometry; verify installed council and local addresses before preview."
       ],
-      "localRosterCount": 0,
+      "localRosterCount": 7,
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
       "bounds": [

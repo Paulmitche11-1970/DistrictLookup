@@ -1,0 +1,158 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://www.ocbe.us/meet-the-board",
+  "profileSources": [
+    "https://www.ocbe.us/meet-the-board/1st-district",
+    "https://www.ocbe.us/meet-the-board/2nd-district",
+    "https://www.ocbe.us/meet-the-board/3rd-district",
+    "https://www.ocbe.us/meet-the-board/4th-district",
+    "https://www.ocbe.us/meet-the-board/5th-district"
+  ],
+  "rosterNote": "July 9, 2026 OCDE report confirms Barke and Sparks began new four-year terms July 2026, and Shaw/Valdes/Williams officer assignments. Some individual bios still show expired June 2026 terms. Board-office email is explicitly labeled; individual emails are not guessed.",
+  "boundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/OCBOE/Board_of_Education.zip",
+  "boundaryReview": "Selected current Registrar map through the Orange County Board of Education website Trustee Areas link (ocbe.us → ocvote.gov/maps-and-gis). User confirmed prior RP alternatives related to potential litigation must not control this project. Historical 9B V2 committee link retained as background only.",
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "method": "Official public Orange County address points, strict district containment",
+      "sourceRecords": 1165670,
+      "localityNote": "Non-readable county locality codes are displayed as Orange County, without guessing a municipality."
+    },
+    "acceptedCount": 1164786,
+    "byDistrict": {
+      "5": 283134,
+      "1": 183488,
+      "3": 235707,
+      "4": 201798,
+      "2": 260659
+    },
+    "exclusions": {
+      "outsideOrBoundary": 1,
+      "deduplicated": 0
+    },
+    "sha256": "70e11f1123c9811029679c0fa525259bee780c26e9f4114ef2d053b813f91013",
+    "samples": [
+      {
+        "label": "1 Walnut Via",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9143074,
+        "lat": 33.859774,
+        "district": "1",
+        "id": "6a4b9e00e3f4b3094605"
+      },
+      {
+        "label": "17783 Graham St",
+        "city": "Bolsa Chica",
+        "zip": "92649",
+        "lon": -118.0348127,
+        "lat": 33.7035598,
+        "district": "2",
+        "id": "84e9f5b06d0550df0712"
+      },
+      {
+        "label": "100 N Avenida Cordoba",
+        "city": "Anaheim",
+        "zip": "92808",
+        "lon": -117.7681584,
+        "lat": 33.8607512,
+        "district": "3",
+        "id": "b74076d9daef0d53868a"
+      },
+      {
+        "label": "100 N Beach Blvd",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9931826,
+        "lat": 33.832353,
+        "district": "4",
+        "id": "2db88bdd6a56d9cbf700"
+      },
+      {
+        "label": "1 Abbeywood Ln",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7109113,
+        "lat": 33.5747503,
+        "district": "5",
+        "id": "6f5a4eed550cf0586144"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ]
+  },
+  "assets": [
+    {
+      "agency": "orange-county-office-of-education",
+      "id": "valdes",
+      "path": "/portraits/orange-county-education/valdes.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1774997872/ocdeus/nvizftn0gwyrlojbnzu7/Valdes.jpg",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "orange-county-office-of-education",
+      "id": "barke",
+      "path": "/portraits/orange-county-education/barke.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1774997923/ocdeus/sdfh5w7zxvvq2s8rfmaf/Barke.jpg",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "orange-county-office-of-education",
+      "id": "williams",
+      "path": "/portraits/orange-county-education/williams.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1774997968/ocdeus/slqpu2rpis0swaffc1tl/Williams.jpg",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "orange-county-office-of-education",
+      "id": "shaw",
+      "path": "/portraits/orange-county-education/shaw.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1774998001/ocdeus/neanq8jbbhme4ilyf6g7/Shaw.jpg",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "orange-county-office-of-education",
+      "id": "sparks",
+      "path": "/portraits/orange-county-education/sparks.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1774998034/ocdeus/t81panywqhoomthpzotv/Sparks.jpg",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "orange-county-office-of-education",
+      "id": "logo",
+      "path": "/branding/agencies/orange-county-office-of-education.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1772147871/ocdeus/gssvshhqszogjrwdss7g/BoElogotreatment.png",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm preferred layout and optional individual board-member contact details before public launch."
+  ],
+  "termAndOfficerSource": "https://newsroom.ocde.us/orange-county-superintendent-board-members-sworn-in-at-organizational-meeting/"
+}

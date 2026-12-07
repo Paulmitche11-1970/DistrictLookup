@@ -156,13 +156,13 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "Santa Ana",
+    "name": "City of Santa Ana",
     "type": "cities",
-    "website": "https://www.santa-ana.org/",
+    "website": "https://www.santa-ana.org",
     "state": "CA",
     "id": "santa-ana",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/santa-ana.webp",
     "logoSource": ""
   },
   {
@@ -598,5 +598,23 @@
     "state": "CA",
     "status": "in-progress",
     "logo": "/branding/agencies/montara-water-and-sanitary-district.png"
+  },
+  {
+    "id": "valley-water",
+    "name": "Valley Water",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.valleywater.org",
+    "logo": "/branding/agencies/santa-clara-valley-water-district.svg"
+  },
+  {
+    "id": "orange-county-education",
+    "name": "Orange County Board of Education",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ocbe.us",
+    "logo": "/branding/agencies/orange-county-office-of-education.webp"
   }
 ]

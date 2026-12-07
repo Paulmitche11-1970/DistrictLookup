@@ -1,0 +1,25 @@
+{
+  "slug": "valley-water",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "addressCount": 472568,
+  "pending": [
+    "Confirm final officer titles and agency preferences before public launch.",
+    "Address search uses RP’s redistricting parcel inventory; newer buildings and units may require an address-data refresh."
+  ],
+  "validation": {
+    "automatedSuite": "123 tests passed",
+    "layouts": 4,
+    "districtLookups": "one verified address in every district",
+    "biographies": "all officials verified on internal pages",
+    "mobile": true,
+    "tenantIsolation": true
+  }
+}

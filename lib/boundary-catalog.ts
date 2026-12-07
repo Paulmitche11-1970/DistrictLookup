@@ -12,6 +12,8 @@ const lookupIds: Record<string, string> = {
   'barstow-community-college-district': 'barstow-college',
   'placer-union-high-school-district': 'placer-union-high-school',
   'olivenhain-municipal-water-district': 'olivenhain-water',
+  'santa-clara-valley-water-district': 'valley-water',
+  'orange-county-office-of-education': 'orange-county-education',
 };
 export const boundaryDirectoryEntries: BoundaryDirectoryEntry[] =
   boundaryAgencies.map((a) => ({

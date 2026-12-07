@@ -1,0 +1,251 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://www.valleywater.org/how-we-operate/board-of-directors",
+  "profileSources": [
+    "https://www.valleywater.org/how-we-operate/board-directors/john-l-varela-district-1",
+    "https://www.valleywater.org/how-we-operate/board-directors/shiloh-ballard-district-2",
+    "https://www.valleywater.org/how-we-operate/board-directors/richard-santos-district-3",
+    "https://www.valleywater.org/how-we-operate/board-directors/jim-beall-district-4",
+    "https://www.valleywater.org/how-we-operate/board-directors/nai-hsueh-district-5",
+    "https://www.valleywater.org/how-we-operate/board-directors/phuong-nguyen-district-6",
+    "https://www.valleywater.org/how-we-operate/board-directors/pete-dailey-district-7"
+  ],
+  "rosterNote": "Live agency board and individual profile pages list Phuong Nguyen in District 6 and Pete Dailey in District 7. Cached search results still show the outgoing directors. Profile term dates take precedence over older biography text.",
+  "boundarySource": "https://services2.arcgis.com/9KdAx8qBsHiGXOEw/arcgis/rest/services/SCVWD_Board_of_Directors_Boundaries/FeatureServer/0",
+  "boundaryReview": "Current district-published map compared against RP final plan: all seven areas exceed 99.93% overlap, maximum edge separation 1.285m.",
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "path": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\Santa Clara Valley Water District\\Santa Clara Valley Water Final Folder for Submission\\SCVWD Final 2020 Plan\\Final Plan Shapefile\\Santa Clara Valley Water District Final Plan Parcels.shp",
+      "method": "RP final submission public parcel situs and interior point; checked against official 2022-2030 director map",
+      "sourceRecords": 539332,
+      "limitation": "Historical redistricting parcel inventory; new buildings or units may not be present."
+    },
+    "acceptedCount": 472568,
+    "byDistrict": {
+      "3": 62347,
+      "4": 75012,
+      "7": 76872,
+      "1": 73950,
+      "5": 70433,
+      "2": 64099,
+      "6": 49855
+    },
+    "exclusions": {
+      "incompleteSitus": 63984,
+      "crossDistrictParcel": 1065,
+      "outsideOrAssignmentConflict": 20,
+      "deduplicated": 657,
+      "conflictingDuplicate": 1038
+    },
+    "sha256": "2a0fde55ed967132548a54a0693756a7fe51c5a7a5eca3bee15ecb1188f09014",
+    "samples": [
+      {
+        "label": "102 Monterey Rd",
+        "city": "Coyote",
+        "zip": "95013",
+        "lon": -121.7390405,
+        "lat": 37.2166827,
+        "district": "1",
+        "id": "e37ce4c49757ca283261"
+      },
+      {
+        "label": "1 Almaden Bl",
+        "city": "San Jose",
+        "zip": "95113",
+        "lon": -121.8952501,
+        "lat": 37.3333996,
+        "district": "2",
+        "id": "c2b25e58dfbdf76762fa"
+      },
+      {
+        "label": "1490 Hope St",
+        "city": "Alviso",
+        "zip": "95002",
+        "lon": -121.9794231,
+        "lat": 37.4269204,
+        "district": "3",
+        "id": "dcdb85c9ea72779cc702"
+      },
+      {
+        "label": "1 Garrison Dr",
+        "city": "Campbell",
+        "zip": "95008",
+        "lon": -121.9490792,
+        "lat": 37.2921893,
+        "district": "4",
+        "id": "364e58952dd00a14c3d1"
+      },
+      {
+        "label": "1 Results Wy",
+        "city": "Cupertino",
+        "zip": "95014",
+        "lon": -122.0517045,
+        "lat": 37.3173808,
+        "district": "5",
+        "id": "2d294e4e5e12d3c6480c"
+      },
+      {
+        "label": "1 Curtner Av",
+        "city": "San Jose",
+        "zip": "95125",
+        "lon": -121.8642159,
+        "lat": 37.3030476,
+        "district": "6",
+        "id": "de11ef49c4e12a80c926"
+      },
+      {
+        "label": "14975 Los Gatos Bl",
+        "city": "Campbell",
+        "zip": "95032",
+        "lon": -121.9545485,
+        "lat": 37.2510261,
+        "district": "7",
+        "id": "497911598640ca85c009"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ]
+  },
+  "assets": [
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "jim-beall",
+      "path": "/portraits/valley-water/jim-beall.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Beall1%20%28002%29.jpg.webp?itok=8xaObFCf",
+      "sourceSize": [
+        320,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "john-l-varela",
+      "path": "/portraits/valley-water/john-l-varela.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Varela_5.jpg.webp?itok=vsUG54J5",
+      "sourceSize": [
+        320,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "nai-hsueh",
+      "path": "/portraits/valley-water/nai-hsueh.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Hsueh1_2.jpg.webp?itok=jH-ty6Nq",
+      "sourceSize": [
+        320,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "pete-dailey",
+      "path": "/portraits/valley-water/pete-dailey.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Pete%20Dailey.jpg.webp?itok=c6YU8Bzs",
+      "sourceSize": [
+        384,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "phuong-nguyen",
+      "path": "/portraits/valley-water/phuong-nguyen.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Phuong%20Nguyen.jpg.webp?itok=g09xwgbw",
+      "sourceSize": [
+        328,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "richard-santos",
+      "path": "/portraits/valley-water/richard-santos.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Santos_0.jpg.webp?itok=q6pf2Gc7",
+      "sourceSize": [
+        319,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "shiloh-ballard",
+      "path": "/portraits/valley-water/shiloh-ballard.webp",
+      "source": "https://assets.valleywater.org/files/styles/large/public/Shiloh%20Ballard.jpg.webp?itok=OIZNB0-Y",
+      "sourceSize": [
+        341,
+        480
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-water-district",
+      "id": "logo",
+      "path": "/branding/agencies/santa-clara-valley-water-district.svg",
+      "source": "https://www.valleywater.org/themes/custom/valleywater/images/logo.svg",
+      "sourceSize": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm final officer titles and agency preferences before public launch.",
+    "Address search uses RP’s redistricting parcel inventory; newer buildings and units may require an address-data refresh."
+  ],
+  "comparison": {
+    "checkedAt": "2026-12-06",
+    "rpFile": "boundaries/santa-clara-valley-water-district.json.gz",
+    "officialFile": "reference-gis/valley-water-official-director-districts-20261206.geojson.gz",
+    "districts": [
+      {
+        "district": "1",
+        "overlapPercent": 99.98949759317112,
+        "symmetricDifferenceSquareMeters": 242535.00431670362,
+        "maxBoundarySeparationMeters": 1.28145920638431
+      },
+      {
+        "district": "2",
+        "overlapPercent": 99.93518424197669,
+        "symmetricDifferenceSquareMeters": 46421.16145867434,
+        "maxBoundarySeparationMeters": 1.282663033703374
+      },
+      {
+        "district": "3",
+        "overlapPercent": 99.9685903144665,
+        "symmetricDifferenceSquareMeters": 63778.75798835887,
+        "maxBoundarySeparationMeters": 1.2830281133452157
+      },
+      {
+        "district": "4",
+        "overlapPercent": 99.93455851410309,
+        "symmetricDifferenceSquareMeters": 63486.34015997139,
+        "maxBoundarySeparationMeters": 1.2826091097174035
+      },
+      {
+        "district": "5",
+        "overlapPercent": 99.9412676332041,
+        "symmetricDifferenceSquareMeters": 67594.57908250028,
+        "maxBoundarySeparationMeters": 1.2834684892772281
+      },
+      {
+        "district": "6",
+        "overlapPercent": 99.93239035429488,
+        "symmetricDifferenceSquareMeters": 45032.2393834595,
+        "maxBoundarySeparationMeters": 1.2817680190805358
+      },
+      {
+        "district": "7",
+        "overlapPercent": 99.97010577336984,
+        "symmetricDifferenceSquareMeters": 153991.22364966446,
+        "maxBoundarySeparationMeters": 1.2843759520330444
+      }
+    ],
+    "officialOverlapsOverOneSquareMeter": [],
+    "decision": "Retain both sources; review differences before replacing the RP map. No live lookup geography changed."
+  }
+}

@@ -29,6 +29,9 @@ const prefixes: Record<string, string> = {
   'san-mateo-county-harbor-district': 'SMHARBOR',
   'montara-water-and-sanitary-district': 'MWSD',
   'laguna-niguel': 'LN',
+  'valley-water': 'VALLEYWATER',
+  'orange-county-education': 'OCBE',
+  'santa-ana': 'SANTAANA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
