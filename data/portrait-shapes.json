@@ -158,5 +158,9 @@
   "stanton": {
     "ratio": 0.80167,
     "imageCount": 5
+  },
+  "lake-forest": {
+    "ratio": 0.79816,
+    "imageCount": 5
   }
 }

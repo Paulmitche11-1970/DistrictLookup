@@ -43,6 +43,7 @@ const prefixes: Record<string, string> = {
   'la-palma': 'LAPALMA',
   placentia: 'PLACENTIA',
   stanton: 'STANTON',
+  'lake-forest': 'LAKEFOREST',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

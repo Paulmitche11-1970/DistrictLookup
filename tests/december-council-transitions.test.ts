@@ -17,6 +17,7 @@ for (const [id, prefix, districts] of [
   ['la-palma', 'LAPALMA', 5],
   ['placentia', 'PLACENTIA', 5],
   ['stanton', 'STANTON', 4],
+  ['lake-forest', 'LAKEFOREST', 5],
 ] as const) {
   void test(`${id}: incoming roster and local address index agree with council geography`, () => {
     const c = seed(id);
@@ -57,7 +58,10 @@ for (const [id, prefix, districts] of [
         ),
       );
     }
-    assert.equal(p.addressDisagreements.length, id === 'dana-point' ? 4 : 0);
+    assert.equal(
+      p.addressDisagreements.length,
+      id === 'dana-point' ? 4 : id === 'lake-forest' ? 1 : 0,
+    );
   });
 }
 void test('La Palma completes district transition while Stanton retains the citywide mayor', () => {
@@ -98,5 +102,22 @@ void test('La Palma completes district transition while Stanton retains the city
   )) {
     assert.equal(o.selectionMethod, 'appointed');
     assert.ok(o.termEnd.startsWith('2030'));
+  }
+});
+void test('Lake Forest uses the incoming five district representatives without an extra mayor seat', () => {
+  const c = seed('lake-forest');
+  assert.equal(c.officials.filter((o) => o.district === null).length, 0);
+  assert.equal(c.officials.find((o) => o.district === '3')?.name, 'Tom Grable');
+  assert.equal(
+    c.officials.find((o) => o.district === '4')?.name,
+    'Amy Stevens',
+  );
+  assert.ok(c.officials.every((o) => o.photo));
+  for (const o of c.officials) {
+    assert.ok(
+      o.termEnd.startsWith(
+        ['2', '3', '4'].includes(o.district || '') ? '2030' : '2028',
+      ),
+    );
   }
 });

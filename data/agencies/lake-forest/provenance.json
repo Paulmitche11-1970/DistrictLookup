@@ -1,0 +1,237 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.lakeforestca.gov/city_government/city_council/index.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Tom Grable replaces Scott Voigts in District 3 and Amy Stevens replaces Mark Tettemer in District 4. Benjamin Yu was reelected in District 2. Doug Cirbo and Robert Pequeño continue in Districts 1 and 5. Five district representatives; the council selects the mayor and mayor pro tem annually, with no additional citywide seat.",
+  "profileSources": [
+    {
+      "name": "Doug Cirbo",
+      "url": "https://www.lakeforestca.gov/business_detail_T5_R12.php"
+    },
+    {
+      "name": "Benjamin Yu",
+      "url": "https://www.lakeforestca.gov/business_detail_T5_R14.php"
+    },
+    {
+      "name": "Tom Grable",
+      "url": "https://tomgrable4citycouncil.com/about-tom/"
+    },
+    {
+      "name": "Amy Stevens",
+      "url": "https://www.amy4lakeforest.com/about"
+    },
+    {
+      "name": "Robert Pequeño",
+      "url": "https://www.lakeforestca.gov/business_detail_T5_R11.php"
+    }
+  ],
+  "contactSource": "https://www.lakeforestca.gov/departments/city_clerk/index.php",
+  "electionSource": "https://www.lakeforestca.gov/city_government/elections/index.php",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "cityComparisonSource": "https://services.arcgis.com/ZNy8hnJqYHIKCiV1/arcgis/rest/services/Election_Districts_2022/FeatureServer/1",
+  "cityDistrictField": "Zone",
+  "boundaryPage": "https://www.lakeforestca.gov/city_government/city_council/redistricting.php",
+  "boundaryReview": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
+  "cityComparison": {
+    "source": "https://services.arcgis.com/ZNy8hnJqYHIKCiV1/arcgis/rest/services/Election_Districts_2022/FeatureServer/1",
+    "field": "Zone",
+    "comparison": [
+      {
+        "district": "4",
+        "hausdorffMeters": 67.7293456997003,
+        "symmetricDifferenceM2": 88482.42240145855,
+        "overlapPercent": 98.4807406595605
+      },
+      {
+        "district": "1",
+        "hausdorffMeters": 1802.895315568808,
+        "symmetricDifferenceM2": 30475.866779501237,
+        "overlapPercent": 99.7889492815398
+      },
+      {
+        "district": "2",
+        "hausdorffMeters": 55.20793631173162,
+        "symmetricDifferenceM2": 77777.13616172959,
+        "overlapPercent": 99.2106928485784
+      },
+      {
+        "district": "3",
+        "hausdorffMeters": 16.79271260274219,
+        "symmetricDifferenceM2": 21577.14135193906,
+        "overlapPercent": 99.69377203060526
+      },
+      {
+        "district": "5",
+        "hausdorffMeters": 108.84232150267738,
+        "symmetricDifferenceM2": 32434.391015645055,
+        "overlapPercent": 99.49603852334675
+      }
+    ],
+    "district1ArtifactReview": {
+      "sourcePartCount": 2,
+      "partAreasM2": [
+        14401201.357750775,
+        0.0003679256306217899
+      ],
+      "mainPartHausdorffMeters": 35.78648951699664,
+      "note": "The city source includes a detached, nearly zero-area polygon. Its 1.8 km distance inflates the raw Hausdorff metric; it is not a populated separated district area. The selected county geometry does not include this artifact. Original city geometry is retained for comparison."
+    }
+  },
+  "addressDisagreements": [
+    {
+      "address": "25201 TRABUCO RD    ",
+      "city": "LAKE FOREST",
+      "unit": null,
+      "lon": -117.6888454,
+      "lat": 33.6491318,
+      "cityDistrict": "2",
+      "countyDistrict": "4"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 35726,
+    "byDistrict": {
+      "1": 6893,
+      "2": 8951,
+      "3": 6226,
+      "4": 6213,
+      "5": 7443
+    },
+    "exclusions": {
+      "invalidLabel": 2,
+      "deduplicated": 0,
+      "sourceDisagreement": 1
+    },
+    "sha256": "eceabc52f85692f08ca8ef9129b36ef37135e85c31ad411e1260ad1b2596eec9",
+    "samples": [
+      {
+        "label": "1 Allege Ct",
+        "city": "Lake Forest",
+        "zip": "92610",
+        "lon": -117.6499183,
+        "lat": 33.6842856,
+        "district": "1",
+        "id": "1007d4221a675e8e49b2"
+      },
+      {
+        "label": "1 Capital Dr",
+        "city": "Lake Forest",
+        "zip": "92630",
+        "lon": -117.6968993,
+        "lat": 33.6615765,
+        "district": "2",
+        "id": "ddba821ae462628271e5"
+      },
+      {
+        "label": "1 Cedarwood Ct",
+        "city": "Lake Forest",
+        "zip": "92630",
+        "lon": -117.6638472,
+        "lat": 33.6608659,
+        "district": "3",
+        "id": "9e756c3059623cdc2787"
+      },
+      {
+        "label": "21561 Lost River Ct",
+        "city": "Lake Forest",
+        "zip": "92630",
+        "lon": -117.7047063,
+        "lat": 33.6496172,
+        "district": "4",
+        "id": "95738c882e20d53bd050"
+      },
+      {
+        "label": "22312 Muirlands Blvd",
+        "city": "Lake Forest",
+        "zip": "92630",
+        "lon": -117.7142594,
+        "lat": 33.6378958,
+        "district": "5",
+        "id": "ff8699396e353dd87ce3"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "lake-forest",
+      "id": "logo",
+      "path": "/branding/agencies/lake-forest.webp",
+      "source": "https://www.lakeforestca.gov/_assets_/images/logo.png",
+      "sourceSize": [
+        600,
+        600
+      ]
+    },
+    {
+      "agency": "lake-forest",
+      "id": "doug-cirbo",
+      "path": "/portraits/lake-forest/doug-cirbo.webp",
+      "source": "https://cms2.revize.com/revize/lakeforest/Documents/Departments/Finance/Budgets%20and%20Financial%20Statements/2025-2027%20Budget%20Book%20with%20Supplemental.pdf?t=202509091848410",
+      "sourceSize": [
+        480,
+        600
+      ],
+      "extraction": "Whole embedded portrait image extracted from the city 2025–2027 adopted budget, identified by the official’s name on the same page; no generated likeness."
+    },
+    {
+      "agency": "lake-forest",
+      "id": "benjamin-yu",
+      "path": "/portraits/lake-forest/benjamin-yu.webp",
+      "source": "https://cms2.revize.com/revize/lakeforest/Documents/Departments/Finance/Budgets%20and%20Financial%20Statements/2025-2027%20Budget%20Book%20with%20Supplemental.pdf?t=202509091848410",
+      "sourceSize": [
+        450,
+        600
+      ],
+      "extraction": "Whole embedded portrait image extracted from the city 2025–2027 adopted budget, identified by the official’s name on the same page; no generated likeness."
+    },
+    {
+      "agency": "lake-forest",
+      "id": "tom-grable",
+      "path": "/portraits/lake-forest/tom-grable.webp",
+      "source": "https://tomgrable4citycouncil.com/wp-content/uploads/2026/05/about-tom.jpg",
+      "sourceSize": [
+        902,
+        1112
+      ]
+    },
+    {
+      "agency": "lake-forest",
+      "id": "amy-stevens",
+      "path": "/portraits/lake-forest/amy-stevens.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/698bddda3df27d1d2275e8f2/d66906fa-a515-44f0-afc9-5683769bcfec/_Flowers+Final.png",
+      "sourceSize": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "agency": "lake-forest",
+      "id": "robert-pequeno",
+      "path": "/portraits/lake-forest/robert-pequeno.webp",
+      "source": "https://cms2.revize.com/revize/lakeforest/Documents/Departments/Finance/Budgets%20and%20Financial%20Statements/2025-2027%20Budget%20Book%20with%20Supplemental.pdf?t=202509091848410",
+      "sourceSize": [
+        477,
+        599
+      ],
+      "extraction": "Whole embedded portrait image extracted from the city 2025–2027 adopted budget, identified by the official’s name on the same page; no generated likeness."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+    "Obtain official city emails and replacement city headshots for incoming members Tom Grable and Amy Stevens. Their own published portraits and neutral biography summaries are included.",
+    "City and county boundary sources assign 25201 Trabuco Rd differently (city District 2; county District 4). This address is excluded from autocomplete pending city GIS confirmation.",
+    "Agency approval of layout, portrait framing and contact details is required before public launch."
+  ]
+}

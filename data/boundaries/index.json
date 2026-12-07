@@ -5584,11 +5584,11 @@
       "name": "City of Lake Forest",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "County Registrar city council GIS selected. District numbering and plan layout cross-checked against the current city-linked adopted map. The sources have edge differences; every public county address point was compared against both sources. Locations with differing assignments are excluded pending agency confirmation.",
       "districts": [
         "1",
         "2",
@@ -5600,10 +5600,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+        "Obtain official city emails and replacement city headshots for incoming members Tom Grable and Amy Stevens. Their own published portraits and neutral biography summaries are included.",
+        "City and county boundary sources assign 25201 Trabuco Rd differently (city District 2; county District 4). This address is excluded from autocomplete pending city GIS confirmation.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,

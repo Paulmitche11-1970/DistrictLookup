@@ -849,5 +849,28 @@
     "previewDirectory": "/design-previews/stanton",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "lake-forest",
+    "name": "City of Lake Forest",
+    "shortName": "Lake Forest",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/lake-forest",
+    "bounds": [
+      -117.73701245316765,
+      33.59683037062631,
+      -117.6101749226036,
+      33.71667611685319
+    ],
+    "logo": "/branding/agencies/lake-forest.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Allege Ct",
+    "addressNote": "Search addresses within Lake Forest city limits.",
+    "previewDirectory": "/design-previews/lake-forest",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

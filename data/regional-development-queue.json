@@ -426,19 +426,26 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+        "Obtain official city emails and replacement city headshots for incoming members Tom Grable and Amy Stevens. Their own published portraits and neutral biography summaries are included.",
+        "City and county boundary sources assign 25201 Trabuco Rd differently (city District 2; county District 4). This address is excluded from autocomplete pending city GIS confirmation.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting; all five district representatives currently use Councilmember.",
+        "Obtain official city emails and replacement city headshots for incoming members Tom Grable and Amy Stevens. Their own published portraits and neutral biography summaries are included.",
+        "City and county boundary sources assign 25201 Trabuco Rd differently (city District 2; county District 4). This address is excluded from autocomplete pending city GIS confirmation.",
+        "Agency approval of layout, portrait framing and contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/lake-forest",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — one address exception"
     },
     {
       "id": "los-alamitos",

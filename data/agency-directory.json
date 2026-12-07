@@ -715,5 +715,14 @@
     "status": "in-progress",
     "website": "https://www.stantonca.gov",
     "logo": "/branding/agencies/stanton.webp"
+  },
+  {
+    "id": "lake-forest",
+    "name": "City of Lake Forest",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lakeforestca.gov",
+    "logo": "/branding/agencies/lake-forest.webp"
   }
 ]
