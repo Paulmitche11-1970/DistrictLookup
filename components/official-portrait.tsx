@@ -7,7 +7,7 @@ export function Portrait({
   official,
   className = '',
 }: {
-  official: Pick<Official, 'name' | 'photo' | 'photoCrop'>;
+  official: Pick<Official, 'name' | 'photo' | 'photoCrop'> & { vacant?: boolean };
   className?: string;
 }) {
   const [failed, setFailed] = useState(false);
@@ -35,7 +35,7 @@ export function Portrait({
         />
       ) : (
         <span className="portrait-initials" aria-hidden="true">
-          {official.name
+          {official.vacant ? 'Vacant seat' : official.name
             .split(' ')
             .map((s) => s[0])
             .slice(0, 2)

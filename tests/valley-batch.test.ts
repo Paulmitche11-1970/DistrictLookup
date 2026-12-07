@@ -18,8 +18,10 @@ for(const [id,districts,password] of [['valley-water',7,'VALLEYWATERPreview'],['
   assert.equal(clientPreviewPassword(id),password);
   for(const official of content.officials){
    assert.ok(officialSchema.safeParse(official).success,official.name);
-   assert.ok(inAgency(id,()=>photoInScope(official.photo)),official.photo);
-   assert.ok(existsSync('public'+official.photo));
+   if(!official.vacant){
+    assert.ok(inAgency(id,()=>photoInScope(official.photo)),official.photo);
+    assert.ok(existsSync('public'+official.photo));
+   }
   }
   assert.equal(audit.samples.length,districts);
   for(const a of audit.samples as Address[])assert.equal(locate(content.map,a),a.district);
@@ -31,4 +33,9 @@ void test('Santa Ana displays wards and retains its citywide mayor alongside a w
  assert.equal(agencyLabels(content.agency).presentationDistrict,'Ward');
  assert.equal(content.officials.filter(o=>o.district===null).length,1);
  assert.equal(content.officials.find(o=>o.district===null)?.title,'Mayor');
+ assert.equal(content.officials.find(o=>o.district===null)?.name,'Dan Shimell');
+ assert.equal(content.officials.find(o=>o.district==='4')?.name,'Sandra E. De Anda');
+ assert.equal(content.officials.find(o=>o.district==='6')?.name,'Isuri S. Ramos');
+ assert.ok(content.officials.find(o=>o.district==='3')?.vacant);
+ assert.equal(content.officials.find(o=>o.district==='2')?.termEnd,'2030-12');
 });

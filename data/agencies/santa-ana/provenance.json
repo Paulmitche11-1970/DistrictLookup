@@ -1,16 +1,15 @@
 {
   "checkedAt": "2026-12-06",
-  "rosterSource": "https://www.santa-ana.org/city-council/",
+  "rosterSource": "https://santa-ana.primegov.com/Public/CompiledDocument/56557",
   "profileSources": [
-    "https://santa-ana.gov/valerie-amezcua/",
     "https://santa-ana.gov/thai-phan/",
     "https://santa-ana.gov/benjamin-vazquez/",
-    "https://santa-ana.gov/jessie-lopez/",
-    "https://santa-ana.gov/phil-bacerra/",
     "https://santa-ana.gov/johnathan-hernandez/",
-    "https://santa-ana.gov/david-penaloza/"
+    "https://ballotpedia.org/Dan_Shimell",
+    "https://www.sandraforsantaana.com/about-1",
+    "https://www.isuriramos.com/about"
   ],
-  "rosterNote": "Current city pages list Amezcua and six current ward representatives; city announces installation of incoming officials on December 8, 2026. Do not replace serving officials before that event.",
+  "rosterNote": "Prepared for outreach after December 8, explicitly requested by Paul on December 6. The official agenda names Shimell, Vazquez, De Anda and Ramos for installation, schedules the Ward 3 vacancy declaration after Lopez’s Assembly election, and schedules a mayor pro tem selection. No future mayor pro tem is guessed. Incoming official emails remain blank until published.",
   "boundarySource": "City of Santa Ana/City of Santa Ana Final Submission Folder/City of Santa Ana Final Plan.shp",
   "boundaryReview": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
   "addressAudit": {
@@ -114,39 +113,9 @@
     },
     {
       "agency": "santa-ana",
-      "id": "david-penaloza",
-      "path": "/portraits/santa-ana/david-penaloza.webp",
-      "source": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2020/07/David-Penaloza-200x300.jpg",
-      "sourceSize": [
-        200,
-        300
-      ]
-    },
-    {
-      "agency": "santa-ana",
-      "id": "jessie-lopez",
-      "path": "/portraits/santa-ana/jessie-lopez.webp",
-      "source": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2020/12/Jessie-Lopez-Headshot-240x300.jpg",
-      "sourceSize": [
-        240,
-        300
-      ]
-    },
-    {
-      "agency": "santa-ana",
       "id": "johnathan-hernandez",
       "path": "/portraits/santa-ana/johnathan-hernandez.webp",
       "source": "https://storage.googleapis.com/proudcity/santaanaca/uploads/2020/12/Johnathan-Ryan-Hernandez-240x300.png",
-      "sourceSize": [
-        240,
-        300
-      ]
-    },
-    {
-      "agency": "santa-ana",
-      "id": "phil-bacerra",
-      "path": "/portraits/santa-ana/phil-bacerra.webp",
-      "source": "https://storage.googleapis.com/proudcity/santaanaca/2025/05/Phil-Bacerra-2025-Portrait-240x300-1.jpg",
       "sourceSize": [
         240,
         300
@@ -164,16 +133,6 @@
     },
     {
       "agency": "santa-ana",
-      "id": "valerie-amezcua",
-      "path": "/portraits/santa-ana/valerie-amezcua.webp",
-      "source": "https://storage.googleapis.com/proudcity/santaanaca/2026/01/483b1c7c-mayor-amezcua-portrait_updated-january-2026-500x625-1-240x300.jpg",
-      "sourceSize": [
-        240,
-        300
-      ]
-    },
-    {
-      "agency": "santa-ana",
       "id": "logo",
       "path": "/branding/agencies/santa-ana.webp",
       "source": "https://storage.googleapis.com/proudcity/santaanaca/2024/01/logo.png",
@@ -181,12 +140,46 @@
         1200,
         1200
       ]
+    },
+    {
+      "id": "dan-shimell",
+      "source": "https://danshimellforsantaana.com/assets/img/dan-hero.jpg",
+      "path": "/portraits/santa-ana/dan-shimell.webp"
+    },
+    {
+      "id": "sandra-de-anda",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a480c7616f34d0399d2a81a/95345857-6085-4514-8383-76074671e3e2/Sandra-31_websize.jpg",
+      "path": "/portraits/santa-ana/sandra-de-anda.webp"
+    },
+    {
+      "id": "isuri-ramos",
+      "source": "https://images.squarespace-cdn.com/content/v1/69686ba2d9919804ac1ab7e1/9c7809d0-7476-4d98-897f-719af00ee8a7/standalone.png",
+      "path": "/portraits/santa-ana/isuri-ramos.webp"
     }
   ],
   "publicLaunchChecks": [
-    "Update the mayor and Wards 4 and 6 after the December 8, 2026 swearing-in; confirm Ward 2’s new term and officer assignments. This preview reflects the serving roster on December 6.",
-    "Confirm final layout and contact details before public launch."
+    "Confirm the December 8 installation, Ward 3 vacancy declaration, and mayor pro tem selection before outreach. The preview is prepared for the incoming council at Paul’s request.",
+    "Replace incoming members’ temporary campaign-sourced portraits with city portraits and add official emails when published. Council office phone is available; campaign emails are not used."
   ],
   "emailSource": "https://files.ceqanet.lci.ca.gov/321739-2/attachment/fLH9GgtpVRRqw2hEgGWBXr5n1eLxPUtCGonBVWvW4VyVOev28DmbhP5IKs0DaoaLZLiputFBkD5lugCB0",
-  "addressDifferenceAudit": "work/santa-ana-review/address-results.json"
+  "addressDifferenceAudit": "work/santa-ana-review/address-results.json",
+  "rosterEffectiveDate": "2026-12-08",
+  "incomingProfileSources": [
+    {
+      "id": "dan-shimell",
+      "source": "https://ballotpedia.org/Dan_Shimell",
+      "additionalSources": [
+        "https://danshimellforsantaana.com/",
+        "https://voiceofoc.org/2026/11/meet-santa-anas-new-mayor/"
+      ]
+    },
+    {
+      "id": "sandra-de-anda",
+      "source": "https://www.sandraforsantaana.com/about-1"
+    },
+    {
+      "id": "isuri-ramos",
+      "source": "https://www.isuriramos.com/about"
+    }
+  ]
 }

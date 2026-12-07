@@ -7,12 +7,12 @@
   "rosterVerified": true,
   "geometryValid": true,
   "districtCount": 6,
-  "officialCount": 7,
-  "portraitCount": 7,
+  "officialCount": 6,
+  "portraitCount": 6,
   "addressCount": 104602,
   "pending": [
-    "Update the mayor and Wards 4 and 6 after the December 8, 2026 swearing-in; confirm Ward 2’s new term and officer assignments. This preview reflects the serving roster on December 6.",
-    "Confirm final layout and contact details before public launch."
+    "Confirm the December 8 installation, Ward 3 vacancy declaration, and mayor pro tem selection before outreach. The preview is prepared for the incoming council at Paul’s request.",
+    "Replace incoming members’ temporary campaign-sourced portraits with city portraits and add official emails when published. Council office phone is available; campaign emails are not used."
   ],
   "validation": {
     "automatedSuite": "123 tests passed",
@@ -21,5 +21,7 @@
     "biographies": "all officials verified on internal pages",
     "mobile": true,
     "tenantIsolation": true
-  }
+  },
+  "vacantSeats": 1,
+  "rosterEffectiveDate": "2026-12-08"
 }

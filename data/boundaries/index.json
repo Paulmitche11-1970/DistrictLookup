@@ -4472,7 +4472,7 @@
       "warnings": [
         "RP and Registrar linework differ, but no public address point was found in the discrepancy areas; 1,253 candidate points checked including a 15 m surrounding buffer. Preserve RP geometry; verify installed council and local addresses before preview."
       ],
-      "localRosterCount": 7,
+      "localRosterCount": 6,
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
       "bounds": [
