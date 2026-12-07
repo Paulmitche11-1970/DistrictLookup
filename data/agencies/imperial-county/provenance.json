@@ -1,0 +1,284 @@
+{
+  "agency": "Imperial County",
+  "sourcePolicy": "Only public official role, district and business contact fields from RP roster; verified against official county pages. No voter, household, private residential or inferred biography data.",
+  "rpRosterSource": "C:\\PDI - Redistricting Dropbox\\Projects\\2025 ELECTED OFFICIALS\\Supervisors with Bio from CC version updated 1.27.csv",
+  "map": {
+    "sourcePath": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\Imperial County\\Imperial County Final Plan Submission Folder\\Imperial County Final Plan from Plan 3a.shp",
+    "filename": "Imperial County Final Plan from Plan 3a",
+    "districtField": "DISTRICT",
+    "sourceCRS": "EPSG:4269",
+    "outputCRS": "EPSG:4326",
+    "inputFeatureCount": 5,
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "recordsWithInvalidGeometryRepaired": [],
+    "skippedUnassignedRecords": [],
+    "coordinateSimplification": "none",
+    "sha256": "949ddae624915dd123d4cda6435e2c7239c6c31b3196e08886ac3928f5b5e990",
+    "multipartCounts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "positiveAreaOverlaps": [],
+    "currentBoundaryValidation": "County comparison complete; retain RP final plan for preview. All accepted addresses resolve uniquely to the same numbered district in both layers. Agency review of boundary differences remains before public launch."
+  },
+  "officials": [
+    {
+      "district": "1",
+      "name": "Jesus Eduardo Escobar",
+      "rosterSourceURL": "https://board.imperialcounty.org/",
+      "profileSourceURL": "https://board.imperialcounty.org/",
+      "contactSourceURL": "https://board.imperialcounty.org/",
+      "portraitSourceURL": "https://board.imperialcounty.org/wp-content/uploads/brizy/imgs/District-1-scaled-271x407x0x0x271x270x1736810239.jpg",
+      "portraitDownloaded": true,
+      "rpRecordMatches": [
+        {
+          "Full Name": "Jesus Eduardo Escobar",
+          "District": "1",
+          "Source URL": "https://board.imperialcounty.org"
+        }
+      ]
+    },
+    {
+      "district": "2",
+      "name": "Martha Cardenas-Singh",
+      "rosterSourceURL": "https://board.imperialcounty.org/",
+      "profileSourceURL": "https://board.imperialcounty.org/",
+      "contactSourceURL": "https://board.imperialcounty.org/",
+      "portraitSourceURL": "https://board.imperialcounty.org/wp-content/uploads/brizy/imgs/District-2-scaled-259x388x0x21x259x275x1736810315.jpg",
+      "portraitDownloaded": true,
+      "rpRecordMatches": [
+        {
+          "Full Name": "Martha Cardenas-Singh",
+          "District": "2",
+          "Source URL": "https://board.imperialcounty.org"
+        }
+      ]
+    },
+    {
+      "district": "3",
+      "name": "Peggy Price",
+      "rosterSourceURL": "https://board.imperialcounty.org/",
+      "profileSourceURL": "https://board.imperialcounty.org/",
+      "contactSourceURL": "https://board.imperialcounty.org/",
+      "portraitSourceURL": "https://board.imperialcounty.org/wp-content/uploads/2025/03/District-3-Final.jpg",
+      "portraitDownloaded": true,
+      "rpRecordMatches": [
+        {
+          "Full Name": "Peggy Price",
+          "District": "3",
+          "Source URL": "https://board.imperialcounty.org"
+        }
+      ]
+    },
+    {
+      "district": "4",
+      "name": "Ryan E. Kelley",
+      "rosterSourceURL": "https://board.imperialcounty.org/",
+      "profileSourceURL": "https://board.imperialcounty.org/",
+      "contactSourceURL": "https://board.imperialcounty.org/",
+      "portraitSourceURL": "https://board.imperialcounty.org/wp-content/uploads/brizy/imgs/District-4-scaled-282x423x0x6x282x283x1736811428.jpg",
+      "portraitDownloaded": true,
+      "rpRecordMatches": [
+        {
+          "Full Name": "Ryan E. Kelley",
+          "District": "4",
+          "Source URL": "https://board.imperialcounty.org"
+        }
+      ]
+    },
+    {
+      "district": "5",
+      "name": "John Hawk",
+      "rosterSourceURL": "https://board.imperialcounty.org/",
+      "profileSourceURL": "https://board.imperialcounty.org/",
+      "contactSourceURL": "https://board.imperialcounty.org/",
+      "portraitSourceURL": "https://board.imperialcounty.org/wp-content/uploads/brizy/imgs/District-5-scaled-221x331x0x0x221x241x1736811940.jpg",
+      "portraitDownloaded": true,
+      "rpRecordMatches": [
+        {
+          "Full Name": "John Hawk",
+          "District": "5",
+          "Source URL": "https://board.imperialcounty.org"
+        }
+      ]
+    }
+  ],
+  "addresses": {
+    "status": "imported",
+    "count": 59970,
+    "note": "Public county situs address records with county-provided coordinates. Only address/location fields retained; no owner, voter, household or parcel valuation data."
+  },
+  "checkedAt": "2026-12-06",
+  "currentRosterSource": "https://board.imperialcounty.org/",
+  "boundaryAudit": {
+    "checkedAt": "2026-12-06",
+    "source": "https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/Imperial_County_BOS_Final_Districts_2021/FeatureServer/0",
+    "officialLinkedMap": "https://www.arcgis.com/apps/instant/basic/index.html?appid=d52d1951b8b2441f82199a8395a296d7",
+    "districtField": "district_number",
+    "sourceDistrictField": "DISTRICT contains A-E; county-published district_number explicitly maps these to 1-5.",
+    "valid": true,
+    "overlaps": [
+      [
+        "4",
+        "3",
+        6.758314956820668e-11
+      ],
+      [
+        "3",
+        "5",
+        1.9624462489151513e-11
+      ],
+      [
+        "3",
+        "2",
+        6.462994390286226e-11
+      ],
+      [
+        "1",
+        "2",
+        3.035230706311094e-09
+      ]
+    ],
+    "rpDifferenceSquareMeters": {
+      "4": 212863.08691082068,
+      "3": 142857.9130604463,
+      "1": 62099.101480750534,
+      "5": 329973.0488342822,
+      "2": 150890.03508982479
+    },
+    "hausdorffMeters": {
+      "4": 47.80255306024519,
+      "3": 1.2223662584822186,
+      "1": 62.830264364037895,
+      "5": 47.802518589809885,
+      "2": 62.830264364037895
+    },
+    "selectedGeometry": "Unmodified RP Final Plan 3a; valid with no overlaps. County GIS cross-check is mandatory for every accepted address."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://services7.arcgis.com/RomaVqqozKczDNgd/ArcGIS/rest/services/Imperial_County_EPL_GIS/FeatureServer/0",
+      "fields": "OBJECTID_1,F_Situs1,F_Situs2,SitusNum,Situs_St,Situs_Dirx,SitusApt,Sit_Zip,City_Id",
+      "where": "SitusNum IS NOT NULL AND SitusNum <> ''",
+      "oid": "OBJECTID_1"
+    },
+    "sourceCount": 64441,
+    "acceptedCount": 59970,
+    "byDistrict": {
+      "4": 27436,
+      "5": 8292,
+      "3": 8519,
+      "1": 7224,
+      "2": 8499
+    },
+    "byCity": {
+      "Bard": 1,
+      "Bards": 1,
+      "Bombay Beach": 304,
+      "Borrego Springs": 1,
+      "Brawley": 6522,
+      "Calexico": 7911,
+      "Calipatria": 1066,
+      "Desert Shores": 88,
+      "El Centro": 10631,
+      "Felicity": 1,
+      "Heber": 1479,
+      "Holtville": 2044,
+      "Imperial": 7369,
+      "Niland": 455,
+      "Ocotillo": 241,
+      "Ocotillo Wells": 1,
+      "Palo Verde": 215,
+      "Poe Colonia": 24,
+      "Salton City": 18678,
+      "Salton Sea": 198,
+      "Salton Sea Beach": 64,
+      "Seeley": 493,
+      "Thermal": 17,
+      "Vista Del Mar": 1186,
+      "Westmorland": 573,
+      "Winterhaven": 407
+    },
+    "exclusions": {
+      "invalidSitusLocality": 3112,
+      "missingOrAmbiguousAddress": 201,
+      "outsideOrBoundary": 1,
+      "rpCurrentMapDisagreementOrAmbiguity": 6,
+      "deduplicated": 266,
+      "distantOrCrossDistrictDuplicate": 885
+    },
+    "samples": [
+      {
+        "id": "imperial-30253",
+        "label": "1 Dr Kincaid St",
+        "city": "Calexico",
+        "zip": "92231",
+        "lon": -115.4985243296747,
+        "lat": 32.68233031664178,
+        "district": "1"
+      },
+      {
+        "id": "imperial-22209",
+        "label": "105 Rockwood",
+        "city": "Calexico",
+        "zip": "92231",
+        "lon": -115.62143335776648,
+        "lat": 32.65936609068498,
+        "district": "2"
+      },
+      {
+        "id": "imperial-63424",
+        "label": "1437 State Hwy 78 Hwy",
+        "city": "Borrego Springs",
+        "zip": "92004",
+        "lon": -115.9777210454093,
+        "lat": 33.124959939969436,
+        "district": "3"
+      },
+      {
+        "id": "imperial-5082",
+        "label": "1 H Ave",
+        "city": "Bombay Beach",
+        "zip": "92257",
+        "lon": -115.726685055551,
+        "lat": 33.352061488813156,
+        "district": "4"
+      },
+      {
+        "id": "imperial-35512",
+        "label": "1250 Mc Daniel Rd",
+        "city": "Bard",
+        "zip": "92222",
+        "lon": -114.57084691468054,
+        "lat": 32.796903889013564,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "c3140779f6ff22166783f0f6d23adc27cac9de7699bd77e6d6788e66df1c3c19"
+  },
+  "remainingBeforePublicLaunch": [
+    "Agency confirmation needed for RP Final Plan 3a versus small differences in the current county GIS layer; all searchable addresses agree uniquely in both maps. Six ambiguous or differing address points were excluded.",
+    "Term-end dates and optional extended biographies remain to be supplied."
+  ],
+  "initialCandidateReviewDate": "2026-09-10",
+  "reviewedAt": "2026-12-06"
+}

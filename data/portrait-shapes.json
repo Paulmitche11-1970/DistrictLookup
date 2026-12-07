@@ -74,5 +74,17 @@
   "petaluma": {
     "ratio": 1.7151,
     "imageCount": 7
+  },
+  "santa-rosa": {
+    "ratio": 0.80024,
+    "imageCount": 7
+  },
+  "imperial-county": {
+    "ratio": 1.00009,
+    "imageCount": 5
+  },
+  "coastside-county-water-district": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

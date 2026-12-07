@@ -21,6 +21,9 @@ const launchAgencies = [
   { id: 'yolo-county', addresses: 102817, vacancies: 0 },
   { id: 'belmont', addresses: 7555, vacancies: 0 },
   { id: 'midpeninsula-water', addresses: 7824, vacancies: 0 },
+  { id: 'santa-rosa', addresses: 80227, vacancies: 0, districts: 7 },
+  { id: 'imperial-county', addresses: 59970, vacancies: 0 },
+  { id: 'coastside-county-water-district', addresses: 7702, vacancies: 0 },
 ] as const;
 
 function readPackage(id: string) {
@@ -84,9 +87,10 @@ for (const expected of launchAgencies) {
     );
     assert.deepEqual(
       [...districts].sort(),
-      expected.id === 'belmont'
-        ? ['1', '2', '3', '4']
-        : ['1', '2', '3', '4', '5'],
+      Array.from(
+        { length: 'districts' in expected ? expected.districts : expected.id === 'belmont' ? 4 : 5 },
+        (_, index) => String(index + 1),
+      ),
     );
     assert.equal(new Set(districts).size, districts.length);
     assert.equal(instance.districtCount, districts.length);

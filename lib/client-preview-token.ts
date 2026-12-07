@@ -22,6 +22,9 @@ const prefixes: Record<string, string> = {
   belmont: 'BELMONT',
   'midpeninsula-water': 'MPWD',
   petaluma: 'PETALUMA',
+  'santa-rosa': 'SANTAROSA',
+  'imperial-county': 'IMPERIAL',
+  'coastside-county-water-district': 'CCWD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -378,5 +378,68 @@
     "previewDirectory": "/design-previews/petaluma",
     "districtCount": 6,
     "officialCount": 7
+  },
+  {
+    "id": "santa-rosa",
+    "name": "City of Santa Rosa",
+    "shortName": "Santa Rosa",
+    "kind": "city",
+    "districtLabel": "District",
+    "seedDirectory": "agencies/santa-rosa",
+    "bounds": [
+      -122.84446802355336,
+      38.3543374108103,
+      -122.56000482532065,
+      38.51805349118388
+    ],
+    "logo": "/branding/agencies/santa-rosa.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Santa Rosa Ave",
+    "addressNote": "Public agency address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/santa-rosa",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "imperial-county",
+    "name": "Imperial County",
+    "shortName": "Imperial County",
+    "kind": "county",
+    "districtLabel": "District",
+    "seedDirectory": "agencies/imperial-county",
+    "bounds": [
+      -116.11627200000001,
+      32.60848,
+      -114.45289,
+      33.443813999999996
+    ],
+    "logo": "/branding/agencies/imperial-county.webp",
+    "addressMode": "local",
+    "sampleAddress": "940 W Main St",
+    "addressNote": "Public agency address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/imperial-county",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "coastside-county-water-district",
+    "name": "Coastside County Water District",
+    "shortName": "Coastside Water",
+    "kind": "special",
+    "districtLabel": "Zone",
+    "seedDirectory": "agencies/coastside-county-water-district",
+    "bounds": [
+      -122.51822100000001,
+      37.331878999999994,
+      -122.356553,
+      37.546104
+    ],
+    "logo": "/branding/agencies/coastside-county-water-district.png",
+    "addressMode": "local",
+    "sampleAddress": "766 Main St",
+    "addressNote": "Public agency address records may omit newer buildings or individual units.",
+    "previewDirectory": "/design-previews/coastside-county-water-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

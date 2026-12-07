@@ -320,7 +320,7 @@
     "website": "https://www.srcity.org/",
     "state": "CA",
     "id": "santa-rosa",
-    "status": "beginning-soon",
+    "status": "in-progress",
     "logo": "/branding/agencies/santa-rosa.webp",
     "logoSource": "https://www.srcity.org/ImageRepository/Document?documentID=42207",
     "logoAlt": "Santa Rosa CA Homepage"
@@ -496,7 +496,7 @@
     "website": "https://board.imperialcounty.org/",
     "state": "CA",
     "id": "imperial-county",
-    "status": "beginning-soon",
+    "status": "in-progress",
     "logo": "/branding/agencies/imperial-county.webp",
     "logoSource": "https://board.imperialcounty.org/wp-content/uploads/brizy/imgs/halflogoblue-570x283x0x0x570x283x1567723159.png",
     "logoAlt": ""
@@ -562,5 +562,14 @@
     "website": "https://www.cityofgalt.org/",
     "logo": "/branding/agencies/galt.png",
     "status": "in-progress"
+  },
+  {
+    "id": "coastside-county-water-district",
+    "name": "Coastside County Water District",
+    "type": "special",
+    "state": "CA",
+    "website": "https://coastsidewater.org",
+    "status": "in-progress",
+    "logo": "/branding/agencies/coastside-county-water-district.png"
   }
 ]

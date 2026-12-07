@@ -1,0 +1,16 @@
+{
+  "slug": "santa-rosa",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "geometryValid": true,
+  "districtCount": 7,
+  "addressCount": 80227,
+  "portraitCount": 7,
+  "pending": [
+    "Confirm December 2026 council transition and officer titles before public launch.",
+    "Optional extended biographies can be added in the editor."
+  ]
+}

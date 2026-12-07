@@ -1,0 +1,115 @@
+{
+  "boundarySource": "Coastside Water District/Coastside Water Final Folder/Coastside Water Final Shapefile/Coastside Water District Final Plan Shapefile.shp",
+  "officialRoster": "https://coastsidewater.org/board-of-directors/",
+  "electionMapSource": "https://coastsidewater.org/board-of-directors/elections/",
+  "upcomingReorganizationSource": "https://coastsidewater.org/agendas/120826/120826-agenda.pdf",
+  "logoSource": "https://coastsidewater.org/wp-content/uploads/CCWD-logo-blue-400x400-1.png",
+  "checkedAt": "2026-12-06",
+  "currentRosterSource": "https://coastsidewater.org/board-of-directors/",
+  "boundaryAudit": {
+    "checkedAt": "2026-12-06",
+    "source": "https://redistrictingpartners.com/wp-content/uploads/2022/03/Coastside-Water-District-Final-Approved-Plan.html",
+    "districtField": "DISTRICT",
+    "comparison": "RP imported final plan matches the agency-linked final approved interactive map.",
+    "symmetricDifferenceSquareMeters": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 2.1059998143625074e-08,
+      "4": 0.0,
+      "5": 0.0
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+      "fields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+      "where": "FULL_ADDR IS NOT NULL",
+      "oid": "OBJECTID"
+    },
+    "sourceCount": 8741,
+    "acceptedCount": 7702,
+    "byDistrict": {
+      "5": 1891,
+      "3": 1448,
+      "4": 1317,
+      "1": 1401,
+      "2": 1645
+    },
+    "byCity": {
+      "El Granada": 2055,
+      "Half Moon Bay": 5600,
+      "Miramar": 18,
+      "Montara": 3,
+      "Moss Beach": 7,
+      "Princeton": 18,
+      "San Mateo": 1
+    },
+    "exclusions": {
+      "outsideOrBoundary": 783,
+      "deduplicated": 229,
+      "distantOrCrossDistrictDuplicate": 27
+    },
+    "samples": [
+      {
+        "id": "coastside-88396",
+        "label": "100 Columbia Ave",
+        "city": "El Granada",
+        "zip": "94019",
+        "lon": -122.4892061988052,
+        "lat": 37.50332146277707,
+        "district": "1"
+      },
+      {
+        "id": "coastside-51142",
+        "label": "10 Sea Crest Ct",
+        "city": "El Granada",
+        "zip": "94019",
+        "lon": -122.48803804038344,
+        "lat": 37.513593920151706,
+        "district": "2"
+      },
+      {
+        "id": "coastside-145385",
+        "label": "301 Cortez Ave",
+        "city": "El Granada",
+        "zip": "94019",
+        "lon": -122.45904760550968,
+        "lat": 37.49702745736787,
+        "district": "3"
+      },
+      {
+        "id": "coastside-126294",
+        "label": "1 Apple Orchard Way",
+        "city": "Half Moon Bay",
+        "zip": "94019",
+        "lon": -122.41883584391307,
+        "lat": 37.43393114230893,
+        "district": "4"
+      },
+      {
+        "id": "coastside-103819",
+        "label": "1 Ashdown Pl",
+        "city": "Half Moon Bay",
+        "zip": "94019",
+        "lon": -122.43664512865884,
+        "lat": 37.43491748280772,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "596961737f0acc1d25d5bc74143c62418168477e125eba50e5392cd87f5566ed"
+  },
+  "remainingBeforePublicLaunch": [
+    "Director headshots and optional biographies remain to be supplied. Photo display is off by default.",
+    "December 8, 2026 agenda schedules Joey P. Silva to replace the Zone 5 incumbent, new terms for Chris Mickelsen and David Dickson, and selection of officers. Update after swearing-in; do not infer officer titles or contact details. Term display is off pending confirmation."
+  ]
+}

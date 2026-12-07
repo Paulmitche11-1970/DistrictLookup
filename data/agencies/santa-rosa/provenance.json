@@ -1,0 +1,301 @@
+{
+  "publicRosterSource": "https://www.srcity.org/1322/City-Council",
+  "officialProfiles": [
+    {
+      "name": "Eddie Alvarez",
+      "website": "https://srcity.org/Directory.aspx?EID=577",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=34947"
+    },
+    {
+      "name": "Mark Stapp",
+      "website": "https://www.srcity.org/Directory.aspx?EID=740",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=38723"
+    },
+    {
+      "name": "Dianna MacDonald",
+      "website": "https://srcity.org/Directory.aspx?EID=693",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=34943"
+    },
+    {
+      "name": "Victoria Fleming",
+      "website": "https://srcity.org/Directory.aspx?EID=513",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=34948"
+    },
+    {
+      "name": "Caroline Bañuelos",
+      "website": "https://www.srcity.org/Directory.aspx?EID=378",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=45051"
+    },
+    {
+      "name": "Jeff Okrepkie",
+      "website": "https://www.srcity.org/Directory.aspx?EID=739",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=38724"
+    },
+    {
+      "name": "Natalie Rogers",
+      "website": "https://srcity.org/Directory.aspx?EID=576",
+      "portraitSource": "https://www.srcity.org/ImageRepository/Document?documentId=34885"
+    }
+  ],
+  "portraitAssets": {
+    "portraits": [
+      {
+        "district": "1",
+        "name": "Eddie Alvarez",
+        "photo": "/portraits/santa-rosa/1.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=34947"
+      },
+      {
+        "district": "2",
+        "name": "Mark Stapp",
+        "photo": "/portraits/santa-rosa/2.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=38723"
+      },
+      {
+        "district": "3",
+        "name": "Dianna MacDonald",
+        "photo": "/portraits/santa-rosa/3.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=34943"
+      },
+      {
+        "district": "4",
+        "name": "Victoria Fleming",
+        "photo": "/portraits/santa-rosa/4.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=34948"
+      },
+      {
+        "district": "5",
+        "name": "Caroline Bañuelos",
+        "photo": "/portraits/santa-rosa/5.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=45051"
+      },
+      {
+        "district": "6",
+        "name": "Jeff Okrepkie",
+        "photo": "/portraits/santa-rosa/6.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=38724"
+      },
+      {
+        "district": "7",
+        "name": "Natalie Rogers",
+        "photo": "/portraits/santa-rosa/7.webp",
+        "source": "https://www.srcity.org/ImageRepository/Document?documentId=34885"
+      }
+    ],
+    "logo": {
+      "source": "https://www.srcity.org/ImageRepository/Document?documentID=42207",
+      "path": "/branding/agencies/santa-rosa.webp"
+    }
+  },
+  "finishedResultsPublicColumns": [],
+  "certifiedPublicColumns": [],
+  "rosterNotes": "No matching roster in RP Finished Results or ca_electeds certified master; seven officials, district assignments, officer titles and term dates sourced from current official city council page. Profiles provide public office email and phone; Victoria Fleming has no listed direct phone.",
+  "currentBoundaryComparison": "Current city-published GIS is the selected preview boundary. Native ESRI rings reconstructed in EPSG:2226; polygon areas agree with city Shape__Area within 0.1 square feet. See boundaryAudit.",
+  "addressSourceCandidate": "https://services2.arcgis.com/BhTdzxiJkq4oXsPh/ArcGIS/rest/services/Santa_Rosa_Addresses/FeatureServer/3",
+  "addressSourceNote": "Imported only AddressType = 'MAI'. Other address types were excluded. Every accepted point lies strictly inside one city council district. The layer does not publish a coded-value domain; the exact source filter is recorded in addressAudit.",
+  "boundarySourceCandidate": "https://services2.arcgis.com/BhTdzxiJkq4oXsPh/ArcGIS/rest/services/City_of_Santa_Rosa_City_Council_Election_Districts/FeatureServer/11",
+  "checkedAt": "2026-12-06",
+  "currentRosterSource": "https://www.srcity.org/1322/City-Council",
+  "boundaryAudit": {
+    "checkedAt": "2026-12-06",
+    "method": "Convert native Esri rings in EPSG:2226 using their documented clockwise-shell/counterclockwise-hole orientations. Preserve island holes; zero-area ring self-touch normalized with GEOS make_valid. Reproject to EPSG:4326 after topology construction. Each district reproduces the county-published area within 0.1 square foot. GeoJSON export was rejected because it misclassified nested shells.",
+    "districts": [
+      {
+        "district": 3,
+        "shellCount": 1,
+        "holeCount": 14,
+        "publishedAreaSquareFeet": 249623719.71972656,
+        "convertedAreaSquareFeet": 249623719.70947257,
+        "areaDifferenceSquareFeet": -0.010253995656967163
+      },
+      {
+        "district": 6,
+        "shellCount": 1,
+        "holeCount": 7,
+        "publishedAreaSquareFeet": 109765113.78222656,
+        "convertedAreaSquareFeet": 109765113.79636358,
+        "areaDifferenceSquareFeet": 0.014137014746665955
+      },
+      {
+        "district": 7,
+        "shellCount": 21,
+        "holeCount": 2,
+        "publishedAreaSquareFeet": 229311559.4140625,
+        "convertedAreaSquareFeet": 229311559.41530174,
+        "areaDifferenceSquareFeet": 0.0012392401695251465
+      },
+      {
+        "district": 1,
+        "shellCount": 1,
+        "holeCount": 1,
+        "publishedAreaSquareFeet": 105583215.27636719,
+        "convertedAreaSquareFeet": 105583215.29327057,
+        "areaDifferenceSquareFeet": 0.016903385519981384
+      },
+      {
+        "district": 4,
+        "shellCount": 1,
+        "holeCount": 16,
+        "publishedAreaSquareFeet": 255375658.8125,
+        "convertedAreaSquareFeet": 255375658.82348573,
+        "areaDifferenceSquareFeet": 0.010985732078552246
+      },
+      {
+        "district": 2,
+        "shellCount": 1,
+        "holeCount": 1,
+        "publishedAreaSquareFeet": 153804602.62695312,
+        "convertedAreaSquareFeet": 153804602.62930837,
+        "areaDifferenceSquareFeet": 0.002355247735977173
+      },
+      {
+        "district": 5,
+        "shellCount": 1,
+        "holeCount": 3,
+        "publishedAreaSquareFeet": 90710012.43945312,
+        "convertedAreaSquareFeet": 90710012.43989883,
+        "areaDifferenceSquareFeet": 0.00044570863246917725
+      }
+    ]
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://services2.arcgis.com/BhTdzxiJkq4oXsPh/ArcGIS/rest/services/Santa_Rosa_Addresses/FeatureServer/3",
+      "fields": "OBJECTID,Num,NumExt,Unit,FullStreet,POName,ZipCode,FullAddr,AddressType,AddressDesc",
+      "where": "AddressType = 'MAI'",
+      "oid": "OBJECTID"
+    },
+    "sourceCount": 84994,
+    "acceptedCount": 80227,
+    "byDistrict": {
+      "4": 14417,
+      "5": 11032,
+      "7": 9739,
+      "2": 11752,
+      "3": 12383,
+      "6": 11307,
+      "1": 9597
+    },
+    "byCity": {
+      "Santa Rosa": 80227
+    },
+    "exclusions": {
+      "outsideOrBoundary": 4766,
+      "deduplicated": 1
+    },
+    "samples": [
+      {
+        "id": "santa-rosa-975",
+        "label": "1 Sebastopol Ave",
+        "city": "Santa Rosa",
+        "zip": "95407",
+        "lon": -122.7205901382572,
+        "lat": 38.432020857932834,
+        "district": "1"
+      },
+      {
+        "id": "santa-rosa-64676",
+        "label": "10 Barona Ct",
+        "city": "Santa Rosa",
+        "zip": "95405",
+        "lon": -122.66246062457853,
+        "lat": 38.4307357651467,
+        "district": "2"
+      },
+      {
+        "id": "santa-rosa-91591",
+        "label": "1 Autumn Leaf Dr",
+        "city": "Santa Rosa",
+        "zip": "95409",
+        "lon": -122.59096662316102,
+        "lat": 38.43832530752089,
+        "district": "3"
+      },
+      {
+        "id": "santa-rosa-39602",
+        "label": "1 Larkspur Pl",
+        "city": "Santa Rosa",
+        "zip": "95409",
+        "lon": -122.67924797714554,
+        "lat": 38.45617156068254,
+        "district": "4"
+      },
+      {
+        "id": "santa-rosa-709",
+        "label": "1 Santa Rosa Ave",
+        "city": "Santa Rosa",
+        "zip": "95404",
+        "lon": -122.71343322310643,
+        "lat": 38.43933495602813,
+        "district": "5"
+      },
+      {
+        "id": "santa-rosa-19617",
+        "label": "1 Estrella Dr",
+        "city": "Santa Rosa",
+        "zip": "95403",
+        "lon": -122.73606969284313,
+        "lat": 38.46538579723091,
+        "district": "6"
+      },
+      {
+        "id": "santa-rosa-11640",
+        "label": "1 Charro Ct",
+        "city": "Santa Rosa",
+        "zip": "95401",
+        "lon": -122.75334596537932,
+        "lat": 38.4357940078018,
+        "district": "7"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "cba4141b964a5afe6346fcabb233776023603c24c07f13a8d7133a86ba446e2c"
+  },
+  "remainingBeforePublicLaunch": [
+    "Confirm December 2026 council transition and officer titles before public launch.",
+    "Optional extended biographies can be added in the editor."
+  ],
+  "initialCandidateReviewDate": "2026-09-11",
+  "reviewedAt": "2026-12-06",
+  "archivedRPBoundary": {
+    "source": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\City of Santa Rosa\\Final Plan for Submission\\City of Santa Rosa Final Plan from A2.shp",
+    "sha256": "68dd8b0f44d523db000824093a00503b33f36981dcf88be79fdde0863711ab02",
+    "districtField": "DISTRICT",
+    "sourceCrs": "EPSG:4269",
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "overlaps": [],
+    "valid": true,
+    "bounds": [
+      -122.834437,
+      38.364289,
+      -122.570039,
+      38.508176
+    ],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 15
+    }
+  }
+}

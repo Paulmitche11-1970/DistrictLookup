@@ -1,0 +1,16 @@
+{
+  "slug": "imperial-county",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "geometryValid": true,
+  "districtCount": 5,
+  "addressCount": 59970,
+  "portraitCount": 5,
+  "pending": [
+    "Agency confirmation needed for RP Final Plan 3a versus small differences in the current county GIS layer; all searchable addresses agree uniquely in both maps. Six ambiguous or differing address points were excluded.",
+    "Term-end dates and optional extended biographies remain to be supplied."
+  ]
+}
