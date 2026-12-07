@@ -9,6 +9,7 @@ import { sanitizeBiography } from './biography-html';
 import { backfillOfficialPortraits } from './portrait-backfill';
 import { backfillOfficialBiographies } from './biography-backfill';
 import { isClientPreview } from './client-preview-scope';
+import { correctPreparedBoundary } from './boundary-correction';
 const databases = new Map<string, DatabaseSync>();
 let postalCodes: Record<string, string> | undefined;
 let portraitShapes: Record<string, { ratio: number }> | undefined;
@@ -232,6 +233,8 @@ export function database() {
   backfillOfficialPortraits(conn, currentAgencyId());
   backfillOfficialBiographies(conn, currentAgencyId());
   backfillOfficialBiographies(conn, currentAgencyId(), 'client_preview_state');
+  correctPreparedBoundary(conn, currentAgencyId());
+  correctPreparedBoundary(conn, currentAgencyId(), 'client_preview_state');
   databases.set(dir, conn);
   return conn;
 }
@@ -302,6 +305,7 @@ export function stateTable() {
     ).run(content, content, content, new Date().toISOString());
   }
   backfillOfficialBiographies(db, currentAgencyId(), 'client_preview_state');
+  correctPreparedBoundary(db, currentAgencyId(), 'client_preview_state');
   return 'client_preview_state';
 }
 export function state() {
