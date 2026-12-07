@@ -32,6 +32,9 @@ const prefixes: Record<string, string> = {
   'valley-water': 'VALLEYWATER',
   'orange-county-education': 'OCBE',
   'santa-ana': 'SANTAANA',
+  anaheim: 'ANAHEIM',
+  irvine: 'IRVINE',
+  'garden-grove': 'GARDENGROVE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

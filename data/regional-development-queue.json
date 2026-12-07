@@ -38,7 +38,7 @@
       "category": "Cities",
       "sourceFile": "Orange County City_Subdistrict.zip",
       "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
-      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "sourceUrl": "https://gis.anaheim.net/server/rest/services/GIS/Council_Districts/FeatureServer/8",
       "districts": [
         "1",
         "2",
@@ -50,19 +50,20 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "client-preview",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/anaheim",
+      "currentAdoptionVerified": true,
+      "rosterEffectiveDate": "2026-12-08"
     },
     {
       "id": "buena-park",
@@ -226,7 +227,7 @@
       "category": "Cities",
       "sourceFile": "Orange County City_Subdistrict.zip",
       "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
-      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "sourceUrl": "https://geonode.ggcity.org/geoserver/city/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=city:council_district_info&outputFormat=application/json&srsName=EPSG:4326",
       "districts": [
         "1",
         "2",
@@ -238,19 +239,22 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch.",
+        "Replace incoming District 1 and 4 campaign portraits with city headshots when available, and add their published city email addresses. Council-office phone is provided meanwhile."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "client-preview",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch.",
+        "Replace incoming District 1 and 4 campaign portraits with city headshots when available, and add their published city email addresses. Council-office phone is provided meanwhile."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/garden-grove",
+      "currentAdoptionVerified": true,
+      "rosterEffectiveDate": "2026-12-08"
     },
     {
       "id": "irvine",
@@ -258,7 +262,7 @@
       "category": "Cities",
       "sourceFile": "Orange County City_Subdistrict.zip",
       "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
-      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "sourceUrl": "https://services2.arcgis.com/3mkVbLdbLBFHrfbK/arcgis/rest/services/Voting_Districts/FeatureServer/21",
       "districts": [
         "1",
         "2",
@@ -270,19 +274,20 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "client-preview",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/irvine",
+      "currentAdoptionVerified": true,
+      "rosterEffectiveDate": "2026-12-08"
     },
     {
       "id": "la-palma",

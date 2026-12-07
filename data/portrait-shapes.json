@@ -114,5 +114,17 @@
   "santa-ana": {
     "ratio": 0.8,
     "imageCount": 6
+  },
+  "anaheim": {
+    "ratio": 0.8,
+    "imageCount": 7
+  },
+  "irvine": {
+    "ratio": 0.71419,
+    "imageCount": 7
+  },
+  "garden-grove": {
+    "ratio": 0.8,
+    "imageCount": 7
   }
 }

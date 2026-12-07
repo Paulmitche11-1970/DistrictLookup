@@ -1,0 +1,352 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://ggcity.org/city-council",
+  "rosterEffectiveDate": "2026-12-08",
+  "rosterNote": "Incoming December 2026 council prepared for outreach after mid-December or January, as requested. Annual vice-mayor/mayor-pro-tem assignments are intentionally not assumed. Roger Flanders replaces George Brietigam in District 1; Hieu Nguyen replaces Joe DoVinh in District 4. Their biographies and portraits come from their own sites pending city publication; no campaign contact information is displayed.",
+  "installationSource": "https://ocvote.gov/results/current-election-results",
+  "profileSources": [
+    "https://ggcity.org/city-council/stephanie-klopfenstein",
+    "https://roger4gg.com/",
+    "https://ggcity.org/city-council/phillip-nguyen",
+    "https://ggcity.org/city-council/cindy-tran",
+    "https://www.hieu4gardengrove.com/",
+    "https://ggcity.org/city-council/yesenia-muneton",
+    "https://ggcity.org/city-council/ariana-arestegui"
+  ],
+  "boundarySource": "https://geonode.ggcity.org/geoserver/city/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=city:council_district_info&outputFormat=application/json&srsName=EPSG:4326",
+  "boundaryPage": "https://ggcity.org/city-manager/district-election-mapping",
+  "boundaryReview": "Verified against the current city-linked district lookup and adopted-map documentation. City-published geometry replaces the county export; district numbering and address differences are audited in agency provenance.",
+  "countyComparison": [
+    {
+      "district": "3",
+      "cityAreaM2": 7351330.91842963,
+      "registrarAreaM2": 7350387.376942593,
+      "overlapPercent": 99.83485852511608,
+      "symmetricDifferenceM2": 12149.349020193233,
+      "hausdorffM": 6.0875845270867215
+    },
+    {
+      "district": "2",
+      "cityAreaM2": 8551502.994666232,
+      "registrarAreaM2": 8548451.97391087,
+      "overlapPercent": 99.78550685181332,
+      "symmetricDifferenceM2": 18358.805064785465,
+      "hausdorffM": 6.419763301011413
+    },
+    {
+      "district": "6",
+      "cityAreaM2": 5884239.721469501,
+      "registrarAreaM2": 5871945.120303402,
+      "overlapPercent": 99.48279420466697,
+      "symmetricDifferenceM2": 30480.658522021447,
+      "hausdorffM": 18.08182648953082
+    },
+    {
+      "district": "4",
+      "cityAreaM2": 6796745.514834534,
+      "registrarAreaM2": 6806431.480136022,
+      "overlapPercent": 99.71158333224918,
+      "symmetricDifferenceM2": 19645.24497903455,
+      "hausdorffM": 8.046237893289327
+    },
+    {
+      "district": "1",
+      "cityAreaM2": 10930123.784451352,
+      "registrarAreaM2": 10936852.338057384,
+      "overlapPercent": 99.84464545147958,
+      "symmetricDifferenceM2": 16998.87527806118,
+      "hausdorffM": 6.419763301011413
+    },
+    {
+      "district": "5",
+      "cityAreaM2": 6914476.511293177,
+      "registrarAreaM2": 6912986.613056899,
+      "overlapPercent": 99.47843846928225,
+      "symmetricDifferenceM2": 36153.64591993715,
+      "hausdorffM": 16.239097082484076
+    }
+  ],
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Official county public address points; strict containment against the city-published current district map"
+    },
+    "acceptedCount": 57099,
+    "byDistrict": {
+      "3": 10220,
+      "4": 9805,
+      "2": 8693,
+      "5": 8558,
+      "6": 8562,
+      "1": 11261
+    },
+    "exclusions": {
+      "outsideOrBoundary": 1107688,
+      "deduplicated": 0
+    },
+    "sha256": "4c9a0bca67db0f6e406f5eb3af00d4a2bbc41283719d4160ee140d331515b65c",
+    "samples": [
+      {
+        "label": "11258 Monarch St",
+        "city": "Garden Grove",
+        "zip": "92841",
+        "lon": -118.0065244,
+        "lat": 33.7988934,
+        "district": "1",
+        "id": "1c7c0d91cf8b0b07ed16"
+      },
+      {
+        "label": "10008 Flanner Ave",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.9584947,
+        "lat": 33.8014905,
+        "district": "2",
+        "id": "817a82ce5700181e8d11"
+      },
+      {
+        "label": "1 Al Rahman Plz",
+        "city": "Garden Grove",
+        "zip": "92844",
+        "lon": -117.9583739,
+        "lat": 33.7552371,
+        "district": "3",
+        "id": "1650307ac984e1fb5aaa"
+      },
+      {
+        "label": "10001 Mallard Dr",
+        "city": "Garden Grove",
+        "zip": "92843",
+        "lon": -117.9547428,
+        "lat": 33.7652711,
+        "district": "4",
+        "id": "f83416d56267376b5655"
+      },
+      {
+        "label": "11001 Westminster Ave",
+        "city": "Garden Grove",
+        "zip": "92843",
+        "lon": -117.9372388,
+        "lat": 33.7598089,
+        "district": "5",
+        "id": "249fafdb6962e4b8bb18"
+      },
+      {
+        "label": "11141 Westminster Ave",
+        "city": "Garden Grove",
+        "zip": "92843",
+        "lon": -117.9350433,
+        "lat": 33.7598052,
+        "district": "6",
+        "id": "7b281dd8c5ed7e6e11e8"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "countyComparison": {
+      "affectedRecords": 11,
+      "changedBetweenDistricts": 11,
+      "policy": "City-published adopted map is authoritative for this preview. County comparison retained for review.",
+      "resolution": "All 11 discrepancies resolved using the city address lookup: city-supplied coordinates fall inside District 5 and agree with its explicit district assignment. County address points were offset toward Haster Street."
+    },
+    "verifiedAddressCorrections": [
+      {
+        "label": "12101 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.90648,
+        "lat": 33.787261,
+        "district": "5",
+        "id": "4f223a8d63b2b373780a"
+      },
+      {
+        "label": "12131 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906478,
+        "lat": 33.786753,
+        "district": "5",
+        "id": "a0d392c15ef3a353bdc5"
+      },
+      {
+        "label": "12211 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906472,
+        "lat": 33.785529,
+        "district": "5",
+        "id": "f4fed569925e154e6b52"
+      },
+      {
+        "label": "12181 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906474,
+        "lat": 33.786058,
+        "district": "5",
+        "id": "166b9dd2840a653ad32f"
+      },
+      {
+        "label": "12111 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906479,
+        "lat": 33.787088,
+        "district": "5",
+        "id": "6949128077bf1eea2fb0"
+      },
+      {
+        "label": "12201 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906472,
+        "lat": 33.785701,
+        "district": "5",
+        "id": "5bbda4b1291ca68e42d5"
+      },
+      {
+        "label": "12161 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906475,
+        "lat": 33.786237,
+        "district": "5",
+        "id": "cf8bf0d3cdd1b6897c82"
+      },
+      {
+        "label": "12141 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906477,
+        "lat": 33.786585,
+        "district": "5",
+        "id": "81df89a4f5128aa940b1"
+      },
+      {
+        "label": "12121 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906478,
+        "lat": 33.78692,
+        "district": "5",
+        "id": "a611572edeb0d73a442a"
+      },
+      {
+        "label": "12191 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906473,
+        "lat": 33.785879,
+        "district": "5",
+        "id": "4d57ad5844faeb2de5ed"
+      },
+      {
+        "label": "12151 Haster St",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.906476,
+        "lat": 33.786414,
+        "district": "5",
+        "id": "e2497195ae35ded68593"
+      }
+    ],
+    "correctionSource": "https://ggcity.org/maps/api/addresses/info?q=ADDRESS"
+  },
+  "assets": [
+    {
+      "agency": "garden-grove",
+      "id": "logo",
+      "path": "/branding/agencies/garden-grove.webp",
+      "source": "https://ggcity.org/sites/default/files/2018-07/gg-logo-web.png",
+      "sourceSize": [
+        416,
+        240
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "stephanie-klopfenstein",
+      "path": "/portraits/garden-grove/stephanie-klopfenstein.webp",
+      "source": "https://ggcity.org/sites/default/files/2025-01/mayor_stephanie_klopfenstein.jpg",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "roger-flanders",
+      "path": "/portraits/garden-grove/roger-flanders.webp",
+      "source": "https://roger4gg.com/_next/image?url=%2Fimages%2Fhero.jpg&w=3840&q=75",
+      "sourceSize": [
+        3840,
+        2880
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "phillip-nguyen",
+      "path": "/portraits/garden-grove/phillip-nguyen.webp",
+      "source": "https://ggcity.org/sites/default/files/2025-01/pnguyen.jpg",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "cindy-tran",
+      "path": "/portraits/garden-grove/cindy-tran.webp",
+      "source": "https://ggcity.org/sites/default/files/2023-01/cindy.jpg",
+      "sourceSize": [
+        640,
+        800
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "hieu-nguyen",
+      "path": "/portraits/garden-grove/hieu-nguyen.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/69a71317fb723a6cbce41ee5/85f125b7-3e88-4d89-aae6-f50e6c712848/Hieu+Nguyen2024-04-22+at+2.45.43+PM+5.jpg",
+      "sourceSize": [
+        2048,
+        1365
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "yesenia-muneton",
+      "path": "/portraits/garden-grove/yesenia-muneton.webp",
+      "source": "https://ggcity.org/sites/default/files/2025-01/ymuneton.jpg",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "garden-grove",
+      "id": "ariana-arestegui",
+      "path": "/portraits/garden-grove/ariana-arestegui.webp",
+      "source": "https://ggcity.org/sites/default/files/2025-01/aristegui.jpg",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+    "Agency to approve preferred layout, photo crops, and contact details before public launch.",
+    "Replace incoming District 1 and 4 campaign portraits with city headshots when available, and add their published city email addresses. Council-office phone is provided meanwhile."
+  ],
+  "installationNotice": "https://orangecountytribune.com/2026/12/04/mayor-councilmembers-sworn-in-on-tuesday/"
+}

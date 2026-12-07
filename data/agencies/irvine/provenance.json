@@ -1,0 +1,246 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://cityofirvine.gov/city-council",
+  "rosterEffectiveDate": "2026-12-08",
+  "rosterNote": "Incoming December 2026 council prepared for outreach after mid-December or January, as requested. Annual vice-mayor/mayor-pro-tem assignments are intentionally not assumed. Kathleen Treseder represents District 6 after December 8; only the mayor remains at large.",
+  "installationSource": "https://www.cityofirvine.gov/news-media/news-article/city-irvine-host-swearing-ceremony-december-8",
+  "profileSources": [
+    "https://cityofirvine.gov/city-council/mayor-larry-agran",
+    "https://cityofirvine.gov/city-council/councilmember-melinda-liu-district-1",
+    "https://cityofirvine.gov/city-council/councilmember-william-go-district-2",
+    "https://cityofirvine.gov/city-council/vice-mayor-james-mai-district-3",
+    "https://cityofirvine.gov/city-council/councilmember-mike-carroll-district-4",
+    "https://cityofirvine.gov/city-council/councilmember-betty-martinez-franco-%E2%80%93-district-5",
+    "https://cityofirvine.gov/city-council/councilmember-kathleen-treseder-large"
+  ],
+  "boundarySource": "https://services2.arcgis.com/3mkVbLdbLBFHrfbK/arcgis/rest/services/Voting_Districts/FeatureServer/21",
+  "boundaryPage": "https://cityofirvine.gov/city-council",
+  "boundaryReview": "Verified against the current city-linked district lookup and adopted-map documentation. City-published geometry replaces the county export; district numbering and address differences are audited in agency provenance.",
+  "countyComparison": [
+    {
+      "district": "1",
+      "cityAreaM2": 30198283.45324809,
+      "registrarAreaM2": 30190423.981700275,
+      "overlapPercent": 99.42725473135445,
+      "symmetricDifferenceM2": 173433.3981058646,
+      "hausdorffM": 353.6430422807893
+    },
+    {
+      "district": "2",
+      "cityAreaM2": 37995757.131930985,
+      "registrarAreaM2": 38062876.46784516,
+      "overlapPercent": 99.45645634459694,
+      "symmetricDifferenceM2": 207269.2380554679,
+      "hausdorffM": 34.73825345525326
+    },
+    {
+      "district": "3",
+      "cityAreaM2": 15559684.809497545,
+      "registrarAreaM2": 15551779.528060574,
+      "overlapPercent": 99.6099663851583,
+      "symmetricDifferenceM2": 60791.137428395945,
+      "hausdorffM": 20.963318242388866
+    },
+    {
+      "district": "4",
+      "cityAreaM2": 50206413.60419863,
+      "registrarAreaM2": 50237670.12775229,
+      "overlapPercent": 99.15213435680161,
+      "symmetricDifferenceM2": 427628.29499122454,
+      "hausdorffM": 41.670535882155555
+    },
+    {
+      "district": "5",
+      "cityAreaM2": 14889639.01701194,
+      "registrarAreaM2": 14839910.316447116,
+      "overlapPercent": 99.54617006022916,
+      "symmetricDifferenceM2": 67614.2247147335,
+      "hausdorffM": 34.727523175752516
+    },
+    {
+      "district": "6",
+      "cityAreaM2": 21903904.94062347,
+      "registrarAreaM2": 21978820.26080186,
+      "overlapPercent": 98.5774676255594,
+      "symmetricDifferenceM2": 314358.91505783406,
+      "hausdorffM": 258.0069563230994
+    }
+  ],
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Official county public address points; strict containment against the city-published current district map"
+    },
+    "acceptedCount": 149172,
+    "byDistrict": {
+      "3": 19150,
+      "1": 21264,
+      "5": 20220,
+      "2": 27446,
+      "6": 33993,
+      "4": 27099
+    },
+    "exclusions": {
+      "outsideOrBoundary": 1015615,
+      "deduplicated": 0
+    },
+    "sha256": "0541f869eefefdc5aba290a7ae332ca51d85b7b85f9f615429e5756b6d7dcc0a",
+    "samples": [
+      {
+        "label": "1 Armory Pl",
+        "city": "Irvine",
+        "zip": "92602",
+        "lon": -117.7741864,
+        "lat": 33.7358023,
+        "district": "1",
+        "id": "64ff107a3e95c5024f9a"
+      },
+      {
+        "label": "1 Arboretum",
+        "city": "Irvine",
+        "zip": "92620",
+        "lon": -117.7475074,
+        "lat": 33.69847,
+        "district": "2",
+        "id": "bb37701aeeb7cf83e544"
+      },
+      {
+        "label": "1 Aberdeen St",
+        "city": "Irvine",
+        "zip": "92620",
+        "lon": -117.7631374,
+        "lat": 33.7035035,
+        "district": "3",
+        "id": "a15e085655b0a2daa2ba"
+      },
+      {
+        "label": "1 Bethany Dr",
+        "city": "Irvine",
+        "zip": "92603",
+        "lon": -117.8202038,
+        "lat": 33.6411452,
+        "district": "4",
+        "id": "bf5b775797b97c94e2a0"
+      },
+      {
+        "label": "1 Acacia Tree Ln",
+        "city": "Irvine",
+        "zip": "92612",
+        "lon": -117.8149888,
+        "lat": 33.6604049,
+        "district": "5",
+        "id": "f9f191a695663ee9421e"
+      },
+      {
+        "label": "1 Alcott Ct",
+        "city": "Irvine",
+        "zip": "92617",
+        "lon": -117.8416657,
+        "lat": 33.6399698,
+        "district": "6",
+        "id": "fb7ad9e2aaac692b63a4"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "countyComparison": {
+      "affectedRecords": 0,
+      "changedBetweenDistricts": 0,
+      "policy": "City-published adopted map is authoritative for this preview. County comparison retained for review."
+    }
+  },
+  "assets": [
+    {
+      "agency": "irvine",
+      "id": "logo",
+      "path": "/branding/agencies/irvine.svg",
+      "source": "https://cityofirvine.gov/sites/default/files/city-of-irvine-logo.svg",
+      "sourceSize": null
+    },
+    {
+      "agency": "irvine",
+      "id": "larry-agran",
+      "path": "/portraits/irvine/larry-agran.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/city-files/PIO/Images/Website/Ziba%20Photo%20Video%20-%20Mayor%20Larry%20Agran%20-%2001.jpg",
+      "sourceSize": [
+        3000,
+        3000
+      ]
+    },
+    {
+      "agency": "irvine",
+      "id": "melinda-liu",
+      "path": "/portraits/irvine/melinda-liu.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/file-repository/CM%20Liu_5x7.jpg",
+      "sourceSize": [
+        3763,
+        5268
+      ]
+    },
+    {
+      "agency": "irvine",
+      "id": "william-go",
+      "path": "/portraits/irvine/william-go.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/file-repository/CM%20Go_5x7.jpg",
+      "sourceSize": [
+        3730,
+        5222
+      ]
+    },
+    {
+      "agency": "irvine",
+      "id": "james-mai",
+      "path": "/portraits/irvine/james-mai.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/file-repository/CM%20Mai_5x7.jpg",
+      "sourceSize": [
+        3715,
+        5201
+      ]
+    },
+    {
+      "agency": "irvine",
+      "id": "mike-carroll",
+      "path": "/portraits/irvine/mike-carroll.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/City%20Council/2024/Mike%20Carroll_with%20pin_600px.jpg",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "irvine",
+      "id": "betty-martinez-franco",
+      "path": "/portraits/irvine/betty-martinez-franco.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/City%20Council/2024/Betty%20Martinez%20Franco_400x560px.jpg",
+      "sourceSize": [
+        400,
+        560
+      ]
+    },
+    {
+      "agency": "irvine",
+      "id": "kathleen-treseder",
+      "path": "/portraits/irvine/kathleen-treseder.webp",
+      "source": "https://cityofirvine.gov/sites/default/files/file-repository/CM%20Treseder_5x7.jpg",
+      "sourceSize": [
+        3631,
+        5083
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+    "Agency to approve preferred layout, photo crops, and contact details before public launch."
+  ],
+  "independentCityLayer": "https://gis.cityofirvine.org/arcgis/rest/services/OnlineParcel/MapServer/52",
+  "cityLayerComparison": "City dashboard and OnlineParcel geometry agree within 0.0001m."
+}

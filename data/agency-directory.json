@@ -616,5 +616,32 @@
     "status": "in-progress",
     "website": "https://www.ocbe.us",
     "logo": "/branding/agencies/orange-county-office-of-education.webp"
+  },
+  {
+    "id": "anaheim",
+    "name": "City of Anaheim",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.anaheim.net",
+    "logo": "/branding/agencies/anaheim.webp"
+  },
+  {
+    "id": "irvine",
+    "name": "City of Irvine",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://cityofirvine.gov",
+    "logo": "/branding/agencies/irvine.svg"
+  },
+  {
+    "id": "garden-grove",
+    "name": "City of Garden Grove",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://ggcity.org",
+    "logo": "/branding/agencies/garden-grove.webp"
   }
 ]

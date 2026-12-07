@@ -1,0 +1,248 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSource": "https://www.anaheim.net/173/City-Council",
+  "rosterEffectiveDate": "2026-12-08",
+  "rosterNote": "Incoming December 2026 council prepared for outreach after mid-December or January, as requested. Annual vice-mayor/mayor-pro-tem assignments are intentionally not assumed.",
+  "installationSource": "https://local.anaheim.net/docs_agend/questys_pub/52080/Agenda.html",
+  "profileSources": [
+    "https://www.anaheim.net/5174/Anaheim-Mayor-Ashleigh-Aitken",
+    "https://www.anaheim.net/3522/Council-Member-Ryan-Balius",
+    "https://www.anaheim.net/2314/Mayor-Pro-Tem-Carlos-A-Leon",
+    "https://www.anaheim.net/3523/Council-Member-Natalie-Rubalcava",
+    "https://www.anaheim.net/3524/Council-Member-Norma-Campos-Kurtz",
+    "https://www.anaheim.net/3521/Council-Member-Kristen-Maahs",
+    "https://www.anaheim.net/5175/Council-Member-Natalie-Meeks"
+  ],
+  "boundarySource": "https://gis.anaheim.net/server/rest/services/GIS/Council_Districts/FeatureServer/8",
+  "boundaryPage": "https://www.anaheim.net/6218/Interactive-District-Map",
+  "boundaryReview": "Verified against the current city-linked district lookup and adopted-map documentation. City-published geometry replaces the county export; district numbering and address differences are audited in agency provenance.",
+  "countyComparison": [
+    {
+      "district": "1",
+      "cityAreaM2": 12162690.524859859,
+      "registrarAreaM2": 12157236.441403143,
+      "overlapPercent": 99.79093210307275,
+      "symmetricDifferenceM2": 25449.182957105255,
+      "hausdorffM": 25.502182528975975
+    },
+    {
+      "district": "3",
+      "cityAreaM2": 13667773.64962729,
+      "registrarAreaM2": 13678062.05796908,
+      "overlapPercent": 99.76748741131603,
+      "symmetricDifferenceM2": 31828.257603328937,
+      "hausdorffM": 19.419262255294285
+    },
+    {
+      "district": "5",
+      "cityAreaM2": 20776505.628493585,
+      "registrarAreaM2": 20764970.02109418,
+      "overlapPercent": 99.85182602051991,
+      "symmetricDifferenceM2": 30799.647333932877,
+      "hausdorffM": 23.12737401889898
+    },
+    {
+      "district": "2",
+      "cityAreaM2": 13596893.877997406,
+      "registrarAreaM2": 13607423.555309502,
+      "overlapPercent": 99.73694788624161,
+      "symmetricDifferenceM2": 35827.88903062006,
+      "hausdorffM": 25.502182528975975
+    },
+    {
+      "district": "4",
+      "cityAreaM2": 16217225.101939471,
+      "registrarAreaM2": 16212952.020091975,
+      "overlapPercent": 99.78915337577843,
+      "symmetricDifferenceM2": 34225.04802461683,
+      "hausdorffM": 18.85475086888429
+    },
+    {
+      "district": "6",
+      "cityAreaM2": 55323652.995185256,
+      "registrarAreaM2": 55338904.553858176,
+      "overlapPercent": 99.86878480894227,
+      "symmetricDifferenceM2": 72650.70754115353,
+      "hausdorffM": 39.62092801379541
+    }
+  ],
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Official county public address points; strict containment against the city-published current district map"
+    },
+    "acceptedCount": 68206,
+    "byDistrict": {
+      "3": 9814,
+      "2": 10251,
+      "6": 19659,
+      "1": 8750,
+      "5": 10964,
+      "4": 8768
+    },
+    "exclusions": {
+      "outsideOrBoundary": 1096581,
+      "deduplicated": 0
+    },
+    "sha256": "cc93e4c4e9a705404959a0796036b3e80947d145c60bdac72a465e62e27a7199",
+    "samples": [
+      {
+        "label": "100 N Beach Blvd",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9931826,
+        "lat": 33.832353,
+        "district": "1",
+        "id": "ce9d77bb67ade8cbecf2"
+      },
+      {
+        "label": "100 N Aladdin Dr",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9547431,
+        "lat": 33.8330598,
+        "district": "2",
+        "id": "eeb41630c7a7f50d675d"
+      },
+      {
+        "label": "1 Walnut Via",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9143074,
+        "lat": 33.859774,
+        "district": "3",
+        "id": "b90beb89070658f787c2"
+      },
+      {
+        "label": "100 W Cerritos Ave",
+        "city": "Anaheim",
+        "zip": "92805",
+        "lon": -117.9066727,
+        "lat": 33.810394,
+        "district": "4",
+        "id": "18f0dfcad897c72b1fbb"
+      },
+      {
+        "label": "100 N Kingsley St",
+        "city": "Anaheim",
+        "zip": "92806",
+        "lon": -117.866746,
+        "lat": 33.8418493,
+        "district": "5",
+        "id": "04a1a882eb4b9b403c83"
+      },
+      {
+        "label": "100 N Avenida Cordoba",
+        "city": "Anaheim",
+        "zip": "92808",
+        "lon": -117.7681584,
+        "lat": 33.8607512,
+        "district": "6",
+        "id": "2fefe231ff7c28a0e617"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "countyComparison": {
+      "affectedRecords": 0,
+      "changedBetweenDistricts": 0,
+      "policy": "City-published adopted map is authoritative for this preview. County comparison retained for review."
+    }
+  },
+  "assets": [
+    {
+      "agency": "anaheim",
+      "id": "logo",
+      "path": "/branding/agencies/anaheim.webp",
+      "source": "https://gis.anaheim.net/portal/sharing/rest/content/items/1fb012fbdc094352acfdce4c6015dfb7/resources/media/instantAppsConfigPanel_1774996639720_Anaheim-Logo_1920.png",
+      "sourceSize": [
+        1727,
+        1080
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "ashleigh-aitken",
+      "path": "/portraits/anaheim/ashleigh-aitken.webp",
+      "source": "https://www.anaheim.net/ImageRepository/Document?documentID=58010",
+      "sourceSize": [
+        720,
+        479
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "ryan-balius",
+      "path": "/portraits/anaheim/ryan-balius.webp",
+      "source": "https://www.anaheim.net/ImageRepository/Document?documentId=58112",
+      "sourceSize": [
+        224,
+        280
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "carlos-leon",
+      "path": "/portraits/anaheim/carlos-leon.webp",
+      "source": "https://www.anaheim.net/ImageRepository/Document?documentId=58114",
+      "sourceSize": [
+        224,
+        280
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "natalie-rubalcava",
+      "path": "/portraits/anaheim/natalie-rubalcava.webp",
+      "source": "https://www.anaheim.net/ImageRepository/Document?documentID=58117",
+      "sourceSize": [
+        224,
+        280
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "norma-campos-kurtz",
+      "path": "/portraits/anaheim/norma-campos-kurtz.webp",
+      "source": "https://anaheim.net/ImageRepository/Document?documentId=58113",
+      "sourceSize": [
+        224,
+        280
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "kristen-maahs",
+      "path": "/portraits/anaheim/kristen-maahs.webp",
+      "source": "https://www.anaheim.net/ImageRepository/Document?documentId=58115",
+      "sourceSize": [
+        224,
+        280
+      ]
+    },
+    {
+      "agency": "anaheim",
+      "id": "natalie-meeks",
+      "path": "/portraits/anaheim/natalie-meeks.webp",
+      "source": "https://www.anaheim.net/ImageRepository/Document?documentId=58116",
+      "sourceSize": [
+        224,
+        280
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+    "Agency to approve preferred layout, photo crops, and contact details before public launch."
+  ],
+  "topologyRepair": "Removed less than 0.1 square meter of shared-edge numerical overlap from the city ArcGIS output."
+}

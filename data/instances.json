@@ -596,5 +596,74 @@
     "previewDirectory": "/design-previews/santa-ana",
     "districtCount": 6,
     "officialCount": 6
+  },
+  {
+    "id": "anaheim",
+    "name": "City of Anaheim",
+    "shortName": "Anaheim",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/anaheim",
+    "bounds": [
+      -118.0274332080912,
+      33.77892198125168,
+      -117.6636075488416,
+      33.889061667205276
+    ],
+    "logo": "/branding/agencies/anaheim.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 N Beach Blvd",
+    "addressNote": "Search addresses within Anaheim city limits.",
+    "previewDirectory": "/design-previews/anaheim",
+    "districtCount": 6,
+    "officialCount": 7
+  },
+  {
+    "id": "irvine",
+    "name": "City of Irvine",
+    "shortName": "Irvine",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/irvine",
+    "bounds": [
+      -117.87876609468,
+      33.5896038310319,
+      -117.668031061845,
+      33.7836538525305
+    ],
+    "logo": "/branding/agencies/irvine.svg",
+    "addressMode": "local",
+    "sampleAddress": "1 Armory Pl",
+    "addressNote": "Search addresses within Irvine city limits.",
+    "previewDirectory": "/design-previews/irvine",
+    "districtCount": 6,
+    "officialCount": 7
+  },
+  {
+    "id": "garden-grove",
+    "name": "City of Garden Grove",
+    "shortName": "Garden Grove",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/garden-grove",
+    "bounds": [
+      -118.05279032,
+      33.722480770000004,
+      -117.88427756,
+      33.81568563
+    ],
+    "logo": "/branding/agencies/garden-grove.webp",
+    "addressMode": "local",
+    "sampleAddress": "11258 Monarch St",
+    "addressNote": "Search addresses within Garden Grove city limits.",
+    "previewDirectory": "/design-previews/garden-grove",
+    "districtCount": 6,
+    "officialCount": 7
   }
 ]

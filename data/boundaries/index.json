@@ -5131,11 +5131,11 @@
       "name": "City of Anaheim",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Orange County City_Subdistrict.zip",
+      "source": "https://gis.anaheim.net/server/rest/services/GIS/Council_Districts/FeatureServer/8",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Verified against the current city-linked district lookup and adopted-map documentation. City-published geometry replaces the county export; district numbering and address differences are audited in agency provenance.",
       "districts": [
         "1",
         "2",
@@ -5144,15 +5144,16 @@
         "5",
         "6"
       ],
-      "districtField": "District",
+      "districtField": "DISTRICT",
       "sourceRecords": 6,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 1,
         "2": 1,
@@ -5162,13 +5163,13 @@
         "6": 1
       },
       "overlaps": [],
-      "mapSha256": "38666483d57737b4a4be46f80e2a44430e91e9b6c635603ba81d29d6750b51e2",
-      "compressedBytes": 60714,
+      "mapSha256": "ba42a0674e0cffb852d35defc02a5567c4b3c41f5dcfb3ca575ad4eafc3c442b",
+      "compressedBytes": 82864,
       "bounds": [
-        -118.01742861182612,
-        33.788923652293,
-        -117.6735639496073,
-        33.87905773476069
+        -118.01743320809119,
+        33.788921981251676,
+        -117.6736075488416,
+        33.87906166720528
       ]
     },
     {
@@ -5393,11 +5394,11 @@
       "name": "City of Garden Grove",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Orange County City_Subdistrict.zip",
+      "source": "https://geonode.ggcity.org/geoserver/city/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=city:council_district_info&outputFormat=application/json&srsName=EPSG:4326",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Verified against the current city-linked district lookup and adopted-map documentation. City-published geometry replaces the county export; district numbering and address differences are audited in agency provenance.",
       "districts": [
         "1",
         "2",
@@ -5406,15 +5407,17 @@
         "5",
         "6"
       ],
-      "districtField": "District",
+      "districtField": "district",
       "sourceRecords": 6,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch.",
+        "Replace incoming District 1 and 4 campaign portraits with city headshots when available, and add their published city email addresses. Council-office phone is provided meanwhile."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 1,
         "2": 1,
@@ -5424,13 +5427,13 @@
         "6": 1
       },
       "overlaps": [],
-      "mapSha256": "bdfae587d1faf204f4876be998ffd53508fc6eb65c526a5d1891158d19a3be75",
-      "compressedBytes": 37579,
+      "mapSha256": "e26a077009a5f2484f5b8c3a18c5dc29a6817deeda6f264439e1ce23f638979c",
+      "compressedBytes": 3366,
       "bounds": [
-        -118.04280156834858,
-        33.732480662706536,
-        -117.8942852718565,
-        33.805685591906105
+        -118.04279032,
+        33.73248077,
+        -117.89427756,
+        33.80568563
       ]
     },
     {
@@ -5438,11 +5441,11 @@
       "name": "City of Irvine",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Orange County City_Subdistrict.zip",
+      "source": "https://services2.arcgis.com/3mkVbLdbLBFHrfbK/arcgis/rest/services/Voting_Districts/FeatureServer/21",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Verified against the current city-linked district lookup and adopted-map documentation. City-published geometry replaces the county export; district numbering and address differences are audited in agency provenance.",
       "districts": [
         "1",
         "2",
@@ -5451,15 +5454,16 @@
         "5",
         "6"
       ],
-      "districtField": "District",
+      "districtField": "DISTRICT",
       "sourceRecords": 6,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+        "Agency to approve preferred layout, photo crops, and contact details before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 1,
         "2": 1,
@@ -5469,13 +5473,13 @@
         "6": 1
       },
       "overlaps": [],
-      "mapSha256": "30b98250d6de76ae47f7d8c6ab25849fefed8cfe55b65fdc8d56df9e2f79e56a",
-      "compressedBytes": 54192,
+      "mapSha256": "645f13fe6d8213a00757cc4e1435766c3caf824381b01eb89597c7b03def799c",
+      "compressedBytes": 37233,
       "bounds": [
-        -117.8687600221473,
-        33.59939628689043,
-        -117.67803384698514,
-        33.77364684235937
+        -117.86876609468,
+        33.5996038310319,
+        -117.678031061845,
+        33.7736538525305
       ]
     },
     {

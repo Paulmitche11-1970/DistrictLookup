@@ -1,0 +1,30 @@
+{
+  "slug": "garden-grove",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "rosterEffectiveDate": "2026-12-08",
+  "geometryValid": true,
+  "districtCount": 6,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "addressCount": 57099,
+  "pending": [
+    "Confirm annual mayor pro tem / vice mayor designation after council reorganization.",
+    "Agency to approve preferred layout, photo crops, and contact details before public launch.",
+    "Replace incoming District 1 and 4 campaign portraits with city headshots when available, and add their published city email addresses. Council-office phone is provided meanwhile."
+  ],
+  "validation": {
+    "automatedTests": 128,
+    "layouts": 4,
+    "biographies": 7,
+    "districtLookupSamples": 6,
+    "mobile": true,
+    "editorSaveAndReset": true,
+    "tenantIsolation": true,
+    "addressSearchInteraction": true,
+    "streetSatelliteToggle": true
+  }
+}
