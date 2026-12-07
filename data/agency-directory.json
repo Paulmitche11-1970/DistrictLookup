@@ -661,5 +661,23 @@
     "status": "in-progress",
     "website": "https://rsccd.edu",
     "logo": "/branding/agencies/rancho-santiago-community-college-district.webp"
+  },
+  {
+    "id": "buena-park",
+    "name": "City of Buena Park",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.buenapark.com",
+    "logo": "/branding/agencies/buena-park.webp"
+  },
+  {
+    "id": "fullerton",
+    "name": "City of Fullerton",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityoffullerton.com",
+    "logo": "/branding/agencies/fullerton.webp"
   }
 ]

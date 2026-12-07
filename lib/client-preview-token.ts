@@ -37,6 +37,8 @@ const prefixes: Record<string, string> = {
   'garden-grove': 'GARDENGROVE',
   'coast-community-college-district': 'COAST',
   'rancho-santiago-community-college-district': 'RSCCD',
+  'buena-park': 'BUENAPARK',
+  fullerton: 'FULLERTON',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

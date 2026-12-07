@@ -5177,11 +5177,11 @@
       "name": "City of Buena Park",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Orange County City_Subdistrict.zip",
+      "source": "https://maps.buenapark.com/server/rest/services/Basemap/Council_Districts___2022/MapServer/0",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Current city GIS council district layer, compared to the county Registrar export. City source used for complete geometry and district numbering; differences and address impacts retained in provenance.",
       "districts": [
         "1",
         "2",
@@ -5193,11 +5193,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+        "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+        "Agency approval of layout, photo crops, and final contact details is required before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 1,
         "2": 1,
@@ -5206,13 +5208,13 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "f9a4d847864b88845fe74fd024164010279aff5233b29f065ef91834ec766853",
-      "compressedBytes": 17623,
+      "mapSha256": "f70fcc0c8cc7da7f1a89e2e1bfa8244abfce200b1fb213693699d500fd999d2f",
+      "compressedBytes": 3978,
       "bounds": [
-        -118.03730111828692,
-        33.8099215020028,
-        -117.97628560382849,
-        33.895556573176115
+        -118.03730112049979,
+        33.80992650268698,
+        -117.97629036052778,
+        33.89556131458116
       ]
     },
     {
@@ -5351,11 +5353,11 @@
       "name": "City of Fullerton",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Orange County City_Subdistrict.zip",
+      "source": "https://gis.cityoffullerton.com/arcgis/rest/services/GIS/CouncilDistricts/FeatureServer/0",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Current city GIS council district layer, compared to the county Registrar export. City source used for complete geometry and district numbering; differences and address impacts retained in provenance.",
       "districts": [
         "1",
         "2",
@@ -5363,15 +5365,19 @@
         "4",
         "5"
       ],
-      "districtField": "District",
+      "districtField": "district",
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+        "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+        "Agency approval of layout, photo crops, and final contact details is required before public launch.",
+        "Four continuing-member portraits use copies attributed to the city by Council Brief because the city website blocked direct asset retrieval. Confirm or replace these portraits with the city.",
+        "Confirm one excluded edge address with city GIS: county data places 3151 Laurel Ave Apt 16 just outside the city council map, while city address data identifies the nearby building as 3131 Laurel Ave. No address or district was guessed; the remaining 19 county-listed units at 3151 are inside District 2."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 1,
         "2": 1,
@@ -5380,13 +5386,13 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "532feec6c41f929b5183254dbb31675699dd7d43199b9328a01dd089f82492bd",
-      "compressedBytes": 33349,
+      "mapSha256": "f56e5c5de04e2d7dbd8d3a125287cd80865c196d557125f04c68f50a0074e4f4",
+      "compressedBytes": 26998,
       "bounds": [
-        -117.98542371246293,
-        33.85416462467982,
-        -117.86371438552074,
-        33.924617608978494
+        -117.98541713174455,
+        33.854184851459486,
+        -117.86387511097082,
+        33.924617860008894
       ]
     },
     {

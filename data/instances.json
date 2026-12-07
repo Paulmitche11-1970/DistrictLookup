@@ -711,5 +711,51 @@
     "previewDirectory": "/design-previews/rancho-santiago-community-college-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "buena-park",
+    "name": "City of Buena Park",
+    "shortName": "Buena Park",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/buena-park",
+    "bounds": [
+      -118.0473011204998,
+      33.79992650268698,
+      -117.96629036052778,
+      33.905561314581156
+    ],
+    "logo": "/branding/agencies/buena-park.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Bayview Dr",
+    "addressNote": "Search addresses within Buena Park city limits.",
+    "previewDirectory": "/design-previews/buena-park",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "fullerton",
+    "name": "City of Fullerton",
+    "shortName": "Fullerton",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/fullerton",
+    "bounds": [
+      -117.99541713174456,
+      33.84418485145949,
+      -117.85387511097082,
+      33.93461786000889
+    ],
+    "logo": "/branding/agencies/fullerton.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Buena Vista Dr",
+    "addressNote": "Search addresses within Fullerton city limits.",
+    "previewDirectory": "/design-previews/fullerton",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1,0 +1,205 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cityoffullerton.com/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming council prepared for outreach after mid-December 2026 or January 2027. Annual mayor/vice mayor assignments are not assumed. The two new District 5 members have neutral biographies and photographs from their own sites; campaign contacts are not used. Shana Charles was reelected in District 3; Jozef Maldonado replaces Ahmad Zahra in District 5.",
+  "profileSources": [
+    "https://www.cityoffullerton.com/government/city-council/mayor-fred-jung",
+    "https://www.cityoffullerton.com/government/city-council/mayor-pro-tem-nicholas-dunlap",
+    "https://www.cityoffullerton.com/government/city-council/council-member-shana-charles",
+    "https://www.cityoffullerton.com/government/city-council/council-member-jamie-valencia",
+    "https://jmaldonado26g.squarespace.com/about"
+  ],
+  "contactSource": "https://www.cityoffullerton.com/government/city-council",
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "electionResultsLanding": "https://ocvote.gov/results/current-election-results",
+  "boundarySource": "https://gis.cityoffullerton.com/arcgis/rest/services/GIS/CouncilDistricts/FeatureServer/0",
+  "boundaryPage": "https://www.cityoffullerton.com/government/departments/city-clerk/elections/find-my-district",
+  "boundaryReview": "Current city GIS council district layer, compared to the county Registrar export. City source used for complete geometry and district numbering; differences and address impacts retained in provenance.",
+  "countyComparison": {
+    "geometryByDistrict": {
+      "1": {
+        "differenceM2": 56784.64858395473,
+        "maxBoundaryDistanceM": 23.511019111547963
+      },
+      "2": {
+        "differenceM2": 71716.5488461978,
+        "maxBoundaryDistanceM": 17.481195527358057
+      },
+      "3": {
+        "differenceM2": 83408.7504167012,
+        "maxBoundaryDistanceM": 14.866382827790988
+      },
+      "4": {
+        "differenceM2": 54748.38649185603,
+        "maxBoundaryDistanceM": 23.511019111547963
+      },
+      "5": {
+        "differenceM2": 64932.81972972248,
+        "maxBoundaryDistanceM": 16.563783151214864
+      }
+    },
+    "affectedAddressPoints": 1,
+    "changedBetweenDistricts": 0,
+    "addressesInRemovedSlivers": 0,
+    "policy": "Use current city GIS district boundaries; county export comparison retained for review."
+  },
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 47589,
+    "byDistrict": {
+      "5": 9405,
+      "2": 10781,
+      "1": 9052,
+      "4": 8690,
+      "3": 9661
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "b5d7a9f0bbe435d1937c1a226f6561052279506a3f029b7231d69a2b12823148",
+    "samples": [
+      {
+        "label": "100 Buena Vista Dr",
+        "city": "Fullerton",
+        "zip": "92833",
+        "lon": -117.9429199,
+        "lat": 33.8754443,
+        "district": "1",
+        "id": "7846b0ef9137968c93b6"
+      },
+      {
+        "label": "100 Avalon Dr",
+        "city": "Fullerton",
+        "zip": "92835",
+        "lon": -117.9209392,
+        "lat": 33.8893709,
+        "district": "2",
+        "id": "5eb8e5c0a0c4863859bb"
+      },
+      {
+        "label": "100 N State College Blvd",
+        "city": "Fullerton",
+        "zip": "92831",
+        "lon": -117.8892331,
+        "lat": 33.870866,
+        "district": "3",
+        "id": "9c39c9c8f0556d745cd6"
+      },
+      {
+        "label": "100 Edward Ave",
+        "city": "Fullerton",
+        "zip": "92833",
+        "lon": -117.9801106,
+        "lat": 33.8698395,
+        "district": "4",
+        "id": "6364a6cbcb80c9f54bba"
+      },
+      {
+        "label": "1 Magnolia Via",
+        "city": "Fullerton",
+        "zip": "92801",
+        "lon": -117.9127866,
+        "lat": 33.8637985,
+        "district": "5",
+        "id": "759274d5536c12bbb8ca"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "fullerton",
+      "id": "logo",
+      "path": "/branding/agencies/fullerton.webp",
+      "source": "https://content.govdelivery.com/attachments/fancy_images/CAFULLERTON/2021/01/4093218/website-city-of-fullerton-logo_original.png",
+      "sourceSize": [
+        359,
+        111
+      ]
+    },
+    {
+      "agency": "fullerton",
+      "id": "fred-jung",
+      "path": "/portraits/fullerton/fred-jung.webp",
+      "source": "https://councilbrief.com/brand/photos/fullerton-fred-jung.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "fullerton",
+      "id": "nicholas-dunlap",
+      "path": "/portraits/fullerton/nicholas-dunlap.webp",
+      "source": "https://councilbrief.com/brand/photos/fullerton-nicholas-dunlap.png",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "fullerton",
+      "id": "shana-charles",
+      "path": "/portraits/fullerton/shana-charles.webp",
+      "source": "https://councilbrief.com/brand/photos/fullerton-shana-charles.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "fullerton",
+      "id": "jamie-valencia",
+      "path": "/portraits/fullerton/jamie-valencia.webp",
+      "source": "https://councilbrief.com/brand/photos/fullerton-jamie-valencia.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "fullerton",
+      "id": "jozef-maldonado",
+      "path": "/portraits/fullerton/jozef-maldonado.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/69d6ab3830fa6300b54c138a/185d6b99-03da-4d7d-acea-023107b4dd21/%28C%29CourtneyLindbergPhotography_031526_1455.jpg",
+      "sourceSize": [
+        1333,
+        1667
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+    "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+    "Agency approval of layout, photo crops, and final contact details is required before public launch.",
+    "Four continuing-member portraits use copies attributed to the city by Council Brief because the city website blocked direct asset retrieval. Confirm or replace these portraits with the city.",
+    "Confirm one excluded edge address with city GIS: county data places 3151 Laurel Ave Apt 16 just outside the city council map, while city address data identifies the nearby building as 3131 Laurel Ave. No address or district was guessed; the remaining 19 county-listed units at 3151 are inside District 2."
+  ],
+  "adoptionSource": "https://content.govdelivery.com/accounts/CAFULLERTON/bulletins/31213ae",
+  "portraitSourceNote": "Current city GIS layer identifies the official portrait URLs. Direct retrieval returned 403; four continuing-member images use city-attributed copies from Council Brief.",
+  "officialPortraitSources": [
+    "https://www.cityoffullerton.com/home/showpublishedimage/7826/638960543315970000",
+    "https://www.cityoffullerton.com/home/showpublishedimage/8680/638960545199230000",
+    "https://www.cityoffullerton.com/home/showpublishedimage/7822/638732629409370000",
+    "https://www.cityoffullerton.com/home/showpublishedimage/7814/638732629363500000"
+  ],
+  "addressExceptions": [
+    {
+      "address": "3151 Laurel Ave Apt 16",
+      "longitude": -117.9003146,
+      "latitude": 33.9068105,
+      "action": "Excluded from lookup index pending city confirmation",
+      "reason": "County point is outside the adopted city GIS footprint. City address layer uses 3131 Laurel Ave for the nearby building; unit numbering also differs. No relocation or renumbering assumed.",
+      "cityAddressSource": "https://gis.cityoffullerton.com/arcgis/rest/services/GIS/AddressPoints/FeatureServer/0"
+    }
+  ]
+}

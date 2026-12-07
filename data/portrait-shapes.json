@@ -134,5 +134,13 @@
   "rancho-santiago-community-college-district": {
     "ratio": 0.71417,
     "imageCount": 7
+  },
+  "buena-park": {
+    "ratio": 0.66667,
+    "imageCount": 5
+  },
+  "fullerton": {
+    "ratio": 0.8,
+    "imageCount": 5
   }
 }

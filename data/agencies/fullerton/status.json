@@ -1,0 +1,24 @@
+{
+  "slug": "fullerton",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "addressCount": 47589,
+  "pending": [
+    "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+    "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+    "Agency approval of layout, photo crops, and final contact details is required before public launch.",
+    "Four continuing-member portraits use copies attributed to the city by Council Brief because the city website blocked direct asset retrieval. Confirm or replace these portraits with the city.",
+    "Confirm one excluded edge address with city GIS: county data places 3151 Laurel Ave Apt 16 just outside the city council map, while city address data identifies the nearby building as 3131 Laurel Ave. No address or district was guessed; the remaining 19 county-listed units at 3151 are inside District 2."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true
+}

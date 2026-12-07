@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "agencies": [
     {
       "id": "aliso-viejo",
@@ -82,19 +82,23 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+        "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+        "Agency approval of layout, photo crops, and final contact details is required before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+        "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+        "Agency approval of layout, photo crops, and final contact details is required before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/buena-park",
+      "currentAdoptionVerified": true,
+      "rosterTargetDate": "2027-01-01",
+      "selectedBoundarySource": "https://maps.buenapark.com/server/rest/services/Basemap/Council_Districts___2022/MapServer/0"
     },
     {
       "id": "costa-mesa",
@@ -207,19 +211,27 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+        "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+        "Agency approval of layout, photo crops, and final contact details is required before public launch.",
+        "Four continuing-member portraits use copies attributed to the city by Council Brief because the city website blocked direct asset retrieval. Confirm or replace these portraits with the city.",
+        "Confirm one excluded edge address with city GIS: county data places 3151 Laurel Ave Apt 16 just outside the city council map, while city address data identifies the nearby building as 3131 Laurel Ave. No address or district was guessed; the remaining 19 county-listed units at 3151 are inside District 2."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+        "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+        "Agency approval of layout, photo crops, and final contact details is required before public launch.",
+        "Four continuing-member portraits use copies attributed to the city by Council Brief because the city website blocked direct asset retrieval. Confirm or replace these portraits with the city.",
+        "Confirm one excluded edge address with city GIS: county data places 3151 Laurel Ave Apt 16 just outside the city council map, while city address data identifies the nearby building as 3131 Laurel Ave. No address or district was guessed; the remaining 19 county-listed units at 3151 are inside District 2."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/fullerton",
+      "currentAdoptionVerified": true,
+      "rosterTargetDate": "2027-01-01",
+      "selectedBoundarySource": "https://gis.cityoffullerton.com/arcgis/rest/services/GIS/CouncilDistricts/FeatureServer/0"
     },
     {
       "id": "garden-grove",

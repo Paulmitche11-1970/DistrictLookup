@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.buenapark.com/city_departments/city_council/council_members.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming council prepared for outreach after mid-December 2026 or January 2027. Annual mayor/vice mayor assignments are not assumed. The two new District 5 members have neutral biographies and photographs from their own sites; campaign contacts are not used. Joyce Ahn was appointed to a four-year District 1 term in lieu of an uncontested election (Resolution 15156). Carlos Franco won District 2; Brandon Schooner replaces Connor Traut in District 5.",
+  "profileSources": [
+    "https://www.buenapark.com/BIOAHN%202024.pdf?t=202512101823520",
+    "https://www.buenapark.com/BIO%20FRANCO%202026.pdf?t=202606151711030",
+    "https://www.buenapark.com/Document_center/Update%20to%20SSonne%20bio%20Feb%2025%202025.pdf?t=202502251822580",
+    "https://www.buenapark.com/BIOHOQUE%202025.pdf?t=202512101822370",
+    "https://brandonschooner.com/aboutbrandon"
+  ],
+  "contactSource": "https://www.buenapark.com/city_departments/city_council/council_members.php",
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "electionResultsLanding": "https://ocvote.gov/results/current-election-results",
+  "boundarySource": "https://maps.buenapark.com/server/rest/services/Basemap/Council_Districts___2022/MapServer/0",
+  "boundaryPage": "https://www.buenapark.com/city_departments/city_clerk/elections_and_voter_services/index.php",
+  "boundaryReview": "Current city GIS council district layer, compared to the county Registrar export. City source used for complete geometry and district numbering; differences and address impacts retained in provenance.",
+  "countyComparison": {
+    "geometryByDistrict": {
+      "1": {
+        "differenceM2": 22098.875085814852,
+        "maxBoundaryDistanceM": 23.89364218240873
+      },
+      "4": {
+        "differenceM2": 21068.080417672714,
+        "maxBoundaryDistanceM": 9.544194773809133
+      },
+      "3": {
+        "differenceM2": 18374.482982488524,
+        "maxBoundaryDistanceM": 35.53321240092237
+      },
+      "5": {
+        "differenceM2": 31959.85525802049,
+        "maxBoundaryDistanceM": 23.89278897894257
+      },
+      "2": {
+        "differenceM2": 10477.699776696874,
+        "maxBoundaryDistanceM": 33.48531200946187
+      }
+    },
+    "affectedAddressPoints": 0,
+    "changedBetweenDistricts": 0,
+    "addressesInRemovedSlivers": 0,
+    "policy": "Use current city GIS district boundaries; county export comparison retained for review."
+  },
+  "topology": {
+    "overlapRemovedM2": 3.0011681722778754,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 29218,
+    "byDistrict": {
+      "1": 5931,
+      "3": 5479,
+      "4": 5573,
+      "5": 6006,
+      "2": 6229
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "09fab6be40d3c1a07a4f7fa64a51f1f20fe45ad6510133b80b78a88184118f7b",
+    "samples": [
+      {
+        "label": "1 Bayview Dr",
+        "city": "Buena Park",
+        "zip": "90621",
+        "lon": -117.9784758,
+        "lat": 33.8766688,
+        "district": "1",
+        "id": "c91bcdadcd9119058b13"
+      },
+      {
+        "label": "5741 Beach Blvd",
+        "city": "Buena Park",
+        "zip": "90621",
+        "lon": -117.9984871,
+        "lat": 33.8767033,
+        "district": "2",
+        "id": "7af0dce832196955b733"
+      },
+      {
+        "label": "1 Centerstone Cir",
+        "city": "Buena Park",
+        "zip": "90620",
+        "lon": -117.9872346,
+        "lat": 33.8501283,
+        "district": "3",
+        "id": "2e4cc18b65b5dc9abdf0"
+      },
+      {
+        "label": "1 Lincoln Ct",
+        "city": "Buena Park",
+        "zip": "90620",
+        "lon": -118.0236492,
+        "lat": 33.8324441,
+        "district": "4",
+        "id": "3ff7655cc18d06a1edd7"
+      },
+      {
+        "label": "18 W Revell Cir",
+        "city": "Buena Park",
+        "zip": "90620",
+        "lon": -118.0186749,
+        "lat": 33.8590815,
+        "district": "5",
+        "id": "f33a2ceae8f07d256b67"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "buena-park",
+      "id": "logo",
+      "path": "/branding/agencies/buena-park.webp",
+      "source": "https://www.buenapark.com/_assets_/images/logo.png",
+      "sourceSize": [
+        280,
+        280
+      ]
+    },
+    {
+      "agency": "buena-park",
+      "id": "joyce-ahn",
+      "path": "/portraits/buena-park/joyce-ahn.webp",
+      "source": "https://www.buenapark.com/departments/City%20Clerks/Joyce%20Ahn%20update%20photo%202025.jpg?t=202603241141460",
+      "sourceSize": [
+        2000,
+        3000
+      ]
+    },
+    {
+      "agency": "buena-park",
+      "id": "carlos-franco",
+      "path": "/portraits/buena-park/carlos-franco.webp",
+      "source": "https://www.buenapark.com/Carlos%20Franco.jpeg?t=202603241141030",
+      "sourceSize": [
+        2000,
+        3000
+      ]
+    },
+    {
+      "agency": "buena-park",
+      "id": "susan-sonne",
+      "path": "/portraits/buena-park/susan-sonne.webp",
+      "source": "https://www.buenapark.com/Susan%20Sonne%20-%20IMG_5608_resized.jpg?t=202603241141150",
+      "sourceSize": [
+        2000,
+        3000
+      ]
+    },
+    {
+      "agency": "buena-park",
+      "id": "lamiya-hoque",
+      "path": "/portraits/buena-park/lamiya-hoque.webp",
+      "source": "https://www.buenapark.com/Lamiya%20Hoque%20%20Cropped.jpg?t=202603241140530",
+      "sourceSize": [
+        2000,
+        3000
+      ]
+    },
+    {
+      "agency": "buena-park",
+      "id": "brandon-schooner",
+      "path": "/portraits/buena-park/brandon-schooner.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a23592e8688705363ce5b93/a74636eb-89c8-4eff-b1e5-066a4411f26a/DSC03414.jpg",
+      "sourceSize": [
+        2500,
+        1667
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the annual mayor and vice mayor/mayor pro tem selections after the council organizational meeting; preview currently labels each district representative Councilmember.",
+    "Replace the incoming District 5 portrait with the city headshot and add the published city email when available. No campaign email is displayed.",
+    "Agency approval of layout, photo crops, and final contact details is required before public launch."
+  ],
+  "uncontestedDistrict1Source": "https://www.buenapark.com/city_departments/city_clerk/elections_and_voter_services/index.php",
+  "boundaryCorroboration": "https://maps.buenapark.com/portal/apps/webappviewer/index.html?id=6d979defa0c943feb259f7daa5192801"
+}
