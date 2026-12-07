@@ -20,6 +20,15 @@ export type BoundaryAgency = {
   parts?: Partial<Record<string, number>>;
   overlaps?: { districts: string[]; squareMeters: number }[];
   mapSha256?: string;
+  schoolExteriorReview?: {
+    verified: boolean;
+    currentMapSha256?: string | null;
+    sourceYear: string;
+    toleranceMeters: number;
+    maxBoundarySeparationMeters?: number | null;
+    overlapPercent?: number | null;
+    reason: string;
+  };
 };
 export type BoundaryDirectoryEntry = {
   id: string;
@@ -30,7 +39,14 @@ export type BoundaryDirectoryEntry = {
   boundaryId: string;
   boundaryDistrictCount: number;
   boundaryNeedsReview: boolean;
+  caOfficial?: boolean;
 };
+export function hasVerifiedSchoolExterior(agency: BoundaryAgency) {
+  const review = agency.schoolExteriorReview;
+  return agency.category === 'School districts' && agency.mapAvailable &&
+    review?.verified === true && !!agency.mapSha256 &&
+    review.currentMapSha256 === agency.mapSha256;
+}
 export function boundaryStatus(agency: BoundaryAgency) {
   return !agency.mapAvailable
     ? 'Source review needed'

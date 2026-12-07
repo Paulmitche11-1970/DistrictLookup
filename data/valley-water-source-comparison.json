@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-06",
+  "rpFile": "boundaries/santa-clara-valley-water-district.json.gz",
+  "officialFile": "reference-gis/valley-water-official-director-districts-20261206.geojson.gz",
+  "districts": [
+    {
+      "district": "1",
+      "overlapPercent": 99.98949759317112,
+      "symmetricDifferenceSquareMeters": 242535.00431670362,
+      "maxBoundarySeparationMeters": 1.28145920638431
+    },
+    {
+      "district": "2",
+      "overlapPercent": 99.93518424197669,
+      "symmetricDifferenceSquareMeters": 46421.16145867434,
+      "maxBoundarySeparationMeters": 1.282663033703374
+    },
+    {
+      "district": "3",
+      "overlapPercent": 99.9685903144665,
+      "symmetricDifferenceSquareMeters": 63778.75798835887,
+      "maxBoundarySeparationMeters": 1.2830281133452157
+    },
+    {
+      "district": "4",
+      "overlapPercent": 99.93455851410309,
+      "symmetricDifferenceSquareMeters": 63486.34015997139,
+      "maxBoundarySeparationMeters": 1.2826091097174035
+    },
+    {
+      "district": "5",
+      "overlapPercent": 99.9412676332041,
+      "symmetricDifferenceSquareMeters": 67594.57908250028,
+      "maxBoundarySeparationMeters": 1.2834684892772281
+    },
+    {
+      "district": "6",
+      "overlapPercent": 99.93239035429488,
+      "symmetricDifferenceSquareMeters": 45032.2393834595,
+      "maxBoundarySeparationMeters": 1.2817680190805358
+    },
+    {
+      "district": "7",
+      "overlapPercent": 99.97010577336984,
+      "symmetricDifferenceSquareMeters": 153991.22364966446,
+      "maxBoundarySeparationMeters": 1.2843759520330444
+    }
+  ],
+  "officialOverlapsOverOneSquareMeter": [],
+  "decision": "Retain both sources; review differences before replacing the RP map. No live lookup geography changed."
+}

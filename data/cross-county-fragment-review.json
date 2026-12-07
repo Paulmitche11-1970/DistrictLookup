@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cerritos-community-college-district",
+    "district": "4",
+    "fragmentAreaSquareMeters": 5266.549608225834,
+    "addedSquareMeters": 876.7448601847886,
+    "coveragePercent": 99.99998659821281,
+    "note": "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 4. Added 876.74 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
+  },
+  {
+    "id": "riverside-county-board-of-education",
+    "district": "7",
+    "fragmentAreaSquareMeters": 760985.4463721213,
+    "addedSquareMeters": 701231.9583452896,
+    "coveragePercent": 99.99997928572708,
+    "note": "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 7. Added 701,231.96 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
+  }
+]

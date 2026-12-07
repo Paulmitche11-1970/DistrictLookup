@@ -1,6 +1,7 @@
 import inventory from '../data/boundaries/index.json';
 
 import type { BoundaryAgency, BoundaryDirectoryEntry } from './boundary-model';
+import { hasVerifiedSchoolExterior } from './boundary-model';
 export type { BoundaryAgency } from './boundary-model';
 export const boundaryAgencies: BoundaryAgency[] = inventory.agencies;
 export const boundaryCategories = inventory.categories;
@@ -31,6 +32,7 @@ export const boundaryDirectoryEntries: BoundaryDirectoryEntry[] =
     boundaryId: a.id,
     boundaryDistrictCount: a.districts.length,
     boundaryNeedsReview: a.status !== 'imported',
+    caOfficial: hasVerifiedSchoolExterior(a),
   }));
 export function boundaryFor(id: string) {
   return boundaryAgencies.find((agency) => agency.id === id);

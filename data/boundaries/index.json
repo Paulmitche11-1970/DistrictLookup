@@ -25,13 +25,12 @@
       "needs-source-review": 5
     },
     "County education boards": {
-      "imported": 4,
-      "imported-needs-review": 3,
-      "needs-source-review": 1
+      "imported": 5,
+      "imported-needs-review": 3
     },
     "Community colleges": {
-      "imported-needs-review": 12,
-      "imported": 17,
+      "imported-needs-review": 13,
+      "imported": 16,
       "needs-source-review": 1
     },
     "Special districts": {
@@ -80,7 +79,28 @@
       },
       "overlaps": [],
       "mapSha256": "177b3a4e6223e4667a312912bb9dfaa5aa641b4514df244c5cf7e10e770f3e86",
-      "compressedBytes": 13557
+      "compressedBytes": 13557,
+      "schoolExteriorReview": {
+        "id": "belmont-redwood-shores-school-district",
+        "name": "Belmont-Redwood Shores School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Belmont-Redwood Shores Elementary",
+        "stateCounty": "San Mateo",
+        "cdsCode": "41688660000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 57.70895854,
+        "maxBoundarySeparationMeters": 4960.313,
+        "symmetricDifferenceSquareMeters": 23019212.596,
+        "differenceBeyondToleranceSquareMeters": 22854347.49,
+        "currentMapSha256": "177b3a4e6223e4667a312912bb9dfaa5aa641b4514df244c5cf7e10e770f3e86",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "central-unified-school-district",
@@ -124,7 +144,28 @@
       },
       "overlaps": [],
       "mapSha256": "dfb708f5d4fa66c575e4a0c134d5a557c901281ea8b6a2b3f968760f50497680",
-      "compressedBytes": 32640
+      "compressedBytes": 32640,
+      "schoolExteriorReview": {
+        "id": "central-unified-school-district",
+        "name": "Central Unified School District",
+        "status": "verified",
+        "verified": true,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Central Unified",
+        "stateCounty": "Fresno",
+        "cdsCode": "10739650000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 99.96909731,
+        "maxBoundarySeparationMeters": 1.265,
+        "symmetricDifferenceSquareMeters": 69228.24,
+        "differenceBeyondToleranceSquareMeters": 0.0,
+        "currentMapSha256": "dfb708f5d4fa66c575e4a0c134d5a557c901281ea8b6a2b3f968760f50497680",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Full exterior aligns within five meters and at least 99.9% area overlap."
+      }
     },
     {
       "id": "clay-joint-elementary-school-district",
@@ -162,7 +203,28 @@
       },
       "overlaps": [],
       "mapSha256": "fb99dbb8eb447e540903159bc2a4bb28299ec102ac9c5db80acb8dffe76fb98a",
-      "compressedBytes": 2208
+      "compressedBytes": 2208,
+      "schoolExteriorReview": {
+        "id": "clay-joint-elementary-school-district",
+        "name": "Clay Joint Elementary School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Clay Joint Elementary",
+        "stateCounty": "Fresno",
+        "cdsCode": "10621090000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 98.70671098,
+        "maxBoundarySeparationMeters": 31.773,
+        "symmetricDifferenceSquareMeters": 177603.887,
+        "differenceBeyondToleranceSquareMeters": 105930.026,
+        "currentMapSha256": "fb99dbb8eb447e540903159bc2a4bb28299ec102ac9c5db80acb8dffe76fb98a",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "dry-creek-joint-elementary-school-district",
@@ -204,7 +266,28 @@
       },
       "overlaps": [],
       "mapSha256": "b7c5c9884bd56e8e04460145140577b2339d3ec6472cdb740ea5e35abba3dd8c",
-      "compressedBytes": 6016
+      "compressedBytes": 6016,
+      "schoolExteriorReview": {
+        "id": "dry-creek-joint-elementary-school-district",
+        "name": "Dry Creek Joint Elementary School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Dry Creek Joint Elementary",
+        "stateCounty": "Placer",
+        "cdsCode": "31668030000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 97.11906665,
+        "maxBoundarySeparationMeters": 499.031,
+        "symmetricDifferenceSquareMeters": 1066649.601,
+        "differenceBeyondToleranceSquareMeters": 986389.585,
+        "currentMapSha256": "b7c5c9884bd56e8e04460145140577b2339d3ec6472cdb740ea5e35abba3dd8c",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "lompoc-unified-school-district",
@@ -244,7 +327,28 @@
       },
       "overlaps": [],
       "mapSha256": "358345123c5679ab1851bc2caa9589db03c8652ecb907cce09bc204c7cc5efcd",
-      "compressedBytes": 37765
+      "compressedBytes": 37765,
+      "schoolExteriorReview": {
+        "id": "lompoc-unified-school-district",
+        "name": "Lompoc Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Lompoc Unified",
+        "stateCounty": "Santa Barbara",
+        "cdsCode": "42692290000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 97.7480152,
+        "maxBoundarySeparationMeters": 2359.338,
+        "symmetricDifferenceSquareMeters": 17667721.981,
+        "differenceBeyondToleranceSquareMeters": 17169783.008,
+        "currentMapSha256": "358345123c5679ab1851bc2caa9589db03c8652ecb907cce09bc204c7cc5efcd",
+        "stateBoundaryUpdateNote": "SY 2019-20 Boundary Adjustment/Correction",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "new-haven-unified-school-district",
@@ -284,7 +388,28 @@
       },
       "overlaps": [],
       "mapSha256": "ce1f53cd2e964bc46ae7ec3b3e75dd1b4ebad13bad90d3e333436a83c5e6cb72",
-      "compressedBytes": 10962
+      "compressedBytes": 10962,
+      "schoolExteriorReview": {
+        "id": "new-haven-unified-school-district",
+        "name": "New Haven Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "New Haven Unified",
+        "stateCounty": "Alameda",
+        "cdsCode": "01612420000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 74.60829518,
+        "maxBoundarySeparationMeters": 4804.452,
+        "symmetricDifferenceSquareMeters": 18547625.888,
+        "differenceBeyondToleranceSquareMeters": 18477167.066,
+        "currentMapSha256": "ce1f53cd2e964bc46ae7ec3b3e75dd1b4ebad13bad90d3e333436a83c5e6cb72",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "placer-union-high-school-district",
@@ -324,7 +449,28 @@
       },
       "overlaps": [],
       "mapSha256": "0f55e0545eb8bd8411778fead3752002450bc9f31faf7a4d64c56b7c99051cb2",
-      "compressedBytes": 115438
+      "compressedBytes": 115438,
+      "schoolExteriorReview": {
+        "id": "placer-union-high-school-district",
+        "name": "Placer Union High School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Placer Union High",
+        "stateCounty": "Placer",
+        "cdsCode": "31668940000000",
+        "stateDistrictType": "High",
+        "overlapPercent": 99.96542281,
+        "maxBoundarySeparationMeters": 298.272,
+        "symmetricDifferenceSquareMeters": 769536.699,
+        "differenceBeyondToleranceSquareMeters": 419985.394,
+        "currentMapSha256": "0f55e0545eb8bd8411778fead3752002450bc9f31faf7a4d64c56b7c99051cb2",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "riverdale-joint-unified-school-district",
@@ -368,7 +514,28 @@
       },
       "overlaps": [],
       "mapSha256": "dc15f7ca57502d66f99d31480c79608e38ae579aff899445a626abe2ae73a097",
-      "compressedBytes": 22801
+      "compressedBytes": 22801,
+      "schoolExteriorReview": {
+        "id": "riverdale-joint-unified-school-district",
+        "name": "Riverdale Joint Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Riverdale Joint Unified",
+        "stateCounty": "Fresno",
+        "cdsCode": "10754080000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 96.99927241,
+        "maxBoundarySeparationMeters": 6789.244,
+        "symmetricDifferenceSquareMeters": 27688818.191,
+        "differenceBeyondToleranceSquareMeters": 26831509.676,
+        "currentMapSha256": "dc15f7ca57502d66f99d31480c79608e38ae579aff899445a626abe2ae73a097",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "roseville-city-school-district",
@@ -408,7 +575,28 @@
       },
       "overlaps": [],
       "mapSha256": "750b819d04ed9ddd031fb3adfeca4fbd9448c54bb7bb263e0c115a9de20819e8",
-      "compressedBytes": 23465
+      "compressedBytes": 23465,
+      "schoolExteriorReview": {
+        "id": "roseville-city-school-district",
+        "name": "Roseville City School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Roseville City",
+        "stateCounty": "Placer",
+        "cdsCode": "31669100000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.36057485,
+        "maxBoundarySeparationMeters": 304.217,
+        "symmetricDifferenceSquareMeters": 707393.168,
+        "differenceBeyondToleranceSquareMeters": 518240.616,
+        "currentMapSha256": "750b819d04ed9ddd031fb3adfeca4fbd9448c54bb7bb263e0c115a9de20819e8",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "alameda-county-board-of-education",
@@ -587,11 +775,11 @@
       "id": "orange-county-office-of-education",
       "name": "Orange County Office of Education",
       "category": "County education boards",
-      "status": "needs-source-review",
-      "mapAvailable": false,
-      "source": "Orange County Office of Education/2021 Adopted OC COE Shape Hand Drawn by Vance/2021 Adopted OC COE Plan Hand Drawn by Vance.shp",
-      "shapefile": "2021 Adopted OC COE Plan Hand Drawn by Vance.shp",
-      "selectionNote": "Earlier hand-drawn plan conflicts with both the current Registrar download and the agency-linked 9B V2 map. Retained on disk for audit; disabled for import pending reconciliation.",
+      "status": "imported",
+      "mapAvailable": true,
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/OCBOE/Board_of_Education.zip",
+      "shapefile": "Board_of_Education — County Board of Education",
+      "selectionNote": "Selected current Registrar map through the Orange County Board of Education website Trustee Areas link (ocbe.us → ocvote.gov/maps-and-gis). User confirmed prior RP alternatives related to potential litigation must not control this project. Historical 9B V2 committee link retained as background only.",
       "districts": [
         "1",
         "2",
@@ -599,32 +787,36 @@
         "4",
         "5"
       ],
-      "districtField": "DISTRICT",
-      "sourceRecords": 6,
-      "excludedRecords": 1,
+      "districtField": "District",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
       "warnings": [
-        "This county map differs from the RP source and/or agency-linked map; source reconciliation remains open.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Prepare current trustees, district assignments, photos, branding and local address coverage before client preview."
       ],
       "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:3857",
       "bounds": [
-        -118.117803,
-        33.383629,
-        -117.412987,
-        33.947636
+        -118.11976522499998,
+        33.38693620200007,
+        -117.41282726599997,
+        33.94762974200006
       ],
       "parts": {
-        "1": 2,
+        "1": 1,
         "2": 1,
         "3": 1,
-        "4": 2,
+        "4": 1,
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "8e3c20c5f08ba31c401a783dacc84a9ed02e892776d5223d814c9f2ccce1a089",
-      "compressedBytes": 83111
+      "mapSha256": "9942d6a6cf3fee9894d1916352607eee428e298e80371bb20540a5eede7bf7a8",
+      "compressedBytes": 183992,
+      "officialSourceChain": [
+        "https://www.ocbe.us/",
+        "https://ocvote.gov/maps-and-gis",
+        "https://ocvote.gov/bin/maps/shapefiles/zip/OCBOE/Board_of_Education.zip"
+      ]
     },
     {
       "id": "riverside-county-board-of-education",
@@ -634,7 +826,7 @@
       "mapAvailable": true,
       "source": "Riverside BOE/FROM THE COUNTY SHAPES/Riverside COE Draft Plan 3 final adopted.shp",
       "shapefile": "Riverside COE Draft Plan 3 final adopted.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 7. Added 701,231.96 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch.",
       "districts": [
         "1",
         "2",
@@ -649,7 +841,8 @@
       "excludedRecords": 1,
       "warnings": [
         "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup."
+        "The source has population in an unassigned feature. Resolve coverage before address lookup.",
+        "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 7. Added 701,231.96 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
       ],
       "localRosterCount": 7,
       "currentAdoptionVerified": false,
@@ -670,8 +863,18 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "76420cff4720651fb65ff3f2fe77f966512643b352c052100c4d37799eae4ce9",
-      "compressedBytes": 119953
+      "mapSha256": "de9c05ca1f93d1f031135acc76b075433251c2ee412e1870331fd91a0bcd08a6",
+      "compressedBytes": 119914,
+      "supplementalSources": [
+        {
+          "source": "https://ocvote.gov/bin/maps/shapefiles/",
+          "district": "7",
+          "file": "supplemental/riverside-county-board-of-education-orange-county-fragment.json.gz",
+          "sha256": "e35b56935e667d4459cbf6ad8096b659a67ce8cf861b7b9ad426c2854d11426c",
+          "addedSquareMeters": 701231.958,
+          "originalRpFile": "supplemental/riverside-county-board-of-education-original-rp.json.gz"
+        }
+      ]
     },
     {
       "id": "san-luis-obispo-county-board-of-education",
@@ -850,11 +1053,11 @@
       "id": "cerritos-community-college-district",
       "name": "Cerritos Community College District",
       "category": "Community colleges",
-      "status": "imported",
+      "status": "imported-needs-review",
       "mapAvailable": true,
       "source": "Cerritos CCD/Cerritos CCD Final Plan/Cerritos CCD Final Plan Shapefile/Cerritos CCD Final Plan.shp",
       "shapefile": "Cerritos CCD Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 4. Added 876.74 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch.",
       "districts": [
         "1",
         "2",
@@ -867,7 +1070,9 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 4. Added 876.74 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
+      ],
       "localRosterCount": 7,
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
@@ -887,8 +1092,18 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "7b8dd92766e2713ac64d85b143610fdbfbabe4b34731dafca0f327e130375d88",
-      "compressedBytes": 17084
+      "mapSha256": "bba2c96cc2a53447d847ca77f7e9db0c1274deb6dfd728b2b0101f9a47badf87",
+      "compressedBytes": 17477,
+      "supplementalSources": [
+        {
+          "source": "https://ocvote.gov/bin/maps/shapefiles/",
+          "district": "4",
+          "file": "supplemental/cerritos-community-college-district-orange-county-fragment.json.gz",
+          "sha256": "d6fbf7ab73891017a11cf70801757cefe4410f59f3de4c3a74afcba464091713",
+          "addedSquareMeters": 876.745,
+          "originalRpFile": "supplemental/cerritos-community-college-district-original-rp.json.gz"
+        }
+      ]
     },
     {
       "id": "compton-community-college-district",
@@ -4255,7 +4470,7 @@
       "sourceRecords": 6,
       "excludedRecords": 0,
       "warnings": [
-        "This county map differs from the RP source and/or agency-linked map; source reconciliation remains open."
+        "RP and Registrar linework differ, but no public address point was found in the discrepancy areas; 1,253 candidate points checked including a 15 m surrounding buffer. Preserve RP geometry; verify installed council and local addresses before preview."
       ],
       "localRosterCount": 0,
       "currentAdoptionVerified": false,
@@ -4276,7 +4491,33 @@
       },
       "overlaps": [],
       "mapSha256": "78d7b66c17377c4d02c3dd6b800b733096d31f5353e66c61f4e2ef63e12db3f3",
-      "compressedBytes": 15934
+      "compressedBytes": 15934,
+      "addressImpactReview": {
+        "checkedAt": "2026-12-06",
+        "addressSource": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+        "candidateAddressRecordsChecked": 1253,
+        "query": "Every RP-vs-OC discrepancy polygon plus a 15m buffer, not the whole city address inventory",
+        "affectedRecords": 0,
+        "kinds": {},
+        "uniqueAddressUnitCity": 0,
+        "maxSeparation": {
+          "meters": 47.88396698465849,
+          "ward": "4",
+          "from": "OC",
+          "to": "RP",
+          "coordinates": [
+            [
+              -117.8681209911969,
+              33.691658930534665
+            ],
+            [
+              -117.867728,
+              33.69193899999999
+            ]
+          ]
+        },
+        "byAssignment": {}
+      }
     },
     {
       "id": "santa-rosa",
@@ -6043,7 +6284,28 @@
         33.7901445891634,
         -117.86422992147575,
         33.863185632564885
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "anaheim-elementary-school-district",
+        "name": "Anaheim Elementary School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Anaheim Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30664230000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.71750072,
+        "maxBoundarySeparationMeters": 154.49,
+        "symmetricDifferenceSquareMeters": 155726.442,
+        "differenceBeyondToleranceSquareMeters": 79328.739,
+        "currentMapSha256": "67d0cc344b4216acf12e122eb67ade5a4ce7ded824bd707651d13af65cb66e49",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "buena-park-school-district",
@@ -6086,7 +6348,28 @@
         33.8466515681287,
         -117.97621658446859,
         33.90281458733813
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "buena-park-school-district",
+        "name": "Buena Park School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Buena Park Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30664560000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.50944404,
+        "maxBoundarySeparationMeters": 137.116,
+        "symmetricDifferenceSquareMeters": 91828.843,
+        "differenceBeyondToleranceSquareMeters": 60823.16,
+        "currentMapSha256": "56f4b0216c3703933d58034924e61127666760dc35e2c54bcd73b76d14da4b4f",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "centralia-school-district",
@@ -6129,7 +6412,28 @@
         33.824450486162334,
         -117.98047757144059,
         33.85425756594986
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "centralia-school-district",
+        "name": "Centralia School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Centralia Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30664720000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.62050655,
+        "maxBoundarySeparationMeters": 36.146,
+        "symmetricDifferenceSquareMeters": 56958.855,
+        "differenceBeyondToleranceSquareMeters": 16720.934,
+        "currentMapSha256": "e734e19b1f458168eb8a97ff59612d3f6b558532d387db887d71711d9d809f76",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "cypress-school-district",
@@ -6173,7 +6477,28 @@
         33.79565951506298,
         -118.01941658983809,
         33.849918578499576
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "cypress-school-district",
+        "name": "Cypress School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Cypress Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30664800000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 98.94411743,
+        "maxBoundarySeparationMeters": 386.806,
+        "symmetricDifferenceSquareMeters": 171977.456,
+        "differenceBeyondToleranceSquareMeters": 125724.495,
+        "currentMapSha256": "3d4589dfe943342ee4ff07b25ae2531eb52d9f46d51aa2900907c0a041855743",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "fullerton-school-district",
@@ -6216,7 +6541,28 @@
         33.854130278966736,
         -117.88017438355827,
         33.917398611025796
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "fullerton-school-district",
+        "name": "Fullerton School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Fullerton Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30665060000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.55801615,
+        "maxBoundarySeparationMeters": 154.49,
+        "symmetricDifferenceSquareMeters": 228836.516,
+        "differenceBeyondToleranceSquareMeters": 155043.835,
+        "currentMapSha256": "db81a42f3c532b867a759eaa00cc03853f491a276b8fbc5a04889bb60640f7d9",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "huntington-beach-city-school-district",
@@ -6259,7 +6605,28 @@
         33.62929178061733,
         -117.94616014982127,
         33.7263826699107
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "huntington-beach-city-school-district",
+        "name": "Huntington Beach City School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Huntington Beach City Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30665300000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 96.15685697,
+        "maxBoundarySeparationMeters": 434.878,
+        "symmetricDifferenceSquareMeters": 1398351.119,
+        "differenceBeyondToleranceSquareMeters": 1258388.588,
+        "currentMapSha256": "bf1dea93199368e7d302ab4e19e34624747549697a0470b8240329e58452e024",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "la-habra-city-school-district",
@@ -6302,7 +6669,28 @@
         33.90640458782995,
         -117.91563659212454,
         33.94608960440516
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "la-habra-city-school-district",
+        "name": "La Habra City School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "La Habra City Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30665630000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.2120785,
+        "maxBoundarySeparationMeters": 236.096,
+        "symmetricDifferenceSquareMeters": 137177.594,
+        "differenceBeyondToleranceSquareMeters": 111640.395,
+        "currentMapSha256": "6d58207ba989b2e0d9bd0ed5f730b01bec8495d7c859cdef95e6c29fbfe45cfe",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "lowell-joint-school-district",
@@ -6332,7 +6720,29 @@
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:3857",
       "parts": {},
-      "overlaps": []
+      "overlaps": [],
+      "schoolExteriorReview": {
+        "id": "lowell-joint-school-district",
+        "name": "Lowell Joint School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "candidateOnly": true,
+        "stateDistrictName": "Lowell Joint",
+        "stateCounty": "Orange",
+        "cdsCode": "30647660000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 19.80573649,
+        "maxBoundarySeparationMeters": 4689.582,
+        "symmetricDifferenceSquareMeters": 19702248.526,
+        "differenceBeyondToleranceSquareMeters": 19666558.36,
+        "currentMapSha256": null,
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "magnolia-school-district",
@@ -6375,7 +6785,28 @@
         33.80291958436559,
         -117.95887744209337,
         33.846901586266824
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "magnolia-school-district",
+        "name": "Magnolia School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Magnolia Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30665890000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.47528238,
+        "maxBoundarySeparationMeters": 15.773,
+        "symmetricDifferenceSquareMeters": 71183.416,
+        "differenceBeyondToleranceSquareMeters": 33144.525,
+        "currentMapSha256": "02205a6749c42704bafd56d1fda4e843f59c400bfc8ada09415d803533498873",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "ocean-view-school-district",
@@ -6418,7 +6849,28 @@
         33.6935666674989,
         -117.96711828377765,
         33.739849614671286
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "ocean-view-school-district",
+        "name": "Ocean View School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Ocean View",
+        "stateCounty": "Orange",
+        "cdsCode": "30666130000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.51842595,
+        "maxBoundarySeparationMeters": 1666.294,
+        "symmetricDifferenceSquareMeters": 172640.638,
+        "differenceBeyondToleranceSquareMeters": 99502.937,
+        "currentMapSha256": "b2435c9bbaa1deaeb73956e68f45d96d14acd4b69a178041d0dfab59d94f33f1",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "savanna-school-district",
@@ -6461,7 +6913,28 @@
         33.8028145595363,
         -117.99103150491284,
         33.82476286639984
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "savanna-school-district",
+        "name": "Savanna School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Savanna Elementary",
+        "stateCounty": "Orange",
+        "cdsCode": "30666960000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.0087626,
+        "maxBoundarySeparationMeters": 21.365,
+        "symmetricDifferenceSquareMeters": 59972.476,
+        "differenceBeyondToleranceSquareMeters": 27207.42,
+        "currentMapSha256": "c0cf318c35cb8be2f0abc7aba8296727ee6f1d5bd547e12f5cb9a224c32f1d6f",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "westminster-school-district",
@@ -6504,7 +6977,28 @@
         33.73713961807822,
         -117.97215733485487,
         33.77409854898307
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "westminster-school-district",
+        "name": "Westminster School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Westminster",
+        "stateCounty": "Orange",
+        "cdsCode": "30667460000000",
+        "stateDistrictType": "Elementary",
+        "overlapPercent": 99.78774073,
+        "maxBoundarySeparationMeters": 30.083,
+        "symmetricDifferenceSquareMeters": 54974.695,
+        "differenceBeyondToleranceSquareMeters": 9751.206,
+        "currentMapSha256": "fa1c49e5358d0eb7425b99e58a2c14c15ca24037e78ff6c5b47b194b5c6fe692",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "anaheim-union-high-school-district",
@@ -6548,7 +7042,28 @@
         33.790139743000054,
         -117.86421781599995,
         33.86318077900006
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "anaheim-union-high-school-district",
+        "name": "Anaheim Union High School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Anaheim Union High",
+        "stateCounty": "Orange",
+        "cdsCode": "30664310000000",
+        "stateDistrictType": "High",
+        "overlapPercent": 99.67120935,
+        "maxBoundarySeparationMeters": 387.932,
+        "symmetricDifferenceSquareMeters": 348366.303,
+        "differenceBeyondToleranceSquareMeters": 207601.283,
+        "currentMapSha256": "db21a7b5f37bef600b6e97289c3d1ee9409f6e28eb80324d00bc14aa3e3b4b2f",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "fullerton-joint-union-high-school-district",
@@ -6580,7 +7095,29 @@
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
       "parts": {},
-      "overlaps": []
+      "overlaps": [],
+      "schoolExteriorReview": {
+        "id": "fullerton-joint-union-high-school-district",
+        "name": "Fullerton Joint Union High School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "candidateOnly": true,
+        "stateDistrictName": "Fullerton Joint Union High",
+        "stateCounty": "Orange",
+        "cdsCode": "30665140000000",
+        "stateDistrictType": "High",
+        "overlapPercent": 82.38815826,
+        "maxBoundarySeparationMeters": 3370.729,
+        "symmetricDifferenceSquareMeters": 19774489.364,
+        "differenceBeyondToleranceSquareMeters": 19641066.167,
+        "currentMapSha256": null,
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "huntington-beach-union-high-school-district",
@@ -6625,7 +7162,29 @@
           ],
           "squareMeters": 36.37470411031742
         }
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "huntington-beach-union-high-school-district",
+        "name": "Huntington Beach Union High School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "candidateOnly": true,
+        "stateDistrictName": "Huntington Beach Union High",
+        "stateCounty": "Orange",
+        "cdsCode": "30665480000000",
+        "stateDistrictType": "High",
+        "overlapPercent": 97.79333105,
+        "maxBoundarySeparationMeters": 3864.163,
+        "symmetricDifferenceSquareMeters": 2604637.925,
+        "differenceBeyondToleranceSquareMeters": 2398564.966,
+        "currentMapSha256": null,
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "abc-unified-school-district",
@@ -6652,7 +7211,29 @@
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
       "parts": {},
-      "overlaps": []
+      "overlaps": [],
+      "schoolExteriorReview": {
+        "id": "abc-unified-school-district",
+        "name": "ABC Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "candidateOnly": true,
+        "stateDistrictName": "ABC Unified",
+        "stateCounty": "Los Angeles",
+        "cdsCode": "19642120000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 6.081e-05,
+        "maxBoundarySeparationMeters": 9053.597,
+        "symmetricDifferenceSquareMeters": 39325957.037,
+        "differenceBeyondToleranceSquareMeters": 39323730.435,
+        "currentMapSha256": null,
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "brea-olinda-unified-school-district",
@@ -6696,7 +7277,28 @@
         33.90602479100005,
         -117.76607103299995,
         33.94687275900003
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "brea-olinda-unified-school-district",
+        "name": "Brea Olinda Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Brea-Olinda Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30664490000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 99.78469575,
+        "maxBoundarySeparationMeters": 1426.514,
+        "symmetricDifferenceSquareMeters": 113019.527,
+        "differenceBeyondToleranceSquareMeters": 40407.49,
+        "currentMapSha256": "01c22982c607fe7a8ed9ed53a66ee3a33054866ab74072192342e6d6f64e19e0",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "capistrano-unified-school-district",
@@ -6745,7 +7347,28 @@
         33.38693620200007,
         -117.46108525099999,
         33.64827049100006
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "capistrano-unified-school-district",
+        "name": "Capistrano Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Capistrano Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30664640000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 99.35081189,
+        "maxBoundarySeparationMeters": 4553.578,
+        "symmetricDifferenceSquareMeters": 2663687.526,
+        "differenceBeyondToleranceSquareMeters": 2249838.362,
+        "currentMapSha256": "8df56b48834633029502d86a1d28d8eb5f06a590a045fba535306f8d2bd6f923",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "garden-grove-unified-school-district",
@@ -6788,7 +7411,28 @@
         33.70185790900007,
         -117.88959416599994,
         33.80640568300004
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "garden-grove-unified-school-district",
+        "name": "Garden Grove Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Garden Grove Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30665220000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 99.47248946,
+        "maxBoundarySeparationMeters": 69.518,
+        "symmetricDifferenceSquareMeters": 396389.278,
+        "differenceBeyondToleranceSquareMeters": 242422.345,
+        "currentMapSha256": "bdc07c3d702d3fe1bf15dd48334cdf59717f38d13540f321f9e72d7560c70df2",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "irvine-unified-school-district",
@@ -6832,7 +7476,28 @@
         33.601663452000025,
         -117.66071885299999,
         33.75489502900007
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "irvine-unified-school-district",
+        "name": "Irvine Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Irvine Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30736500000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 99.20320854,
+        "maxBoundarySeparationMeters": 2421.286,
+        "symmetricDifferenceSquareMeters": 1266590.621,
+        "differenceBeyondToleranceSquareMeters": 1031986.613,
+        "currentMapSha256": "6e7443f56ea7882c731090143c827d5148890155f3fea92942c1d86c1fc79282",
+        "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "los-alamitos-unified-school-district",
@@ -6876,7 +7541,28 @@
         33.72307082200007,
         -118.04144552499997,
         33.81963924100006
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "los-alamitos-unified-school-district",
+        "name": "Los Alamitos Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Los Alamitos Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30739240000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 98.68817566,
+        "maxBoundarySeparationMeters": 769.277,
+        "symmetricDifferenceSquareMeters": 573302.759,
+        "differenceBeyondToleranceSquareMeters": 484350.985,
+        "currentMapSha256": "d1d8c8b811b9636c1b861f3d790c408ab17d72f63fe52ce667fc1a38393e29fd",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "newport-mesa-unified-school-district",
@@ -6923,7 +7609,28 @@
         33.57722920600003,
         -117.79603646999999,
         33.70208793300003
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "newport-mesa-unified-school-district",
+        "name": "Newport-Mesa Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Newport-Mesa Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30665970000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 98.19492328,
+        "maxBoundarySeparationMeters": 776.543,
+        "symmetricDifferenceSquareMeters": 1867262.538,
+        "differenceBeyondToleranceSquareMeters": 1635304.41,
+        "currentMapSha256": "ab9bd57c988b6cae7ee0d2e9df0778ba41ba793fe0477eb7ddcd52b2dce187d8",
+        "stateBoundaryUpdateNote": "SY 2017-18 Boundary Adjustment/Correction",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "orange-unified-school-district",
@@ -6971,7 +7678,28 @@
         33.68359750800005,
         -117.44807695999998,
         33.87872488000005
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "orange-unified-school-district",
+        "name": "Orange Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Orange Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30666210000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 98.86132052,
+        "maxBoundarySeparationMeters": 759.482,
+        "symmetricDifferenceSquareMeters": 4374887.124,
+        "differenceBeyondToleranceSquareMeters": 3942266.61,
+        "currentMapSha256": "71dd57aa09775235c88ee92757f8d88f9fc469a67969c61c9a9e7766953f8296",
+        "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "placentia-yorba-linda-unified-school-district",
@@ -7016,7 +7744,28 @@
         33.83563126400003,
         -117.67161050499999,
         33.933983795000074
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "placentia-yorba-linda-unified-school-district",
+        "name": "Placentia-Yorba Linda Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Placentia-Yorba Linda Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30666470000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 98.31878594,
+        "maxBoundarySeparationMeters": 336.651,
+        "symmetricDifferenceSquareMeters": 1740568.892,
+        "differenceBeyondToleranceSquareMeters": 1539639.207,
+        "currentMapSha256": "919cfcc33108096f0a7723a1d30ee12187a592ae94f4a8d08e8235c4d631e738",
+        "stateBoundaryUpdateNote": "SY 2011-12 Boundary Adjustment/Correction",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "rowland-unified-school-district",
@@ -7043,7 +7792,29 @@
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
       "parts": {},
-      "overlaps": []
+      "overlaps": [],
+      "schoolExteriorReview": {
+        "id": "rowland-unified-school-district",
+        "name": "Rowland Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "candidateOnly": true,
+        "stateDistrictName": "Rowland Unified",
+        "stateCounty": "Los Angeles",
+        "cdsCode": "19734520000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 0.10969255,
+        "maxBoundarySeparationMeters": 11891.915,
+        "symmetricDifferenceSquareMeters": 63749674.617,
+        "differenceBeyondToleranceSquareMeters": 63742992.979,
+        "currentMapSha256": null,
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "saddleback-valley-unified-school-district",
@@ -7086,7 +7857,28 @@
         33.55554021700004,
         -117.41282726599997,
         33.70667126700005
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "saddleback-valley-unified-school-district",
+        "name": "Saddleback Valley Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Saddleback Valley Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30736350000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 99.64517464,
+        "maxBoundarySeparationMeters": 535.829,
+        "symmetricDifferenceSquareMeters": 842110.384,
+        "differenceBeyondToleranceSquareMeters": 514502.712,
+        "currentMapSha256": "ca412956b9d45779284c8d4a63e44c54453d1be09671301823cad1834139412c",
+        "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "santa-ana-unified-school-district",
@@ -7130,7 +7922,28 @@
         33.65274014800008,
         -117.83095691099999,
         33.78788485900003
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "santa-ana-unified-school-district",
+        "name": "Santa Ana Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Santa Ana Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30666700000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 98.87140876,
+        "maxBoundarySeparationMeters": 524.41,
+        "symmetricDifferenceSquareMeters": 771994.942,
+        "differenceBeyondToleranceSquareMeters": 595906.879,
+        "currentMapSha256": "91af89e9eaf86104c377cb304c504fc4de8bc83245ab967148f18bc82f8f7ae3",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "tustin-unified-school-district",
@@ -7174,7 +7987,28 @@
         33.68568010100006,
         -117.73754295699996,
         33.787865949000036
-      ]
+      ],
+      "schoolExteriorReview": {
+        "id": "tustin-unified-school-district",
+        "name": "Tustin Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-06",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Tustin Unified",
+        "stateCounty": "Orange",
+        "cdsCode": "30736430000000",
+        "stateDistrictType": "Unified",
+        "overlapPercent": 97.337675,
+        "maxBoundarySeparationMeters": 759.482,
+        "symmetricDifferenceSquareMeters": 1683278.274,
+        "differenceBeyondToleranceSquareMeters": 1552185.331,
+        "currentMapSha256": "fe8be106262b6263399a132fac28b72d2b04b6970a635f89efcc1ec93a1a860d",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      }
     },
     {
       "id": "el-cajon",

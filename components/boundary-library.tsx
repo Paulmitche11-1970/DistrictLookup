@@ -7,7 +7,8 @@ import {
   Layers,
   Search,
 } from 'lucide-react';
-import { boundaryStatus, type BoundaryAgency } from '@/lib/boundary-model';
+import { boundaryStatus, hasVerifiedSchoolExterior, type BoundaryAgency } from '@/lib/boundary-model';
+import CaOfficialBadge from './ca-official-badge';
 import styles from './boundary-library.module.css';
 
 export default function BoundaryLibrary({
@@ -137,7 +138,7 @@ export default function BoundaryLibrary({
                     key={a.id}
                   >
                     <div>
-                      <h3>{a.name}</h3>
+                      <h3>{a.name}<CaOfficialBadge verified={hasVerifiedSchoolExterior(a)} /></h3>
                       <p>{a.shapefile}</p>
                     </div>
                     <span className={styles.districtCount}>

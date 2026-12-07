@@ -15,6 +15,7 @@ import type { BoundaryDirectoryEntry } from '@/lib/boundary-model';
 import { agencyLabels } from '@/lib/agency-labels';
 import { instanceFor, adminPath } from '@/lib/instances';
 import clientAgencies from '@/data/agency-directory.json';
+import CaOfficialBadge from './ca-official-badge';
 type DirectoryAgency = {
   id: string;
   name: string;
@@ -26,6 +27,7 @@ type DirectoryAgency = {
   boundaryId?: string;
   boundaryDistrictCount?: number;
   boundaryNeedsReview?: boolean;
+  caOfficial?: boolean;
 };
 const categories = [
   { id: 'cities', name: 'Cities', icon: Building2 },
@@ -270,7 +272,7 @@ export default function InstanceDirectory({
                           </span>
                         )}
                       </div>
-                      <h3>{name}</h3>
+                      <h3>{name}<CaOfficialBadge verified={a.caOfficial} /></h3>
                       <p className="agency-card-meta">
                         {a.state}
                         {built

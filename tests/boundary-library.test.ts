@@ -12,6 +12,8 @@ import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import { locate, normalizeMap } from '../lib/geo';
 import type { Address } from '../lib/model';
+import { intersect } from '@turf/intersect';
+import { area } from '@turf/area';
 
 void test('Laguna Niguel preview map passes import validation and locates every prepared address', async () => {
   const seed = JSON.parse(readFileSync('data/agencies/laguna-niguel/seed.json', 'utf8'));
@@ -112,7 +114,21 @@ void test('county-clipped education files cannot replace full district maps', as
   }
   assert.equal((await readBoundaryMap('cerritos-community-college-district'))?.features.length, 7);
   assert.equal((await readBoundaryMap('riverside-county-board-of-education'))?.features.length, 7);
-  assert.equal(await readBoundaryMap('orange-county-office-of-education'), null);
+  assert.equal((await readBoundaryMap('orange-county-office-of-education'))?.features.length, 5);
+  assert.match(boundaryFor('orange-county-office-of-education')!.source, /ocvote\.gov/);
+});
+void test('Cerritos and Riverside full maps retain their Orange County supplemental territory', async () => {
+  for (const [id, district] of [['cerritos-community-college-district', '4'], ['riverside-county-board-of-education', '7']]) {
+    const map = await readBoundaryMap(id);
+    assert.equal(map?.features.length, 7);
+    const source = JSON.parse(gunzipSync(readFileSync(`data/boundaries/supplemental/${id}-orange-county-fragment.json.gz`)).toString('utf8'));
+    const target = map!.features.find(f => f.properties.district === district)!;
+    for (const fragment of source.features) {
+      const overlap = intersect({ type: 'FeatureCollection', features: [fragment, target] });
+      assert.ok(overlap);
+      assert.ok(area(overlap) / area(fragment) > .99999, id + ' must retain its OC portion');
+    }
+  }
 });
 void test('boundary review returns to a safe RP-only route after sign-in', () => {
   for (const route of [

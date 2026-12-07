@@ -2,7 +2,8 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight, FileCheck2, Info } from 'lucide-react';
 import DistrictMapView from './district-map';
-import { boundaryStatus, type BoundaryAgency } from '@/lib/boundary-model';
+import { boundaryStatus, hasVerifiedSchoolExterior, type BoundaryAgency } from '@/lib/boundary-model';
+import CaOfficialBadge from './ca-official-badge';
 import type { DistrictMap } from '@/lib/model';
 import { colorFor } from '@/lib/model';
 import styles from './boundary-library.module.css';
@@ -30,7 +31,13 @@ export default function BoundaryViewer({
       <main className={styles.viewer}>
         <aside className={styles.sidebar}>
           <span className="eyebrow">{agency.category}</span>
-          <h1>{agency.name}</h1>
+          <h1>{agency.name}<CaOfficialBadge verified={hasVerifiedSchoolExterior(agency)} /></h1>
+          {agency.schoolExteriorReview && (
+            <p className="small">State exterior check ({agency.schoolExteriorReview.sourceYear}):{' '}
+              {hasVerifiedSchoolExterior(agency) ? 'CA Official — exterior aligned.' : 'Comparison recorded; exterior review remains open.'}
+              {' '}Internal trustee boundaries are reviewed separately.
+            </p>
+          )}
           <span
             className={
               agency.status === 'imported' ? styles.imported : styles.attention
@@ -96,7 +103,7 @@ export default function BoundaryViewer({
             <dl>
               <dt>Shapefile</dt>
               <dd>{agency.shapefile}</dd>
-              <dt>RP source folder</dt>
+              <dt>Source file or service</dt>
               <dd>{agency.source}</dd>
               <dt>District assignment field</dt>
               <dd>{agency.districtField || 'Needs confirmation'}</dd>

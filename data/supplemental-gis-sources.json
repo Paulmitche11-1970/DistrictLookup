@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-06",
+  "foundationCcdPolicy": "Known quality issues reported by Paul: use as reference only; never replace adopted trustee-area maps or certify exterior coverage from this dataset alone.",
+  "sources": [
+    {
+      "id": "la-city",
+      "kind": "city-council-districts",
+      "sourceUrl": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/33",
+      "districtCount": 15,
+      "geometryIssues": [],
+      "status": "downloaded-election-map-needs-agency-buildout",
+      "file": "reference-gis/la-city-official-districts-20261206.geojson.gz",
+      "sha256": "2c83ee8681947594764fb9fe5c16408512e8ca3358e18dce469cfd0f0d227967"
+    },
+    {
+      "id": "la-supervisors",
+      "kind": "county-supervisor-districts",
+      "sourceUrl": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/27",
+      "districtCount": 5,
+      "geometryIssues": [],
+      "status": "downloaded-election-map-needs-agency-buildout",
+      "file": "reference-gis/la-supervisors-official-districts-20261206.geojson.gz",
+      "sha256": "2fcf2805f9044464d7e14ea55fd3f88daa57ef8fa9181670f687010b9cda06f0"
+    },
+    {
+      "id": "valley-water",
+      "kind": "water-director-election-districts",
+      "sourceUrl": "https://services2.arcgis.com/9KdAx8qBsHiGXOEw/arcgis/rest/services/SCVWD_Board_of_Directors_Boundaries/FeatureServer/0",
+      "officialItem": "https://www.arcgis.com/home/item.html?id=f1794699ce274438af0e5add33fc7c53",
+      "owner": "SCVWDGIS",
+      "districtCount": 7,
+      "effectivePeriod": "2022â€“2030 per publisher metadata",
+      "geometryIssues": [],
+      "replacedBrokenGuideUrl": "https://gis.valleywater.org/arcgis/rest/services/Public/MapServer/24",
+      "status": "downloaded-compared-with-rp-differences-need-review",
+      "file": "reference-gis/valley-water-official-director-districts-20261206.geojson.gz",
+      "sha256": "99ff8c83f3177859112957eefdd34b133f59cbe6f981d22967ffb01a150ff329",
+      "comparisonFile": "valley-water-source-comparison.json",
+      "rpComparison": [
+        {
+          "district": "1",
+          "overlapPercent": 99.98949759317112,
+          "symmetricDifferenceSquareMeters": 242535.00431670362,
+          "maxBoundarySeparationMeters": 1.28145920638431
+        },
+        {
+          "district": "2",
+          "overlapPercent": 99.93518424197669,
+          "symmetricDifferenceSquareMeters": 46421.16145867434,
+          "maxBoundarySeparationMeters": 1.282663033703374
+        },
+        {
+          "district": "3",
+          "overlapPercent": 99.9685903144665,
+          "symmetricDifferenceSquareMeters": 63778.75798835887,
+          "maxBoundarySeparationMeters": 1.2830281133452157
+        },
+        {
+          "district": "4",
+          "overlapPercent": 99.93455851410309,
+          "symmetricDifferenceSquareMeters": 63486.34015997139,
+          "maxBoundarySeparationMeters": 1.2826091097174035
+        },
+        {
+          "district": "5",
+          "overlapPercent": 99.9412676332041,
+          "symmetricDifferenceSquareMeters": 67594.57908250028,
+          "maxBoundarySeparationMeters": 1.2834684892772281
+        },
+        {
+          "district": "6",
+          "overlapPercent": 99.93239035429488,
+          "symmetricDifferenceSquareMeters": 45032.2393834595,
+          "maxBoundarySeparationMeters": 1.2817680190805358
+        },
+        {
+          "district": "7",
+          "overlapPercent": 99.97010577336984,
+          "symmetricDifferenceSquareMeters": 153991.22364966446,
+          "maxBoundarySeparationMeters": 1.2843759520330444
+        }
+      ]
+    },
+    {
+      "id": "dwr-water-districts",
+      "kind": "service-area-reference-only",
+      "sourceUrl": "https://gis.water.ca.gov/arcgis/rest/services/Boundaries/i03_WaterDistricts/FeatureServer/0",
+      "publisherDataDate": "2025-12-08",
+      "sourcePolygonCount": 4019,
+      "distinctAgencyNames": 3996,
+      "downloadedClientReferences": 14,
+      "file": "reference-gis/dwr-client-service-areas-20261206.geojson.gz",
+      "sha256": "3a5e497232ce8cffd77a5801278a128be7bb59a621077c0dc5cb514eded36201",
+      "agencyNames": [
+        "Mid-Peninsula Water District",
+        "Coastside County Water District",
+        "North Marin Water District",
+        "Nevada Irrigation District",
+        "Citrus Heights Water District",
+        "Montara Water and Sanitary District",
+        "Solano Irrigation District",
+        "Three Valleys Municipal Water District",
+        "Olivenhain Municipal Water District",
+        "Goleta Water District",
+        "Santa Clara Valley Water District",
+        "Cucamonga Valley Water District",
+        "Ramona Municipal Water District",
+        "Rincon Del Diablo MWD (ID-1)"
+      ],
+      "warnings": [
+        "Service polygons are not director election areas.",
+        "Contains private providers and multiple operating/service zones; name count is not a count of elected water boards.",
+        "Rincon record explicitly represents ID-1. Do not treat it as the full district.",
+        "Confirm agency-specific source dates and boundaries before relying on them."
+      ]
+    },
+    {
+      "id": "oc-water-districts",
+      "kind": "service-area-reference-only",
+      "sourceUrl": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Water_Districts/MapServer/0",
+      "status": "available-public-service-area-layer",
+      "warnings": [
+        "Layer has NAME and area fields, no director division identifier."
+      ]
+    },
+    {
+      "id": "sandag-city-districts",
+      "kind": "city-council-districts",
+      "sourceUrl": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+      "status": "already-included-in-regional-queue",
+      "agencyCount": 14,
+      "warnings": [
+        "San Diego and Chula Vista source geometry issues remain held for review."
+      ]
+    }
+  ]
+}
