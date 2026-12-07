@@ -326,13 +326,13 @@
     "logoAlt": "Santa Rosa CA Homepage"
   },
   {
-    "name": "Laguna Niguel",
+    "name": "City of Laguna Niguel",
     "type": "cities",
-    "website": "https://www.cityoflagunaniguel.org/",
+    "website": "https://www.cityoflagunaniguel.org",
     "state": "CA",
     "id": "laguna-niguel",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/laguna-niguel.png",
     "logoSource": "",
     "logoNote": "HTTPError"
   },

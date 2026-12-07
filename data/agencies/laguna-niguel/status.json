@@ -1,0 +1,16 @@
+{
+  "slug": "laguna-niguel",
+  "checkedAt": "2026-12-06",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "geometryValid": true,
+  "districtCount": 5,
+  "addressCount": 26928,
+  "portraitCount": 5,
+  "pending": [
+    "Agency review of contact details and final layout before public launch.",
+    "City GIS is the selected source; RP final shapefile has small but real differences. Current county export closely matches the city map, with a maximum measured difference of 0.79 m."
+  ]
+}

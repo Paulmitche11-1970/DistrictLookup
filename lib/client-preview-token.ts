@@ -28,6 +28,7 @@ const prefixes: Record<string, string> = {
   'belmont-redwood-shores-school-district': 'BRSSD',
   'san-mateo-county-harbor-district': 'SMHARBOR',
   'montara-water-and-sanitary-district': 'MWSD',
+  'laguna-niguel': 'LN',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

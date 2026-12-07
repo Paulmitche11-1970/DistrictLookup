@@ -14,7 +14,7 @@ void test('boundary files match the audited district IDs and carry only district
     new Set(boundaryAgencies.map((a) => a.id)).size,
     boundaryAgencies.length,
   );
-  assert.equal(boundaryAgencies.length, 110);
+  assert.equal(boundaryAgencies.length, 179);
   for (const agency of boundaryAgencies) {
     const map = await readBoundaryMap(agency.id);
     if (!agency.mapAvailable) {
@@ -61,11 +61,11 @@ void test('school boards stay separate from counties and existing water lookup i
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'schools').length,
-    17,
+    45,
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'colleges').length,
-    27,
+    30,
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'special').length,
@@ -73,7 +73,7 @@ void test('school boards stay separate from counties and existing water lookup i
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'cities').length,
-    31,
+    69,
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'counties').length,
@@ -84,6 +84,21 @@ void test('school boards stay separate from counties and existing water lookup i
       ?.boundaryId,
     'midpeninsula-water-district',
   );
+});
+void test('county-clipped education files cannot replace full district maps', async () => {
+  for (const id of [
+    'abc-unified-school-district',
+    'rowland-unified-school-district',
+    'lowell-joint-school-district',
+    'fullerton-joint-union-high-school-district',
+    'north-orange-county-community-college-district',
+  ]) {
+    assert.equal(await readBoundaryMap(id), null, id);
+    assert.ok(boundaryFor(id)?.warnings.some((w) => w.includes('county lines')));
+  }
+  assert.equal((await readBoundaryMap('cerritos-community-college-district'))?.features.length, 7);
+  assert.equal((await readBoundaryMap('riverside-county-board-of-education'))?.features.length, 7);
+  assert.equal(await readBoundaryMap('orange-county-office-of-education'), null);
 });
 void test('boundary review returns to a safe RP-only route after sign-in', () => {
   for (const route of [

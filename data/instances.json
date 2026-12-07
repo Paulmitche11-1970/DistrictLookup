@@ -506,5 +506,26 @@
     "previewDirectory": "/design-previews/montara-water-and-sanitary-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "laguna-niguel",
+    "name": "City of Laguna Niguel",
+    "shortName": "Laguna Niguel",
+    "kind": "city",
+    "districtLabel": "District",
+    "seedDirectory": "agencies/laguna-niguel",
+    "bounds": [
+      -117.75,
+      33.48,
+      -117.66,
+      33.58
+    ],
+    "logo": "/branding/agencies/laguna-niguel.png",
+    "addressMode": "local",
+    "sampleAddress": "1 San Rafael Pl",
+    "addressNote": "City-published address records may omit new buildings or individual units.",
+    "previewDirectory": "/design-previews/laguna-niguel",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

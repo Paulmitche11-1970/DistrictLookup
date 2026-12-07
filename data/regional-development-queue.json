@@ -1,0 +1,2952 @@
+{
+  "checkedAt": "2026-12-06",
+  "agencies": [
+    {
+      "id": "aliso-viejo",
+      "name": "City of Aliso Viejo",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "anaheim",
+      "name": "City of Anaheim",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "buena-park",
+      "name": "City of Buena Park",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "costa-mesa",
+      "name": "City of Costa Mesa",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "cypress",
+      "name": "City of Cypress",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "dana-point",
+      "name": "City of Dana Point",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "fullerton",
+      "name": "City of Fullerton",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "garden-grove",
+      "name": "City of Garden Grove",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "irvine",
+      "name": "City of Irvine",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "la-palma",
+      "name": "City of La Palma",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "laguna-hills",
+      "name": "City of Laguna Hills",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "laguna-niguel",
+      "name": "City of Laguna Niguel",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "client-preview",
+      "readyForClientPreview": true,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true,
+      "selectedSource": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "sendingLink": "https://wheresmydistrict.com/preview/laguna-niguel"
+    },
+    {
+      "id": "lake-forest",
+      "name": "City of Lake Forest",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "los-alamitos",
+      "name": "City of Los Alamitos",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "mission-viejo",
+      "name": "City of Mission Viejo",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "newport-beach",
+      "name": "City of Newport Beach",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "These are residence districts; councilmembers are elected citywide. All seven councilmembers must appear as representatives, with the residence district separately identified.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "City of Orange",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "placentia",
+      "name": "City of Placentia",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "rancho-santa-margarita",
+      "name": "City of Rancho Santa Margarita",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "san-clemente",
+      "name": "City of San Clemente",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "san-juan-capistrano",
+      "name": "City of San Juan Capistrano",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "santa-ana",
+      "name": "City of Santa Ana",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "This county map differs from the RP source and/or agency-linked map; source reconciliation remains open.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    },
+    {
+      "id": "seal-beach",
+      "name": "City of Seal Beach",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "stanton",
+      "name": "City of Stanton",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "tustin",
+      "name": "City of Tustin",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "westminster",
+      "name": "City of Westminster",
+      "category": "Cities",
+      "sourceFile": "Orange County City_Subdistrict.zip",
+      "sourceSha256": "1f575014549ba15549f3cd0af1ceef30c8347cae4e116b326b9c36ddadae917f",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "orange-county-office-of-education",
+      "name": "Orange County Board of Education",
+      "category": "County education boards",
+      "sourceFile": "OC Board_of_Education.zip",
+      "sourceSha256": "72ae976832bed369aa3accbca976a2b2a1207118080a5119b2f79fdc2a63ba9e",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "This county map differs from the RP source and/or agency-linked map; source reconciliation remains open.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    },
+    {
+      "id": "riverside-county-board-of-education",
+      "name": "Riverside County Office of Education",
+      "category": "County education boards",
+      "sourceFile": "OC Board_of_Education.zip",
+      "sourceSha256": "72ae976832bed369aa3accbca976a2b2a1207118080a5119b2f79fdc2a63ba9e",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    },
+    {
+      "id": "cerritos-community-college-district",
+      "name": "Cerritos Community College District",
+      "category": "Community colleges",
+      "sourceFile": "OC Community_College_Subdistrict.zip",
+      "sourceSha256": "9f87a4aeb522fd8f2794f9e1ec322884fa8bf162357cae8f2f25644eebd43712",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "4"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    },
+    {
+      "id": "coast-community-college-district",
+      "name": "Coast Community College District",
+      "category": "Community colleges",
+      "sourceFile": "OC Community_College_Subdistrict.zip",
+      "sourceSha256": "9f87a4aeb522fd8f2794f9e1ec322884fa8bf162357cae8f2f25644eebd43712",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "north-orange-county-community-college-district",
+      "name": "North Orange County Community College District",
+      "category": "Community colleges",
+      "sourceFile": "OC Community_College_Subdistrict.zip",
+      "sourceSha256": "9f87a4aeb522fd8f2794f9e1ec322884fa8bf162357cae8f2f25644eebd43712",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "Invalid source geometry: 3: Ring Self-intersection[-117.997910145 33.8466673900001]",
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "rancho-santiago-community-college-district",
+      "name": "Rancho Santiago Community College District",
+      "category": "Community colleges",
+      "sourceFile": "OC Community_College_Subdistrict.zip",
+      "sourceSha256": "9f87a4aeb522fd8f2794f9e1ec322884fa8bf162357cae8f2f25644eebd43712",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "south-orange-county-community-college-district",
+      "name": "South Orange County Community College District",
+      "category": "Community colleges",
+      "sourceFile": "OC Community_College_Subdistrict.zip",
+      "sourceSha256": "9f87a4aeb522fd8f2794f9e1ec322884fa8bf162357cae8f2f25644eebd43712",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": null,
+      "warnings": [
+        "This county map differs from the RP source and/or agency-linked map; source reconciliation remains open.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    },
+    {
+      "id": "anaheim-elementary-school-district",
+      "name": "Anaheim Elementary School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Anaheim Elementary School District",
+        "cdeName": "Anaheim Elementary",
+        "file": "oc-elementary-school-subdistrict--anaheim-elementary-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 55.0676721962585,
+        "ocAreaKm2": 55.02569230713204,
+        "missingCdeAreaKm2": 0.0988531657236535,
+        "missingBeyond100mKm2": 0.002744904545928115,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "buena-park-school-district",
+      "name": "Buena Park School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Buena Park School District",
+        "cdeName": "Buena Park Elementary",
+        "file": "oc-elementary-school-subdistrict--buena-park-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 18.706561001582777,
+        "ocAreaKm2": 18.640292116906213,
+        "missingCdeAreaKm2": 0.07904886363571542,
+        "missingBeyond100mKm2": 0.010668195161137723,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "centralia-school-district",
+      "name": "Centralia School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Centralia School District",
+        "cdeName": "Centralia Elementary",
+        "file": "oc-elementary-school-subdistrict--centralia-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 14.970192228699428,
+        "ocAreaKm2": 14.991208987524452,
+        "missingCdeAreaKm2": 0.017971047984026364,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "cypress-school-district",
+      "name": "Cypress School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Cypress School District",
+        "cdeName": "Cypress Elementary",
+        "file": "oc-elementary-school-subdistrict--cypress-school-district.geojson.gz",
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 16.272402013975253,
+        "ocAreaKm2": 16.130730762265845,
+        "missingCdeAreaKm2": 0.15682435385357307,
+        "missingBeyond100mKm2": 0.05848766287803541,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.058 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "fullerton-school-district",
+      "name": "Fullerton School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Fullerton School District",
+        "cdeName": "Fullerton Elementary",
+        "file": "oc-elementary-school-subdistrict--fullerton-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 51.64234955354697,
+        "ocAreaKm2": 51.67853171327877,
+        "missingCdeAreaKm2": 0.09632717807543112,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "huntington-beach-city-school-district",
+      "name": "Huntington Beach City School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Huntington Beach City School District",
+        "cdeName": "Huntington Beach City Elementary",
+        "file": "oc-elementary-school-subdistrict--huntington-beach-city-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 35.55007091942062,
+        "ocAreaKm2": 35.822802318465875,
+        "missingCdeAreaKm2": 0.5628098598978518,
+        "missingBeyond100mKm2": 0.014913081067921823,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "la-habra-city-school-district",
+      "name": "La Habra City School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "La Habra City School District",
+        "cdeName": "La Habra City Elementary",
+        "file": "oc-elementary-school-subdistrict--la-habra-city-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 17.35384990611277,
+        "ocAreaKm2": 17.329089397655355,
+        "missingCdeAreaKm2": 0.08096905142667399,
+        "missingBeyond100mKm2": 0.00909053494023375,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "lowell-joint-school-district",
+      "name": "Lowell Joint School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Lowell Joint School District",
+        "cdeName": "Lowell Joint",
+        "file": "oc-elementary-school-subdistrict--lowell-joint-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 24.491978388775575,
+        "ocAreaKm2": 4.942077015673508,
+        "missingCdeAreaKm2": 19.626074949602646,
+        "missingBeyond100mKm2": 19.103258700260962,
+        "otherCounties": {
+          "Los Angeles County": 19.58811
+        }
+      },
+      "warnings": [
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "CDE service-area screening found 19.103 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "magnolia-school-district",
+      "name": "Magnolia School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Magnolia School District",
+        "cdeName": "Magnolia Elementary",
+        "file": "oc-elementary-school-subdistrict--magnolia-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 13.542441091892991,
+        "ocAreaKm2": 13.518460536539045,
+        "missingCdeAreaKm2": 0.04758198547708128,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "ocean-view-school-district",
+      "name": "Ocean View School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Ocean View School District",
+        "cdeName": "Ocean View",
+        "file": "oc-elementary-school-subdistrict--ocean-view-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 35.81183136969253,
+        "ocAreaKm2": 35.71400803544335,
+        "missingCdeAreaKm2": 0.13523198616061874,
+        "missingBeyond100mKm2": 0.0060721146895562714,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "savanna-school-district",
+      "name": "Savanna School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Savanna School District",
+        "cdeName": "Savanna Elementary",
+        "file": "oc-elementary-school-subdistrict--savanna-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 5.997132466908201,
+        "ocAreaKm2": 6.0434223900579855,
+        "missingCdeAreaKm2": 0.006841276499975892,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "westminster-school-district",
+      "name": "Westminster School District",
+      "category": "School districts",
+      "sourceFile": "OC Elementary_School_Subdistrict.zip",
+      "sourceSha256": "5676a38cfc1b513cda4010a1ea8183a6b77e28f1e9f115bcb38d309f6675daec",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "coverageReview": {
+        "agency": "Westminster School District",
+        "cdeName": "Westminster",
+        "file": "oc-elementary-school-subdistrict--westminster-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 25.85976970081465,
+        "ocAreaKm2": 25.884826932118138,
+        "missingCdeAreaKm2": 0.014958731919682462,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "anaheim-union-high-school-district",
+      "name": "Anaheim Union High School District",
+      "category": "School districts",
+      "sourceFile": "OC High_School_Subdistrict.zip",
+      "sourceSha256": "2af09a90f6147b05dad707048d402982bbc9857548cfb9a8d4199b78bef20bef",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Anaheim Union High School DistricT",
+        "cdeName": "Anaheim Union High",
+        "file": "oc-high-school-subdistrict--anaheim-union-high-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 105.84983999773446,
+        "ocAreaKm2": 105.70946467815727,
+        "missingCdeAreaKm2": 0.24437081144802772,
+        "missingBeyond100mKm2": 0.061573067292910046,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.062 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "fullerton-joint-union-high-school-district",
+      "name": "Fullerton Joint Union High School District",
+      "category": "School districts",
+      "sourceFile": "OC High_School_Subdistrict.zip",
+      "sourceSha256": "2af09a90f6147b05dad707048d402982bbc9857548cfb9a8d4199b78bef20bef",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Fullerton Joint Union High School DistricT",
+        "cdeName": "Fullerton Joint Union High",
+        "file": "oc-high-school-subdistrict--fullerton-joint-union-high-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [
+          2
+        ],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 112.19473885001793,
+        "ocAreaKm2": 92.58978907053796,
+        "missingCdeAreaKm2": 19.68971957191362,
+        "missingBeyond100mKm2": 18.799279709893543,
+        "otherCounties": {
+          "Los Angeles County": 19.60053
+        }
+      },
+      "warnings": [
+        "Invalid source geometry: 3: Ring Self-intersection[-117.997910145 33.8466673900001]",
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "CDE service-area screening found 18.799 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "huntington-beach-union-high-school-district",
+      "name": "Huntington Beach Union High School District",
+      "category": "School districts",
+      "sourceFile": "OC High_School_Subdistrict.zip",
+      "sourceSha256": "2af09a90f6147b05dad707048d402982bbc9857548cfb9a8d4199b78bef20bef",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Huntington Beach Union High School District",
+        "cdeName": "Huntington Beach Union High",
+        "file": "oc-high-school-subdistrict--huntington-beach-union-high-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 117.23441331156977,
+        "ocAreaKm2": 116.23060650911988,
+        "missingCdeAreaKm2": 1.8042223635856058,
+        "missingBeyond100mKm2": 0.6108508830837154,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.611 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
+        "District polygons overlap; resolve before import."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "abc-unified-school-district",
+      "name": "ABC Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "ABC Unified School District",
+        "cdeName": "ABC Unified",
+        "file": "oc-unified-school-subdistrict--abc-unified-school-district.geojson.gz",
+        "labels": [
+          "7"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 39.320738314326455,
+        "ocAreaKm2": 0.005266549608225834,
+        "missingCdeAreaKm2": 39.320714401077566,
+        "missingBeyond100mKm2": 39.28192943605711,
+        "otherCounties": {
+          "Los Angeles County": 39.32074
+        }
+      },
+      "warnings": [
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "CDE service-area screening found 39.282 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "brea-olinda-unified-school-district",
+      "name": "Brea Olinda Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Brea Olinda Unified School District",
+        "cdeName": "Brea-Olinda Unified",
+        "file": "oc-unified-school-subdistrict--brea-olinda-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 52.45012044409767,
+        "ocAreaKm2": 52.42273568922893,
+        "missingCdeAreaKm2": 0.07020214097459679,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {
+          "San Bernardino County": 0.02322
+        }
+      },
+      "warnings": [
+        "Statewide CDE extent intersects adjacent county data: San Bernardino County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "capistrano-unified-school-district",
+      "name": "Capistrano Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Capistrano Unified School District",
+        "cdeName": "Capistrano Unified",
+        "file": "oc-unified-school-subdistrict--capistrano-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 409.212569447877,
+        "ocAreaKm2": 408.7449094568592,
+        "missingCdeAreaKm2": 1.565673758760036,
+        "missingBeyond100mKm2": 0.23957886044683,
+        "otherCounties": {
+          "San Diego County": 0.0587
+        }
+      },
+      "warnings": [
+        "Statewide CDE extent intersects adjacent county data: San Diego County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
+        "CDE service-area screening found 0.240 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "garden-grove-unified-school-district",
+      "name": "Garden Grove Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Garden Grove Unified School District",
+        "cdeName": "Garden Grove Unified",
+        "file": "oc-unified-school-subdistrict--garden-grove-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 74.85976268916859,
+        "ocAreaKm2": 75.03061861529002,
+        "missingCdeAreaKm2": 0.11276667572049097,
+        "missingBeyond100mKm2": 0.0,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "irvine-unified-school-district",
+      "name": "Irvine Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Irvine Unified School District",
+        "cdeName": "Irvine Unified",
+        "file": "oc-unified-school-subdistrict--irvine-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 158.22175337919163,
+        "ocAreaKm2": 158.4343952449513,
+        "missingCdeAreaKm2": 0.5269743774892878,
+        "missingBeyond100mKm2": 0.06194752024068375,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.062 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "los-alamitos-unified-school-district",
+      "name": "Los Alamitos Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Los Alamitos Unified School District",
+        "cdeName": "Los Alamitos Unified",
+        "file": "oc-unified-school-subdistrict--los-alamitos-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 43.33194114896604,
+        "ocAreaKm2": 43.500171836860716,
+        "missingCdeAreaKm2": 0.20253603540817813,
+        "missingBeyond100mKm2": 0.006005691801297086,
+        "otherCounties": {
+          "Los Angeles County": 0.01311
+        }
+      },
+      "warnings": [
+        "Statewide CDE extent intersects adjacent county data: Los Angeles County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "newport-mesa-unified-school-district",
+      "name": "Newport-Mesa Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Newport-Mesa Unified School District",
+        "cdeName": "Newport-Mesa Unified",
+        "file": "oc-unified-school-subdistrict--newport-mesa-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 102.22301310693628,
+        "ocAreaKm2": 102.79982700106714,
+        "missingCdeAreaKm2": 0.6452243221284447,
+        "missingBeyond100mKm2": 0.027650409963074753,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "orange-unified-school-district",
+      "name": "Orange Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Orange Unified School District",
+        "cdeName": "Orange Unified",
+        "file": "oc-unified-school-subdistrict--orange-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 381.684933212331,
+        "ocAreaKm2": 382.3543313099613,
+        "missingCdeAreaKm2": 1.852744513371128,
+        "missingBeyond100mKm2": 0.5277664694081654,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.528 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "placentia-yorba-linda-unified-school-district",
+      "name": "Placentia-Yorba Linda Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Placentia-Yorba Linda Unified School District",
+        "cdeName": "Placentia-Yorba Linda Unified",
+        "file": "oc-unified-school-subdistrict--placentia-yorba-linda-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 102.94106985472283,
+        "ocAreaKm2": 102.37930997392702,
+        "missingCdeAreaKm2": 1.1511643863188192,
+        "missingBeyond100mKm2": 0.1370207110670031,
+        "otherCounties": {
+          "San Bernardino County": 0.21492
+        }
+      },
+      "warnings": [
+        "Statewide CDE extent intersects adjacent county data: San Bernardino County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
+        "CDE service-area screening found 0.137 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "rowland-unified-school-district",
+      "name": "Rowland Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Rowland Unified School District",
+        "cdeName": "Rowland Unified",
+        "file": "oc-unified-school-subdistrict--rowland-unified-school-district.geojson.gz",
+        "labels": [
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 63.81800786413039,
+        "ocAreaKm2": 0.07167761819469372,
+        "missingCdeAreaKm2": 63.74800243139582,
+        "missingBeyond100mKm2": 63.638300585537706,
+        "otherCounties": {
+          "Los Angeles County": 63.74705
+        }
+      },
+      "warnings": [
+        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
+        "CDE service-area screening found 63.638 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "saddleback-valley-unified-school-district",
+      "name": "Saddleback Valley Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Saddleback Valley Unified School District",
+        "cdeName": "Saddleback Valley Unified",
+        "file": "oc-unified-school-subdistrict--saddleback-valley-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": true,
+        "cdeAreaKm2": 236.803305110222,
+        "ocAreaKm2": 237.01647694379656,
+        "missingCdeAreaKm2": 0.3144692751633332,
+        "missingBeyond100mKm2": 0.0016256523558390566,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "santa-ana-unified-school-district",
+      "name": "Santa Ana Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Santa Ana Unified School District",
+        "cdeName": "Santa Ana Unified",
+        "file": "oc-unified-school-subdistrict--santa-ana-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 68.10745099453584,
+        "ocAreaKm2": 67.92738329960702,
+        "missingCdeAreaKm2": 0.47603131867072646,
+        "missingBeyond100mKm2": 0.06852003510701937,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.069 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "tustin-unified-school-district",
+      "name": "Tustin Unified School District",
+      "category": "School districts",
+      "sourceFile": "OC Unified_School_Subdistrict.zip",
+      "sourceSha256": "c4ee5f67d9f6cd30be533b0583186779f563c9029548aa32a5f15e8da9501477",
+      "sourceUrl": "https://ocvote.gov/bin/maps/shapefiles/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "coverageReview": {
+        "agency": "Tustin Unified School District",
+        "cdeName": "Tustin Unified",
+        "file": "oc-unified-school-subdistrict--tustin-unified-school-district.geojson.gz",
+        "labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "invalidFeatureIndices": [],
+        "touchesCountyBoundary": false,
+        "cdeAreaKm2": 62.55597892977463,
+        "ocAreaKm2": 62.2124924714276,
+        "missingCdeAreaKm2": 1.0133823663809385,
+        "missingBeyond100mKm2": 0.5740046717323116,
+        "otherCounties": {}
+      },
+      "warnings": [
+        "CDE service-area screening found 0.574 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "sacramento",
+      "name": "City of Sacramento",
+      "category": "Cities",
+      "sourceFile": "Sacramento Council_Districts_3424237189547434750.zip",
+      "sourceSha256": "84e9648982327f006ab2fdd21661f9412a2f465b406cbb9fab85c96805fddb09",
+      "sourceUrl": "User-supplied official city GIS export; agency publication review pending",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "sourceCrs": "EPSG:2226",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    },
+    {
+      "id": "el-cajon",
+      "name": "City of El Cajon",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "imperial-beach",
+      "name": "City of Imperial Beach",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "san-marcos",
+      "name": "City of San Marcos",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "encinitas",
+      "name": "City of Encinitas",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "solana-beach",
+      "name": "City of Solana Beach",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "oceanside",
+      "name": "City of Oceanside",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "santee",
+      "name": "City of Santee",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "national-city",
+      "name": "City of National City",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "carlsbad",
+      "name": "City of Carlsbad",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "vista",
+      "name": "City of Vista",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "chula-vista",
+      "name": "City of Chula Vista",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
+        "District polygons overlap; resolve before import."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "escondido",
+      "name": "City of Escondido",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "san-diego",
+      "name": "City of San Diego",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
+        "District polygons overlap; resolve before import."
+      ],
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "poway",
+      "name": "City of Poway",
+      "category": "Cities",
+      "sourceFile": "San Diego Council_Districts_shapefile.zip",
+      "sourceSha256": "7fd31af08745405c796d900514690fd15472f28f053bf1ebb08e2b337bac134e",
+      "sourceUrl": "https://data.sandiego.gov/datasets/gis-city-council-districts/",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:2230",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ]
+    },
+    {
+      "id": "san-jose",
+      "name": "City of San Jose",
+      "category": "Cities",
+      "sourceFile": "San Jose City_Council_Districts_(Current).zip",
+      "sourceSha256": "3b7471b2b8b7924e3aeb3d19d17ce7a223282f0fdafde80b59f1b2820ed1d234",
+      "sourceUrl": "User-supplied official city GIS export; agency publication review pending",
+      "districts": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sourceCrs": "EPSG:2227",
+      "coverageReview": null,
+      "warnings": [
+        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+      ],
+      "stage": "boundaries-prepared",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-06",
+      "nextSteps": [
+        "Resolve boundary and full-extent checks",
+        "Verify current official roster and district assignments",
+        "Prepare jurisdiction-limited address index",
+        "Add official portraits, bios and agency logo",
+        "Check four layouts, editor, biographies and share link"
+      ],
+      "existingBoundaryPreserved": true
+    }
+  ]
+}

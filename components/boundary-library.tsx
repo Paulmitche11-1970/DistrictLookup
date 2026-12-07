@@ -48,7 +48,7 @@ export default function BoundaryLibrary({
           <h1>Boundary library</h1>
           <p>
             City, county, school, college, and special-district boundaries from
-            RP’s final, adopted, and approved map files.
+            RP’s final plan files and official agency GIS sources.
           </p>
         </div>
         <div className={styles.stats}>
@@ -74,6 +74,9 @@ export default function BoundaryLibrary({
               assignments, add photos and branding, then connect addresses and
               review the four layouts. Imported maps are available here for RP
               review.
+              {' '}For agencies spanning counties, confirm the full jurisdiction
+              before enabling address lookup. A county file can contain every
+              district number and still omit territory in another county.
             </p>
           </div>
         </div>
@@ -111,7 +114,7 @@ export default function BoundaryLibrary({
         <p className={styles.count} role="status">
           {visible.length} agencies shown · Imported{' '}
           {new Date(boundaryImportDate).toLocaleDateString('en-US', {
-            timeZone: 'UTC',
+            timeZone: 'America/Los_Angeles',
             month: 'short',
             day: 'numeric',
             year: 'numeric',

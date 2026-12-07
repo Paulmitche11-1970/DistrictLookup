@@ -98,5 +98,9 @@
   "montara-water-and-sanitary-district": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "laguna-niguel": {
+    "ratio": 0.78576,
+    "imageCount": 5
   }
 }

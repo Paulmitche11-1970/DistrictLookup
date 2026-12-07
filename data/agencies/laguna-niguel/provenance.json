@@ -1,0 +1,220 @@
+{
+  "checkedAt": "2026-12-06",
+  "rosterSources": [
+    "https://www.cityoflagunaniguel.org/396/Mayor-City-Council",
+    "https://www.cityoflagunaniguel.org/838/Mayor-Kelly-Jennings",
+    "https://www.cityoflagunaniguel.org/1541/Council-Member-Ray-Gennawey",
+    "https://www.cityoflagunaniguel.org/1573/Mayor-Pro-Tem-Stephanie-Winstead",
+    "https://www.cityoflagunaniguel.org/1542/Council-Member-Stephanie-Oddo",
+    "https://www.cityoflagunaniguel.org/1576/Council-Member-Gene-Johns"
+  ],
+  "rosterNote": "Live city pages retrieved December 6 explicitly report December 1, 2026 mayor/pro tem selections and the November 2026 appointments. Cached search excerpts still show older titles.",
+  "districtAssignmentSources": [
+    "https://ocgop.org/wp-content/uploads/2024/10/2024-General-Election-Voter-Guide-3.pdf",
+    "https://www.cityoflagunaniguel.org/DocumentCenter/View/27891/Stephanie_Winstead_for_Laguna_Niguel_City_Council_2024_fppc460_201_2025_01_31-1_Redacted",
+    "https://www.cityoflagunaniguel.org/DocumentCenter/View/27107/Oddo_for_City_Council_2026_fppc460_201_2024_07_30",
+    "https://californiarecord.org/lagunaniguel/meetings/2026-08-18-city-council-aug-18-2026-0168bd23-6d66-429a-af5b-fc86f1a86c0c"
+  ],
+  "boundarySource": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "adoptionSource": "https://www.cityoflagunaniguel.org/1591/Transition-to-District-Elections",
+  "boundaryComparison": {
+    "id": "laguna-niguel",
+    "comparisons": {
+      "RP": [
+        {
+          "district": "1",
+          "symmetricDifferenceM2": 82158.445105908,
+          "hausdorffMeters": 63.28149517840373
+        },
+        {
+          "district": "2",
+          "symmetricDifferenceM2": 76863.85138870048,
+          "hausdorffMeters": 51.835561651447996
+        },
+        {
+          "district": "3",
+          "symmetricDifferenceM2": 83081.4886599397,
+          "hausdorffMeters": 63.28149517840373
+        },
+        {
+          "district": "4",
+          "symmetricDifferenceM2": 12760.57504317091,
+          "hausdorffMeters": 20.943826278166043
+        },
+        {
+          "district": "5",
+          "symmetricDifferenceM2": 53016.17801093092,
+          "hausdorffMeters": 20.371794066170093
+        }
+      ],
+      "OC": [
+        {
+          "district": "1",
+          "symmetricDifferenceM2": 0.3702475047517717,
+          "hausdorffMeters": 0.00010250155430209305
+        },
+        {
+          "district": "2",
+          "symmetricDifferenceM2": 0.35664770922791245,
+          "hausdorffMeters": 9.023049938802112e-05
+        },
+        {
+          "district": "3",
+          "symmetricDifferenceM2": 27.92776461906556,
+          "hausdorffMeters": 0.7898465870920457
+        },
+        {
+          "district": "4",
+          "symmetricDifferenceM2": 0.2597037424257424,
+          "hausdorffMeters": 9.773195082740084e-05
+        },
+        {
+          "district": "5",
+          "symmetricDifferenceM2": 26.630990910995852,
+          "hausdorffMeters": 0.7898465870920457
+        }
+      ]
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-06",
+    "source": "https://services5.arcgis.com/abcxmzumsTdyRGep/arcgis/rest/services/Addresses_No_Owners/FeatureServer/1",
+    "sourceFields": "OBJECTID,SITEADDRES,STNUM,UNIT,SITECITY,SITEZIP",
+    "sourceCount": 26936,
+    "acceptedCount": 26928,
+    "byDistrict": {
+      "2": 5002,
+      "1": 5498,
+      "3": 6153,
+      "4": 4738,
+      "5": 5537
+    },
+    "byCity": {
+      "Laguna Niguel": 26918,
+      "Mission Viejo": 1,
+      "San Juan Capistrano": 9
+    },
+    "exclusions": {
+      "outsideOrBoundary": 1,
+      "deduplicated": 3,
+      "distantOrCrossDistrictDuplicate": 4
+    },
+    "samples": [
+      {
+        "id": "laguna-niguel-4813",
+        "label": "1 San Rafael Pl",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.697726424412,
+        "lat": 33.546408137641436,
+        "district": "1"
+      },
+      {
+        "id": "laguna-niguel-7531",
+        "label": "1 Ave Del Caballo",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.6797943179685,
+        "lat": 33.54184534300582,
+        "district": "2"
+      },
+      {
+        "id": "laguna-niguel-19021",
+        "label": "1 Antibes 1",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.73311006888841,
+        "lat": 33.51202207575399,
+        "district": "3"
+      },
+      {
+        "id": "laguna-niguel-11767",
+        "label": "1 Amarante",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.69696203539395,
+        "lat": 33.52149111659355,
+        "district": "4"
+      },
+      {
+        "id": "laguna-niguel-11154",
+        "label": "1 Agia",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.70165278767175,
+        "lat": 33.51441511399394,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "9fe5335b34bbe26e91c2950e28743e86ceababc38a66dcbbb28a74beb6c6e329"
+  },
+  "assets": [
+    {
+      "id": "jennings",
+      "path": "/portraits/laguna-niguel/jennings.jpg",
+      "source": "https://www.cityoflagunaniguel.org/ImageRepository/Document?documentId=20328",
+      "size": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "id": "gennawey",
+      "path": "/portraits/laguna-niguel/gennawey.jpg",
+      "source": "https://www.cityoflagunaniguel.org/ImageRepository/Document?documentId=23959",
+      "size": [
+        1178,
+        1500
+      ]
+    },
+    {
+      "id": "winstead",
+      "path": "/portraits/laguna-niguel/winstead.jpg",
+      "source": "https://www.cityoflagunaniguel.org/ImageRepository/Document?documentId=24627",
+      "size": [
+        1200,
+        1527
+      ]
+    },
+    {
+      "id": "oddo",
+      "path": "/portraits/laguna-niguel/oddo.jpg",
+      "source": "https://www.cityoflagunaniguel.org/ImageRepository/Document?documentId=23960",
+      "size": [
+        1179,
+        1500
+      ]
+    },
+    {
+      "id": "johns",
+      "path": "/portraits/laguna-niguel/johns.jpg",
+      "source": "https://www.cityoflagunaniguel.org/ImageRepository/Document?documentId=24725",
+      "size": [
+        1200,
+        1527
+      ]
+    },
+    {
+      "id": "logo",
+      "path": "/branding/agencies/laguna-niguel.png",
+      "source": "https://www.cityoflagunaniguel.org/ImageRepository/Document?documentID=18888",
+      "size": [
+        127,
+        127
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency review of contact details and final layout before public launch.",
+    "City GIS is the selected source; RP final shapefile has small but real differences. Current county export closely matches the city map, with a maximum measured difference of 0.79 m."
+  ]
+}

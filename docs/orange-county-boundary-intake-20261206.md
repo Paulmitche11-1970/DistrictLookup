@@ -4,7 +4,7 @@ Inspected the user-supplied ZIP files without changing the originals. These are 
 
 The city file contains 133 districts/wards covering 26 cities. The eight absent cities are Brea, Fountain Valley, Huntington Beach, La Habra, Laguna Beach, Laguna Woods, Villa Park and Yorba Linda. They have citywide election systems. Newport Beach is a special case: its seven residence districts are present, but its council is elected citywide.
 
-The city metadata records a February 20, 2026 export. The current [OC Registrar download page](https://ocvote.gov/bin/maps/shapefiles/) advertises an August 13, 2026 refresh; compare the newer source before production import.
+The city metadata records a February 20, 2026 processing date. On December 6, all six Orange County ZIPs were downloaded again from the [OC Registrar download page](https://ocvote.gov/bin/maps/shapefiles/) and matched the supplied files exactly by SHA-256. Metadata processing dates do not establish that a newer file exists. See regional-boundary-review-20261206.html for the completed RP comparisons and cross-county checks.
 
 The five education ZIP files contain 171 records representing 35 distinct named agencies. Several records cover only the Orange County portion of cross-county agencies. The college file also contains a Riverside County Office of Education row; it is excluded from the college queue.
 
