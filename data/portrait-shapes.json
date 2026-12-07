@@ -126,5 +126,13 @@
   "garden-grove": {
     "ratio": 0.8,
     "imageCount": 7
+  },
+  "coast-community-college-district": {
+    "ratio": 0.78139,
+    "imageCount": 5
+  },
+  "rancho-santiago-community-college-district": {
+    "ratio": 0.71417,
+    "imageCount": 7
   }
 }

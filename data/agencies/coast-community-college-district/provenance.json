@@ -1,0 +1,157 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cccd.edu/boardoftrustees/meetourtrustees.html",
+  "rosterEffectiveDate": "2026-12-11",
+  "rosterNote": "Incoming December 2026 board prepared for outreach after mid-December or January. Annual board officer assignments are not assumed. Student trustees are not presented as resident-elected area representatives. Joe Kalmick replaces Jim Moreno in Area 1; Kim Carr won the Area 3 short term and Elizabeth Dorn Parker was reelected in Area 5. Kalmick's former city email is deliberately not reused as a college contact.",
+  "profileSources": [
+    "https://sealbeachca.gov/seal-beach-government/city-council/",
+    "https://www.cccd.edu/boardoftrustees/meetourtrustees.html",
+    "https://www.cccd.edu/boardoftrustees/meetourtrustees.html",
+    "https://www.cccd.edu/boardoftrustees/meetourtrustees.html",
+    "https://www.cccd.edu/boardoftrustees/meetourtrustees.html"
+  ],
+  "contactSource": "https://www.cccd.edu/boardoftrustees/contactus.html",
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "boundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "boundaryPage": "https://www.cccd.edu/boardoftrustees/redistricting.html",
+  "boundaryCorroboration": "https://www.cccd.edu/boardoftrustees/bot_areamap_2026.jpg",
+  "boundaryReview": "County Registrar election-district geometry; full extent and trustee numbering visually corroborated against the current map published by the college district. This is not a claim of vertex-for-vertex equivalence to the published image/PDF. Published full-district maps show no missing adjacent-county portion.",
+  "topology": {
+    "overlapRemovedM2": 0.09209228132749475,
+    "method": "Remove only shared-edge numerical overlaps below 0.1 square meter per feature; no district reassignment."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area; no owner or voter records"
+    },
+    "acceptedCount": 240539,
+    "byDistrict": {
+      "3": 45795,
+      "5": 57347,
+      "4": 36151,
+      "2": 45178,
+      "1": 56068
+    },
+    "exclusions": {
+      "invalidLabel": 12,
+      "deduplicated": 0
+    },
+    "sha256": "e818a5dd65f8193a659c20f66741bc0202574eadb1e90549f90095976b7d4336",
+    "samples": [
+      {
+        "label": "12001 Bartlett St",
+        "city": "Garden Grove",
+        "zip": "92845",
+        "lon": -118.041242,
+        "lat": 33.7884156,
+        "district": "1",
+        "id": "ed58c7bb87857da4a767"
+      },
+      {
+        "label": "10001 Warner Ave",
+        "city": "Fountain Valley",
+        "zip": "92708",
+        "lon": -117.9486123,
+        "lat": 33.7179772,
+        "district": "2",
+        "id": "51e1563ab54b8da81ada"
+      },
+      {
+        "label": "17783 Graham St",
+        "city": "Bolsa Chica",
+        "zip": "92649",
+        "lon": -118.0348127,
+        "lat": 33.7035598,
+        "district": "3",
+        "id": "26dda17cee57b029b408"
+      },
+      {
+        "label": "1000 Arbor St",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.940814,
+        "lat": 33.6441499,
+        "district": "4",
+        "id": "882caa03ca98f05eafc2"
+      },
+      {
+        "label": "100 Aspen Ln",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.8987264,
+        "lat": 33.6609471,
+        "district": "5",
+        "id": "bb1940ba98e34912a152"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "coast-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/coast-community-college-district.webp",
+      "source": "https://www.cccd.edu/images/logos/logo-coastcolleges.jpg",
+      "sourceSize": [
+        552,
+        180
+      ]
+    },
+    {
+      "agency": "coast-community-college-district",
+      "id": "joe-kalmick",
+      "path": "/portraits/coast-community-college-district/joe-kalmick.webp",
+      "source": "https://sealbeachca.gov/wp-content/uploads/2026/05/Kalmick-Joe-002.avif",
+      "sourceSize": [
+        1200,
+        1527
+      ]
+    },
+    {
+      "agency": "coast-community-college-district",
+      "id": "phu-nguyen",
+      "path": "/portraits/coast-community-college-district/phu-nguyen.webp",
+      "source": "https://www.cccd.edu/images/boardoftrustees/trustee-nguyen_.jpg",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "coast-community-college-district",
+      "id": "kim-carr",
+      "path": "/portraits/coast-community-college-district/kim-carr.webp",
+      "source": "https://www.cccd.edu/images/boardoftrustees/trustee-kim-carr.jpg",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "coast-community-college-district",
+      "id": "mary-hornbuckle",
+      "path": "/portraits/coast-community-college-district/mary-hornbuckle.webp",
+      "source": "https://www.cccd.edu/images/boardoftrustees/maryhornbuckle.jpg",
+      "sourceSize": [
+        2550,
+        3300
+      ]
+    },
+    {
+      "agency": "coast-community-college-district",
+      "id": "elizabeth-dorn-parker",
+      "path": "/portraits/coast-community-college-district/elizabeth-dorn-parker.webp",
+      "source": "https://www.cccd.edu/images/boardoftrustees/elizabethparkr.jpg",
+      "sourceSize": [
+        3300,
+        4200
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual board officer titles after the December organizational meeting; all members currently use Trustee.",
+    "Replace Joe Kalmick's Seal Beach portrait with a college portrait and add his college email when published."
+  ]
+}

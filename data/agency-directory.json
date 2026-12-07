@@ -643,5 +643,23 @@
     "status": "in-progress",
     "website": "https://ggcity.org",
     "logo": "/branding/agencies/garden-grove.webp"
+  },
+  {
+    "id": "coast-community-college-district",
+    "name": "Coast Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cccd.edu",
+    "logo": "/branding/agencies/coast-community-college-district.webp"
+  },
+  {
+    "id": "rancho-santiago-community-college-district",
+    "name": "Rancho Santiago Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://rsccd.edu",
+    "logo": "/branding/agencies/rancho-santiago-community-college-district.webp"
   }
 ]

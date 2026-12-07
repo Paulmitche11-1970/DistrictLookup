@@ -1,0 +1,20 @@
+{
+  "slug": "rancho-santiago-community-college-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "rosterEffectiveDate": "2026-12-15",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "addressCount": 193462,
+  "pending": [
+    "Confirm annual board officer titles after the December organizational meeting; all members currently use Trustee.",
+    "Cecilia Iglesias has a profile and portrait; the administrator can expand her brief biography."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true
+}

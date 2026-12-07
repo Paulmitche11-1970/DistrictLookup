@@ -1,0 +1,200 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://rsccd.edu/BOT/",
+  "rosterEffectiveDate": "2026-12-15",
+  "rosterNote": "Incoming December 2026 board prepared for outreach after mid-December or January. Annual board officer assignments are not assumed. Student trustees are not presented as resident-elected area representatives. John Hanna and Daisy Tong won the contested 2026 races; Phillip Yarbrough was returned unopposed.",
+  "profileSources": [
+    "https://rsccd.edu/BOT/members.aspx",
+    "https://rsccd.edu/BOT/members.aspx",
+    "https://rsccd.edu/BOT/",
+    "https://rsccd.edu/BOT/members.aspx",
+    "https://rsccd.edu/BOT/members.aspx",
+    "https://rsccd.edu/BOT/members.aspx",
+    "https://rsccd.edu/BOT/members.aspx"
+  ],
+  "contactSource": "https://rsccd.edu/BOT/",
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "boundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "boundaryPage": "https://rsccd.edu/BOT/",
+  "boundaryCorroboration": "https://rsccd.edu/uploads/bot/documents/241115%20District%20Map%20-%20No%20Zip%20-%20With%20Parcels.pdf",
+  "boundaryReview": "County Registrar election-district geometry; full extent and trustee numbering visually corroborated against the current map published by the college district. This is not a claim of vertex-for-vertex equivalence to the published image/PDF. Published full-district maps show no missing adjacent-county portion.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 0.1 square meter per feature; no district reassignment."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area; no owner or voter records"
+    },
+    "acceptedCount": 193462,
+    "byDistrict": {
+      "6": 29355,
+      "7": 24518,
+      "5": 25139,
+      "1": 38155,
+      "3": 22501,
+      "4": 24243,
+      "2": 29551
+    },
+    "exclusions": {
+      "invalidLabel": 32,
+      "deduplicated": 0
+    },
+    "sha256": "8fbc6dd7bcd8cc1de55e37ba7c7918ad70b6ae4b56fb35b64b72dd61cd17b300",
+    "samples": [
+      {
+        "label": "100 Kalmus Dr",
+        "city": "Costa Mesa",
+        "zip": "92626",
+        "lon": -117.8830867,
+        "lat": 33.6732079,
+        "district": "1",
+        "id": "ec157eb82b768f5a9340"
+      },
+      {
+        "label": "12621 Dunas Rd",
+        "city": "North Tustin",
+        "zip": "92705",
+        "lon": -117.8167572,
+        "lat": 33.7785212,
+        "district": "2",
+        "id": "369d8f5388bcd9bb5e0e"
+      },
+      {
+        "label": "11669 Richardson St",
+        "city": "Fountain Valley",
+        "zip": "92708",
+        "lon": -117.9254877,
+        "lat": 33.7306769,
+        "district": "3",
+        "id": "369ff8ab50d7b04574d4"
+      },
+      {
+        "label": "11001 Avolencia Pl",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.9408159,
+        "lat": 33.7858227,
+        "district": "4",
+        "id": "a42aaf1937151e4da086"
+      },
+      {
+        "label": "104 W Tiller Ave",
+        "city": "Anaheim",
+        "zip": "92802",
+        "lon": -117.9065729,
+        "lat": 33.7918723,
+        "district": "5",
+        "id": "79dbd9c1fe3977b083d7"
+      },
+      {
+        "label": "100 N Avenida Cordoba",
+        "city": "Anaheim",
+        "zip": "92808",
+        "lon": -117.7681584,
+        "lat": 33.8607512,
+        "district": "6",
+        "id": "f58878d7da4e9a1cc78f"
+      },
+      {
+        "label": "100 N Merrimac Dr",
+        "city": "Anaheim",
+        "zip": "92807",
+        "lon": -117.8307528,
+        "lat": 33.8431222,
+        "district": "7",
+        "id": "b1115412c3d8120462ab"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/rancho-santiago-community-college-district.webp",
+      "source": "https://rsccd.edu/uploads/images/RSCCD206.png",
+      "sourceSize": [
+        359,
+        206
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "zeke-hernandez",
+      "path": "/portraits/rancho-santiago-community-college-district/zeke-hernandez.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/zeke-hernandez-5x7.jpg",
+      "sourceSize": [
+        1500,
+        2100
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "john-r-hanna",
+      "path": "/portraits/rancho-santiago-community-college-district/john-r-hanna.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/john-hanna_5x7.jpg",
+      "sourceSize": [
+        1500,
+        2100
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "cecilia-iglesias",
+      "path": "/portraits/rancho-santiago-community-college-district/cecilia-iglesias.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/celicila-iglesias.jpg",
+      "sourceSize": [
+        1600,
+        2036
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "daisy-tong",
+      "path": "/portraits/rancho-santiago-community-college-district/daisy-tong.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/daisy-tong.jpg",
+      "sourceSize": [
+        1600,
+        2037
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "david-crockett",
+      "path": "/portraits/rancho-santiago-community-college-district/david-crockett.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/david-crockett-3x4.jpg",
+      "sourceSize": [
+        900,
+        1200
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "phillip-e-yarbrough",
+      "path": "/portraits/rancho-santiago-community-college-district/phillip-e-yarbrough.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/Phillip-Yarbrough-5x7.jpg",
+      "sourceSize": [
+        1500,
+        2100
+      ]
+    },
+    {
+      "agency": "rancho-santiago-community-college-district",
+      "id": "tina-arias-miller",
+      "path": "/portraits/rancho-santiago-community-college-district/tina-arias-miller.webp",
+      "source": "https://rsccd.edu/uploads/bot/images/arias-miller-5x7.jpg",
+      "sourceSize": [
+        1500,
+        2100
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual board officer titles after the December organizational meeting; all members currently use Trustee.",
+    "Cecilia Iglesias has a profile and portrait; the administrator can expand her brief biography."
+  ],
+  "uncontestedArea6Source": "https://ballotpedia.org/Municipal_elections_in_Orange_County,_California_(2026)"
+}

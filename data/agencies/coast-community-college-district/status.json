@@ -1,0 +1,20 @@
+{
+  "slug": "coast-community-college-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "rosterVerified": true,
+  "rosterEffectiveDate": "2026-12-11",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "addressCount": 240539,
+  "pending": [
+    "Confirm annual board officer titles after the December organizational meeting; all members currently use Trustee.",
+    "Replace Joe Kalmick's Seal Beach portrait with a college portrait and add his college email when published."
+  ],
+  "localBrowserVerified": true,
+  "editorVerified": true
+}

@@ -665,5 +665,51 @@
     "previewDirectory": "/design-previews/garden-grove",
     "districtCount": 6,
     "officialCount": 7
+  },
+  {
+    "id": "coast-community-college-district",
+    "name": "Coast Community College District",
+    "shortName": "Coast CCD",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/coast-community-college-district",
+    "bounds": [
+      -118.12976522499999,
+      33.56722920600003,
+      -117.79634846199995,
+      33.79866178100003
+    ],
+    "logo": "/branding/agencies/coast-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "12001 Bartlett St",
+    "addressNote": "Search addresses within Coast CCD.",
+    "previewDirectory": "/design-previews/coast-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "rancho-santiago-community-college-district",
+    "name": "Rancho Santiago Community College District",
+    "shortName": "Rancho Santiago CCD",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/rancho-santiago-community-college-district",
+    "bounds": [
+      -117.95124027499999,
+      33.64274014800008,
+      -117.43807695999998,
+      33.88872488000005
+    ],
+    "logo": "/branding/agencies/rancho-santiago-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Kalmus Dr",
+    "addressNote": "Search addresses within Rancho Santiago CCD.",
+    "previewDirectory": "/design-previews/rancho-santiago-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]
