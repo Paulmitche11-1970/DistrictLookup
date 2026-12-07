@@ -10,5 +10,18 @@
   "officialCount": 5,
   "addressCount": 102817,
   "lookupReady": true,
-  "pending": []
+  "pending": [
+    "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+    "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
+  ],
+  "checkedAt": "2026-12-07",
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "vacancies": 0,
+  "missingPortraits": [],
+  "verifiedPortraits": 5
 }

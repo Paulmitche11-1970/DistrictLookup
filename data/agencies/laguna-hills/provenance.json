@@ -192,11 +192,19 @@
         1200,
         1500
       ]
+    },
+    {
+      "id": "scott-miller",
+      "path": "/portraits/laguna-hills/scott-miller-2026.webp",
+      "source": "https://drpchlbfntilgwoluosk.supabase.co/storage/v1/object/public/candidate-photos/bc5e8bca-c02f-4ba2-bd27-50ec90873529/ScottMiller-1788972888910.jpeg",
+      "sourcePage": "https://www.cajusticevoterguide.com/candidates/november-2026/scott-miller-city-council-district-4-laguna-hills",
+      "checkedAt": "2026-12-07",
+      "note": "Temporary candidate-supplied portrait; agency-approved image may replace it."
     }
   ],
   "publicLaunchChecks": [
-    "Obtain Scott Miller’s headshot and city email addresses for incoming Harry Huggins and Scott Miller.",
     "Confirm annual mayor and mayor pro tem assignments after the December organizational meeting.",
-    "Agency approval of the mixed district/at-large display, portrait framing and contact details is required before public launch."
+    "Agency approval of the mixed district/at-large display, portrait framing and contact details is required before public launch.",
+    "Confirm city email addresses and replace temporary incoming portraits with agency-approved headshots when supplied."
   ]
 }

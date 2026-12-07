@@ -573,5 +573,30 @@
       ],
       "allMatchAt1cm": true
     }
+  ],
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://www.placercountyelections.gov/Uploads/documents/11032026/11032026_Results12.pdf",
+      "https://puhsd.k12.ca.us/special-election-trustee-vacancy",
+      "https://www.kimbarry4puhsd.com/about-kim"
+    ],
+    "note": "Official November 30 results confirm Kim Barry Area 2, Jessica Spaid Area 3, and Emerson Lake Area 4. All seats now use trustee areas. The district’s October 15 update vacated Carleton Copa’s provisional appointment following a sufficient petition: Area 5 is vacant pending the February 2, 2027 special election. Removed the former appointee’s personal details and retained the district contact.",
+    "publicLaunchChecks": [
+      "Update Area 5 after the February 2, 2027 special election and installation.",
+      "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+      "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
+    ]
+  },
+  "assets": [
+    {
+      "id": "kim-barry",
+      "path": "/portraits/placer-union-high-school/kim-barry-2026.webp",
+      "source": "https://static.wixstatic.com/media/cb5512_060961f52b134f3bab650eb876133174~mv2.png",
+      "sourcePage": "https://www.kimbarry4puhsd.com/about-kim",
+      "checkedAt": "2026-12-07",
+      "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
+    }
   ]
 }

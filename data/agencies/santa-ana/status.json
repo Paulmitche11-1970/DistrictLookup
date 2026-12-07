@@ -1,6 +1,6 @@
 {
   "slug": "santa-ana",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
@@ -11,7 +11,7 @@
   "portraitCount": 6,
   "addressCount": 104602,
   "pending": [
-    "Confirm the December 8 installation, Ward 3 vacancy declaration, and mayor pro tem selection before outreach. The preview is prepared for the incoming council at Paul’s request.",
+    "Confirm December 8 installation, Ward 3 vacancy declaration and mayor pro tem selection before public launch. The preview intentionally shows the incoming council for post-December outreach.",
     "Replace incoming members’ temporary campaign-sourced portraits with city portraits and add official emails when published. Council office phone is available; campaign emails are not used."
   ],
   "validation": {
@@ -23,5 +23,7 @@
     "tenantIsolation": true
   },
   "vacantSeats": 1,
-  "rosterEffectiveDate": "2026-12-08"
+  "rosterEffectiveDate": "2026-12-08",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming council prepared for outreach after December 8; future installation and officer selection are not represented as completed."
 }

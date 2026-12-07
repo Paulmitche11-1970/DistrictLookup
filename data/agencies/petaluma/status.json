@@ -11,5 +11,21 @@
     "Biographies not yet populated; internal profile pages remain available to agency editors.",
     "Term end dates hidden until exact source dates are confirmed.",
     "Agency content/layout approval and administrator enrollment remain outstanding."
+  ],
+  "slug": "petaluma",
+  "checkedAt": "2026-12-07",
+  "sourceCheckedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "portraitCount": 7,
+  "vacancies": 0,
+  "missingPortraits": [],
+  "pending": [
+    "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+    "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
   ]
 }

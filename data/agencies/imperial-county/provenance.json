@@ -280,5 +280,45 @@
     "Term-end dates and optional extended biographies remain to be supplied."
   ],
   "initialCandidateReviewDate": "2026-09-10",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://www.livevoterturnout.com/ENR/imperialcaenr/6/en/Index_6.html",
+      "https://elections.imperialcounty.org/"
+    ],
+    "note": "Final county results elect Enrique “Kiki” Alvarado in District 1 (5,018 to 2,989) and Patricia “Patty” Lizarraga in District 5 (3,958 to 3,329). Replaced Escobar and Hawk, removed their photos and personal contacts, and added incoming term dates. All searchable addresses continue to agree in both compared maps; six ambiguous points remain excluded. Added both incoming portraits and brief professional biographies from KPBS candidate profiles.",
+    "publicLaunchChecks": [
+      "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact.",
+      "Confirm RP Final Plan 3a versus small differences in current county GIS before public launch; six differing/ambiguous address points are excluded.",
+      "Obtain portraits for Alvarado and Lizarraga; initials are displayed."
+    ],
+    "pending": [
+      "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact.",
+      "Confirm RP Final Plan 3a versus small differences in current county GIS before public launch; six differing/ambiguous address points are excluded."
+    ]
+  },
+  "assets": [
+    {
+      "id": "district-1",
+      "path": "/portraits/imperial-county/enrique-alvarado-2026.webp",
+      "source": "https://kpbs-brightspot.s3.us-west-2.amazonaws.com/50/91/4e60063d487789e294ae95170784/enrique-alvarado-iv-supe.jpg",
+      "sourcePage": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-imperial-county-board-of-supervisor-races-explainer-districts-1-and-5",
+      "checkedAt": "2026-12-07",
+      "note": "Temporary sourced portrait; replace with agency-approved incoming headshot when supplied."
+    },
+    {
+      "id": "district-5",
+      "path": "/portraits/imperial-county/patricia-lizarraga-2026.webp",
+      "source": "https://kpbs-brightspot.s3.us-west-2.amazonaws.com/72/31/59c0ddcc4a6ba5d9179337733630/patty-lizarraga-iv-d5.jpg",
+      "sourcePage": "https://www.kpbs.org/news/politics/2026/09/29/2026-general-election-imperial-county-board-of-supervisor-races-explainer-districts-1-and-5",
+      "checkedAt": "2026-12-07",
+      "note": "Temporary sourced portrait; replace with agency-approved incoming headshot when supplied."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact.",
+    "Confirm RP Final Plan 3a versus small differences in current county GIS before public launch; six differing/ambiguous address points are excluded."
+  ]
 }

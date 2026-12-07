@@ -441,5 +441,39 @@
       "unionDifferenceSqm": 0.0,
       "sourceHtmlSha256": "f5d7b24edb801cc40dd7f92c7b7e3652be8ea9589a6f094bbf214d0d98195fb9"
     }
+  ],
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://eresults.saccounty.net/",
+      "https://elections.saccounty.net/documents/index%20of%20elected%20officials.pdf",
+      "https://smfrecovery.org/meet-the-board",
+      "https://www.galtherald.com/2026/11/11/590909/city-council-race-close",
+      "https://www.galtherald.com/2026/10/13/587537/safety-a-top-issue"
+    ],
+    "note": "Final county tally confirms Jackson District 1, Rodriguez District 3, and Silva District 5 (992 to 921). Tim Reed and Mathew Pratton remain at large through 2028. Odd-numbered districts show their member plus both at-large members; Districts 2 and 4 show the two continuing at-large representatives. Portraits are sourced from the foundation and university-provided news photo.",
+    "publicLaunchChecks": [
+      "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+      "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
+    ]
+  },
+  "assets": [
+    {
+      "id": "mark-jackson",
+      "path": "/portraits/galt/mark-jackson-2026.webp",
+      "source": "https://smfrecovery.org/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Foyi9nwea%2Fproduction%2F6dd3e08dd54f3eb86b01becfb6ae8774be71ae71-549x875.jpg%3Frect%3D0%2C118%2C549%2C641%26w%3D300%26h%3D350&w=3840&q=75",
+      "sourcePage": "https://smfrecovery.org/meet-the-board",
+      "checkedAt": "2026-12-07",
+      "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
+    },
+    {
+      "id": "tom-silva",
+      "path": "/portraits/galt/tom-silva-2026.webp",
+      "source": "https://cdn0.locable.com/uploads/resource/file/1325215/fit/800x600/Tom_20Silva_20photo.png?timestamp=1794418059",
+      "sourcePage": "https://www.galtherald.com/2026/11/11/590909/city-council-race-close",
+      "checkedAt": "2026-12-07",
+      "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
+    }
   ]
 }

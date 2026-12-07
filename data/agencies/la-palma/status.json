@@ -4,23 +4,21 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — portrait pending",
+  "completion": "Incoming roster preview verified — all member portraits present",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "rosterTiming": "Incoming council for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 4,
-  "missingPortraits": [
-    "Andrew Kim"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 5583,
   "pending": [
     "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
     "Agency approval of layout, portrait framing and contact details is required before public launch.",
-    "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
-    "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
+    "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published.",
+    "Confirm city email addresses and replace temporary incoming portraits with agency-approved headshots when supplied."
   ],
   "localBrowserVerified": true,
   "editorVerified": true,

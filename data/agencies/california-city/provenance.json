@@ -416,5 +416,45 @@
       "unionDifferenceSqm": 0.0,
       "sourceHtmlSha256": "f5d7b24edb801cc40dd7f92c7b7e3652be8ea9589a6f094bbf214d0d98195fb9"
     }
+  ],
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://californiacity.granicus.com/DocumentViewer.php?file=californiacity_dedec33d5b56c6892968a4d840caea98.pdf&view=1",
+      "https://static1.squarespace.com/static/683100d21395ae04e5b41d93/t/6ab80a87251ca64a2c0ed6ac/1790446215419/ILCC%2B-%2BCalifornia%2BCity%2BCandidate%2BGuide%2B-%2BUnofficial%2BCommunity%2BEdition.pdf"
+    ],
+    "note": "December 8 agenda attaches the certified November 30 county canvass: Barcelona mayor, O’Laughlin District 1, Creighton District 3, and Ferguson the short at-large term. Bradley continues at large. Incoming portraits and concise biographies are taken from the named candidate statements in the local community guide; election outcomes are independently verified by the official canvass. The agenda’s council resolution is proposed, not represented as already adopted.",
+    "publicLaunchChecks": [
+      "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+      "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact.",
+      "Agency confirmation of the adopted boundary export remains a public-launch check; retain the documented RP/2026 county comparison."
+    ]
+  },
+  "assets": [
+    {
+      "id": "isaac-barcelona",
+      "path": "/portraits/california-city/isaac-barcelona-2026.webp",
+      "source": "https://static1.squarespace.com/static/683100d21395ae04e5b41d93/t/6ab80a87251ca64a2c0ed6ac/1790446215419/ILCC%2B-%2BCalifornia%2BCity%2BCandidate%2BGuide%2B-%2BUnofficial%2BCommunity%2BEdition.pdf",
+      "page": 7,
+      "checkedAt": "2026-12-07",
+      "note": "Portrait cropped from the named candidate statement in the local community guide; replace with an agency-approved image when supplied."
+    },
+    {
+      "id": "jeanie-olaughlin",
+      "path": "/portraits/california-city/jeanie-olaughlin-2026.webp",
+      "source": "https://static1.squarespace.com/static/683100d21395ae04e5b41d93/t/6ab80a87251ca64a2c0ed6ac/1790446215419/ILCC%2B-%2BCalifornia%2BCity%2BCandidate%2BGuide%2B-%2BUnofficial%2BCommunity%2BEdition.pdf",
+      "page": 9,
+      "checkedAt": "2026-12-07",
+      "note": "Portrait cropped from the named candidate statement in the local community guide; replace with an agency-approved image when supplied."
+    },
+    {
+      "id": "dawn-ferguson",
+      "path": "/portraits/california-city/dawn-ferguson-2026.webp",
+      "source": "https://static1.squarespace.com/static/683100d21395ae04e5b41d93/t/6ab80a87251ca64a2c0ed6ac/1790446215419/ILCC%2B-%2BCalifornia%2BCity%2BCandidate%2BGuide%2B-%2BUnofficial%2BCommunity%2BEdition.pdf",
+      "page": 13,
+      "checkedAt": "2026-12-07",
+      "note": "Portrait cropped from the named candidate statement in the local community guide; replace with an agency-approved image when supplied."
+    }
   ]
 }

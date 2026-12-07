@@ -253,5 +253,20 @@
       "Obtain VanAntwerp’s official headshot and city email; agency office contact is shown.",
       "Confirm mayor and vice mayor after reorganization."
     ]
-  }
+  },
+  "assets": [
+    {
+      "id": "5",
+      "path": "/portraits/carpinteria/xy-vanantwerp-2026.webp",
+      "source": "https://i0.wp.com/www.noozhawk.com/wp-content/uploads/2026/09/093026-Alexandra-VanAntwerp-Courtesy.png?resize=780%2C975&ssl=1",
+      "sourcePage": "https://www.noozhawk.com/carpinteria-planning-commissioner-makes-bid-for-district-5-city-council-seat/",
+      "checkedAt": "2026-12-07",
+      "note": "Named portrait supplied on the source page; agency-approved image may replace it."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain VanAntwerp’s official headshot and city email; agency office contact is shown.",
+    "Confirm mayor and vice mayor after reorganization.",
+    "Replace the temporary sourced incoming portrait with an agency-approved headshot when supplied."
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "slug": "imperial-county",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
@@ -10,7 +10,15 @@
   "addressCount": 59970,
   "portraitCount": 5,
   "pending": [
-    "Agency confirmation needed for RP Final Plan 3a versus small differences in the current county GIS layer; all searchable addresses agree uniquely in both maps. Six ambiguous or differing address points were excluded.",
-    "Term-end dates and optional extended biographies remain to be supplied."
-  ]
+    "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact.",
+    "Confirm RP Final Plan 3a versus small differences in current county GIS before public launch; six differing/ambiguous address points are excluded."
+  ],
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "completion": "Incoming roster refreshed; agency review pending",
+  "officialCount": 5,
+  "vacancies": 0,
+  "missingPortraits": [],
+  "verifiedPortraits": 5
 }

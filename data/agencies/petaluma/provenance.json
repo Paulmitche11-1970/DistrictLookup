@@ -5,10 +5,22 @@
     "sha256": "4b8a74c32ecbd882288544d3d2cdca77db69a3f01e366f42e099984ce176077a",
     "districtField": "DISTRICT",
     "sourceCrs": "EPSG:4269",
-    "districts": ["6", "5", "3", "4", "2", "1"],
+    "districts": [
+      "6",
+      "5",
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
     "overlaps": [],
     "valid": true,
-    "bounds": [-122.682404, 38.205269, -122.56767, 38.299326],
+    "bounds": [
+      -122.682404,
+      38.205269,
+      -122.56767,
+      38.299326
+    ],
     "parts": {
       "6": 2,
       "5": 2,
@@ -379,5 +391,37 @@
     "ordinanceAdopted": "2022-04-04",
     "mapTitle": "Draft Plan 2 – Idea Consolidation 2 (Updated)",
     "transition": "Districts 1–3 first elected in 2022; districts 4–6 in 2024. Mayor remains at large."
-  }
+  },
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://sonomacity.civicweb.net/document/305952/",
+      "https://brentforpetaluma.com/meet-brent",
+      "https://www.ericvazquez.com/meet-eric"
+    ],
+    "note": "Official Sonoma canvass, included in the December 7 Sonoma City agenda, confirms Kevin McDonnell and Janice Cader Thompson return, Brent Newell replaces John Shribbs in District 2, and Eric Vazquez replaces Karen Nau in District 3. District 5 was not on the 2026 ballot. Added campaign-source portraits and concise biographies, cleared outgoing personal contacts, and enabled verified term years.",
+    "publicLaunchChecks": [
+      "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+      "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
+    ]
+  },
+  "assets": [
+    {
+      "id": "brent-newell",
+      "path": "/portraits/petaluma/brent-newell-2026.webp",
+      "source": "https://content.campaignpartner.net/images/157120/Brent_picture_4.jpg",
+      "sourcePage": "https://brentforpetaluma.com/meet_brent",
+      "checkedAt": "2026-12-07",
+      "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
+    },
+    {
+      "id": "eric-vazquez",
+      "path": "/portraits/petaluma/eric-vazquez-2026.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a2b0b028f713a0ae92b10ef/a213ab02-08f5-443d-9a3a-633e1dcdaa33/_U6A0766_Eric_Vazquez_07122026_paigegreen+%281%29+%281%29.jpg",
+      "sourcePage": "https://www.ericvazquez.com/",
+      "checkedAt": "2026-12-07",
+      "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
+    }
+  ]
 }

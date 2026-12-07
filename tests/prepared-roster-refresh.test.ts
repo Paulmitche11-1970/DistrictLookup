@@ -113,5 +113,33 @@ void test('Incoming fully districted boards migrate identities and order without
     const preserved = mergePreparedRoster(customized, change);
     assert.ok(preserved.conflicts.includes('official.' + renamed[0] + '.customized-occupant'));
     assert.ok(!preserved.content.officials.some(o => o.id === renamed[1]));
+    assert.deepEqual(preserved.content.officials, customized.officials);
+    assert.deepEqual(preserved.content.districtElections, customized.districtElections);
+    assert.ok(preserved.conflicts.includes('content.representation-preserved'));
+    assert.equal(preserved.content.dataReviewedAt, customized.dataReviewedAt);
   }
+});
+
+void test('Later portraits reach both older and already-refreshed databases without overwriting client uploads', () => {
+  const change = manifest.millbrae;
+  const update = change.followups[0];
+  for (const alreadyRefreshed of [false, true]) {
+    const db = fixture();
+    try {
+      const raw = JSON.stringify(alreadyRefreshed ? change.after : change.before);
+      db.prepare('UPDATE app_state SET draft=?,published=?').run(raw, raw);
+      if (alreadyRefreshed) db.prepare('INSERT INTO app_migrations VALUES(?)').run('prepared-rosters-20261207-v1:millbrae:app_state');
+      refreshPreparedRoster(db, 'millbrae');
+      assert.deepEqual(JSON.parse(row(db, 'app_state').published), update.after);
+      const saved = row(db, 'app_state');
+      refreshPreparedRoster(db, 'millbrae');
+      assert.deepEqual(row(db, 'app_state'), saved);
+    } finally { db.close(); }
+  }
+  const custom = structuredClone(update.before) as Content;
+  const incoming = custom.officials.find(o => o.name === 'Albert Yam')!;
+  incoming.photo = '/agency-upload.webp';
+  const preserved = mergePreparedRoster(custom, update);
+  assert.equal(preserved.content.officials.find(o => o.id === incoming.id)!.photo, '/agency-upload.webp');
+  assert.ok(preserved.conflicts.includes('official.' + incoming.id + '.photo'));
 });

@@ -536,7 +536,8 @@
     "state": "CA",
     "website": "https://www.puhsd.k12.ca.us/",
     "logo": "/branding/agencies/placer-union-high-school.png",
-    "status": "in-progress"
+    "status": "in-progress",
+    "officialCount": 4
   },
   {
     "id": "california-city",

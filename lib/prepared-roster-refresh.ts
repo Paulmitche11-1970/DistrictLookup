@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { Content, Official } from './model';
 
-type Refresh = { before: Partial<Content>; after: Partial<Content>; identityReplacements?: Record<string, string> };
+type Refresh = { before: Partial<Content>; after: Partial<Content>; identityReplacements?: Record<string, string>; followups?: Refresh[] };
 type Manifest = Record<string, Refresh>;
 let manifest: Manifest | undefined;
 const version = 'prepared-rosters-20261207-v1';
@@ -67,9 +67,24 @@ export function mergePreparedRoster(content: Content, refresh: Refresh) {
   mergeFields(result as unknown as Record<string, unknown>, before, after, 'content');
   if (refresh.before.agency && refresh.after.agency)
     mergeFields(result.agency as unknown as Record<string, unknown>, refresh.before.agency as unknown as Record<string, unknown>, refresh.after.agency as unknown as Record<string, unknown>, 'agency');
+  // District transitions and their occupants must move together. A customized
+  // outgoing member can block a replacement; retaining that member while
+  // switching the seat to district elections would leave an invalid board.
+  const seats = (officials: Official[] | undefined) => officials?.map(o => ({ id: o.id, district: o.district, vacant: !!o.vacant })).sort((a, b) => a.id.localeCompare(b.id));
+  const changesRepresentation = !equal(refresh.before.districtElections, refresh.after.districtElections)
+    || !equal(seats(refresh.before.officials), seats(refresh.after.officials));
+  if (changesRepresentation && conflicts.length && (
+    !equal(seats(result.officials), seats(refresh.after.officials))
+    || !equal(result.districtElections, refresh.after.districtElections)
+  )) {
+    result.officials = structuredClone(content.officials);
+    result.districtElections = structuredClone(content.districtElections);
+    conflicts.push('content.representation-preserved');
+  }
   // A preserved client conflict must not acquire a newer verification date.
   if (!conflicts.length)
     mergeFields(result as unknown as Record<string, unknown>, { dataReviewedAt: refresh.before.dataReviewedAt }, { dataReviewedAt: refresh.after.dataReviewedAt }, 'content');
+  changed = !equal(content, result);
   return { content: result, changed, conflicts };
 }
 
@@ -77,7 +92,13 @@ export function refreshPreparedRoster(db: DatabaseSync, agencyId: string, table:
   manifest ||= JSON.parse(readFileSync(path.join(process.cwd(), 'data/prepared-roster-refresh-20261207.json'), 'utf8')) as Manifest;
   const refresh = manifest[agencyId];
   if (!refresh) return;
-  const marker = `${version}:${agencyId}:${table}`;
+  // Keep deployed refreshes immutable. Later portrait/contact improvements run
+  // after the original refresh for both existing and never-upgraded databases.
+  for (const [index, step] of [refresh, ...(refresh.followups || [])].entries())
+    applyPreparedRoster(db, step, `${version}:${agencyId}:${table}${index ? ':followup-' + index : ''}`, table);
+}
+
+function applyPreparedRoster(db: DatabaseSync, refresh: Refresh, marker: string, table: 'app_state' | 'client_preview_state') {
   if (db.prepare('SELECT id FROM app_migrations WHERE id=?').get(marker)) return;
   if (!db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name=?").get(table)) return;
   db.exec('BEGIN IMMEDIATE');

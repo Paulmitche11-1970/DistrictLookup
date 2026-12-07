@@ -11,7 +11,7 @@
   ],
   "rosterNote": "Prepared for outreach after December 8, explicitly requested by Paul on December 6. The official agenda names Shimell, Vazquez, De Anda and Ramos for installation, schedules the Ward 3 vacancy declaration after Lopez’s Assembly election, and schedules a mayor pro tem selection. No future mayor pro tem is guessed. Incoming official emails remain blank until published.",
   "boundarySource": "City of Santa Ana/City of Santa Ana Final Submission Folder/City of Santa Ana Final Plan.shp",
-  "boundaryReview": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+  "boundaryReview": "RP final adopted plan compared with the Orange County registrar boundary file. The December 6 discrepancy review checked 1,253 nearby county address records and found zero affected addresses. Largest edge separation was 47.884 meters. Retain agency confirmation before public launch.",
   "addressAudit": {
     "checkedAt": "2026-12-06",
     "source": {
@@ -158,7 +158,7 @@
     }
   ],
   "publicLaunchChecks": [
-    "Confirm the December 8 installation, Ward 3 vacancy declaration, and mayor pro tem selection before outreach. The preview is prepared for the incoming council at Paul’s request.",
+    "Confirm December 8 installation, Ward 3 vacancy declaration and mayor pro tem selection before public launch. The preview intentionally shows the incoming council for post-December outreach.",
     "Replace incoming members’ temporary campaign-sourced portraits with city portraits and add official emails when published. Council office phone is available; campaign emails are not used."
   ],
   "emailSource": "https://files.ceqanet.lci.ca.gov/321739-2/attachment/fLH9GgtpVRRqw2hEgGWBXr5n1eLxPUtCGonBVWvW4VyVOev28DmbhP5IKs0DaoaLZLiputFBkD5lugCB0",

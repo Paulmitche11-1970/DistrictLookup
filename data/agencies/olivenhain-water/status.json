@@ -9,8 +9,22 @@
   "verifiedPortraits": 5,
   "addressCount": 25805,
   "addressMethod": "public-situs-address-point",
-  "sourceCheckedAt": "2026-09-24",
+  "sourceCheckedAt": "2026-12-07",
   "pending": [
-    "Agency review of the map, current officials, and public address coverage before launch."
-  ]
+    "Confirm January 2027 officer selections and appointment-in-lieu installation; all five are shown as Director.",
+    "Agency review of layout and address coverage."
+  ],
+  "checkedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "vacancies": 0,
+  "missingPortraits": []
 }

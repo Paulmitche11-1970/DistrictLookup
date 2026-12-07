@@ -9,8 +9,22 @@
   "verifiedPortraits": 5,
   "addressCount": 9550,
   "addressMethod": "parcel-interior",
-  "sourceCheckedAt": "2026-09-24",
+  "sourceCheckedAt": "2026-12-07",
   "pending": [
-    "Agency review of the map, current officials, and public address coverage before launch."
-  ]
+    "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+    "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
+  ],
+  "checkedAt": "2026-12-07",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Incoming roster refreshed; agency review pending",
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "vacancies": 0,
+  "missingPortraits": []
 }

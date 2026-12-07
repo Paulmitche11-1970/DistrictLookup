@@ -193,12 +193,20 @@
         719,
         719
       ]
+    },
+    {
+      "id": "andrew-kim",
+      "path": "/portraits/la-palma/andrew-kim-2026.webp",
+      "source": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdNCUhyTgV2qv1bv3RRFYVfoOFwDicRne4rqbUAl0AW4EChClHciWPE4cHrfU_QskBdyHxYKAEkrsOfRk8RO_k8auLDsWk7y1y7wdQkLyKCGe2EgaXMTRvJ-FY1UE9WQ7uQzEAmPP094PVszsjq146qNFp8mtqdCBAMv4jMTOOu1cFqX5hG_itvaXZXVW7gdtWSwsveAonH7Ov78Qc8WZTRSp7wWy_3nS5RBPnBlg8=w1280",
+      "sourcePage": "https://www.andrewkimforlapalma.com/home",
+      "checkedAt": "2026-12-07",
+      "note": "Temporary candidate-supplied portrait; agency-approved image may replace it."
     }
   ],
   "publicLaunchChecks": [
     "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
     "Agency approval of layout, portrait framing and contact details is required before public launch.",
-    "Andrew Kim portrait is pending; initials are shown. Replace Mary Paningsoro’s own-site family photograph with an official headshot when available.",
-    "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published."
+    "Incoming Districts 2 and 4 use the verified council office contact until individual city emails are published.",
+    "Confirm city email addresses and replace temporary incoming portraits with agency-approved headshots when supplied."
   ]
 }

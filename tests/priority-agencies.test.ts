@@ -66,32 +66,32 @@ for (const id of priorities) {
     assert.equal(locate(map, { lon: 0, lat: 0 }), null);
   });
 }
-void test('Galt and California City currently show every at-large member regardless of residence district', () => {
+void test('Incoming Galt and California City boards show district members alongside continuing at-large members', () => {
   for (const id of ['galt', 'california-city']) {
     const content = load(id);
-    assert.ok(content.officials.every((o) => o.district === null));
+    const atLarge = content.officials.filter(o => o.district === null);
+    assert.equal(atLarge.length, id === 'galt' ? 2 : 3);
     for (const f of content.map.features) {
-      assert.equal(
-        content.districtElections?.[f.properties.district].status,
-        'transition',
-      );
-      assert.equal(
-        representativesFor(content, f.properties.district).length,
-        5,
-      );
+      const district = f.properties.district;
+      const electedDistrict = (id === 'galt' ? ['1','3','5'] : ['1','3']).includes(district);
+      assert.equal(content.districtElections?.[district].status, electedDistrict ? 'district' : 'transition');
+      const representatives = representativesFor(content, district);
+      assert.equal(representatives.length, atLarge.length + Number(electedDistrict));
+      for (const official of atLarge) assert.ok(representatives.some(o => o.id === official.id));
+      assert.ok(representatives.filter(o => o.district !== null).every(o => o.district === district));
     }
   }
 });
-void test('Placer Union has two district seats and three continuing at-large seats', () => {
+void test('Placer Union has four elected area trustees and a vacancy after the provisional appointment was vacated', () => {
   const content = load('placer-union-high-school');
-  assert.equal(representativesFor(content, '1').length, 4);
-  assert.equal(representativesFor(content, '5').length, 4);
-  assert.equal(representativesFor(content, '3').length, 3);
-  assert.equal(
-    content.officials.find((o) => o.district === '5')?.name,
-    'Carleton Copa',
-  );
-  assert.ok(!content.officials.some((o) => o.name === 'Tom Duncan'));
+  assert.ok(content.officials.every(o => o.district !== null));
+  assert.equal(representativesFor(content, '1').length, 1);
+  assert.equal(representativesFor(content, '5').length, 0);
+  assert.equal(representativesFor(content, '2')[0].name, 'Kim Barry');
+  assert.equal(representativesFor(content, '3')[0].name, 'Jessica Spaid');
+  assert.equal(representativesFor(content, '4')[0].name, 'Emerson Lake');
+  assert.equal(content.officials.find(o => o.district === '5')?.vacant, true);
+  assert.ok(!content.officials.some(o => ['Tom Duncan','Carleton Copa','David Underwood'].includes(o.name)));
 });
 void test('Known term years remain editable without inventing a month', () => {
   const official = load('barstow-college').officials[0];

@@ -1,6 +1,6 @@
 {
   "slug": "santa-rosa",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
@@ -10,7 +10,14 @@
   "addressCount": 80227,
   "portraitCount": 7,
   "pending": [
-    "Confirm December 2026 council transition and officer titles before public launch.",
-    "Optional extended biographies can be added in the editor."
-  ]
+    "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
+    "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
+  ],
+  "sourceCheckedAt": "2026-12-07",
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Prepared for outreach after mid-December 2026 / January 2027; incoming terms may not have begun as of the source check.",
+  "completion": "Incoming roster refreshed; agency review pending",
+  "officialCount": 7,
+  "vacancies": 0,
+  "missingPortraits": []
 }

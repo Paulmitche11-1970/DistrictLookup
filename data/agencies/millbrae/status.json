@@ -7,13 +7,13 @@
   "districts": 5,
   "officials": 5,
   "vacancies": 0,
-  "verifiedPortraits": 4,
+  "verifiedPortraits": 5,
   "addressCount": 6485,
   "addressMethod": "parcel-interior",
   "pending": [
     "Add official city email addresses for Gámez and Yam after publication.",
     "Confirm the annual mayor/vice mayor selection.",
-    "Obtain a formal headshot for Albert Yam; available family images do not provide a clean portrait. Initials are displayed."
+    "Replace the temporary sourced incoming portrait with an agency-approved headshot when supplied."
   ],
   "mapStatus": "valid-no-overlap",
   "rosterStatus": "verified-current-official-website",
@@ -29,8 +29,6 @@
   "completion": "Incoming roster refreshed; agency review pending",
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 4,
-  "missingPortraits": [
-    "Albert Yam"
-  ]
+  "portraitCount": 5,
+  "missingPortraits": []
 }

@@ -508,5 +508,19 @@
       ],
       "allMatchAt1cm": true
     }
-  ]
+  ],
+  "incomingRosterReview": {
+    "checkedAt": "2026-12-07",
+    "targetDate": "2027-01-01",
+    "sources": [
+      "https://www.sdvote.com/content/dam/rov/en/election/nov-3-2026-gubernatorial-general-election/candidate-list.pdf",
+      "https://www.olivenhain.com/about-us/governing-board/",
+      "https://www.olivenhain.com/wp-content/uploads/Article-2-Organization-of-Board-of-Directors-1.pdf"
+    ],
+    "note": "County final candidate list identifies Lanfried Division 1 and Hahn Division 4 as the sole qualified full-term candidates, Election = NO. Prepared four-year terms through December 2030 and retained the three 2028 directors, all five portraits, biographies and official contacts. Organization policy schedules officer selection in January of odd-numbered years.",
+    "publicLaunchChecks": [
+      "Confirm January 2027 officer selections and appointment-in-lieu installation; all five are shown as Director.",
+      "Agency review of layout and address coverage."
+    ]
+  }
 }

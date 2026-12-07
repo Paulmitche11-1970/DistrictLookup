@@ -138,5 +138,20 @@
       "Confirm the annual mayor/vice mayor selection.",
       "Obtain a formal headshot for Albert Yam; available family images do not provide a clean portrait. Initials are displayed."
     ]
-  }
+  },
+  "assets": [
+    {
+      "id": "4",
+      "path": "/portraits/millbrae/albert-yam-chamber-2026.webp",
+      "source": "https://static.wixstatic.com/media/9fff55_c991d0f08e9f4380899dc925c3587832~mv2.jpeg/v1/crop/x_0,y_142,w_1179,h_1237/fill/w_344,h_361,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_4624.jpeg",
+      "sourcePage": "https://www.millbraechamber.com/leaders",
+      "checkedAt": "2026-12-07",
+      "note": "Named portrait supplied on the source page; agency-approved image may replace it."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Add official city email addresses for Gámez and Yam after publication.",
+    "Confirm the annual mayor/vice mayor selection.",
+    "Replace the temporary sourced incoming portrait with an agency-approved headshot when supplied."
+  ]
 }
