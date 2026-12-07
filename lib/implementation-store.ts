@@ -16,7 +16,17 @@ export type ImplementationRequest = {
   createdAt: string;
   updatedAt: string;
   version: number;
-  input: ImplementationInput;
+  input: ImplementationInput & {
+    website: string;
+    // Retain billing details and acknowledgements from the original signup form.
+    offerVersion?: string;
+    billingName?: string;
+    billingEmail?: string;
+    billingAddress?: string;
+    frequency?: 'monthly' | 'annual';
+    authorized?: boolean;
+    pricingAccepted?: boolean;
+  };
   offer: ReturnType<typeof serviceOffer>;
   previewRevision: number;
   status:
@@ -26,9 +36,9 @@ export type ImplementationRequest = {
     | 'ready'
     | 'live'
     | 'cancelled';
-  billingStatus: 'draft' | 'issued' | 'paid' | 'void';
+  billingStatus: 'pending' | 'draft' | 'issued' | 'paid' | 'void';
   billingStarts: string;
-  amountCents: number;
+  amountCents: number | null;
   owner: string;
   serviceStart: string;
   invoiceReference: string;
@@ -134,11 +144,6 @@ export function createImplementation(
         'Your preview changed. Reload and review it before confirming.',
       );
     const offer = serviceOffer(agency);
-    if (input.offerVersion !== offer.version)
-      throw new ImplementationError(
-        409,
-        'The offer has changed. Reload to review the current terms.',
-      );
     const now = new Date().toISOString();
     const request: ImplementationRequest = {
       id: randomUUID(),
@@ -146,14 +151,13 @@ export function createImplementation(
       createdAt: now,
       updatedAt: now,
       version: 1,
-      input,
+      input: { ...input, website: snapshot.agency.website || '' },
       offer,
       previewRevision: revision,
       status: 'requested',
-      billingStatus: 'draft',
-      billingStarts: offer.billingStarts,
-      amountCents:
-        input.frequency === 'annual' ? offer.annualCents : offer.monthlyCents,
+      billingStatus: 'pending',
+      billingStarts: '',
+      amountCents: null,
       owner: '',
       serviceStart: '',
       invoiceReference: '',
@@ -173,7 +177,7 @@ export function createImplementation(
       request.id,
       now,
       'Agency confirmed',
-      'Implementation request and first invoice draft created; no invoice sent or payment collected.',
+      'Implementation request created. Billing details were not collected and no invoice draft was created.',
     );
     db.exec('COMMIT');
     return { request, created: true };
@@ -209,11 +213,13 @@ export function updateImplementation(
         400,
         'A live service needs an actual start date, today or earlier.',
       );
-    const billingStarts =
-      input.serviceStart > old.offer.billingStarts
+    const billingStarts = !old.input.pricingAccepted
+      ? ''
+      : input.serviceStart > old.offer.billingStarts
         ? input.serviceStart
         : old.offer.billingStarts;
     const transitions = {
+      pending: ['pending', 'void'],
       draft: ['draft', 'issued', 'void'],
       issued: ['issued', 'paid', 'void'],
       paid: ['paid'],
@@ -239,7 +245,10 @@ export function updateImplementation(
           'Enter the reference for the invoice issued through your billing system.',
         );
     }
-    if (old.billingStatus !== 'draft' && billingStarts !== old.billingStarts)
+    if (
+      !['draft', 'pending'].includes(old.billingStatus) &&
+      billingStarts !== old.billingStarts
+    )
       throw new ImplementationError(
         400,
         'The service start cannot change the billing date of a finalized invoice.',

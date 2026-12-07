@@ -7,7 +7,6 @@ import {
 import { state } from '@/lib/store';
 import { agencyImplementation } from '@/lib/implementation-store';
 import { ImplementationForm } from '@/components/implementation-form';
-import { serviceOffer } from '@/lib/service-offer';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const metadata = {
@@ -50,10 +49,7 @@ export default async function Page({
             layout choice, contact details, and a saved copy of preview revision{' '}
             {existing.previewRevision}.
           </p>
-          <p>
-            {existing.offer.headline}. No payment has been collected here. We’ll
-            coordinate setup and billing with your team.
-          </p>
+          <p>We’ll follow up with your team to coordinate setup and launch.</p>
           <p>
             Further preview edits won’t change the submitted copy. Contact RP to
             adjust your request.
@@ -66,7 +62,6 @@ export default async function Page({
         <ImplementationForm
           agency={instance.id}
           revision={current.revision}
-          offer={serviceOffer(instance.id)}
           initialLayout={current.published.agency.lookupDesign || 'classic'}
         />
       )}

@@ -214,10 +214,9 @@ export default async function Page({
         <section className="logs-panel">
           <h2>Implementation & billing queue</h2>
           <p>
-            All requests for the selected agency, regardless of visit dates.
-            Each confirmation creates a request and first invoice draft. Invoice
-            delivery and recurring collection are handled through your billing
-            system.
+            All requests for the selected agency, regardless of visit dates. New
+            signups create implementation requests. Billing is arranged
+            separately; earlier requests retain their invoice records.
           </p>
           {!requests.length ? (
             <p>
@@ -252,10 +251,13 @@ export default async function Page({
                       </td>
                       <td>{r.status}</td>
                       <td>
-                        {r.billingStatus} · ${r.amountCents / 100} /{' '}
-                        {r.input.frequency === 'annual' ? 'year' : 'month'}
+                        {r.amountCents === null
+                          ? r.billingStatus === 'void'
+                            ? 'Closed — no invoice'
+                            : 'To be arranged'
+                          : `${r.billingStatus} · $${r.amountCents / 100} / ${r.input.frequency === 'annual' ? 'year' : 'month'}`}
                       </td>
-                      <td>{r.billingStarts}</td>
+                      <td>{r.billingStarts || 'Not set'}</td>
                     </tr>
                   ))}
                 </tbody>

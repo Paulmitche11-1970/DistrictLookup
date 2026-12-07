@@ -72,10 +72,11 @@ export default async function Page({
           </dd>
         </dl>
         <p>
-          The agency confirmed authority to request implementation and
-          acknowledged offer {r.offer.version}. Preview revision{' '}
-          {r.previewRevision} was saved with the request. Later edits and resets
-          do not change this copy.
+          {r.input.authorized && r.input.pricingAccepted
+            ? `The agency confirmed authority to request implementation and acknowledged offer ${r.offer.version}. `
+            : 'The agency requested implementation. Billing information and pricing acceptance were not collected. '}
+          Preview revision {r.previewRevision} was saved with the request. Later
+          edits and resets do not change this copy.
         </p>
         <div className="outreach-actions">
           <a className="btn" href={'/admin/outreach/' + r.id + '/snapshot'}>
@@ -102,40 +103,55 @@ export default async function Page({
             live administrator account and two-factor authentication.
           </li>
           <li>
-            Confirm launch with the agency, record the service start below, and
-            schedule billing after the free period.
+            Confirm launch with the agency and record the service start below.
+            Coordinate any billing arrangements separately.
           </li>
         </ol>
       </section>
       <section className="implementation-card">
-        <h2>First invoice · {r.billingStatus}</h2>
-        <div className="implementation-offer">
-          <strong>{r.offer.headline}</strong>
-          <p>
-            ${r.amountCents / 100} {r.offer.currency} per{' '}
-            {r.input.frequency === 'annual' ? 'year' : 'month'}. Paid service
-            starts no earlier than {r.billingStarts}; a later launch moves the
-            first billing date forward.
-          </p>
-        </div>
-        <dl>
-          <dt>Bill to</dt>
-          <dd>
-            {agency.name}
-            <br />
-            {r.input.billingName}
-            <br />
-            {r.input.billingEmail}
-            <pre>{r.input.billingAddress}</pre>
-          </dd>
-          <dt>Invoice reference</dt>
-          <dd>{r.invoiceReference || 'Draft only — not issued'}</dd>
-        </dl>
-        <p>
-          This is a first-invoice draft and billing reminder. No invoice has
-          been sent by this application; recurring billing must be configured in
-          your billing system.
-        </p>
+        {r.amountCents === null ? (
+          <>
+            <h2>
+              Billing ·{' '}
+              {r.billingStatus === 'void' ? 'closed' : 'to be arranged'}
+            </h2>
+            <p>
+              No billing details were collected at signup. No invoice draft was
+              created.
+            </p>
+          </>
+        ) : (
+          <>
+            <h2>First invoice · {r.billingStatus}</h2>
+            <div className="implementation-offer">
+              <strong>{r.offer.headline}</strong>
+              <p>
+                ${r.amountCents / 100} {r.offer.currency} per{' '}
+                {r.input.frequency === 'annual' ? 'year' : 'month'}. Paid
+                service starts no earlier than {r.billingStarts}; a later launch
+                moves the first billing date forward.
+              </p>
+            </div>
+            <dl>
+              <dt>Bill to</dt>
+              <dd>
+                {agency.name}
+                <br />
+                {r.input.billingName}
+                <br />
+                {r.input.billingEmail}
+                <pre>{r.input.billingAddress}</pre>
+              </dd>
+              <dt>Invoice reference</dt>
+              <dd>{r.invoiceReference || 'Draft only — not issued'}</dd>
+            </dl>
+            <p>
+              This is a first-invoice draft and billing reminder. No invoice has
+              been sent by this application; recurring billing must be
+              configured in your billing system.
+            </p>
+          </>
+        )}
       </section>
       <section className="implementation-card">
         <h2>RP workflow</h2>

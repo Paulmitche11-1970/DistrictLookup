@@ -2,16 +2,13 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { designs } from '@/lib/designs';
-import type { serviceOffer } from '@/lib/service-offer';
 export function ImplementationForm({
   agency,
   revision,
-  offer,
   initialLayout,
 }: {
   agency: string;
   revision: number;
-  offer: ReturnType<typeof serviceOffer>;
   initialLayout: string;
 }) {
   const router = useRouter();
@@ -33,9 +30,6 @@ export function ImplementationForm({
           ...Object.fromEntries(data),
           requestKey: key,
           revision,
-          offerVersion: offer.version,
-          authorized: data.get('authorized') === 'on',
-          pricingAccepted: data.get('pricingAccepted') === 'on',
         }),
       });
       if (!result.ok)
@@ -72,15 +66,6 @@ export function ImplementationForm({
             <option value="hosted">A dedicated link hosted by RP</option>
             <option value="help">Help us decide</option>
           </select>
-        </label>
-        <label className="field">
-          Agency website
-          <input
-            type="url"
-            name="website"
-            maxLength={500}
-            placeholder="https://"
-          />
         </label>
         <label className="field">
           Adjustments, timing, or features you’d like
@@ -129,51 +114,6 @@ export function ImplementationForm({
             <input name="phone" autoComplete="tel" maxLength={80} />
           </label>
         </div>
-      </fieldset>
-      <fieldset className="implementation-card">
-        <legend>3 · Service and billing</legend>
-        <div className="implementation-offer">
-          <h2>{offer.headline}</h2>
-          <p>
-            {offer.description} Beginning {offer.billingLabel}, the basic
-            service is $75 per month or $900 per year.
-          </p>
-        </div>
-        <label className="field">
-          Billing preference after the free period
-          <select name="frequency" defaultValue="annual">
-            <option value="annual">$900 per year</option>
-            <option value="monthly">$75 per month</option>
-          </select>
-        </label>
-        <div className="implementation-grid">
-          <label className="field">
-            Billing contact or department
-            <input name="billingName" required minLength={2} maxLength={200} />
-          </label>
-          <label className="field">
-            Billing email
-            <input name="billingEmail" type="email" required maxLength={250} />
-          </label>
-        </div>
-        <label className="field">
-          Billing address / purchase order instructions (optional)
-          <textarea name="billingAddress" rows={3} maxLength={1000} />
-        </label>
-        <p>
-          No payment is collected now. This creates an implementation request
-          and a future invoice draft for RP to review. We’ll coordinate launch,
-          procurement requirements, and billing with your team.
-        </p>
-        <label className="implementation-check">
-          <input name="authorized" type="checkbox" required /> I am authorized
-          to request implementation for this agency.
-        </label>
-        <label className="implementation-check">
-          <input name="pricingAccepted" type="checkbox" required /> I have
-          reviewed the free period and pricing above and would like RP to move
-          forward with implementation.
-        </label>
       </fieldset>
       {error && (
         <p role="alert" className="notice error">

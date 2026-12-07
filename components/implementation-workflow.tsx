@@ -62,29 +62,49 @@ export function ImplementationWorkflow({
           />
         </label>
         <label className="field">
-          First invoice status
+          Billing status
           <select name="billingStatus" defaultValue={r.billingStatus}>
-            {billingStatuses.map((s) => (
-              <option key={s}>{s}</option>
-            ))}
+            {billingStatuses
+              .filter((s) =>
+                r.amountCents === null
+                  ? ['pending', 'void'].includes(s)
+                  : s !== 'pending',
+              )
+              .map((s) => (
+                <option key={s} value={s}>
+                  {s === 'pending' ? 'To be arranged' : s}
+                </option>
+              ))}
           </select>
         </label>
       </div>
-      <label className="field">
-        External invoice reference
-        <input
-          name="invoiceReference"
-          defaultValue={r.invoiceReference}
-          maxLength={200}
-          placeholder="Reference from your billing system"
-        />
-      </label>
-      <p className="small">
-        Mark issued or paid only after handling the invoice in your billing
-        system. The service must be live and the free period complete. This page
-        does not send invoices or charge cards. When cancelling an unused
-        request, also void its invoice draft.
-      </p>
+      {r.amountCents !== null ? (
+        <>
+          <label className="field">
+            External invoice reference
+            <input
+              name="invoiceReference"
+              defaultValue={r.invoiceReference}
+              maxLength={200}
+              placeholder="Reference from your billing system"
+            />
+          </label>
+          <p className="small">
+            Mark issued or paid only after handling the invoice in your billing
+            system. The service must be live and the free period complete. This
+            page does not send invoices or charge cards. When cancelling an
+            unused request, also void its invoice draft.
+          </p>
+        </>
+      ) : (
+        <>
+          <input type="hidden" name="invoiceReference" value="" />
+          <p className="small">
+            Billing is arranged separately. This signup did not create an
+            invoice draft.
+          </p>
+        </>
+      )}
       <label className="field">
         Internal note
         <textarea name="note" maxLength={2000} rows={3} />
