@@ -9565,5 +9565,63 @@
         }
       ]
     }
+  },
+  "novato-fire-protection-district": {
+    "before": {
+      "agency": {
+        "name": "Novato Fire Protection District",
+        "shortName": "Novato Fire",
+        "state": "California",
+        "heading": "Find your director",
+        "intro": "Enter your street address to find your district and connect with the director who represents you.",
+        "website": "https://www.novatofire.org/",
+        "contactEmail": "board@novatofire.org",
+        "contactPhone": "(415) 878-2690",
+        "accent": "#922e33",
+        "showMayor": false,
+        "showPhotos": true,
+        "photoAspectRatio": "4:5",
+        "showEmail": true,
+        "showPhone": true,
+        "showWebsite": true,
+        "showTerm": true,
+        "showBiographies": true,
+        "showStaff": true,
+        "lookupDesign": "classic",
+        "kind": "special",
+        "districtLabel": "District",
+        "bodyName": "Board of Directors",
+        "memberName": "director",
+        "logo": ""
+      }
+    },
+    "after": {
+      "agency": {
+        "name": "Novato Fire Protection District",
+        "shortName": "Novato Fire",
+        "state": "California",
+        "heading": "Find your director",
+        "intro": "Enter your street address to find your district and connect with the director who represents you.",
+        "website": "https://www.novatofire.org/",
+        "contactEmail": "board@novatofire.org",
+        "contactPhone": "(415) 878-2690",
+        "accent": "#922e33",
+        "showMayor": false,
+        "showPhotos": true,
+        "photoAspectRatio": "4:5",
+        "showEmail": true,
+        "showPhone": true,
+        "showWebsite": true,
+        "showTerm": true,
+        "showBiographies": true,
+        "showStaff": true,
+        "lookupDesign": "classic",
+        "kind": "special",
+        "districtLabel": "District",
+        "bodyName": "Board of Directors",
+        "memberName": "director",
+        "logo": "/branding/agencies/novato-fire-protection-district.png"
+      }
+    }
   }
 }

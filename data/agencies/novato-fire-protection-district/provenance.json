@@ -269,5 +269,20 @@
     "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
     "Approve bios, current county boundary alignment and branding before public launch."
   ],
-  "portraitCredit": "Director portraits unavailable from the official source at this review; no substituted or generated portraits used."
+  "portraitCredit": "Director portraits unavailable from the official source at this review; no substituted or generated portraits used.",
+  "logoFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "source": "https://d3n9y02raazwpg.cloudfront.net/smfd/4e3cc79f-e675-11f0-bb28-005056a89546-ffdcee28-1cbd-4997-a145-051435940eda-1779496933.pdf",
+    "page": 39,
+    "corroboration": "https://www.fctconline.org/media/uploads/novato_ffpm_cpat_only_closing_01.21.26.pdf",
+    "asset": "/branding/agencies/novato-fire-protection-district.png",
+    "sha256": "97d875ee4d0d8f09287b35a8b0deaaa28c2335ee161c375c3e5294dbd37183b8",
+    "note": "Intact logo region extracted from Novato Fire Chief Dan Peters letter published in Southern Marin Fire District 2026 agenda. Same current design appears in Novato 2026 recruitment notice. Agency approval pending; no logo artwork recreated."
+  },
+  "pending": [
+    "Obtain the five directors’ current portraits; initials are displayed until approved images are supplied. District logo is now sourced from its published 2026 letterhead.",
+    "Confirm 2027 board officer titles and public launch date.",
+    "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
+    "Approve bios, current county boundary alignment and branding before public launch."
+  ]
 }
