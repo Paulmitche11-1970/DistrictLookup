@@ -216,7 +216,23 @@
     "imageCount": 4
   },
   "magnolia-school-district": {
-    "ratio": 0.71429,
+    "ratio": 0.71443,
+    "imageCount": 5
+  },
+  "santa-ana-unified-school-district": {
+    "ratio": 0.80028,
+    "imageCount": 5
+  },
+  "tustin-unified-school-district": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "anaheim-union-high-school-district": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "saddleback-valley-unified-school-district": {
+    "ratio": 0.8,
     "imageCount": 5
   }
 }

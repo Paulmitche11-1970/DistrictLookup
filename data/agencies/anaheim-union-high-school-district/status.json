@@ -1,0 +1,31 @@
+{
+  "slug": "anaheim-union-high-school-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming school board for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 88303,
+  "pending": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Confirm remaining term dates for Areas 3 and 5 with the board clerk; retain 2028 from district audit unless a later official record supersedes it.",
+    "Replace the dated 2014 base-map PDF linked by the agency with its 2022 adopted map when available; 2022 adoption is documented and county Registrar geometry is used.",
+    "Add individual trustee emails when supplied; the verified board office contact is provided."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

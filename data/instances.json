@@ -1194,5 +1194,97 @@
     "previewDirectory": "/design-previews/magnolia-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "santa-ana-unified-school-district",
+    "name": "Santa Ana Unified School District",
+    "shortName": "Santa Ana Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/santa-ana-unified-school-district",
+    "bounds": [
+      -117.94017550999997,
+      33.64274014800008,
+      -117.82095691099998,
+      33.79788485900003
+    ],
+    "logo": "/branding/agencies/santa-ana-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 E Washington Ave",
+    "addressNote": "Search addresses within Santa Ana Unified boundaries.",
+    "previewDirectory": "/design-previews/santa-ana-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "tustin-unified-school-district",
+    "name": "Tustin Unified School District",
+    "shortName": "Tustin Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/tustin-unified-school-district",
+    "bounds": [
+      -117.85726908899996,
+      33.67568010100006,
+      -117.72754295699995,
+      33.797865949000034
+    ],
+    "logo": "/branding/agencies/tustin-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Carriage Ln",
+    "addressNote": "Search addresses within Tustin Unified boundaries.",
+    "previewDirectory": "/design-previews/tustin-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "anaheim-union-high-school-district",
+    "name": "Anaheim Union High School District",
+    "shortName": "Anaheim Union High",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/anaheim-union-high-school-district",
+    "bounds": [
+      -118.07331857299995,
+      33.780139743000056,
+      -117.85421781599995,
+      33.87318077900006
+    ],
+    "logo": "/branding/agencies/anaheim-union-high-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Walnut Via",
+    "addressNote": "Search addresses within Anaheim Union High boundaries.",
+    "previewDirectory": "/design-previews/anaheim-union-high-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "saddleback-valley-unified-school-district",
+    "name": "Saddleback Valley Unified School District",
+    "shortName": "Saddleback Valley Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/saddleback-valley-unified-school-district",
+    "bounds": [
+      -117.76979265799999,
+      33.545540217000045,
+      -117.40282726599996,
+      33.716671267000045
+    ],
+    "logo": "/branding/agencies/saddleback-valley-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "23152 Via Campo Verde",
+    "addressNote": "Search addresses within Saddleback Valley Unified boundaries.",
+    "previewDirectory": "/design-previews/saddleback-valley-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -2102,19 +2102,24 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.062 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Confirm remaining term dates for Areas 3 and 5 with the board clerk; retain 2028 from district audit unless a later official record supersedes it.",
+        "Replace the dated 2014 base-map PDF linked by the agency with its 2022 adopted map when available; 2022 adoption is documented and county Registrar geometry is used.",
+        "Add individual trustee emails when supplied; the verified board office contact is provided."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Confirm remaining term dates for Areas 3 and 5 with the board clerk; retain 2028 from district audit unless a later official record supersedes it.",
+        "Replace the dated 2014 base-map PDF linked by the agency with its 2022 adopted map when available; 2022 adoption is documented and county Registrar geometry is used.",
+        "Add individual trustee emails when supplied; the verified board office contact is provided."
       ],
       "schoolExteriorReview": {
         "id": "anaheim-union-high-school-district",
@@ -2136,7 +2141,12 @@
         "currentMapSha256": "db21a7b5f37bef600b6e97289c3d1ee9409f6e28eb80324d00bc14aa3e3b4b2f",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/anaheim-union-high-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "fullerton-joint-union-high-school-district",
@@ -3052,18 +3062,20 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Edgar Montes’s district email and an approved district headshot; preview uses the portrait from his campaign site."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Edgar Montes’s district email and an approved district headshot; preview uses the portrait from his campaign site."
       ],
       "schoolExteriorReview": {
         "id": "saddleback-valley-unified-school-district",
@@ -3085,7 +3097,12 @@
         "currentMapSha256": "ca412956b9d45779284c8d4a63e44c54453d1be09671301823cad1834139412c",
         "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/saddleback-valley-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "santa-ana-unified-school-district",
@@ -3122,19 +3139,18 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.069 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review."
       ],
       "schoolExteriorReview": {
         "id": "santa-ana-unified-school-district",
@@ -3156,7 +3172,12 @@
         "currentMapSha256": "91af89e9eaf86104c377cb304c504fc4de8bc83245ab967148f18bc82f8f7ae3",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/santa-ana-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "tustin-unified-school-district",
@@ -3193,19 +3214,18 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.574 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review."
       ],
       "schoolExteriorReview": {
         "id": "tustin-unified-school-district",
@@ -3227,7 +3247,12 @@
         "currentMapSha256": "fe8be106262b6263399a132fac28b72d2b04b6970a635f89efcc1ec93a1a860d",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/tustin-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "sacramento",

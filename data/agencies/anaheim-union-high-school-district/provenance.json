@@ -1,0 +1,268 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.auhsd.us/District/Department/14174-Board/80153-Board-of-Trustees.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Certified results confirm Jessica Guerrero (1) and Annemarie Randle-Trejo (2) reelected through 2030. The district financial audit establishes the underlying terms for Areas 3, 4 and 5 end in 2028. Magcalas succeeded Katherine Smith in Area 3 in 2025. A secondary 2026 guide says Magcalas and Hoshi retain their seats unopposed; this does not justify extending their underlying 2028 terms to 2030. The board biography page still incorrectly describes at-large elections; the district trustee-area map and county election contests confirm by-area elections.",
+  "profileSources": [
+    {
+      "name": "Jessica Guerrero",
+      "url": "https://www.auhsd.us/District/Department/14174-Board/80153-Board-of-Trustees.html"
+    },
+    {
+      "name": "Annemarie Randle-Trejo",
+      "url": "https://www.auhsd.us/District/Department/14174-Board/80153-Board-of-Trustees.html"
+    },
+    {
+      "name": "Jose Paolo Magcalas, Ph.D.",
+      "url": "https://www.auhsd.us/District/Department/14174-Board/80153-Board-of-Trustees.html"
+    },
+    {
+      "name": "Brian O’Neal",
+      "url": "https://www.auhsd.us/District/Department/14174-Board/80153-Board-of-Trustees.html"
+    },
+    {
+      "name": "Ron Hoshi",
+      "url": "https://www.auhsd.us/District/Department/14174-Board/80153-Board-of-Trustees.html"
+    }
+  ],
+  "contactSource": "https://auhsd.community.highbond.com/document/56789/",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/",
+    "https://www.auhsd.us/files/user/1/file/Financial-Audit-for-Fiscal-Year-2024-2025.pdf",
+    "https://www.spotlightschools.com/two-local-school-boards-have-vacancies/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://www.auhsd.us/files/user/1/file/AUHSD_Trustee_Area_Map_with_name-2025.pdf",
+  "boundaryPage": "https://www.auhsd.us/District/Department/14174-Board/80119-Establishing-Trustee-Area-Boundaries.html",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://www.auhsd.us/files/user/1/file/AUHSD_Trustee_Area_Map_with_name-2025.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0602630",
+      "CDCode": "3066431",
+      "CDSCode": "30664310000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Anaheim Union High",
+      "DistrictTy": "High",
+      "GradeLow": "07",
+      "GradeHigh": "12",
+      "GradeLowCe": "07",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 25177,
+      "EnrollChar": 0,
+      "EnrollNonC": 25177,
+      "AAcount": 561,
+      "AApct": 2.2,
+      "AIcount": 222,
+      "AIpct": 0.9,
+      "AScount": 3557,
+      "ASpct": 14.1,
+      "FIcount": 987,
+      "FIpct": 3.9,
+      "HIcount": 17198,
+      "HIpct": 68.3,
+      "PIcount": 102,
+      "PIpct": 0.4,
+      "WHcount": 1935,
+      "WHpct": 7.7,
+      "MRcount": 531,
+      "MRpct": 2.1,
+      "NRcount": 84,
+      "NRpct": 0.3,
+      "ELcount": 4539,
+      "ELpct": 18.0,
+      "FOScount": 115,
+      "FOSpct": 0.5,
+      "HOMcount": 1346,
+      "HOMpct": 5.3,
+      "MIGcount": 26,
+      "MIGpct": 0.1,
+      "SWDcount": 3806,
+      "SWDpct": 15.1,
+      "SEDcount": 18805,
+      "SEDpct": 74.7,
+      "DistrctAre": 40.6976250965,
+      "LocaleCode": "11",
+      "LocaleDesc": "11 - City, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "291 N State College Blvd",
+      "city": "Orange",
+      "lon": -117.887828,
+      "lat": 33.7933412,
+      "district": "2"
+    },
+    {
+      "label": "4244 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0586846,
+      "lat": 33.8163816,
+      "district": "5"
+    },
+    {
+      "label": "4242 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.058696,
+      "lat": 33.8163189,
+      "district": "5"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 88303,
+    "byDistrict": {
+      "1": 12536,
+      "4": 20195,
+      "3": 15878,
+      "2": 13771,
+      "5": 25923
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 3,
+      "invalidLabel": 1,
+      "deduplicated": 0
+    },
+    "sha256": "41e675c0a26c95a775c35942604653d1e01f110e0fc080cde2980377e55cddd3",
+    "samples": [
+      {
+        "label": "1 Walnut Via",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9143074,
+        "lat": 33.859774,
+        "district": "1",
+        "id": "fd85382f502be110758e"
+      },
+      {
+        "label": "100 N State College Blvd",
+        "city": "Anaheim",
+        "zip": "92806",
+        "lon": -117.8889993,
+        "lat": 33.8417064,
+        "district": "2",
+        "id": "7eea800c0af344219724"
+      },
+      {
+        "label": "100 N La Reina Cir",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.979454,
+        "lat": 33.832602,
+        "district": "3",
+        "id": "951e96c7d150b723dc4f"
+      },
+      {
+        "label": "100 N Beach Blvd",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9931826,
+        "lat": 33.832353,
+        "district": "4",
+        "id": "cd7579947332f0bfd8cc"
+      },
+      {
+        "label": "1200 S Beach Blvd",
+        "city": "Anaheim",
+        "zip": "92804",
+        "lon": -117.9930127,
+        "lat": 33.8171092,
+        "district": "5",
+        "id": "1f1e71388e15c23a8577"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "anaheim-union-high-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/anaheim-union-high-school-district.webp",
+      "source": "https://www.auhsd.us/files/user/1/file/AUHSD_Trustee_Area_Map_with_name-2025.pdf",
+      "sourceSize": [
+        183,
+        189
+      ],
+      "note": "Official seal rendered from agency PDF with its display transform preserved."
+    },
+    {
+      "agency": "anaheim-union-high-school-district",
+      "id": "jessica-guerrero",
+      "path": "/portraits/anaheim-union-high-school-district/jessica-guerrero.webp",
+      "source": "https://www.auhsd.us/files/user/1/image/Jessica-Guerrero_2-(2023-24).jpeg",
+      "sourceSize": [
+        714,
+        1000
+      ]
+    },
+    {
+      "agency": "anaheim-union-high-school-district",
+      "id": "annemarie-randle-trejo",
+      "path": "/portraits/anaheim-union-high-school-district/annemarie-randle-trejo.webp",
+      "source": "https://www.auhsd.us/files/user/1/image/Annemarie-Randle-Trejo_2-(2023-24).jpeg",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "anaheim-union-high-school-district",
+      "id": "jose-paolo-magcalas",
+      "path": "/portraits/anaheim-union-high-school-district/jose-paolo-magcalas.webp",
+      "source": "https://www.auhsd.us/files/user/1/image/Jose-Paolo-Magcalas_Headshot.JPG",
+      "sourceSize": [
+        960,
+        960
+      ]
+    },
+    {
+      "agency": "anaheim-union-high-school-district",
+      "id": "brian-oneal",
+      "path": "/portraits/anaheim-union-high-school-district/brian-oneal.webp",
+      "source": "https://www.auhsd.us/files/user/1/image/Brian-O'Neal_2-(2023-24).jpeg",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "anaheim-union-high-school-district",
+      "id": "ron-hoshi",
+      "path": "/portraits/anaheim-union-high-school-district/ron-hoshi.webp",
+      "source": "https://www.auhsd.us/files/user/1/image/FM5A7309-Hoshi.jpg",
+      "sourceSize": [
+        1440,
+        1800
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Confirm remaining term dates for Areas 3 and 5 with the board clerk; retain 2028 from district audit unless a later official record supersedes it.",
+    "Replace the dated 2014 base-map PDF linked by the agency with its 2022 adopted map when available; 2022 adoption is documented and county Registrar geometry is used.",
+    "Add individual trustee emails when supplied; the verified board office contact is provided."
+  ],
+  "portraitCredit": "All five portraits are from the district board member page."
+}

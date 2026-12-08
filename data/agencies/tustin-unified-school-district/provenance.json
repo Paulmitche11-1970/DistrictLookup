@@ -1,0 +1,2608 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.tustin.k12.ca.us/board",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Certified county results confirm Lynn Davis (3) and Jonathan Abelove (5) reelected through 2030. Allyson Muñiz Damikolas (1), Kathy Copeland (2) and Jonathan Stone (4) continue through 2028.",
+  "profileSources": [
+    {
+      "name": "Allyson Muñiz Damikolas",
+      "url": "https://www.tustin.k12.ca.us/board"
+    },
+    {
+      "name": "Kathy Copeland, Ph.D.",
+      "url": "https://www.tustin.k12.ca.us/board"
+    },
+    {
+      "name": "Lynn Davis",
+      "url": "https://www.tustin.k12.ca.us/board"
+    },
+    {
+      "name": "Jonathan Stone",
+      "url": "https://www.tustin.k12.ca.us/board"
+    },
+    {
+      "name": "Jonathan Abelove",
+      "url": "https://www.tustin.k12.ca.us/board"
+    }
+  ],
+  "contactSource": "https://directory.ocde.us/tustin-unified-school-district/",
+  "supplementalRosterSources": [
+    "https://irvine.granicus.com/MetaViewer.php?event_id=2755&meta_id=179168&view_id="
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1736364834/tustink12caus/gqysthozivpid3wnrhky/TUSDTrusteeAreaMap.png",
+  "boundaryPage": "https://www.tustin.k12.ca.us/board",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1736364834/tustink12caus/gqysthozivpid3wnrhky/TUSDTrusteeAreaMap.png",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0640150",
+      "CDCode": "3073643",
+      "CDSCode": "30736430000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Tustin Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 21021,
+      "EnrollChar": 0,
+      "EnrollNonC": 21021,
+      "AAcount": 300,
+      "AApct": 1.4,
+      "AIcount": 23,
+      "AIpct": 0.1,
+      "AScount": 4877,
+      "ASpct": 23.2,
+      "FIcount": 488,
+      "FIpct": 2.3,
+      "HIcount": 9627,
+      "HIpct": 45.8,
+      "PIcount": 65,
+      "PIpct": 0.3,
+      "WHcount": 3998,
+      "WHpct": 19.0,
+      "MRcount": 1514,
+      "MRpct": 7.2,
+      "NRcount": 129,
+      "NRpct": 0.6,
+      "ELcount": 2754,
+      "ELpct": 13.1,
+      "FOScount": 100,
+      "FOSpct": 0.5,
+      "HOMcount": 469,
+      "HOMpct": 2.2,
+      "MIGcount": 4,
+      "MIGpct": 0.0,
+      "SWDcount": 2951,
+      "SWDpct": 14.0,
+      "SEDcount": 11185,
+      "SEDpct": 53.2,
+      "DistrctAre": 24.1513428571,
+      "LocaleCode": "13",
+      "LocaleDesc": "13 - City, Small"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "16122 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8317415,
+      "lat": 33.7049725,
+      "district": "5"
+    },
+    {
+      "label": "16186 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8315231,
+      "lat": 33.704323,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 303",
+      "city": "Tustin",
+      "lon": -117.8310391,
+      "lat": 33.7036916,
+      "district": "5"
+    },
+    {
+      "label": "16218 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8316808,
+      "lat": 33.7037082,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 208",
+      "city": "Tustin",
+      "lon": -117.8311406,
+      "lat": 33.7033765,
+      "district": "5"
+    },
+    {
+      "label": "16181 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8322202,
+      "lat": 33.704544,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 304",
+      "city": "Tustin",
+      "lon": -117.8306355,
+      "lat": 33.7043223,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 103",
+      "city": "Tustin",
+      "lon": -117.8310218,
+      "lat": 33.7036881,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 310",
+      "city": "Tustin",
+      "lon": -117.8309257,
+      "lat": 33.7046212,
+      "district": "5"
+    },
+    {
+      "label": "16226 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8321734,
+      "lat": 33.7037405,
+      "district": "5"
+    },
+    {
+      "label": "2066 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8326792,
+      "lat": 33.7041488,
+      "district": "5"
+    },
+    {
+      "label": "16131 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8320744,
+      "lat": 33.7049662,
+      "district": "5"
+    },
+    {
+      "label": "16237 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8324998,
+      "lat": 33.7037402,
+      "district": "5"
+    },
+    {
+      "label": "16166 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8324242,
+      "lat": 33.7047164,
+      "district": "5"
+    },
+    {
+      "label": "16216 Helber Way",
+      "city": "Tustin",
+      "lon": -117.8332184,
+      "lat": 33.7041943,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 104",
+      "city": "Tustin",
+      "lon": -117.8306181,
+      "lat": 33.7043183,
+      "district": "5"
+    },
+    {
+      "label": "16128 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8314465,
+      "lat": 33.7049442,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 301",
+      "city": "Tustin",
+      "lon": -117.8309903,
+      "lat": 33.7044086,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 308",
+      "city": "Tustin",
+      "lon": -117.8309065,
+      "lat": 33.7040478,
+      "district": "5"
+    },
+    {
+      "label": "2053 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8326989,
+      "lat": 33.7044317,
+      "district": "5"
+    },
+    {
+      "label": "2024 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8330317,
+      "lat": 33.7042419,
+      "district": "5"
+    },
+    {
+      "label": "16208 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8321057,
+      "lat": 33.7039414,
+      "district": "5"
+    },
+    {
+      "label": "16225 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.832461,
+      "lat": 33.703849,
+      "district": "5"
+    },
+    {
+      "label": "16250 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8327753,
+      "lat": 33.7036514,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 204",
+      "city": "Tustin",
+      "lon": -117.8304564,
+      "lat": 33.7048444,
+      "district": "5"
+    },
+    {
+      "label": "2072 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.8321244,
+      "lat": 33.7052908,
+      "district": "5"
+    },
+    {
+      "label": "16166 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8315456,
+      "lat": 33.7045929,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 104",
+      "city": "Tustin",
+      "lon": -117.830446,
+      "lat": 33.704842,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 202",
+      "city": "Tustin",
+      "lon": -117.8309254,
+      "lat": 33.7042877,
+      "district": "5"
+    },
+    {
+      "label": "16132 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8313721,
+      "lat": 33.7046681,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 201",
+      "city": "Tustin",
+      "lon": -117.830803,
+      "lat": 33.7049277,
+      "district": "5"
+    },
+    {
+      "label": "16160 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8312915,
+      "lat": 33.7045341,
+      "district": "5"
+    },
+    {
+      "label": "16232 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8319743,
+      "lat": 33.7036319,
+      "district": "5"
+    },
+    {
+      "label": "16282 Helber Way",
+      "city": "Tustin",
+      "lon": -117.8334441,
+      "lat": 33.7035439,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 108",
+      "city": "Tustin",
+      "lon": -117.8311262,
+      "lat": 33.7033743,
+      "district": "5"
+    },
+    {
+      "label": "16212 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.831545,
+      "lat": 33.7036756,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 207",
+      "city": "Tustin",
+      "lon": -117.8307386,
+      "lat": 33.7040061,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 303",
+      "city": "Tustin",
+      "lon": -117.8307934,
+      "lat": 33.7043596,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 308",
+      "city": "Tustin",
+      "lon": -117.8307344,
+      "lat": 33.7045715,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 105",
+      "city": "Tustin",
+      "lon": -117.8306711,
+      "lat": 33.7042003,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 107",
+      "city": "Tustin",
+      "lon": -117.8305538,
+      "lat": 33.704528,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 307",
+      "city": "Tustin",
+      "lon": -117.8305794,
+      "lat": 33.7045341,
+      "district": "5"
+    },
+    {
+      "label": "2075 Swaim Way",
+      "city": "Tustin",
+      "lon": -117.833092,
+      "lat": 33.7032062,
+      "district": "5"
+    },
+    {
+      "label": "2080 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.8320565,
+      "lat": 33.7052783,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 304",
+      "city": "Tustin",
+      "lon": -117.8308812,
+      "lat": 33.7036543,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 208",
+      "city": "Tustin",
+      "lon": -117.8307228,
+      "lat": 33.7045682,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 204",
+      "city": "Tustin",
+      "lon": -117.8308743,
+      "lat": 33.7036527,
+      "district": "5"
+    },
+    {
+      "label": "2096 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.831994,
+      "lat": 33.705262,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 203",
+      "city": "Tustin",
+      "lon": -117.8307847,
+      "lat": 33.7043581,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 307",
+      "city": "Tustin",
+      "lon": -117.8307515,
+      "lat": 33.7040103,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 309",
+      "city": "Tustin",
+      "lon": -117.8308123,
+      "lat": 33.7046899,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 209",
+      "city": "Tustin",
+      "lon": -117.8307889,
+      "lat": 33.7046818,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 302",
+      "city": "Tustin",
+      "lon": -117.8309393,
+      "lat": 33.7042909,
+      "district": "5"
+    },
+    {
+      "label": "16228 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8319559,
+      "lat": 33.7036915,
+      "district": "5"
+    },
+    {
+      "label": "2183 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8313703,
+      "lat": 33.7040805,
+      "district": "5"
+    },
+    {
+      "label": "16138 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8317848,
+      "lat": 33.7048459,
+      "district": "5"
+    },
+    {
+      "label": "16238 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.832197,
+      "lat": 33.7036807,
+      "district": "5"
+    },
+    {
+      "label": "16112 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8317045,
+      "lat": 33.7050903,
+      "district": "5"
+    },
+    {
+      "label": "16165 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8321693,
+      "lat": 33.704686,
+      "district": "5"
+    },
+    {
+      "label": "2196 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.831437,
+      "lat": 33.7038367,
+      "district": "5"
+    },
+    {
+      "label": "2147 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8316998,
+      "lat": 33.7041631,
+      "district": "5"
+    },
+    {
+      "label": "16248 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8322492,
+      "lat": 33.7035322,
+      "district": "5"
+    },
+    {
+      "label": "16285 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8326412,
+      "lat": 33.703344,
+      "district": "5"
+    },
+    {
+      "label": "16282 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8323232,
+      "lat": 33.7033239,
+      "district": "5"
+    },
+    {
+      "label": "16130 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8322977,
+      "lat": 33.7050828,
+      "district": "5"
+    },
+    {
+      "label": "16232 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8326973,
+      "lat": 33.7038785,
+      "district": "5"
+    },
+    {
+      "label": "16180 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8324661,
+      "lat": 33.7045903,
+      "district": "5"
+    },
+    {
+      "label": "16182 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8326814,
+      "lat": 33.7046941,
+      "district": "5"
+    },
+    {
+      "label": "16158 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8323929,
+      "lat": 33.7048074,
+      "district": "5"
+    },
+    {
+      "label": "16245 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8331256,
+      "lat": 33.7038182,
+      "district": "5"
+    },
+    {
+      "label": "16238 Helber Way",
+      "city": "Tustin",
+      "lon": -117.8333237,
+      "lat": 33.7038943,
+      "district": "5"
+    },
+    {
+      "label": "16256 Helber Way",
+      "city": "Tustin",
+      "lon": -117.8333745,
+      "lat": 33.7037602,
+      "district": "5"
+    },
+    {
+      "label": "16276 Helber Way",
+      "city": "Tustin",
+      "lon": -117.8334141,
+      "lat": 33.7036466,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 209",
+      "city": "Tustin",
+      "lon": -117.8312068,
+      "lat": 33.7034901,
+      "district": "5"
+    },
+    {
+      "label": "16136 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8312396,
+      "lat": 33.7046339,
+      "district": "5"
+    },
+    {
+      "label": "2188 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.8310323,
+      "lat": 33.7050641,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 310",
+      "city": "Tustin",
+      "lon": -117.8313435,
+      "lat": 33.7034295,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 307",
+      "city": "Tustin",
+      "lon": -117.8309972,
+      "lat": 33.7033423,
+      "district": "5"
+    },
+    {
+      "label": "16253 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8325592,
+      "lat": 33.7035971,
+      "district": "5"
+    },
+    {
+      "label": "2011 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8330125,
+      "lat": 33.7045084,
+      "district": "5"
+    },
+    {
+      "label": "16157 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8321476,
+      "lat": 33.7047491,
+      "district": "5"
+    },
+    {
+      "label": "2097 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8323895,
+      "lat": 33.7043548,
+      "district": "5"
+    },
+    {
+      "label": "16170 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8318689,
+      "lat": 33.7046056,
+      "district": "5"
+    },
+    {
+      "label": "16258 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8322691,
+      "lat": 33.7034696,
+      "district": "5"
+    },
+    {
+      "label": "16137 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8320947,
+      "lat": 33.7049044,
+      "district": "5"
+    },
+    {
+      "label": "2165 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8315316,
+      "lat": 33.7041349,
+      "district": "5"
+    },
+    {
+      "label": "2048 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.832877,
+      "lat": 33.704201,
+      "district": "5"
+    },
+    {
+      "label": "16198 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8319537,
+      "lat": 33.7043782,
+      "district": "5"
+    },
+    {
+      "label": "16211 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8324177,
+      "lat": 33.7039933,
+      "district": "5"
+    },
+    {
+      "label": "2136 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8319126,
+      "lat": 33.7039529,
+      "district": "5"
+    },
+    {
+      "label": "16222 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8321533,
+      "lat": 33.7038016,
+      "district": "5"
+    },
+    {
+      "label": "16288 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8323419,
+      "lat": 33.7032671,
+      "district": "5"
+    },
+    {
+      "label": "16175 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8322026,
+      "lat": 33.7046045,
+      "district": "5"
+    },
+    {
+      "label": "2082 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.832555,
+      "lat": 33.7041018,
+      "district": "5"
+    },
+    {
+      "label": "16158 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8318251,
+      "lat": 33.7047251,
+      "district": "5"
+    },
+    {
+      "label": "16172 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8324447,
+      "lat": 33.7046569,
+      "district": "5"
+    },
+    {
+      "label": "16272 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8328255,
+      "lat": 33.7035068,
+      "district": "5"
+    },
+    {
+      "label": "16152 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8323711,
+      "lat": 33.7048693,
+      "district": "5"
+    },
+    {
+      "label": "16148 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8323481,
+      "lat": 33.7049324,
+      "district": "5"
+    },
+    {
+      "label": "16238 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8327366,
+      "lat": 33.7037601,
+      "district": "5"
+    },
+    {
+      "label": "16122 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8322747,
+      "lat": 33.7051471,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 201",
+      "city": "Tustin",
+      "lon": -117.8309752,
+      "lat": 33.704404,
+      "district": "5"
+    },
+    {
+      "label": "16246 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8315363,
+      "lat": 33.7033535,
+      "district": "5"
+    },
+    {
+      "label": "16182 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8316572,
+      "lat": 33.7043543,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 107",
+      "city": "Tustin",
+      "lon": -117.8309717,
+      "lat": 33.7033363,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 203",
+      "city": "Tustin",
+      "lon": -117.8306126,
+      "lat": 33.7048818,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 104",
+      "city": "Tustin",
+      "lon": -117.8308638,
+      "lat": 33.7036503,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 308",
+      "city": "Tustin",
+      "lon": -117.8311523,
+      "lat": 33.7033798,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 107",
+      "city": "Tustin",
+      "lon": -117.830726,
+      "lat": 33.7040043,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 301",
+      "city": "Tustin",
+      "lon": -117.8312361,
+      "lat": 33.7037406,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 204",
+      "city": "Tustin",
+      "lon": -117.8306285,
+      "lat": 33.7043207,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 202",
+      "city": "Tustin",
+      "lon": -117.8311711,
+      "lat": 33.7036198,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 103",
+      "city": "Tustin",
+      "lon": -117.830776,
+      "lat": 33.7043561,
+      "district": "5"
+    },
+    {
+      "label": "2146 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.831355,
+      "lat": 33.7051227,
+      "district": "5"
+    },
+    {
+      "label": "16126 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8312966,
+      "lat": 33.704908,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 108",
+      "city": "Tustin",
+      "lon": -117.8307083,
+      "lat": 33.704566,
+      "district": "5"
+    },
+    {
+      "label": "16256 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8320703,
+      "lat": 33.7033639,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 207",
+      "city": "Tustin",
+      "lon": -117.8305665,
+      "lat": 33.7045299,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 207",
+      "city": "Tustin",
+      "lon": -117.8309844,
+      "lat": 33.7033381,
+      "district": "5"
+    },
+    {
+      "label": "16162 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8314223,
+      "lat": 33.7045683,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 302",
+      "city": "Tustin",
+      "lon": -117.8311851,
+      "lat": 33.703623,
+      "district": "5"
+    },
+    {
+      "label": "16252 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8320483,
+      "lat": 33.7034222,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 203",
+      "city": "Tustin",
+      "lon": -117.8310305,
+      "lat": 33.7036901,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 108",
+      "city": "Tustin",
+      "lon": -117.8308805,
+      "lat": 33.7040423,
+      "district": "5"
+    },
+    {
+      "label": "2168 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.8311983,
+      "lat": 33.7050853,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 208",
+      "city": "Tustin",
+      "lon": -117.8308949,
+      "lat": 33.7040445,
+      "district": "5"
+    },
+    {
+      "label": "16222 Helber Way",
+      "city": "Tustin",
+      "lon": -117.8332725,
+      "lat": 33.7040409,
+      "district": "5"
+    },
+    {
+      "label": "16290 Helber Way",
+      "city": "Tustin",
+      "lon": -117.833491,
+      "lat": 33.7034205,
+      "district": "5"
+    },
+    {
+      "label": "16250 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8320297,
+      "lat": 33.7034804,
+      "district": "5"
+    },
+    {
+      "label": "16216 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8316164,
+      "lat": 33.7036925,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 302",
+      "city": "Tustin",
+      "lon": -117.8307672,
+      "lat": 33.7048147,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 210",
+      "city": "Tustin",
+      "lon": -117.8313248,
+      "lat": 33.7034232,
+      "district": "5"
+    },
+    {
+      "label": "16240 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.831496,
+      "lat": 33.7034743,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 209",
+      "city": "Tustin",
+      "lon": -117.8309611,
+      "lat": 33.7041581,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 103",
+      "city": "Tustin",
+      "lon": -117.8306039,
+      "lat": 33.7048798,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 210",
+      "city": "Tustin",
+      "lon": -117.8310791,
+      "lat": 33.7040912,
+      "district": "5"
+    },
+    {
+      "label": "16242 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8315175,
+      "lat": 33.7034088,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 106",
+      "city": "Tustin",
+      "lon": -117.8309389,
+      "lat": 33.7034668,
+      "district": "5"
+    },
+    {
+      "label": "16130 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.831508,
+      "lat": 33.7047007,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 309",
+      "city": "Tustin",
+      "lon": -117.8312302,
+      "lat": 33.7034981,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 301",
+      "city": "Tustin",
+      "lon": -117.8308182,
+      "lat": 33.7049323,
+      "district": "5"
+    },
+    {
+      "label": "2126 Airship Ave",
+      "city": "Tustin",
+      "lon": -117.8314872,
+      "lat": 33.7051512,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 201",
+      "city": "Tustin",
+      "lon": -117.8312209,
+      "lat": 33.703736,
+      "district": "5"
+    },
+    {
+      "label": "16120 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8311067,
+      "lat": 33.7048606,
+      "district": "5"
+    },
+    {
+      "label": "16125 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.83205,
+      "lat": 33.7050318,
+      "district": "5"
+    },
+    {
+      "label": "16187 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8322444,
+      "lat": 33.704476,
+      "district": "5"
+    },
+    {
+      "label": "2079 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8325595,
+      "lat": 33.7043985,
+      "district": "5"
+    },
+    {
+      "label": "2172 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8315917,
+      "lat": 33.7038699,
+      "district": "5"
+    },
+    {
+      "label": "16270 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8323012,
+      "lat": 33.7033808,
+      "district": "5"
+    },
+    {
+      "label": "2158 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8317679,
+      "lat": 33.703915,
+      "district": "5"
+    },
+    {
+      "label": "2125 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8318371,
+      "lat": 33.7041914,
+      "district": "5"
+    },
+    {
+      "label": "2035 Peebler Way",
+      "city": "Tustin",
+      "lon": -117.8328335,
+      "lat": 33.7044579,
+      "district": "5"
+    },
+    {
+      "label": "16153 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8321273,
+      "lat": 33.7048109,
+      "district": "5"
+    },
+    {
+      "label": "16267 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.832605,
+      "lat": 33.7034565,
+      "district": "5"
+    },
+    {
+      "label": "16178 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8319107,
+      "lat": 33.7044833,
+      "district": "5"
+    },
+    {
+      "label": "16240 Veterans Way",
+      "city": "Tustin",
+      "lon": -117.8322274,
+      "lat": 33.7035933,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 309",
+      "city": "Tustin",
+      "lon": -117.8309845,
+      "lat": 33.7041661,
+      "district": "5"
+    },
+    {
+      "label": "16188 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8313491,
+      "lat": 33.7042835,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 304",
+      "city": "Tustin",
+      "lon": -117.8304634,
+      "lat": 33.704846,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 310",
+      "city": "Tustin",
+      "lon": -117.8310978,
+      "lat": 33.7040975,
+      "district": "5"
+    },
+    {
+      "label": "16235 Dawn Way Unit 105",
+      "city": "Tustin",
+      "lon": -117.8309168,
+      "lat": 33.7035323,
+      "district": "5"
+    },
+    {
+      "label": "16175 Dawn Way Unit 106",
+      "city": "Tustin",
+      "lon": -117.8306932,
+      "lat": 33.7041348,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 303",
+      "city": "Tustin",
+      "lon": -117.8306213,
+      "lat": 33.7048833,
+      "district": "5"
+    },
+    {
+      "label": "16236 Dawn Way",
+      "city": "Tustin",
+      "lon": -117.8319964,
+      "lat": 33.703575,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 202",
+      "city": "Tustin",
+      "lon": -117.8307533,
+      "lat": 33.7048115,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 106",
+      "city": "Tustin",
+      "lon": -117.8305211,
+      "lat": 33.7046585,
+      "district": "5"
+    },
+    {
+      "label": "2053 Swaim Way",
+      "city": "Tustin",
+      "lon": -117.8332144,
+      "lat": 33.7032255,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 105",
+      "city": "Tustin",
+      "lon": -117.830499,
+      "lat": 33.704724,
+      "district": "5"
+    },
+    {
+      "label": "16123 Dawn Way Unit 210",
+      "city": "Tustin",
+      "lon": -117.830907,
+      "lat": 33.7046149,
+      "district": "5"
+    },
+    {
+      "label": "16136 Summer Sky Pl",
+      "city": "Tustin",
+      "lon": -117.8323179,
+      "lat": 33.7050198,
+      "district": "5"
+    },
+    {
+      "label": "16273 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8332255,
+      "lat": 33.7035585,
+      "district": "5"
+    },
+    {
+      "label": "16267 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.8331767,
+      "lat": 33.7036706,
+      "district": "5"
+    },
+    {
+      "label": "16231 Stella Cir",
+      "city": "Tustin",
+      "lon": -117.83308,
+      "lat": 33.7039626,
+      "district": "5"
+    },
+    {
+      "label": "9992 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7776119,
+      "lat": 33.7830936,
+      "district": "2"
+    },
+    {
+      "label": "1131 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7733726,
+      "lat": 33.7839937,
+      "district": "2"
+    },
+    {
+      "label": "1200 Kings Bridge Rd",
+      "city": "North Tustin",
+      "lon": -117.7736446,
+      "lat": 33.7826868,
+      "district": "2"
+    },
+    {
+      "label": "1021 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7777063,
+      "lat": 33.7861226,
+      "district": "2"
+    },
+    {
+      "label": "9931 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7768734,
+      "lat": 33.7837152,
+      "district": "2"
+    },
+    {
+      "label": "9892 Sunrise Ln",
+      "city": "North Tustin",
+      "lon": -117.7758788,
+      "lat": 33.7831898,
+      "district": "2"
+    },
+    {
+      "label": "9832 Chesterfield Cir",
+      "city": "North Tustin",
+      "lon": -117.7759139,
+      "lat": 33.7848566,
+      "district": "2"
+    },
+    {
+      "label": "9852 Chesterfield Cir",
+      "city": "North Tustin",
+      "lon": -117.7759611,
+      "lat": 33.7844472,
+      "district": "2"
+    },
+    {
+      "label": "9762 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7758949,
+      "lat": 33.7860781,
+      "district": "2"
+    },
+    {
+      "label": "9736 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7758738,
+      "lat": 33.7866257,
+      "district": "2"
+    },
+    {
+      "label": "9731 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743468,
+      "lat": 33.7855668,
+      "district": "2"
+    },
+    {
+      "label": "1036 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7731442,
+      "lat": 33.7863506,
+      "district": "2"
+    },
+    {
+      "label": "1022 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.773532,
+      "lat": 33.7858907,
+      "district": "2"
+    },
+    {
+      "label": "1068 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7728763,
+      "lat": 33.7852668,
+      "district": "2"
+    },
+    {
+      "label": "1102 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7738752,
+      "lat": 33.7841181,
+      "district": "2"
+    },
+    {
+      "label": "1082 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7747087,
+      "lat": 33.784053,
+      "district": "2"
+    },
+    {
+      "label": "10011 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7776968,
+      "lat": 33.7828517,
+      "district": "2"
+    },
+    {
+      "label": "9756 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7773136,
+      "lat": 33.7869972,
+      "district": "2"
+    },
+    {
+      "label": "1035 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7775397,
+      "lat": 33.7855236,
+      "district": "2"
+    },
+    {
+      "label": "1031 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7734371,
+      "lat": 33.786374,
+      "district": "2"
+    },
+    {
+      "label": "1045 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7740352,
+      "lat": 33.7853447,
+      "district": "2"
+    },
+    {
+      "label": "1065 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7731532,
+      "lat": 33.7853221,
+      "district": "2"
+    },
+    {
+      "label": "1081 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7725651,
+      "lat": 33.7858289,
+      "district": "2"
+    },
+    {
+      "label": "1076 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7725279,
+      "lat": 33.7855609,
+      "district": "2"
+    },
+    {
+      "label": "1056 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7735443,
+      "lat": 33.7851214,
+      "district": "2"
+    },
+    {
+      "label": "1152 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7735698,
+      "lat": 33.7836031,
+      "district": "2"
+    },
+    {
+      "label": "1141 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7733399,
+      "lat": 33.7837959,
+      "district": "2"
+    },
+    {
+      "label": "9951 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7777491,
+      "lat": 33.7838063,
+      "district": "2"
+    },
+    {
+      "label": "9946 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7767699,
+      "lat": 33.7833279,
+      "district": "2"
+    },
+    {
+      "label": "9922 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7767163,
+      "lat": 33.7837277,
+      "district": "2"
+    },
+    {
+      "label": "9872 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7765365,
+      "lat": 33.7845763,
+      "district": "2"
+    },
+    {
+      "label": "9911 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7774543,
+      "lat": 33.7844436,
+      "district": "2"
+    },
+    {
+      "label": "1005 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.77772,
+      "lat": 33.7864013,
+      "district": "2"
+    },
+    {
+      "label": "9832 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7767695,
+      "lat": 33.7854334,
+      "district": "2"
+    },
+    {
+      "label": "9762 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7771614,
+      "lat": 33.787073,
+      "district": "2"
+    },
+    {
+      "label": "9766 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7770089,
+      "lat": 33.7869634,
+      "district": "2"
+    },
+    {
+      "label": "9776 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.776737,
+      "lat": 33.7867107,
+      "district": "2"
+    },
+    {
+      "label": "9792 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.776588,
+      "lat": 33.7861914,
+      "district": "2"
+    },
+    {
+      "label": "9692 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7752188,
+      "lat": 33.7869209,
+      "district": "2"
+    },
+    {
+      "label": "9712 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7751706,
+      "lat": 33.7865331,
+      "district": "2"
+    },
+    {
+      "label": "9742 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7752048,
+      "lat": 33.7859754,
+      "district": "2"
+    },
+    {
+      "label": "9695 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7742981,
+      "lat": 33.7862111,
+      "district": "2"
+    },
+    {
+      "label": "9661 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743356,
+      "lat": 33.7868379,
+      "district": "2"
+    },
+    {
+      "label": "9652 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7740302,
+      "lat": 33.7870228,
+      "district": "2"
+    },
+    {
+      "label": "9801 Newport Blvd",
+      "city": "North Tustin",
+      "lon": -117.7721632,
+      "lat": 33.7830163,
+      "district": "2"
+    },
+    {
+      "label": "12921 Fairhaven Ext",
+      "city": "North Tustin",
+      "lon": -117.801177,
+      "lat": 33.7750482,
+      "district": "2"
+    },
+    {
+      "label": "9712 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.776312,
+      "lat": 33.7872825,
+      "district": "2"
+    },
+    {
+      "label": "9722 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7761014,
+      "lat": 33.7871139,
+      "district": "2"
+    },
+    {
+      "label": "10001 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7778184,
+      "lat": 33.7829076,
+      "district": "2"
+    },
+    {
+      "label": "9882 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.777039,
+      "lat": 33.7848215,
+      "district": "2"
+    },
+    {
+      "label": "9832 Oxbridge Cir",
+      "city": "North Tustin",
+      "lon": -117.7752997,
+      "lat": 33.7842612,
+      "district": "2"
+    },
+    {
+      "label": "9961 Foxrun Rd",
+      "city": "North Tustin",
+      "lon": -117.7755369,
+      "lat": 33.7822951,
+      "district": "2"
+    },
+    {
+      "label": "9928 Foxrun Rd",
+      "city": "North Tustin",
+      "lon": -117.7747159,
+      "lat": 33.7821696,
+      "district": "2"
+    },
+    {
+      "label": "9812 Oxbridge Cir",
+      "city": "North Tustin",
+      "lon": -117.7752169,
+      "lat": 33.7846743,
+      "district": "2"
+    },
+    {
+      "label": "9861 Foxrun Rd",
+      "city": "North Tustin",
+      "lon": -117.7739272,
+      "lat": 33.7828121,
+      "district": "2"
+    },
+    {
+      "label": "9851 Cowan Heights Dr",
+      "city": "North Tustin",
+      "lon": -117.7744679,
+      "lat": 33.783662,
+      "district": "2"
+    },
+    {
+      "label": "9792 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7759748,
+      "lat": 33.7856413,
+      "district": "2"
+    },
+    {
+      "label": "9752 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7758723,
+      "lat": 33.7862541,
+      "district": "2"
+    },
+    {
+      "label": "9732 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.775924,
+      "lat": 33.7867999,
+      "district": "2"
+    },
+    {
+      "label": "9721 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743571,
+      "lat": 33.7857958,
+      "district": "2"
+    },
+    {
+      "label": "9685 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7742835,
+      "lat": 33.7864332,
+      "district": "2"
+    },
+    {
+      "label": "9651 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743049,
+      "lat": 33.7870451,
+      "district": "2"
+    },
+    {
+      "label": "9692 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7741115,
+      "lat": 33.7862161,
+      "district": "2"
+    },
+    {
+      "label": "1021 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7735812,
+      "lat": 33.7860479,
+      "district": "2"
+    },
+    {
+      "label": "1041 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7733305,
+      "lat": 33.7864487,
+      "district": "2"
+    },
+    {
+      "label": "1042 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7732414,
+      "lat": 33.7864372,
+      "district": "2"
+    },
+    {
+      "label": "1032 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.773188,
+      "lat": 33.7861768,
+      "district": "2"
+    },
+    {
+      "label": "1016 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7737528,
+      "lat": 33.7858787,
+      "district": "2"
+    },
+    {
+      "label": "1051 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7737656,
+      "lat": 33.7853016,
+      "district": "2"
+    },
+    {
+      "label": "1085 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7724231,
+      "lat": 33.7859667,
+      "district": "2"
+    },
+    {
+      "label": "1066 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7730803,
+      "lat": 33.7851808,
+      "district": "2"
+    },
+    {
+      "label": "1062 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7733079,
+      "lat": 33.7851301,
+      "district": "2"
+    },
+    {
+      "label": "1052 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7737741,
+      "lat": 33.7851497,
+      "district": "2"
+    },
+    {
+      "label": "1111 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7736018,
+      "lat": 33.7841195,
+      "district": "2"
+    },
+    {
+      "label": "1092 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7740943,
+      "lat": 33.7842642,
+      "district": "2"
+    },
+    {
+      "label": "1156 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7736206,
+      "lat": 33.7833568,
+      "district": "2"
+    },
+    {
+      "label": "1155 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7734224,
+      "lat": 33.7833768,
+      "district": "2"
+    },
+    {
+      "label": "1151 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7733747,
+      "lat": 33.7835971,
+      "district": "2"
+    },
+    {
+      "label": "9961 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.77784,
+      "lat": 33.783601,
+      "district": "2"
+    },
+    {
+      "label": "10006 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7775702,
+      "lat": 33.7828983,
+      "district": "2"
+    },
+    {
+      "label": "9972 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7777304,
+      "lat": 33.7833407,
+      "district": "2"
+    },
+    {
+      "label": "9952 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7775724,
+      "lat": 33.783769,
+      "district": "2"
+    },
+    {
+      "label": "9942 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7774864,
+      "lat": 33.7839629,
+      "district": "2"
+    },
+    {
+      "label": "9902 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7772579,
+      "lat": 33.7844408,
+      "district": "2"
+    },
+    {
+      "label": "9941 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7769414,
+      "lat": 33.7834504,
+      "district": "2"
+    },
+    {
+      "label": "9942 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7766693,
+      "lat": 33.7833807,
+      "district": "2"
+    },
+    {
+      "label": "9892 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7767181,
+      "lat": 33.7841676,
+      "district": "2"
+    },
+    {
+      "label": "9991 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7778901,
+      "lat": 33.7830728,
+      "district": "2"
+    },
+    {
+      "label": "9901 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7773383,
+      "lat": 33.7846494,
+      "district": "2"
+    },
+    {
+      "label": "1032 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7775685,
+      "lat": 33.7852309,
+      "district": "2"
+    },
+    {
+      "label": "1026 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7777608,
+      "lat": 33.7854742,
+      "district": "2"
+    },
+    {
+      "label": "1002 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7779558,
+      "lat": 33.78641,
+      "district": "2"
+    },
+    {
+      "label": "1011 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7774653,
+      "lat": 33.7863574,
+      "district": "2"
+    },
+    {
+      "label": "1025 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7776632,
+      "lat": 33.7859238,
+      "district": "2"
+    },
+    {
+      "label": "1041 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7772656,
+      "lat": 33.7852257,
+      "district": "2"
+    },
+    {
+      "label": "9822 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7767215,
+      "lat": 33.7856312,
+      "district": "2"
+    },
+    {
+      "label": "9802 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7766323,
+      "lat": 33.7859987,
+      "district": "2"
+    },
+    {
+      "label": "9752 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7773019,
+      "lat": 33.7868791,
+      "district": "2"
+    },
+    {
+      "label": "9782 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7766346,
+      "lat": 33.7865448,
+      "district": "2"
+    },
+    {
+      "label": "9786 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7765849,
+      "lat": 33.7863635,
+      "district": "2"
+    },
+    {
+      "label": "9662 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7754873,
+      "lat": 33.7873131,
+      "district": "2"
+    },
+    {
+      "label": "9676 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7752118,
+      "lat": 33.7873222,
+      "district": "2"
+    },
+    {
+      "label": "9682 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7751845,
+      "lat": 33.7872507,
+      "district": "2"
+    },
+    {
+      "label": "9722 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7751703,
+      "lat": 33.7863537,
+      "district": "2"
+    },
+    {
+      "label": "9732 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7751828,
+      "lat": 33.7861694,
+      "district": "2"
+    },
+    {
+      "label": "9762 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7752353,
+      "lat": 33.7857897,
+      "district": "2"
+    },
+    {
+      "label": "9922 Sunrise Ln",
+      "city": "North Tustin",
+      "lon": -117.7762883,
+      "lat": 33.7829421,
+      "district": "2"
+    },
+    {
+      "label": "9861 Cowan Heights Dr",
+      "city": "North Tustin",
+      "lon": -117.7749543,
+      "lat": 33.7833077,
+      "district": "2"
+    },
+    {
+      "label": "9862 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7764927,
+      "lat": 33.784727,
+      "district": "2"
+    },
+    {
+      "label": "1026 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7733381,
+      "lat": 33.7859851,
+      "district": "2"
+    },
+    {
+      "label": "1012 Chantilly Cir",
+      "city": "North Tustin",
+      "lon": -117.7740052,
+      "lat": 33.7859082,
+      "district": "2"
+    },
+    {
+      "label": "1061 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7734771,
+      "lat": 33.7852698,
+      "district": "2"
+    },
+    {
+      "label": "1071 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7728608,
+      "lat": 33.785465,
+      "district": "2"
+    },
+    {
+      "label": "1075 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7726841,
+      "lat": 33.7856275,
+      "district": "2"
+    },
+    {
+      "label": "1082 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.772356,
+      "lat": 33.7857266,
+      "district": "2"
+    },
+    {
+      "label": "1072 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.7726946,
+      "lat": 33.7853884,
+      "district": "2"
+    },
+    {
+      "label": "1042 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.774021,
+      "lat": 33.7851891,
+      "district": "2"
+    },
+    {
+      "label": "1101 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7738068,
+      "lat": 33.7842717,
+      "district": "2"
+    },
+    {
+      "label": "1132 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7736205,
+      "lat": 33.7839261,
+      "district": "2"
+    },
+    {
+      "label": "1162 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7737045,
+      "lat": 33.7831224,
+      "district": "2"
+    },
+    {
+      "label": "1165 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.773581,
+      "lat": 33.7829662,
+      "district": "2"
+    },
+    {
+      "label": "1161 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.773497,
+      "lat": 33.7831588,
+      "district": "2"
+    },
+    {
+      "label": "9981 Foxrun Rd",
+      "city": "North Tustin",
+      "lon": -117.7762191,
+      "lat": 33.78221,
+      "district": "2"
+    },
+    {
+      "label": "9822 Oxbridge Cir",
+      "city": "North Tustin",
+      "lon": -117.7750983,
+      "lat": 33.7843985,
+      "district": "2"
+    },
+    {
+      "label": "9716 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7761596,
+      "lat": 33.7872605,
+      "district": "2"
+    },
+    {
+      "label": "9706 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7764054,
+      "lat": 33.7871733,
+      "district": "2"
+    },
+    {
+      "label": "9772 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7759213,
+      "lat": 33.7858723,
+      "district": "2"
+    },
+    {
+      "label": "9742 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7758562,
+      "lat": 33.7864448,
+      "district": "2"
+    },
+    {
+      "label": "9726 Willow Glenn Cir",
+      "city": "North Tustin",
+      "lon": -117.7760058,
+      "lat": 33.7869654,
+      "district": "2"
+    },
+    {
+      "label": "9941 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7776689,
+      "lat": 33.7839872,
+      "district": "2"
+    },
+    {
+      "label": "9971 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7779053,
+      "lat": 33.7834176,
+      "district": "2"
+    },
+    {
+      "label": "10002 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7775336,
+      "lat": 33.7829746,
+      "district": "2"
+    },
+    {
+      "label": "9962 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7776603,
+      "lat": 33.7835704,
+      "district": "2"
+    },
+    {
+      "label": "9892 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7771528,
+      "lat": 33.7846268,
+      "district": "2"
+    },
+    {
+      "label": "9912 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7773574,
+      "lat": 33.7842502,
+      "district": "2"
+    },
+    {
+      "label": "9945 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7768723,
+      "lat": 33.7833647,
+      "district": "2"
+    },
+    {
+      "label": "9932 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.77665,
+      "lat": 33.7835198,
+      "district": "2"
+    },
+    {
+      "label": "9882 Saint Marys Cir",
+      "city": "North Tustin",
+      "lon": -117.7766132,
+      "lat": 33.7844213,
+      "district": "2"
+    },
+    {
+      "label": "9921 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7775486,
+      "lat": 33.7842579,
+      "district": "2"
+    },
+    {
+      "label": "9881 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7772645,
+      "lat": 33.7848493,
+      "district": "2"
+    },
+    {
+      "label": "1001 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7778499,
+      "lat": 33.786451,
+      "district": "2"
+    },
+    {
+      "label": "1015 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7773504,
+      "lat": 33.7862285,
+      "district": "2"
+    },
+    {
+      "label": "1031 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7776154,
+      "lat": 33.7857104,
+      "district": "2"
+    },
+    {
+      "label": "9852 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.776851,
+      "lat": 33.7852073,
+      "district": "2"
+    },
+    {
+      "label": "9812 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7766769,
+      "lat": 33.7858148,
+      "district": "2"
+    },
+    {
+      "label": "9772 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7768587,
+      "lat": 33.7868308,
+      "district": "2"
+    },
+    {
+      "label": "9672 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7753413,
+      "lat": 33.7873826,
+      "district": "2"
+    },
+    {
+      "label": "9686 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7752314,
+      "lat": 33.7871288,
+      "district": "2"
+    },
+    {
+      "label": "9702 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7751936,
+      "lat": 33.7867331,
+      "district": "2"
+    },
+    {
+      "label": "9772 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7751655,
+      "lat": 33.7855901,
+      "district": "2"
+    },
+    {
+      "label": "9862 Chesterfield Cir",
+      "city": "North Tustin",
+      "lon": -117.7759126,
+      "lat": 33.7842298,
+      "district": "2"
+    },
+    {
+      "label": "9842 Chesterfield Cir",
+      "city": "North Tustin",
+      "lon": -117.7759143,
+      "lat": 33.7846313,
+      "district": "2"
+    },
+    {
+      "label": "9741 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743412,
+      "lat": 33.7853466,
+      "district": "2"
+    },
+    {
+      "label": "9711 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743344,
+      "lat": 33.785995,
+      "district": "2"
+    },
+    {
+      "label": "9675 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7743144,
+      "lat": 33.7866418,
+      "district": "2"
+    },
+    {
+      "label": "9641 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7741434,
+      "lat": 33.7872442,
+      "district": "2"
+    },
+    {
+      "label": "9672 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7741336,
+      "lat": 33.7866621,
+      "district": "2"
+    },
+    {
+      "label": "9682 Norfolk Dr",
+      "city": "North Tustin",
+      "lon": -117.7741018,
+      "lat": 33.7864575,
+      "district": "2"
+    },
+    {
+      "label": "12891 Fairhaven Ext",
+      "city": "North Tustin",
+      "lon": -117.8011367,
+      "lat": 33.7754205,
+      "district": "2"
+    },
+    {
+      "label": "9841 Sunrise Ln",
+      "city": "North Tustin",
+      "lon": -117.7745752,
+      "lat": 33.7832251,
+      "district": "2"
+    },
+    {
+      "label": "9981 Sunderland St",
+      "city": "North Tustin",
+      "lon": -117.7779204,
+      "lat": 33.7832523,
+      "district": "2"
+    },
+    {
+      "label": "1018 Timberline Ln",
+      "city": "North Tustin",
+      "lon": -117.7786331,
+      "lat": 33.7857039,
+      "district": "2"
+    },
+    {
+      "label": "9852 Sunrise Ln",
+      "city": "North Tustin",
+      "lon": -117.7754361,
+      "lat": 33.7830498,
+      "district": "2"
+    },
+    {
+      "label": "1086 Castlerock Ln",
+      "city": "North Tustin",
+      "lon": -117.772242,
+      "lat": 33.7858519,
+      "district": "2"
+    },
+    {
+      "label": "9778 Ravenscroft Rd",
+      "city": "North Tustin",
+      "lon": -117.7750622,
+      "lat": 33.7854306,
+      "district": "2"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 63093,
+    "byDistrict": {
+      "5": 15160,
+      "2": 10532,
+      "3": 11062,
+      "1": 12861,
+      "4": 13478
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 338,
+      "invalidLabel": 11,
+      "deduplicated": 0
+    },
+    "sha256": "f366310d6befbb92805b5fb8158b17ddce3dc98748c178c17cb676f2dad2e4e5",
+    "samples": [
+      {
+        "label": "1 Carriage Ln",
+        "city": "North Tustin",
+        "zip": "92705",
+        "lon": -117.8121379,
+        "lat": 33.7594112,
+        "district": "1",
+        "id": "3ef17d893db98315a4c9"
+      },
+      {
+        "label": "1 Fire Authority Rd Bldg A",
+        "city": "Irvine",
+        "zip": "92602",
+        "lon": -117.7667035,
+        "lat": 33.746994,
+        "district": "2",
+        "id": "743384b3d1b24123658c"
+      },
+      {
+        "label": "1 Armory Pl",
+        "city": "Irvine",
+        "zip": "92602",
+        "lon": -117.7741864,
+        "lat": 33.7358023,
+        "district": "3",
+        "id": "d2faa41d01565e57015b"
+      },
+      {
+        "label": "1000 N Cabrillo Park Dr Apt",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.8421893,
+        "lat": 33.7544269,
+        "district": "4",
+        "id": "a1dd417e9ccc751e61cc"
+      },
+      {
+        "label": "1 Bella Rosa",
+        "city": "Irvine",
+        "zip": "92602",
+        "lon": -117.7779941,
+        "lat": 33.7213995,
+        "district": "5",
+        "id": "d6f37f87dbcc8a901b8d"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "tustin-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/tustin-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/v1660050207/tustink12caus/my0oyndiey8lo5chhlye/TustinUnifiedSchoolDistrict.svg",
+      "sourceSize": [
+        900,
+        841
+      ],
+      "note": "Official bell SVG rendered in district navy for contrast on the light page header."
+    },
+    {
+      "agency": "tustin-unified-school-district",
+      "id": "allyson-muniz-damikolas",
+      "path": "/portraits/tustin-unified-school-district/allyson-muniz-damikolas.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1746550424/tustink12caus/mxhmrivrobmsuv9nydkm/Allyson-web.jpg",
+      "sourceSize": [
+        2200,
+        2750
+      ]
+    },
+    {
+      "agency": "tustin-unified-school-district",
+      "id": "kathy-copeland",
+      "path": "/portraits/tustin-unified-school-district/kathy-copeland.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1746559477/tustink12caus/achhdfkncjuyr1dvlh3s/kathy-copeland-web-_1.jpg",
+      "sourceSize": [
+        1558,
+        1947
+      ]
+    },
+    {
+      "agency": "tustin-unified-school-district",
+      "id": "lynn-davis",
+      "path": "/portraits/tustin-unified-school-district/lynn-davis.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1746558882/tustink12caus/fnjac6ckid2escrfjnkp/lynn-davis-web-.jpg",
+      "sourceSize": [
+        2200,
+        2750
+      ]
+    },
+    {
+      "agency": "tustin-unified-school-district",
+      "id": "jonathan-stone",
+      "path": "/portraits/tustin-unified-school-district/jonathan-stone.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1746558926/tustink12caus/u1g5weruidq74mxwhats/jonathan-stone-web-.jpg",
+      "sourceSize": [
+        2200,
+        2750
+      ]
+    },
+    {
+      "agency": "tustin-unified-school-district",
+      "id": "jonathan-abelove",
+      "path": "/portraits/tustin-unified-school-district/jonathan-abelove.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1746558841/tustink12caus/fdio6nwkvjeo0ze9wzhl/Jonathan-ablelove-web-.jpg",
+      "sourceSize": [
+        2200,
+        2750
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review."
+  ],
+  "portraitCredit": "All five portraits are from the district board member page."
+}

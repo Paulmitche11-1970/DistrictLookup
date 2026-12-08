@@ -853,5 +853,41 @@
     "status": "in-progress",
     "website": "https://www.magnoliasd.org",
     "logo": "/branding/agencies/magnolia-school-district.webp"
+  },
+  {
+    "id": "santa-ana-unified-school-district",
+    "name": "Santa Ana Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.sausd.us",
+    "logo": "/branding/agencies/santa-ana-unified-school-district.webp"
+  },
+  {
+    "id": "tustin-unified-school-district",
+    "name": "Tustin Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.tustin.k12.ca.us",
+    "logo": "/branding/agencies/tustin-unified-school-district.webp"
+  },
+  {
+    "id": "anaheim-union-high-school-district",
+    "name": "Anaheim Union High School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.auhsd.us",
+    "logo": "/branding/agencies/anaheim-union-high-school-district.webp"
+  },
+  {
+    "id": "saddleback-valley-unified-school-district",
+    "name": "Saddleback Valley Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.svusd.org",
+    "logo": "/branding/agencies/saddleback-valley-unified-school-district.webp"
   }
 ]

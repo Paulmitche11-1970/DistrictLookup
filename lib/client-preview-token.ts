@@ -58,6 +58,11 @@ const prefixes: Record<string, string> = {
   'fullerton-school-district': 'FSD',
   'ocean-view-school-district': 'OVSD',
   'magnolia-school-district': 'MAGSD',
+  'santa-ana-unified-school-district': 'SAUSD',
+  'tustin-unified-school-district': 'TUSD',
+  'anaheim-union-high-school-district': 'AUHSD',
+  'saddleback-valley-unified-school-district': 'SVUSD',
+
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

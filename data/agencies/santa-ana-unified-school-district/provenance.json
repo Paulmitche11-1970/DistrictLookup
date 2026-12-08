@@ -1,0 +1,2066 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.sausd.us/school-board/meet-the-board",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board: certified county results confirm Katelyn Brazer Aceves (4) and Hector Bustos (5) reelected through 2030. Brenda Lebsack (1), Valerie Magdaleno (2) and Alfonso Alvarez (3) continue through 2028. Generic member titles avoid carrying 2026 officers into 2027.",
+  "profileSources": [
+    {
+      "name": "Brenda Lebsack",
+      "url": "https://www.sausd.us/school-board/brenda-lebsack-member"
+    },
+    {
+      "name": "Valerie Magdaleno",
+      "url": "https://www.sausd.us/school-board/valerie-magdaleno-clerk"
+    },
+    {
+      "name": "Alfonso Alvarez, Ed.D.",
+      "url": "https://www.sausd.us/school-board/alfonso-alvarez-edd-member"
+    },
+    {
+      "name": "Katelyn Brazer Aceves",
+      "url": "https://www.sausd.us/school-board/katelyn-brazer-aceves-vice-president"
+    },
+    {
+      "name": "Hector Bustos",
+      "url": "https://www.sausd.us/school-board/hector-bustos-president"
+    }
+  ],
+  "contactSource": "https://www.sausd.us/departments/superintendents-office",
+  "supplementalRosterSources": [],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1768944646/sausdus/nqr2hfwcomvqso4llzcr/2026TrusteeAreaboundaries.png",
+  "boundaryPage": "https://www.sausd.us/school-board/trustee-area-boundaries",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1768944646/sausdus/nqr2hfwcomvqso4llzcr/2026TrusteeAreaboundaries.png",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0635310",
+      "CDCode": "3066670",
+      "CDSCode": "30666700000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Santa Ana Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 36134,
+      "EnrollChar": 2752,
+      "EnrollNonC": 33382,
+      "AAcount": 86,
+      "AApct": 0.2,
+      "AIcount": 87,
+      "AIpct": 0.2,
+      "AScount": 657,
+      "ASpct": 1.8,
+      "FIcount": 95,
+      "FIpct": 0.3,
+      "HIcount": 34610,
+      "HIpct": 95.8,
+      "PIcount": 54,
+      "PIpct": 0.1,
+      "WHcount": 345,
+      "WHpct": 1.0,
+      "MRcount": 136,
+      "MRpct": 0.4,
+      "NRcount": 64,
+      "NRpct": 0.2,
+      "ELcount": 13057,
+      "ELpct": 36.1,
+      "FOScount": 213,
+      "FOSpct": 0.6,
+      "HOMcount": 3322,
+      "HOMpct": 9.2,
+      "MIGcount": 296,
+      "MIGpct": 0.8,
+      "SWDcount": 6468,
+      "SWDpct": 17.9,
+      "SEDcount": 32526,
+      "SEDpct": 90.0,
+      "DistrctAre": 26.2679911197,
+      "LocaleCode": "11",
+      "LocaleDesc": "11 - City, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "2775 N Main St",
+      "city": "Santa Ana",
+      "lon": -117.866964,
+      "lat": 33.7734606,
+      "district": "1"
+    },
+    {
+      "label": "103 E Memory Ln",
+      "city": "Santa Ana",
+      "lon": -117.8667715,
+      "lat": 33.7731074,
+      "district": "1"
+    },
+    {
+      "label": "101 The City Dr Bldg 57",
+      "city": "Orange",
+      "lon": -117.8867612,
+      "lat": 33.7876045,
+      "district": "1"
+    },
+    {
+      "label": "2773 N Main St",
+      "city": "Santa Ana",
+      "lon": -117.8669563,
+      "lat": 33.7733677,
+      "district": "1"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1428",
+      "city": "Irvine",
+      "lon": -117.8441486,
+      "lat": 33.6710114,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1436",
+      "city": "Irvine",
+      "lon": -117.8445251,
+      "lat": 33.6712825,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1439",
+      "city": "Irvine",
+      "lon": -117.8443166,
+      "lat": 33.6715026,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1333",
+      "city": "Irvine",
+      "lon": -117.8443205,
+      "lat": 33.671429,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1405",
+      "city": "Irvine",
+      "lon": -117.8440492,
+      "lat": 33.671491,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1435",
+      "city": "Irvine",
+      "lon": -117.8444331,
+      "lat": 33.6713097,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1218",
+      "city": "Irvine",
+      "lon": -117.8437371,
+      "lat": 33.6710325,
+      "district": "5"
+    },
+    {
+      "label": "3337 Michelson Dr 730",
+      "city": "Irvine",
+      "lon": -117.8418836,
+      "lat": 33.673435,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1303",
+      "city": "Irvine",
+      "lon": -117.8439815,
+      "lat": 33.6715593,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1434",
+      "city": "Irvine",
+      "lon": -117.8443538,
+      "lat": 33.6713224,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1413",
+      "city": "Irvine",
+      "lon": -117.8438144,
+      "lat": 33.6711961,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3308",
+      "city": "Irvine",
+      "lon": -117.8435404,
+      "lat": 33.6717015,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1437",
+      "city": "Irvine",
+      "lon": -117.8444802,
+      "lat": 33.6713731,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1241",
+      "city": "Irvine",
+      "lon": -117.8443267,
+      "lat": 33.6715664,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1541",
+      "city": "Irvine",
+      "lon": -117.8442256,
+      "lat": 33.6715381,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1504",
+      "city": "Irvine",
+      "lon": -117.8439535,
+      "lat": 33.6714814,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1406",
+      "city": "Irvine",
+      "lon": -117.8439628,
+      "lat": 33.6713913,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1308",
+      "city": "Irvine",
+      "lon": -117.8439077,
+      "lat": 33.6713432,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1214",
+      "city": "Irvine",
+      "lon": -117.8436881,
+      "lat": 33.671296,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1514",
+      "city": "Irvine",
+      "lon": -117.8437223,
+      "lat": 33.6712356,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1309",
+      "city": "Irvine",
+      "lon": -117.8439808,
+      "lat": 33.6712217,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1211",
+      "city": "Irvine",
+      "lon": -117.8439263,
+      "lat": 33.6711699,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1511",
+      "city": "Irvine",
+      "lon": -117.8438811,
+      "lat": 33.6712507,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1116",
+      "city": "Irvine",
+      "lon": -117.8437301,
+      "lat": 33.6711033,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3406",
+      "city": "Irvine",
+      "lon": -117.8434538,
+      "lat": 33.6715777,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3204",
+      "city": "Irvine",
+      "lon": -117.8434899,
+      "lat": 33.6714973,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3505",
+      "city": "Irvine",
+      "lon": -117.843571,
+      "lat": 33.6715762,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3612",
+      "city": "Irvine",
+      "lon": -117.8433004,
+      "lat": 33.6717446,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3317",
+      "city": "Irvine",
+      "lon": -117.8430678,
+      "lat": 33.6717149,
+      "district": "5"
+    },
+    {
+      "label": "2575 Mccabe Way 277",
+      "city": "Irvine",
+      "lon": -117.8452734,
+      "lat": 33.6787625,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 210",
+      "city": "Irvine",
+      "lon": -117.8436233,
+      "lat": 33.6723016,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1438",
+      "city": "Irvine",
+      "lon": -117.8444312,
+      "lat": 33.6714489,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1442",
+      "city": "Irvine",
+      "lon": -117.8443471,
+      "lat": 33.671594,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1231",
+      "city": "Irvine",
+      "lon": -117.8442299,
+      "lat": 33.6713842,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1207",
+      "city": "Irvine",
+      "lon": -117.8440366,
+      "lat": 33.6713758,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1507",
+      "city": "Irvine",
+      "lon": -117.8440668,
+      "lat": 33.6714613,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1201",
+      "city": "Irvine",
+      "lon": -117.8438926,
+      "lat": 33.6716556,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1501",
+      "city": "Irvine",
+      "lon": -117.8439929,
+      "lat": 33.6716857,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1110",
+      "city": "Irvine",
+      "lon": -117.8438293,
+      "lat": 33.6713633,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1410",
+      "city": "Irvine",
+      "lon": -117.8438636,
+      "lat": 33.6713028,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1332",
+      "city": "Irvine",
+      "lon": -117.8442655,
+      "lat": 33.671331,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1225",
+      "city": "Irvine",
+      "lon": -117.8441674,
+      "lat": 33.6711541,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1525",
+      "city": "Irvine",
+      "lon": -117.8442687,
+      "lat": 33.6711817,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1426",
+      "city": "Irvine",
+      "lon": -117.8441359,
+      "lat": 33.6710719,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1315",
+      "city": "Irvine",
+      "lon": -117.8438189,
+      "lat": 33.6711223,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3218",
+      "city": "Irvine",
+      "lon": -117.843162,
+      "lat": 33.6716576,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3236",
+      "city": "Irvine",
+      "lon": -117.8432171,
+      "lat": 33.6716797,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3514",
+      "city": "Irvine",
+      "lon": -117.8433074,
+      "lat": 33.6716521,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3502",
+      "city": "Irvine",
+      "lon": -117.8433214,
+      "lat": 33.6715302,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3608",
+      "city": "Irvine",
+      "lon": -117.8434639,
+      "lat": 33.6716667,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3411",
+      "city": "Irvine",
+      "lon": -117.8433909,
+      "lat": 33.6718064,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3313",
+      "city": "Irvine",
+      "lon": -117.8431953,
+      "lat": 33.6717688,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3613",
+      "city": "Irvine",
+      "lon": -117.8432347,
+      "lat": 33.6717155,
+      "district": "5"
+    },
+    {
+      "label": "2575 Mccabe Way Ste 278",
+      "city": "Irvine",
+      "lon": -117.8452578,
+      "lat": 33.6787269,
+      "district": "5"
+    },
+    {
+      "label": "3355 Michelson Dr Fl2",
+      "city": "Irvine",
+      "lon": -117.841636,
+      "lat": 33.673203,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 114",
+      "city": "Irvine",
+      "lon": -117.843512,
+      "lat": 33.6723582,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 925",
+      "city": "Irvine",
+      "lon": -117.8434426,
+      "lat": 33.6724826,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1337",
+      "city": "Irvine",
+      "lon": -117.8445245,
+      "lat": 33.671388,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1203",
+      "city": "Irvine",
+      "lon": -117.843948,
+      "lat": 33.6715493,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1208",
+      "city": "Irvine",
+      "lon": -117.8438755,
+      "lat": 33.6713556,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1334",
+      "city": "Irvine",
+      "lon": -117.8443386,
+      "lat": 33.6713493,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1323",
+      "city": "Irvine",
+      "lon": -117.8441574,
+      "lat": 33.6712412,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1326",
+      "city": "Irvine",
+      "lon": -117.8440853,
+      "lat": 33.671058,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1411",
+      "city": "Irvine",
+      "lon": -117.8438962,
+      "lat": 33.6712238,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1319",
+      "city": "Irvine",
+      "lon": -117.8438999,
+      "lat": 33.6710056,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3518",
+      "city": "Irvine",
+      "lon": -117.8432065,
+      "lat": 33.671595,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3416",
+      "city": "Irvine",
+      "lon": -117.8432468,
+      "lat": 33.671638,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3310",
+      "city": "Irvine",
+      "lon": -117.8433965,
+      "lat": 33.6716829,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3610",
+      "city": "Irvine",
+      "lon": -117.84338,
+      "lat": 33.6716114,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3202",
+      "city": "Irvine",
+      "lon": -117.8433807,
+      "lat": 33.6714468,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3303",
+      "city": "Irvine",
+      "lon": -117.8434842,
+      "lat": 33.6713855,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3205",
+      "city": "Irvine",
+      "lon": -117.8436474,
+      "lat": 33.671611,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3507",
+      "city": "Irvine",
+      "lon": -117.8435218,
+      "lat": 33.6716341,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3409",
+      "city": "Irvine",
+      "lon": -117.8434761,
+      "lat": 33.6717374,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3111",
+      "city": "Irvine",
+      "lon": -117.8433514,
+      "lat": 33.6718597,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3315",
+      "city": "Irvine",
+      "lon": -117.8431283,
+      "lat": 33.6717376,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3615",
+      "city": "Irvine",
+      "lon": -117.8431677,
+      "lat": 33.6716843,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 1000",
+      "city": "Irvine",
+      "lon": -117.8434641,
+      "lat": 33.6724123,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1339",
+      "city": "Irvine",
+      "lon": -117.8443484,
+      "lat": 33.6714895,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1233",
+      "city": "Irvine",
+      "lon": -117.8443524,
+      "lat": 33.6714159,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1508",
+      "city": "Irvine",
+      "lon": -117.8439723,
+      "lat": 33.6713184,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1335",
+      "city": "Irvine",
+      "lon": -117.8444102,
+      "lat": 33.67135,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1425",
+      "city": "Irvine",
+      "lon": -117.8442349,
+      "lat": 33.6711725,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1527",
+      "city": "Irvine",
+      "lon": -117.8442981,
+      "lat": 33.6710693,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1313",
+      "city": "Irvine",
+      "lon": -117.8438468,
+      "lat": 33.6711838,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1118",
+      "city": "Irvine",
+      "lon": -117.8437626,
+      "lat": 33.6710388,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3214",
+      "city": "Irvine",
+      "lon": -117.8433239,
+      "lat": 33.6717236,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3606",
+      "city": "Irvine",
+      "lon": -117.8433986,
+      "lat": 33.6715927,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3404",
+      "city": "Irvine",
+      "lon": -117.8434347,
+      "lat": 33.6715123,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3311",
+      "city": "Irvine",
+      "lon": -117.8433777,
+      "lat": 33.6718242,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3611",
+      "city": "Irvine",
+      "lon": -117.8434172,
+      "lat": 33.6717709,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3312",
+      "city": "Irvine",
+      "lon": -117.843261,
+      "lat": 33.6717979,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3217",
+      "city": "Irvine",
+      "lon": -117.8430547,
+      "lat": 33.6717327,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3517",
+      "city": "Irvine",
+      "lon": -117.8430941,
+      "lat": 33.6716794,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 150",
+      "city": "Irvine",
+      "lon": -117.8435862,
+      "lat": 33.6723205,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1338",
+      "city": "Irvine",
+      "lon": -117.8444812,
+      "lat": 33.6714643,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1342",
+      "city": "Irvine",
+      "lon": -117.8443971,
+      "lat": 33.6716094,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1533",
+      "city": "Irvine",
+      "lon": -117.8442568,
+      "lat": 33.6714553,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1431",
+      "city": "Irvine",
+      "lon": -117.8441982,
+      "lat": 33.6714374,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1503",
+      "city": "Irvine",
+      "lon": -117.8440484,
+      "lat": 33.6715794,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1401",
+      "city": "Irvine",
+      "lon": -117.8439595,
+      "lat": 33.6716757,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1310",
+      "city": "Irvine",
+      "lon": -117.8438522,
+      "lat": 33.671323,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1112",
+      "city": "Irvine",
+      "lon": -117.8437743,
+      "lat": 33.6713512,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1232",
+      "city": "Irvine",
+      "lon": -117.8442503,
+      "lat": 33.6713579,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1532",
+      "city": "Irvine",
+      "lon": -117.8442959,
+      "lat": 33.6712773,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1224",
+      "city": "Irvine",
+      "lon": -117.8440404,
+      "lat": 33.6711194,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1215",
+      "city": "Irvine",
+      "lon": -117.8438512,
+      "lat": 33.67111,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1515",
+      "city": "Irvine",
+      "lon": -117.8437542,
+      "lat": 33.6711468,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1316",
+      "city": "Irvine",
+      "lon": -117.8436795,
+      "lat": 33.6710894,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3405",
+      "city": "Irvine",
+      "lon": -117.8435964,
+      "lat": 33.6715878,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3207",
+      "city": "Irvine",
+      "lon": -117.8435983,
+      "lat": 33.6716689,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3309",
+      "city": "Irvine",
+      "lon": -117.8435016,
+      "lat": 33.671749,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1340",
+      "city": "Irvine",
+      "lon": -117.844429,
+      "lat": 33.6715418,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1343",
+      "city": "Irvine",
+      "lon": -117.8442509,
+      "lat": 33.6716368,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1329",
+      "city": "Irvine",
+      "lon": -117.8441251,
+      "lat": 33.6713713,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1302",
+      "city": "Irvine",
+      "lon": -117.8438447,
+      "lat": 33.6715429,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1204",
+      "city": "Irvine",
+      "lon": -117.8438531,
+      "lat": 33.6714513,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1412",
+      "city": "Irvine",
+      "lon": -117.8438085,
+      "lat": 33.6712908,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1534",
+      "city": "Irvine",
+      "lon": -117.844369,
+      "lat": 33.6712956,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1430",
+      "city": "Irvine",
+      "lon": -117.8442138,
+      "lat": 33.6712873,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1524",
+      "city": "Irvine",
+      "lon": -117.8441418,
+      "lat": 33.6711471,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1422",
+      "city": "Irvine",
+      "lon": -117.8440705,
+      "lat": 33.671214,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1417",
+      "city": "Irvine",
+      "lon": -117.843832,
+      "lat": 33.6710576,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3616",
+      "city": "Irvine",
+      "lon": -117.8432764,
+      "lat": 33.6715963,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3510",
+      "city": "Irvine",
+      "lon": -117.8433855,
+      "lat": 33.6716352,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3306",
+      "city": "Irvine",
+      "lon": -117.8434814,
+      "lat": 33.6715702,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3203",
+      "city": "Irvine",
+      "lon": -117.843504,
+      "lat": 33.6713577,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3503",
+      "city": "Irvine",
+      "lon": -117.8434446,
+      "lat": 33.6714412,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3208",
+      "city": "Irvine",
+      "lon": -117.8435658,
+      "lat": 33.6717131,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3609",
+      "city": "Irvine",
+      "lon": -117.8434252,
+      "lat": 33.6717142,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3512",
+      "city": "Irvine",
+      "lon": -117.8432873,
+      "lat": 33.6717624,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3215",
+      "city": "Irvine",
+      "lon": -117.8431151,
+      "lat": 33.6717554,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3515",
+      "city": "Irvine",
+      "lon": -117.8431546,
+      "lat": 33.6717021,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1336",
+      "city": "Irvine",
+      "lon": -117.8445719,
+      "lat": 33.6712946,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1407",
+      "city": "Irvine",
+      "lon": -117.8440567,
+      "lat": 33.6714328,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1305",
+      "city": "Irvine",
+      "lon": -117.8440158,
+      "lat": 33.671481,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1404",
+      "city": "Irvine",
+      "lon": -117.84392,
+      "lat": 33.6714714,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1306",
+      "city": "Irvine",
+      "lon": -117.8439305,
+      "lat": 33.6714037,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1414",
+      "city": "Irvine",
+      "lon": -117.8437109,
+      "lat": 33.6712557,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1523",
+      "city": "Irvine",
+      "lon": -117.8442211,
+      "lat": 33.6712148,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1528",
+      "city": "Irvine",
+      "lon": -117.8441824,
+      "lat": 33.6710206,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1209",
+      "city": "Irvine",
+      "lon": -117.8439709,
+      "lat": 33.6711932,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1509",
+      "city": "Irvine",
+      "lon": -117.8440008,
+      "lat": 33.6712787,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3316",
+      "city": "Irvine",
+      "lon": -117.8432319,
+      "lat": 33.6716589,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3604",
+      "city": "Irvine",
+      "lon": -117.8433795,
+      "lat": 33.6715273,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3305",
+      "city": "Irvine",
+      "lon": -117.8436219,
+      "lat": 33.6715994,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3605",
+      "city": "Irvine",
+      "lon": -117.8435455,
+      "lat": 33.6715646,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3407",
+      "city": "Irvine",
+      "lon": -117.8435473,
+      "lat": 33.6716457,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3511",
+      "city": "Irvine",
+      "lon": -117.843404,
+      "lat": 33.6717886,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3212",
+      "city": "Irvine",
+      "lon": -117.8432478,
+      "lat": 33.6718157,
+      "district": "5"
+    },
+    {
+      "label": "3337 Michelson Dr Ste 750",
+      "city": "Irvine",
+      "lon": -117.8419331,
+      "lat": 33.6734619,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1543",
+      "city": "Irvine",
+      "lon": -117.8441842,
+      "lat": 33.6716164,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1441",
+      "city": "Irvine",
+      "lon": -117.8442593,
+      "lat": 33.6715475,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1433",
+      "city": "Irvine",
+      "lon": -117.8442887,
+      "lat": 33.6714422,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1331",
+      "city": "Irvine",
+      "lon": -117.8442141,
+      "lat": 33.6714108,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1301",
+      "city": "Irvine",
+      "lon": -117.843926,
+      "lat": 33.6716656,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1210",
+      "city": "Irvine",
+      "lon": -117.8438408,
+      "lat": 33.6713431,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1510",
+      "city": "Irvine",
+      "lon": -117.843875,
+      "lat": 33.6712827,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1432",
+      "city": "Irvine",
+      "lon": -117.8442807,
+      "lat": 33.6713042,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1526",
+      "city": "Irvine",
+      "lon": -117.8441866,
+      "lat": 33.6710857,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1424",
+      "city": "Irvine",
+      "lon": -117.844108,
+      "lat": 33.6711379,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1513",
+      "city": "Irvine",
+      "lon": -117.8437821,
+      "lat": 33.6712084,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1415",
+      "city": "Irvine",
+      "lon": -117.8437865,
+      "lat": 33.6711345,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1519",
+      "city": "Irvine",
+      "lon": -117.8438333,
+      "lat": 33.6709849,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1120",
+      "city": "Irvine",
+      "lon": -117.8438023,
+      "lat": 33.6709754,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3414",
+      "city": "Irvine",
+      "lon": -117.8433129,
+      "lat": 33.6716759,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3210",
+      "city": "Irvine",
+      "lon": -117.8434021,
+      "lat": 33.6717067,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3506",
+      "city": "Irvine",
+      "lon": -117.8434262,
+      "lat": 33.6715852,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3304",
+      "city": "Irvine",
+      "lon": -117.8434623,
+      "lat": 33.6715048,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3402",
+      "city": "Irvine",
+      "lon": -117.8433412,
+      "lat": 33.6715024,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3508",
+      "city": "Irvine",
+      "lon": -117.8434894,
+      "lat": 33.6716783,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3213",
+      "city": "Irvine",
+      "lon": -117.8431821,
+      "lat": 33.6717866,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3513",
+      "city": "Irvine",
+      "lon": -117.8432216,
+      "lat": 33.6717333,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3117",
+      "city": "Irvine",
+      "lon": -117.8430415,
+      "lat": 33.6717505,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3417",
+      "city": "Irvine",
+      "lon": -117.843081,
+      "lat": 33.6716971,
+      "district": "5"
+    },
+    {
+      "label": "2575 Mccabe Way Ste 276",
+      "city": "Irvine",
+      "lon": -117.8452852,
+      "lat": 33.6787844,
+      "district": "5"
+    },
+    {
+      "label": "3337 Michelson Dr 600",
+      "city": "Irvine",
+      "lon": -117.8421039,
+      "lat": 33.6734268,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1238",
+      "city": "Irvine",
+      "lon": -117.8445312,
+      "lat": 33.6714796,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1243",
+      "city": "Irvine",
+      "lon": -117.8442842,
+      "lat": 33.6716471,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1239",
+      "city": "Irvine",
+      "lon": -117.8443803,
+      "lat": 33.6714763,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1539",
+      "city": "Irvine",
+      "lon": -117.8442847,
+      "lat": 33.6715158,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1229",
+      "city": "Irvine",
+      "lon": -117.8441151,
+      "lat": 33.6713428,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1529",
+      "city": "Irvine",
+      "lon": -117.8441453,
+      "lat": 33.6714283,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1403",
+      "city": "Irvine",
+      "lon": -117.8440149,
+      "lat": 33.6715693,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1202",
+      "city": "Irvine",
+      "lon": -117.8438112,
+      "lat": 33.6715329,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1502",
+      "city": "Irvine",
+      "lon": -117.8439116,
+      "lat": 33.671563,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1506",
+      "city": "Irvine",
+      "lon": -117.8439951,
+      "lat": 33.6713789,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1408",
+      "city": "Irvine",
+      "lon": -117.84394,
+      "lat": 33.6713308,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1312",
+      "city": "Irvine",
+      "lon": -117.8437971,
+      "lat": 33.6713109,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1114",
+      "city": "Irvine",
+      "lon": -117.8436767,
+      "lat": 33.6713161,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1330",
+      "city": "Irvine",
+      "lon": -117.8441836,
+      "lat": 33.6713029,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1223",
+      "city": "Irvine",
+      "lon": -117.8441256,
+      "lat": 33.6712544,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1427",
+      "city": "Irvine",
+      "lon": -117.8442643,
+      "lat": 33.6710601,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1322",
+      "city": "Irvine",
+      "lon": -117.8440606,
+      "lat": 33.6711855,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1213",
+      "city": "Irvine",
+      "lon": -117.8438791,
+      "lat": 33.6711715,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1317",
+      "city": "Irvine",
+      "lon": -117.8438654,
+      "lat": 33.6710679,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1219",
+      "city": "Irvine",
+      "lon": -117.8439332,
+      "lat": 33.671016,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3418",
+      "city": "Irvine",
+      "lon": -117.8431916,
+      "lat": 33.6716158,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3504",
+      "city": "Irvine",
+      "lon": -117.8434071,
+      "lat": 33.6715198,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3302",
+      "city": "Irvine",
+      "lon": -117.8433609,
+      "lat": 33.6714746,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3307",
+      "city": "Irvine",
+      "lon": -117.8435728,
+      "lat": 33.6716573,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3211",
+      "city": "Irvine",
+      "lon": -117.8433646,
+      "lat": 33.671842,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3412",
+      "city": "Irvine",
+      "lon": -117.8432741,
+      "lat": 33.6717801,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3113",
+      "city": "Irvine",
+      "lon": -117.843169,
+      "lat": 33.6718044,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3617",
+      "city": "Irvine",
+      "lon": -117.8431073,
+      "lat": 33.6716616,
+      "district": "5"
+    },
+    {
+      "label": "3337 Michelson Dr Ste 650",
+      "city": "Irvine",
+      "lon": -117.8420392,
+      "lat": 33.6734596,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 230",
+      "city": "Irvine",
+      "lon": -117.8436604,
+      "lat": 33.6722827,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1237",
+      "city": "Irvine",
+      "lon": -117.8445675,
+      "lat": 33.6714018,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1341",
+      "city": "Irvine",
+      "lon": -117.844293,
+      "lat": 33.671557,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1307",
+      "city": "Irvine",
+      "lon": -117.8440466,
+      "lat": 33.6714043,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1205",
+      "city": "Irvine",
+      "lon": -117.8439823,
+      "lat": 33.671471,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1505",
+      "city": "Irvine",
+      "lon": -117.8440827,
+      "lat": 33.6715011,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1206",
+      "city": "Irvine",
+      "lon": -117.8438982,
+      "lat": 33.6714161,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1314",
+      "city": "Irvine",
+      "lon": -117.8436995,
+      "lat": 33.6712759,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1235",
+      "city": "Irvine",
+      "lon": -117.8443874,
+      "lat": 33.6713903,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1234",
+      "city": "Irvine",
+      "lon": -117.8443233,
+      "lat": 33.6713761,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1423",
+      "city": "Irvine",
+      "lon": -117.8441893,
+      "lat": 33.671228,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1325",
+      "city": "Irvine",
+      "lon": -117.8442012,
+      "lat": 33.6711633,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1409",
+      "city": "Irvine",
+      "lon": -117.8439908,
+      "lat": 33.6712502,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1419",
+      "city": "Irvine",
+      "lon": -117.8438666,
+      "lat": 33.6709953,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1216",
+      "city": "Irvine",
+      "lon": -117.8437048,
+      "lat": 33.6710964,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3516",
+      "city": "Irvine",
+      "lon": -117.8432616,
+      "lat": 33.6716171,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3607",
+      "city": "Irvine",
+      "lon": -117.8434963,
+      "lat": 33.6716225,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1236",
+      "city": "Irvine",
+      "lon": -117.8446174,
+      "lat": 33.6713098,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1230",
+      "city": "Irvine",
+      "lon": -117.8441533,
+      "lat": 33.6713185,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1324",
+      "city": "Irvine",
+      "lon": -117.8440742,
+      "lat": 33.6711286,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1311",
+      "city": "Irvine",
+      "lon": -117.8439112,
+      "lat": 33.6711969,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3318",
+      "city": "Irvine",
+      "lon": -117.8431768,
+      "lat": 33.6716367,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3618",
+      "city": "Irvine",
+      "lon": -117.8432213,
+      "lat": 33.6715741,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3314",
+      "city": "Irvine",
+      "lon": -117.8433184,
+      "lat": 33.6716998,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3614",
+      "city": "Irvine",
+      "lon": -117.8433019,
+      "lat": 33.6716283,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3408",
+      "city": "Irvine",
+      "lon": -117.8435149,
+      "lat": 33.6716899,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3209",
+      "city": "Irvine",
+      "lon": -117.8435271,
+      "lat": 33.6717606,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3112",
+      "city": "Irvine",
+      "lon": -117.8432347,
+      "lat": 33.6718334,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3413",
+      "city": "Irvine",
+      "lon": -117.8432084,
+      "lat": 33.6717511,
+      "district": "5"
+    },
+    {
+      "label": "3337 Michelson Dr 170",
+      "city": "Irvine",
+      "lon": -117.8419865,
+      "lat": 33.6734207,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 120",
+      "city": "Irvine",
+      "lon": -117.8435491,
+      "lat": 33.6723394,
+      "district": "5"
+    },
+    {
+      "label": "3333 Michelson Dr 950",
+      "city": "Irvine",
+      "lon": -117.8434533,
+      "lat": 33.6724475,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1440",
+      "city": "Irvine",
+      "lon": -117.844379,
+      "lat": 33.6715264,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1443",
+      "city": "Irvine",
+      "lon": -117.8442175,
+      "lat": 33.6716266,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1531",
+      "city": "Irvine",
+      "lon": -117.8441824,
+      "lat": 33.671464,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1429",
+      "city": "Irvine",
+      "lon": -117.8441352,
+      "lat": 33.6713998,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1402",
+      "city": "Irvine",
+      "lon": -117.8438781,
+      "lat": 33.671553,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1304",
+      "city": "Irvine",
+      "lon": -117.8438866,
+      "lat": 33.6714613,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1212",
+      "city": "Irvine",
+      "lon": -117.8437857,
+      "lat": 33.671331,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1512",
+      "city": "Irvine",
+      "lon": -117.8438199,
+      "lat": 33.6712706,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1530",
+      "city": "Irvine",
+      "lon": -117.8442441,
+      "lat": 33.6712717,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1222",
+      "city": "Irvine",
+      "lon": -117.8440506,
+      "lat": 33.6711569,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1522",
+      "city": "Irvine",
+      "lon": -117.8440805,
+      "lat": 33.6712425,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1217",
+      "city": "Irvine",
+      "lon": -117.8438987,
+      "lat": 33.6710783,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 1 1517",
+      "city": "Irvine",
+      "lon": -117.8437987,
+      "lat": 33.6710472,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3410",
+      "city": "Irvine",
+      "lon": -117.843391,
+      "lat": 33.671659,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3206",
+      "city": "Irvine",
+      "lon": -117.843509,
+      "lat": 33.6715627,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3403",
+      "city": "Irvine",
+      "lon": -117.8434644,
+      "lat": 33.6714133,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3509",
+      "city": "Irvine",
+      "lon": -117.8434507,
+      "lat": 33.6717258,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3115",
+      "city": "Irvine",
+      "lon": -117.843102,
+      "lat": 33.6717732,
+      "district": "5"
+    },
+    {
+      "label": "3301 Michelson Dr Apt 3 3415",
+      "city": "Irvine",
+      "lon": -117.8431414,
+      "lat": 33.6717199,
+      "district": "5"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 90511,
+    "byDistrict": {
+      "5": 31616,
+      "2": 11788,
+      "3": 16360,
+      "1": 16724,
+      "4": 14023
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 261,
+      "invalidLabel": 4,
+      "deduplicated": 0
+    },
+    "sha256": "83449b01a0ba4f2fe99a56fdfd7694c3aea88959321229e33398390920f8637a",
+    "samples": [
+      {
+        "label": "100 E Washington Ave",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.8666015,
+        "lat": 33.755519,
+        "district": "1",
+        "id": "ac1b6e010cc0eddaa670"
+      },
+      {
+        "label": "1 Vienna Dr",
+        "city": "Santa Ana",
+        "zip": "92703",
+        "lon": -117.9070562,
+        "lat": 33.7450402,
+        "district": "2",
+        "id": "96b0dbfd00a5c41de8a9"
+      },
+      {
+        "label": "100 E Chestnut Ave",
+        "city": "Santa Ana",
+        "zip": "92701",
+        "lon": -117.8670442,
+        "lat": 33.7416769,
+        "district": "3",
+        "id": "4c2c09d9e99a104ce31a"
+      },
+      {
+        "label": "1001 S Arapaho Dr",
+        "city": "Santa Ana",
+        "zip": "92704",
+        "lon": -117.9116802,
+        "lat": 33.735478,
+        "district": "4",
+        "id": "4ba33f025da24b4cc4aa"
+      },
+      {
+        "label": "100 Kalmus Dr",
+        "city": "Costa Mesa",
+        "zip": "92626",
+        "lon": -117.8830867,
+        "lat": 33.6732079,
+        "district": "5",
+        "id": "1c4c6df190a249a764d7"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "santa-ana-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/santa-ana-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1739467904/sausdus/t8hjbkxbabvnoxqddiqu/NewSAUSDLogo.png",
+      "sourceSize": [
+        1800,
+        1800
+      ]
+    },
+    {
+      "agency": "santa-ana-unified-school-district",
+      "id": "brenda-lebsack",
+      "path": "/portraits/santa-ana-unified-school-district/brenda-lebsack.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1765388216/sausdus/fnlkcuxamjdb4tyysamp/2025brenda_lebsack.webp",
+      "sourceSize": [
+        930,
+        1162
+      ]
+    },
+    {
+      "agency": "santa-ana-unified-school-district",
+      "id": "valerie-magdaleno",
+      "path": "/portraits/santa-ana-unified-school-district/valerie-magdaleno.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_5/v1765388249/sausdus/agigbdcgxfxarz0fhrg8/ValerieMagdaleno2025.webp",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "santa-ana-unified-school-district",
+      "id": "alfonso-alvarez",
+      "path": "/portraits/santa-ana-unified-school-district/alfonso-alvarez.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1765388175/sausdus/btwce21vx2p3wmwsjzba/2025alfonso_alvarez.webp",
+      "sourceSize": [
+        930,
+        1162
+      ]
+    },
+    {
+      "agency": "santa-ana-unified-school-district",
+      "id": "katelyn-brazer-aceves",
+      "path": "/portraits/santa-ana-unified-school-district/katelyn-brazer-aceves.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1765387961/sausdus/ly3kvzhnonvj0doyzv5e/2025katelyn_brazer-aceves.webp",
+      "sourceSize": [
+        930,
+        1162
+      ]
+    },
+    {
+      "agency": "santa-ana-unified-school-district",
+      "id": "hector-bustos",
+      "path": "/portraits/santa-ana-unified-school-district/hector-bustos.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1765388138/sausdus/twsbjvgf9hnfritnu4ju/2025hector_bustos.webp",
+      "sourceSize": [
+        930,
+        1162
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review."
+  ],
+  "portraitCredit": "All five portraits are from the district board member page."
+}

@@ -1,0 +1,761 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.svusd.org/board/board-of-education",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Edgar Montes won Area 5 in the certified county results, succeeding Barbara Schulman. Dan Walsh (1) returns unopposed according to the 2026 election guide. Michele Sparks (2), Suzie R. Swartz (3) and Amanda Morrell (4) continue through 2028, documented in the district audit.",
+  "profileSources": [
+    {
+      "name": "Dan Walsh",
+      "url": "https://www.svusd.org/board/board-of-education"
+    },
+    {
+      "name": "Michele Sparks",
+      "url": "https://www.svusd.org/board/board-of-education"
+    },
+    {
+      "name": "Suzie R. Swartz",
+      "url": "https://www.svusd.org/board/board-of-education"
+    },
+    {
+      "name": "Amanda Morrell",
+      "url": "https://www.svusd.org/board/board-of-education"
+    },
+    {
+      "name": "Edgar Montes, Ed.D.",
+      "url": "https://www.dredgarmontes.com/"
+    }
+  ],
+  "contactSource": "https://www.svusd.org/departments/superintendents-office",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/",
+    "https://ocauditor.gov/wp-content/uploads/2026/03/Saddleback-Valley-Unified-School-District.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Board_of_Education/Documents/2021-22/CVRA/SVUSD_Adopted_Map_Trustee_Voting_Area_2022.pdf",
+  "boundaryPage": "https://www.svusd.org/board/transition-to-by-trustee-area-election-system",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Board_of_Education/Documents/2021-22/CVRA/SVUSD_Adopted_Map_Trustee_Voting_Area_2022.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0633860",
+      "CDCode": "3073635",
+      "CDSCode": "30736350000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Saddleback Valley Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "General",
+      "UpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
+      "EnrollTota": 22180,
+      "EnrollChar": 0,
+      "EnrollNonC": 22180,
+      "AAcount": 239,
+      "AApct": 1.1,
+      "AIcount": 24,
+      "AIpct": 0.1,
+      "AScount": 2215,
+      "ASpct": 10.0,
+      "FIcount": 785,
+      "FIpct": 3.5,
+      "HIcount": 8692,
+      "HIpct": 39.2,
+      "PIcount": 57,
+      "PIpct": 0.3,
+      "WHcount": 8027,
+      "WHpct": 36.2,
+      "MRcount": 1973,
+      "MRpct": 8.9,
+      "NRcount": 168,
+      "NRpct": 0.8,
+      "ELcount": 2451,
+      "ELpct": 11.1,
+      "FOScount": 65,
+      "FOSpct": 0.3,
+      "HOMcount": 2390,
+      "HOMpct": 10.8,
+      "MIGcount": 2,
+      "MIGpct": 0.0,
+      "SWDcount": 3184,
+      "SWDpct": 14.4,
+      "SEDcount": 9993,
+      "SEDpct": 45.1,
+      "DistrctAre": 91.1138555985,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "3510 Bahia Blanca W 3C",
+      "city": "Laguna Woods",
+      "lon": -117.7477678,
+      "lat": 33.6070748,
+      "district": "1"
+    },
+    {
+      "label": "3525 Bahia Blanca W A",
+      "city": "Laguna Woods",
+      "lon": -117.747188,
+      "lat": 33.6066903,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3H",
+      "city": "Laguna Woods",
+      "lon": -117.7490104,
+      "lat": 33.6071826,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 3F",
+      "city": "Laguna Woods",
+      "lon": -117.7476483,
+      "lat": 33.6068902,
+      "district": "1"
+    },
+    {
+      "label": "3528 Monte Hermoso B",
+      "city": "Laguna Woods",
+      "lon": -117.7463879,
+      "lat": 33.6060701,
+      "district": "1"
+    },
+    {
+      "label": "3274 San Amadeo Apt N",
+      "city": "Laguna Woods",
+      "lon": -117.7452264,
+      "lat": 33.6051512,
+      "district": "1"
+    },
+    {
+      "label": "3274 San Amadeo Apt Q",
+      "city": "Laguna Woods",
+      "lon": -117.745091,
+      "lat": 33.6051214,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1C",
+      "city": "Laguna Woods",
+      "lon": -117.7487578,
+      "lat": 33.6073531,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2B",
+      "city": "Laguna Woods",
+      "lon": -117.7489104,
+      "lat": 33.6072983,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2E",
+      "city": "Laguna Woods",
+      "lon": -117.7485457,
+      "lat": 33.6073277,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2A",
+      "city": "Laguna Woods",
+      "lon": -117.7478896,
+      "lat": 33.6071893,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2D",
+      "city": "Laguna Woods",
+      "lon": -117.7477751,
+      "lat": 33.6069975,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2G",
+      "city": "Laguna Woods",
+      "lon": -117.7476539,
+      "lat": 33.6068128,
+      "district": "1"
+    },
+    {
+      "label": "3274 San Amadeo Apt A",
+      "city": "Laguna Woods",
+      "lon": -117.7452138,
+      "lat": 33.605173,
+      "district": "1"
+    },
+    {
+      "label": "3274 San Amadeo Apt O",
+      "city": "Laguna Woods",
+      "lon": -117.7451632,
+      "lat": 33.6052452,
+      "district": "1"
+    },
+    {
+      "label": "3529 Monte Hermoso A",
+      "city": "Laguna Woods",
+      "lon": -117.7465544,
+      "lat": 33.6058607,
+      "district": "1"
+    },
+    {
+      "label": "3528 Monte Hermoso A",
+      "city": "Laguna Woods",
+      "lon": -117.7463042,
+      "lat": 33.6061654,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1A",
+      "city": "Laguna Woods",
+      "lon": -117.7479281,
+      "lat": 33.6071735,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1A",
+      "city": "Laguna Woods",
+      "lon": -117.7490864,
+      "lat": 33.6072543,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1E",
+      "city": "Laguna Woods",
+      "lon": -117.7485664,
+      "lat": 33.6073211,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1D",
+      "city": "Laguna Woods",
+      "lon": -117.7486012,
+      "lat": 33.6074026,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2C",
+      "city": "Laguna Woods",
+      "lon": -117.7487371,
+      "lat": 33.6073596,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3C",
+      "city": "Laguna Woods",
+      "lon": -117.7487164,
+      "lat": 33.6073662,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3F",
+      "city": "Laguna Woods",
+      "lon": -117.7486814,
+      "lat": 33.6072867,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3G",
+      "city": "Laguna Woods",
+      "lon": -117.7488575,
+      "lat": 33.6072319,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1G",
+      "city": "Laguna Woods",
+      "lon": -117.7488989,
+      "lat": 33.6072188,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1C",
+      "city": "Laguna Woods",
+      "lon": -117.7478443,
+      "lat": 33.6070424,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1F",
+      "city": "Laguna Woods",
+      "lon": -117.7477333,
+      "lat": 33.6068562,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2B",
+      "city": "Laguna Woods",
+      "lon": -117.7478474,
+      "lat": 33.6071226,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2E",
+      "city": "Laguna Woods",
+      "lon": -117.7477364,
+      "lat": 33.6069392,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 3A",
+      "city": "Laguna Woods",
+      "lon": -117.747842,
+      "lat": 33.6072099,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 3G",
+      "city": "Laguna Woods",
+      "lon": -117.7476046,
+      "lat": 33.606832,
+      "district": "1"
+    },
+    {
+      "label": "3523 Bahia Blanca W A",
+      "city": "Laguna Woods",
+      "lon": -117.7470101,
+      "lat": 33.6062097,
+      "district": "1"
+    },
+    {
+      "label": "3528 Monte Hermoso C",
+      "city": "Laguna Woods",
+      "lon": -117.7464886,
+      "lat": 33.6059347,
+      "district": "1"
+    },
+    {
+      "label": "3274 San Amadeo Apt B",
+      "city": "Laguna Woods",
+      "lon": -117.7451787,
+      "lat": 33.6052229,
+      "district": "1"
+    },
+    {
+      "label": "3274 San Amadeo Apt P",
+      "city": "Laguna Woods",
+      "lon": -117.7450539,
+      "lat": 33.6051785,
+      "district": "1"
+    },
+    {
+      "label": "3524 Bahia Blanca W A",
+      "city": "Laguna Woods",
+      "lon": -117.74696,
+      "lat": 33.6062948,
+      "district": "1"
+    },
+    {
+      "label": "3525 Bahia Blanca W B",
+      "city": "Laguna Woods",
+      "lon": -117.7470255,
+      "lat": 33.6066171,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1B",
+      "city": "Laguna Woods",
+      "lon": -117.7489309,
+      "lat": 33.6072913,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 1F",
+      "city": "Laguna Woods",
+      "lon": -117.7487228,
+      "lat": 33.6072737,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2A",
+      "city": "Laguna Woods",
+      "lon": -117.7490659,
+      "lat": 33.6072612,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2D",
+      "city": "Laguna Woods",
+      "lon": -117.7485805,
+      "lat": 33.6074091,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2F",
+      "city": "Laguna Woods",
+      "lon": -117.7487021,
+      "lat": 33.6072802,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 2G",
+      "city": "Laguna Woods",
+      "lon": -117.7488782,
+      "lat": 33.6072253,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3A",
+      "city": "Laguna Woods",
+      "lon": -117.7490455,
+      "lat": 33.6072682,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3B",
+      "city": "Laguna Woods",
+      "lon": -117.7488899,
+      "lat": 33.6073053,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3D",
+      "city": "Laguna Woods",
+      "lon": -117.7485598,
+      "lat": 33.6074157,
+      "district": "1"
+    },
+    {
+      "label": "3499 Bahia Blanca W 3E",
+      "city": "Laguna Woods",
+      "lon": -117.748525,
+      "lat": 33.6073342,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1B",
+      "city": "Laguna Woods",
+      "lon": -117.7478865,
+      "lat": 33.6071078,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1D",
+      "city": "Laguna Woods",
+      "lon": -117.7478108,
+      "lat": 33.6069841,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1E",
+      "city": "Laguna Woods",
+      "lon": -117.7477737,
+      "lat": 33.6069202,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 1G",
+      "city": "Laguna Woods",
+      "lon": -117.7476894,
+      "lat": 33.6067924,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2C",
+      "city": "Laguna Woods",
+      "lon": -117.7478086,
+      "lat": 33.6070586,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 2F",
+      "city": "Laguna Woods",
+      "lon": -117.7476924,
+      "lat": 33.6068668,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 3B",
+      "city": "Laguna Woods",
+      "lon": -117.7478049,
+      "lat": 33.6071388,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 3D",
+      "city": "Laguna Woods",
+      "lon": -117.747736,
+      "lat": 33.6070151,
+      "district": "1"
+    },
+    {
+      "label": "3510 Bahia Blanca W 3E",
+      "city": "Laguna Woods",
+      "lon": -117.7476957,
+      "lat": 33.6069555,
+      "district": "1"
+    },
+    {
+      "label": "3523 Bahia Blanca W B",
+      "city": "Laguna Woods",
+      "lon": -117.7471453,
+      "lat": 33.6061253,
+      "district": "1"
+    },
+    {
+      "label": "3524 Bahia Blanca W B",
+      "city": "Laguna Woods",
+      "lon": -117.7469463,
+      "lat": 33.606457,
+      "district": "1"
+    },
+    {
+      "label": "31 Santa Barbara Dr",
+      "city": "Aliso Viejo",
+      "lon": -117.7270677,
+      "lat": 33.6005023,
+      "district": "1"
+    },
+    {
+      "label": "33 Santa Barbara Dr",
+      "city": "Aliso Viejo",
+      "lon": -117.7272858,
+      "lat": 33.6004859,
+      "district": "1"
+    },
+    {
+      "label": "27692 Deputy Cir",
+      "city": "Laguna Hills",
+      "lon": -117.6807382,
+      "lat": 33.5606263,
+      "district": "2"
+    },
+    {
+      "label": "27601 Forbes Rd Ste 3 22",
+      "city": "Laguna Niguel",
+      "lon": -117.674799,
+      "lat": 33.563461,
+      "district": "2"
+    },
+    {
+      "label": "27712 Deputy Cir",
+      "city": "Laguna Hills",
+      "lon": -117.6812554,
+      "lat": 33.5602971,
+      "district": "2"
+    },
+    {
+      "label": "27662 Deputy Cir",
+      "city": "Laguna Hills",
+      "lon": -117.6798778,
+      "lat": 33.5612098,
+      "district": "2"
+    },
+    {
+      "label": "27601 Forbes Rd Ste 3 23",
+      "city": "Laguna Niguel",
+      "lon": -117.674887,
+      "lat": 33.5634309,
+      "district": "2"
+    },
+    {
+      "label": "27702 Deputy Cir",
+      "city": "Laguna Hills",
+      "lon": -117.6810557,
+      "lat": 33.5603881,
+      "district": "2"
+    },
+    {
+      "label": "27642 Deputy Cir",
+      "city": "Laguna Hills",
+      "lon": -117.6797234,
+      "lat": 33.5614408,
+      "district": "2"
+    },
+    {
+      "label": "27601 Forbes Rd Ste 3 24",
+      "city": "Laguna Niguel",
+      "lon": -117.6748201,
+      "lat": 33.5634132,
+      "district": "2"
+    },
+    {
+      "label": "27601 Forbes Rd Ste 3 21",
+      "city": "Laguna Niguel",
+      "lon": -117.6749832,
+      "lat": 33.5634602,
+      "district": "2"
+    },
+    {
+      "label": "20 E Greenbrier",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.5706645,
+      "lat": 33.6361222,
+      "district": "5"
+    },
+    {
+      "label": "18 Meridian",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.5729773,
+      "lat": 33.6376697,
+      "district": "5"
+    },
+    {
+      "label": "29 Promontory",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.5660053,
+      "lat": 33.6330652,
+      "district": "5"
+    },
+    {
+      "label": "29 Golf View Dr",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.5676011,
+      "lat": 33.6340927,
+      "district": "5"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 99191,
+    "byDistrict": {
+      "1": 24336,
+      "2": 20873,
+      "5": 18005,
+      "4": 18965,
+      "3": 17012
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 74,
+      "invalidLabel": 108,
+      "deduplicated": 0
+    },
+    "sha256": "c085e7e89ea0994dd9654822ccda602aafae245e3f2c0b360f03ce39ef4a188e",
+    "samples": [
+      {
+        "label": "23152 Via Campo Verde",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7258456,
+        "lat": 33.6054276,
+        "district": "1",
+        "id": "e8d006f4157982ff2470"
+      },
+      {
+        "label": "24903 Moulton Pkwy 129",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7175118,
+        "lat": 33.6007451,
+        "district": "2",
+        "id": "3e881a1f6400630c8723"
+      },
+      {
+        "label": "20702 El Toro Rd 1 10",
+        "city": "Lake Forest",
+        "zip": "92630",
+        "lon": -117.6505365,
+        "lat": 33.6600019,
+        "district": "3",
+        "id": "2722a03b4f8b00cdf568"
+      },
+      {
+        "label": "1 Allege Ct",
+        "city": "Lake Forest",
+        "zip": "92610",
+        "lon": -117.6499183,
+        "lat": 33.6842856,
+        "district": "4",
+        "id": "d0ffaf9bab5d87bb0007"
+      },
+      {
+        "label": "1 Chisholm Trl",
+        "city": "Hidden Ranch",
+        "zip": "92679",
+        "lon": -117.6207375,
+        "lat": 33.6692566,
+        "district": "5",
+        "id": "99e0bbe1ad69ed69d312"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "saddleback-valley-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/saddleback-valley-unified-school-district.webp",
+      "source": "https://www.svusd.org/uploaded/themes/default_17/images/svusd-logo-2020.png",
+      "sourceSize": [
+        1329,
+        542
+      ]
+    },
+    {
+      "agency": "saddleback-valley-unified-school-district",
+      "id": "dan-walsh",
+      "path": "/portraits/saddleback-valley-unified-school-district/dan-walsh.webp",
+      "source": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Board_of_Education/Images/2026-27/Walsh.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "saddleback-valley-unified-school-district",
+      "id": "michele-sparks",
+      "path": "/portraits/saddleback-valley-unified-school-district/michele-sparks.webp",
+      "source": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Board_of_Education/Images/2024-25/Sparks.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "saddleback-valley-unified-school-district",
+      "id": "suzie-swartz",
+      "path": "/portraits/saddleback-valley-unified-school-district/suzie-swartz.webp",
+      "source": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Board_of_Education/Images/2024-25/Swartz.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "saddleback-valley-unified-school-district",
+      "id": "amanda-morrell",
+      "path": "/portraits/saddleback-valley-unified-school-district/amanda-morrell.webp",
+      "source": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Board_of_Education/Images/2017-18/Amanda_Morrell.jpg",
+      "sourceSize": [
+        160,
+        200
+      ]
+    },
+    {
+      "agency": "saddleback-valley-unified-school-district",
+      "id": "edgar-montes",
+      "path": "/portraits/saddleback-valley-unified-school-district/edgar-montes.webp",
+      "source": "https://www.dredgarmontes.com/assets/edgar-profile-personal-stake.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Obtain Edgar Montes’s district email and an approved district headshot; preview uses the portrait from his campaign site."
+  ],
+  "portraitCredit": "Four district-published portraits and incoming Edgar Montes campaign portrait."
+}
