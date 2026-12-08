@@ -1,0 +1,31 @@
+{
+  "slug": "sacramento-metropolitan-fire-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 9,
+  "officialCount": 9,
+  "portraitCount": 8,
+  "missingPortraits": [
+    "Kenya Bell"
+  ],
+  "addressCount": 211426,
+  "pending": [
+    "Obtain Kenya Bell’s official portrait and preferred public email. Eight other director portraits and agency logo are included.",
+    "Confirm December 8 appointment ratification and incoming start date; confirm 2027 board officers after the December 10 organizational selection.",
+    "Agency-published current election GIS supersedes the broader RP final-plan exterior. The map retains the Placer County portion and 131 Placer parcel addresses. Confirm current map revision/effective date and excluded parcel-edge addresses with the district before public launch.",
+    "Confirm preferred director contact channels and expand the brief factual biographies through the editor."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

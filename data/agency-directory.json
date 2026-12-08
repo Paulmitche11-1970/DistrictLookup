@@ -1339,5 +1339,14 @@
     "status": "in-progress",
     "website": "https://www.cosumnescsd.gov/",
     "logo": "/branding/agencies/cosumnes-community-services-district-20261208.webp"
+  },
+  {
+    "id": "sacramento-metropolitan-fire-district",
+    "name": "Sacramento Metropolitan Fire District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://metrofire.ca.gov/",
+    "logo": "/branding/agencies/sacramento-metropolitan-fire-district-20261208.webp"
   }
 ]

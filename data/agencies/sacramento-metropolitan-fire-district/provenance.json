@@ -1,0 +1,419 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://metrofire.ca.gov/board-members-dcd552f",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 incoming board: Kenya Bell replaces Cinthia Saylors in Division 1. County December 8 appointment-in-lieu staff report and draft resolution name Bell, Webber, Rice and Costa as sole qualified 2026 candidates for Divisions 1/3/7/9. Agency election page confirms four-year terms. Continuing 2/4/5/6/8 terms end in 2028. Annual 2027 leadership election is scheduled December 10, so no outgoing officer title is carried forward. County appointment ratification and swearing-in remain launch checks.",
+  "profileSources": [
+    {
+      "name": "Kenya Bell",
+      "url": "https://agendanet.saccounty.gov/OnBaseAgendaOnline/Meetings/ViewMeeting?id=10246"
+    },
+    {
+      "name": "Grant B. Goold",
+      "url": "https://metrofire.ca.gov/grant-b-goold"
+    },
+    {
+      "name": "Robert Webber",
+      "url": "https://metrofire.ca.gov/robert-webber"
+    },
+    {
+      "name": "Ted Wood",
+      "url": "https://metrofire.ca.gov/ted-wood-c7708b8"
+    },
+    {
+      "name": "Shawn Stark",
+      "url": "https://metrofire.ca.gov/shawn-stark"
+    },
+    {
+      "name": "D’Elman Clark",
+      "url": "https://metrofire.ca.gov/d-elman-clark"
+    },
+    {
+      "name": "Brian Rice",
+      "url": "https://metrofire.ca.gov/brian-rice"
+    },
+    {
+      "name": "Gay Jones",
+      "url": "https://metrofire.ca.gov/gay-jones"
+    },
+    {
+      "name": "John Costa",
+      "url": "https://metrofire.ca.gov/john-costa"
+    }
+  ],
+  "contactSource": "https://metrofire.ca.gov/2026-12-10-board-meeting",
+  "supplementalRosterSources": [
+    "https://metrofire.ca.gov/elections",
+    "https://metrofire.ca.gov/2026-12-10-board-meeting",
+    "https://elections.saccounty.gov/us/en/campaign-services/candidate-report.html",
+    "https://metrofire.ca.gov/grant-b-goold",
+    "https://metrofire.ca.gov/robert-webber",
+    "https://metrofire.ca.gov/ted-wood-c7708b8",
+    "https://metrofire.ca.gov/shawn-stark",
+    "https://metrofire.ca.gov/d-elman-clark",
+    "https://metrofire.ca.gov/brian-rice",
+    "https://metrofire.ca.gov/gay-jones",
+    "https://metrofire.ca.gov/john-costa"
+  ],
+  "electionSource": "https://agendanet.saccounty.gov/OnBaseAgendaOnline/Meetings/ViewMeeting?id=10246",
+  "selectedBoundarySource": "https://services7.arcgis.com/YFJtK05B4hdhORWd/arcgis/rest/services/Metro_Fire_Board_Divisions/FeatureServer/3",
+  "agencyComparisonSource": "https://services7.arcgis.com/YFJtK05B4hdhORWd/arcgis/rest/services/Metro_Fire_Board_Divisions/FeatureServer/3",
+  "boundaryPage": "https://metrofire.ca.gov/interactive-division-boundary-map",
+  "boundaryReview": "Selected the current election-division GIS linked directly from the agency Interactive Division Boundary Map and Redistricting 2021 page. Old RP map has substantially broader outer boundaries, including Amador/El Dorado areas absent from current published divisions. Current complete map retains the district’s Sacramento and Placer portions, independently confirmed by the agency elections page. Internal assignments agree for every accepted address. Two sub-square-meter overlay slivers resolved deterministically to lower division; no substantive boundary edits. All polygons valid/non-overlapping after normalization. Whole valid parcels only, crossing parcels/ambiguous duplicates excluded.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "quantizationSliversResolved": [
+      {
+        "district": "7",
+        "areaM2": 0.8552350043314785
+      },
+      {
+        "district": "8",
+        "areaM2": 0.089918172224963
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "method": "Published agency election division GIS. Two sub-square-meter overlay slivers assigned to lower numbered division; no substantive boundary edits."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "sources": {
+      "sac": {
+        "url": "https://services1.arcgis.com/5NARefyPVtAeuJPU/arcgis/rest/services/Parcels/FeatureServer/0",
+        "fields": "OBJECTID,STREET_NBR,STREET_NAM,CITY,ZIP,PRCL_TYPE",
+        "records": 501371,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      },
+      "placer": {
+        "url": "https://services9.arcgis.com/NENkjkswKTzMfG3A/ArcGIS/rest/services/County_Parcels_-_Public_View/FeatureServer/0",
+        "fields": "ObjectID,FormattedSitus1,FormattedSitus2,SitusZip,Community,AsmtStatus",
+        "records": 171816,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      }
+    },
+    "bySource": {
+      "sac": 211295,
+      "placer": 131
+    },
+    "sourceEnvelope": [
+      -121.878,
+      38.214,
+      -120.041,
+      39.068
+    ],
+    "acceptedCount": 211426,
+    "byDistrict": {
+      "1": 23246,
+      "2": 22702,
+      "3": 24383,
+      "5": 27457,
+      "7": 22072,
+      "6": 16476,
+      "9": 23073,
+      "8": 23315,
+      "4": 28702
+    },
+    "byCity": {
+      "Antelope": 13639,
+      "Carmichael": 18633,
+      "Citrus Heights": 25324,
+      "Elk Grove": 195,
+      "Elverta": 1869,
+      "Fair Oaks": 15597,
+      "Folsom": 21,
+      "Gold River": 3105,
+      "Ione": 1,
+      "Mather": 1335,
+      "Mcclellan": 189,
+      "North Highlands": 8420,
+      "Orangevale": 11015,
+      "Rancho Cordova": 24473,
+      "Rancho Murieta": 2673,
+      "Rio Linda": 5001,
+      "Roseville": 13,
+      "Sacramento": 79420,
+      "Sloughhouse": 503
+    },
+    "exclusions": {
+      "parcelCrossesBoundary": 1042,
+      "invalidLabel": 8316,
+      "invalidGeometry": 3,
+      "deduplicated": 555,
+      "conflictingDuplicate": 827
+    },
+    "sha256": "5d5e905e52a18779bdcbd4e0535a7a5d4f7ce7b80b8b13dd3cc76507d6879492",
+    "samples": [
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-333862",
+        "label": "2740 U St",
+        "city": "Antelope",
+        "zip": "95843",
+        "lon": -121.4025886412166,
+        "lat": 38.70409408246175,
+        "district": "1",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-352769",
+        "label": "4300 Antelope Rd",
+        "city": "Antelope",
+        "zip": "95843",
+        "lon": -121.36181613545509,
+        "lat": 38.70289138795195,
+        "district": "2",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-324759",
+        "label": "4989 Harston Way",
+        "city": "Antelope",
+        "zip": "95843",
+        "lon": -121.34425487870539,
+        "lat": 38.707639825940646,
+        "district": "3",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-153279",
+        "label": "10679 Bear Hollow Dr",
+        "city": "Gold River",
+        "zip": "95670",
+        "lon": -121.28444704488433,
+        "lat": 38.57325936064445,
+        "district": "4",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-489395",
+        "label": "10 Quail Point Pl",
+        "city": "Carmichael",
+        "zip": "95608",
+        "lon": -121.32452615493622,
+        "lat": 38.6041955604771,
+        "district": "5",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-449532",
+        "label": "4640 Cypress Ave",
+        "city": "Carmichael",
+        "zip": "95608",
+        "lon": -121.3555303779984,
+        "lat": 38.638942757725204,
+        "district": "6",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-497718",
+        "label": "1000 Jacob Ln",
+        "city": "Carmichael",
+        "zip": "95608",
+        "lon": -121.3481297244434,
+        "lat": 38.58190983428505,
+        "district": "7",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-131312",
+        "label": "12500 Auto Mall Cir",
+        "city": "Folsom",
+        "zip": "95630",
+        "lon": -121.20624907907376,
+        "lat": 38.633941494006905,
+        "district": "8",
+        "source": "sac"
+      },
+      {
+        "id": "sacramento-metropolitan-fire-district-sac-246536",
+        "label": "11700 Cresthill Dr",
+        "city": "Elk Grove",
+        "zip": "95624",
+        "lon": -121.23973018117017,
+        "lat": 38.483861552159,
+        "district": "9",
+        "source": "sac"
+      }
+    ],
+    "method": "Public Sacramento and Placer County parcel situs addresses. Entire valid parcel must lie within one current district-published election division. Interior point classifications that conflict with the old RP map are withheld pending review. Current-map-only points retained when parcel wholly inside current map. Distant or conflicting duplicate addresses withheld. Full cross-county footprint retained. No owner or voter records.",
+    "crossCountySamples": [
+      {
+        "id": "sacramento-metropolitan-fire-district-placer-24340939",
+        "label": "10000 Newton St",
+        "city": "Elverta",
+        "zip": "95626",
+        "lon": -121.4674077030721,
+        "lat": 38.7487367186905,
+        "district": "1",
+        "source": "placer"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iouPercent": 98.4007085188011,
+      "differenceM2": 1230844.5625949916,
+      "hausdorffMeters": 1223.490567979346
+    },
+    {
+      "district": "2",
+      "iouPercent": 99.9287656042779,
+      "differenceM2": 22313.000497748242,
+      "hausdorffMeters": 8.038334994323943
+    },
+    {
+      "district": "3",
+      "iouPercent": 99.43191300947379,
+      "differenceM2": 273506.51537615666,
+      "hausdorffMeters": 37.01224970605514
+    },
+    {
+      "district": "4",
+      "iouPercent": 99.69871506136414,
+      "differenceM2": 312244.61163943395,
+      "hausdorffMeters": 202.33224074098325
+    },
+    {
+      "district": "5",
+      "iouPercent": 99.72867897917665,
+      "differenceM2": 156075.66570171155,
+      "hausdorffMeters": 87.84872237596933
+    },
+    {
+      "district": "6",
+      "iouPercent": 99.68209795152313,
+      "differenceM2": 131678.13684989713,
+      "hausdorffMeters": 95.65429625791943
+    },
+    {
+      "district": "7",
+      "iouPercent": 99.90301890804922,
+      "differenceM2": 38503.78503266867,
+      "hausdorffMeters": 1.2907115182883393
+    },
+    {
+      "district": "8",
+      "iouPercent": 90.5161038286796,
+      "differenceM2": 16503018.371496173,
+      "hausdorffMeters": 3532.189052217603
+    },
+    {
+      "district": "9",
+      "iouPercent": 98.9527331686943,
+      "differenceM2": 3935878.3202429395,
+      "hausdorffMeters": 246.5766068769537
+    }
+  ],
+  "assets": [
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "grant-b-goold",
+      "path": "/portraits/sacramento-metropolitan-fire-district/grant-b-goold-20261208.webp",
+      "source": "https://metrofire.ca.gov/grant-b-goold",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "robert-webber",
+      "path": "/portraits/sacramento-metropolitan-fire-district/robert-webber-20261208.webp",
+      "source": "https://metrofire.ca.gov/robert-webber",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "ted-wood-c7708b8",
+      "path": "/portraits/sacramento-metropolitan-fire-district/ted-wood-c7708b8-20261208.webp",
+      "source": "https://metrofire.ca.gov/ted-wood-c7708b8",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "shawn-stark",
+      "path": "/portraits/sacramento-metropolitan-fire-district/shawn-stark-20261208.webp",
+      "source": "https://metrofire.ca.gov/shawn-stark",
+      "sourceSize": [
+        1500,
+        2000
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "d-elman-clark",
+      "path": "/portraits/sacramento-metropolitan-fire-district/d-elman-clark-20261208.webp",
+      "source": "https://metrofire.ca.gov/d-elman-clark",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "brian-rice",
+      "path": "/portraits/sacramento-metropolitan-fire-district/brian-rice-20261208.webp",
+      "source": "https://metrofire.ca.gov/brian-rice",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "gay-jones",
+      "path": "/portraits/sacramento-metropolitan-fire-district/gay-jones-20261208.webp",
+      "source": "https://metrofire.ca.gov/gay-jones",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "john-costa",
+      "path": "/portraits/sacramento-metropolitan-fire-district/john-costa-20261208.webp",
+      "source": "https://metrofire.ca.gov/john-costa",
+      "sourceSize": [
+        487,
+        729
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sacramento-metropolitan-fire-district",
+      "id": "logo",
+      "path": "/branding/agencies/sacramento-metropolitan-fire-district-20261208.webp",
+      "source": "https://metrofire.ca.gov/grant-b-goold",
+      "sourceSize": [
+        800,
+        352
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain Kenya Bell’s official portrait and preferred public email. Eight other director portraits and agency logo are included.",
+    "Confirm December 8 appointment ratification and incoming start date; confirm 2027 board officers after the December 10 organizational selection.",
+    "Agency-published current election GIS supersedes the broader RP final-plan exterior. The map retains the Placer County portion and 131 Placer parcel addresses. Confirm current map revision/effective date and excluded parcel-edge addresses with the district before public launch.",
+    "Confirm preferred director contact channels and expand the brief factual biographies through the editor."
+  ],
+  "portraitCredit": "Eight director portraits and agency logo from current Metro Fire pages. Kenya Bell portrait pending. Original proportions retained with a common 2:3 display ratio."
+}

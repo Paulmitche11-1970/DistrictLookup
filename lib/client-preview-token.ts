@@ -123,6 +123,7 @@ const prefixes: Record<string, string> = {
   'siskiyou-county': 'SISKIYOU',
   'los-altos': 'LOSALTOS',
   'cosumnes-community-services-district': 'COSUMNES',
+  'sacramento-metropolitan-fire-district': 'METROFIRE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -5244,6 +5244,46 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "sacramento-metropolitan-fire-district",
+      "name": "Sacramento Metropolitan Fire District",
+      "category": "Special districts",
+      "sourceFile": "https://services7.arcgis.com/YFJtK05B4hdhORWd/arcgis/rest/services/Metro_Fire_Board_Divisions/FeatureServer/3",
+      "sourceUrl": "https://services7.arcgis.com/YFJtK05B4hdhORWd/arcgis/rest/services/Metro_Fire_Board_Divisions/FeatureServer/3",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/sacramento-metropolitan-fire-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services7.arcgis.com/YFJtK05B4hdhORWd/arcgis/rest/services/Metro_Fire_Board_Divisions/FeatureServer/3",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Obtain Kenya Bell’s official portrait and preferred public email. Eight other director portraits and agency logo are included.",
+        "Confirm December 8 appointment ratification and incoming start date; confirm 2027 board officers after the December 10 organizational selection.",
+        "Agency-published current election GIS supersedes the broader RP final-plan exterior. The map retains the Placer County portion and 131 Placer parcel addresses. Confirm current map revision/effective date and excluded parcel-edge addresses with the district before public launch.",
+        "Confirm preferred director contact channels and expand the brief factual biographies through the editor."
+      ],
+      "nextSteps": [
+        "Obtain Kenya Bell’s official portrait and preferred public email. Eight other director portraits and agency logo are included.",
+        "Confirm December 8 appointment ratification and incoming start date; confirm 2027 board officers after the December 10 organizational selection.",
+        "Agency-published current election GIS supersedes the broader RP final-plan exterior. The map retains the Placer County portion and 131 Placer parcel addresses. Confirm current map revision/effective date and excluded parcel-edge addresses with the district before public launch.",
+        "Confirm preferred director contact channels and expand the brief factual biographies through the editor."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

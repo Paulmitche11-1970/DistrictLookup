@@ -3077,11 +3077,11 @@
       "id": "sacramento-metropolitan-fire-district",
       "name": "Sacramento Metropolitan Fire District",
       "category": "Special districts",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Sac Metro Fire District/Final Packet/Sacramento Metro Fire District Final Plan Reconciled.shp",
+      "source": "https://services7.arcgis.com/YFJtK05B4hdhORWd/arcgis/rest/services/Metro_Fire_Board_Divisions/FeatureServer/3",
       "shapefile": "Sacramento Metro Fire District Final Plan Reconciled.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Selected the current election-division GIS linked directly from the agency Interactive Division Boundary Map and Redistricting 2021 page. Old RP map has substantially broader outer boundaries, including Amador/El Dorado areas absent from current published divisions. Current complete map retains the district’s Sacramento and Placer portions, independently confirmed by the agency elections page. Internal assignments agree for every accepted address. Two sub-square-meter overlay slivers resolved deterministically to lower division; no substantive boundary edits. All polygons valid/non-overlapping after normalization. Whole valid parcels only, crossing parcels/ambiguous duplicates excluded.",
       "districts": [
         "1",
         "2",
@@ -3094,148 +3094,38 @@
         "9"
       ],
       "districtField": "DISTRICT",
-      "sourceRecords": 10,
-      "excludedRecords": 1,
+      "sourceRecords": 9,
+      "excludedRecords": 0,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "District polygons overlap. Review the recorded overlap areas before address lookup."
+        "Obtain Kenya Bell’s official portrait and preferred public email. Eight other director portraits and agency logo are included.",
+        "Confirm December 8 appointment ratification and incoming start date; confirm 2027 board officers after the December 10 organizational selection.",
+        "Agency-published current election GIS supersedes the broader RP final-plan exterior. The map retains the Placer County portion and 131 Placer parcel addresses. Confirm current map revision/effective date and excluded parcel-edge addresses with the district before public launch.",
+        "Confirm preferred director contact channels and expand the brief factual biographies through the editor."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 9,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -121.48942601299999,
-        38.39430365308477,
-        -121.02445780785243,
-        38.751609851
+        -121.489633515376,
+        38.394149314378,
+        -121.027284493924,
+        38.7516080962434
       ],
       "parts": {
-        "4": 1,
-        "5": 2,
-        "6": 2,
         "1": 1,
-        "2": 2,
-        "7": 3,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
         "8": 1,
-        "9": 1,
-        "3": 1
+        "9": 1
       },
-      "overlaps": [
-        {
-          "districts": [
-            "1",
-            "2"
-          ],
-          "squareMeters": 85.355
-        },
-        {
-          "districts": [
-            "1",
-            "3"
-          ],
-          "squareMeters": 42.689
-        },
-        {
-          "districts": [
-            "1",
-            "6"
-          ],
-          "squareMeters": 198.912
-        },
-        {
-          "districts": [
-            "1",
-            "7"
-          ],
-          "squareMeters": 52.488
-        },
-        {
-          "districts": [
-            "2",
-            "3"
-          ],
-          "squareMeters": 220.489
-        },
-        {
-          "districts": [
-            "2",
-            "5"
-          ],
-          "squareMeters": 154.559
-        },
-        {
-          "districts": [
-            "2",
-            "7"
-          ],
-          "squareMeters": 102.011
-        },
-        {
-          "districts": [
-            "3",
-            "5"
-          ],
-          "squareMeters": 140.257
-        },
-        {
-          "districts": [
-            "4",
-            "8"
-          ],
-          "squareMeters": 456.172
-        },
-        {
-          "districts": [
-            "4",
-            "9"
-          ],
-          "squareMeters": 694.242
-        },
-        {
-          "districts": [
-            "5",
-            "7"
-          ],
-          "squareMeters": 185.742
-        },
-        {
-          "districts": [
-            "5",
-            "8"
-          ],
-          "squareMeters": 353.667
-        },
-        {
-          "districts": [
-            "6",
-            "7"
-          ],
-          "squareMeters": 330.831
-        },
-        {
-          "districts": [
-            "6",
-            "8"
-          ],
-          "squareMeters": 0.43
-        },
-        {
-          "districts": [
-            "7",
-            "8"
-          ],
-          "squareMeters": 138.569
-        },
-        {
-          "districts": [
-            "8",
-            "9"
-          ],
-          "squareMeters": 296.951
-        }
-      ],
-      "mapSha256": "51f8927781d503fdf5f588b5d62f3c541aff58989f3fe0beb6dcb44e8d7453e3",
-      "compressedBytes": 118115
+      "overlaps": [],
+      "mapSha256": "444fa2d6c803860504376ef52a3f8bc9b26428447c260d80522acf91ed58e1be",
+      "compressedBytes": 81359,
+      "previousSource": "Sac Metro Fire District/Final Packet/Sacramento Metro Fire District Final Plan Reconciled.shp"
     },
     {
       "id": "san-mateo-county-harbor-district",

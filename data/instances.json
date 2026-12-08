@@ -2643,5 +2643,28 @@
     "previewDirectory": "/design-previews/cosumnes-community-services-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "sacramento-metropolitan-fire-district",
+    "name": "Sacramento Metropolitan Fire District",
+    "shortName": "Sacramento Metro Fire",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/sacramento-metropolitan-fire-district",
+    "bounds": [
+      -121.499633515376,
+      38.384149314378,
+      -121.017284493924,
+      38.7616080962434
+    ],
+    "logo": "/branding/agencies/sacramento-metropolitan-fire-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "2740 U St",
+    "addressNote": "Search addresses within Sacramento Metro Fire boundaries.",
+    "previewDirectory": "/design-previews/sacramento-metropolitan-fire-district",
+    "districtCount": 9,
+    "officialCount": 9
   }
 ]
