@@ -82,6 +82,8 @@ const prefixes: Record<string, string> = {
   'foothill-de-anza-community-college-district': 'FHDA',
   'santa-clara-valley-open-space-authority': 'SCVOSA',
   'santa-clara-county': 'SCC',
+  'san-jose': 'SJ',
+  'gilroy': 'GILROY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

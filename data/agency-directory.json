@@ -145,13 +145,13 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "San Jose",
-    "type": "cities",
-    "website": "https://www.sanjoseca.gov/",
+    "name": "City of San José",
+    "type": "city",
+    "website": "https://www.sanjoseca.gov",
     "state": "CA",
     "id": "san-jose",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/san-jose.svg",
     "logoSource": "",
     "logoNote": "HTTPError"
   },
@@ -1042,5 +1042,14 @@
     "status": "in-progress",
     "website": "https://www.openspaceauthority.org",
     "logo": "/branding/agencies/santa-clara-valley-open-space-authority.webp"
+  },
+  {
+    "id": "gilroy",
+    "name": "City of Gilroy",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofgilroy.org",
+    "logo": "/branding/agencies/gilroy.svg"
   }
 ]

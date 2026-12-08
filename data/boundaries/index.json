@@ -3679,11 +3679,11 @@
       "name": "City of Gilroy",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "City of Gilroy/Final Materials/City of Gilroy Adopted Map/Shapefile/Gilroy Adopted Map 2025.shp",
       "shapefile": "Gilroy Adopted Map 2025.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use RP final adopted Map F shapefile. The city-linked adopted webmap confirms all six districts; minor webmap simplification differences affect no indexed addresses. All 14,223 accepted address assignments agree. City final report confirms formal adoption June 2, 2025. Preserve transition areas 1, 2 and 3 through the 2028 election.",
       "districts": [
         "1",
         "2",
@@ -3696,10 +3696,13 @@
       "sourceRecords": 7,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm incoming council installation and the next vice mayor selection.",
+        "Obtain city email addresses for Bentz, Tovar and Armendáriz and approve their interim portraits.",
+        "Confirm installation of the incoming members against city certification; final-count reporting used for roster preparation."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.643521,
@@ -4409,9 +4412,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "City of San Jose/Final/San Jose Council Map 2 from 12_15 with Split.shp",
+      "source": "https://geo.sanjoseca.gov/server/rest/services/OPN/OPN_OpenDataService/MapServer/120",
       "shapefile": "San Jose Council Map 2 from 12_15 with Split.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use current city-published OPN council district layer. It exactly matches all ten district geometries in the city official lookup PLN layer. Both replace the older RP map; retain quantitative comparison and prior source. Boundaries took effect February 11, 2022. All selected polygons are valid and have no positive-area overlaps.",
       "districts": [
         "1",
         "2",
@@ -4427,31 +4430,37 @@
       "districtField": "DISTRICT",
       "sourceRecords": 10,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm incoming council installation and the next vice mayor selection.",
+        "Approve or replace interim portraits with city-supplied files.",
+        "Confirm District 9’s incoming staff and keep its established district office inbox."
+      ],
       "localRosterCount": 11,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -122.045672,
-        37.123145,
-        -121.58587,
-        37.469168
+        -122.04606847527829,
+        37.12271835827012,
+        -121.58615025146948,
+        37.46921596690908
       ],
       "parts": {
         "1": 1,
-        "10": 2,
-        "2": 3,
+        "2": 2,
         "3": 1,
         "4": 1,
-        "5": 5,
+        "5": 2,
         "6": 1,
         "7": 1,
         "8": 1,
-        "9": 1
+        "9": 1,
+        "10": 1
       },
       "overlaps": [],
-      "mapSha256": "9516602e12048bdc4af322c485bada3253085d576ee6c7ce6e5b13750b2fa16c",
-      "compressedBytes": 99087
+      "mapSha256": "bfff00a5d678ebd5666080b1ccc2c775984a3d91ed4e5d25be05e9072aebcaae",
+      "compressedBytes": 767516,
+      "previousSource": "City of San Jose/Final/San Jose Council Map 2 from 12_15 with Split.shp"
     },
     {
       "id": "santa-ana",

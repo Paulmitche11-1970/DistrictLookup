@@ -306,5 +306,13 @@
   "santa-clara-county": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "san-jose": {
+    "ratio": 1,
+    "imageCount": 11
+  },
+  "gilroy": {
+    "ratio": 0.66667,
+    "imageCount": 7
   }
 }

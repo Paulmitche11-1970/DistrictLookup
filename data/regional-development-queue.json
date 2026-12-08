@@ -3785,20 +3785,27 @@
       "sourceCrs": "EPSG:2227",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm incoming council installation and the next vice mayor selection.",
+        "Approve or replace interim portraits with city-supplied files.",
+        "Confirm District 9’s incoming staff and keep its established district office inbox."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm incoming council installation and the next vice mayor selection.",
+        "Approve or replace interim portraits with city-supplied files.",
+        "Confirm District 9’s incoming staff and keep its established district office inbox."
       ],
-      "existingBoundaryPreserved": true
+      "existingBoundaryPreserved": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-jose",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://geo.sanjoseca.gov/server/rest/services/OPN/OPN_OpenDataService/MapServer/120",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified â€” incoming board"
     },
     {
       "id": "compton-community-college-district",
@@ -4270,6 +4277,43 @@
         "Obtain agency approval of the layout, content and portraits before public launch.",
         "Confirm board officer titles after the next organizational meeting.",
         "Confirm the best direct implementation contact with Curtis Boone, Clerk of the Board; the listed email is the published shared records office."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified â€” incoming board"
+    },
+    {
+      "id": "gilroy",
+      "name": "City of Gilroy",
+      "category": "Cities",
+      "sourceFile": "City of Gilroy/Final Materials/City of Gilroy Adopted Map/Shapefile/Gilroy Adopted Map 2025.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2025/05/Draft-F-Fair-1.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/gilroy",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Gilroy/Final Materials/City of Gilroy Adopted Map/Shapefile/Gilroy Adopted Map 2025.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm incoming council installation and the next vice mayor selection.",
+        "Obtain city email addresses for Bentz, Tovar and Armendáriz and approve their interim portraits.",
+        "Confirm installation of the incoming members against city certification; final-count reporting used for roster preparation."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm incoming council installation and the next vice mayor selection.",
+        "Obtain city email addresses for Bentz, Tovar and Armendáriz and approve their interim portraits.",
+        "Confirm installation of the incoming members against city certification; final-count reporting used for roster preparation."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified â€” incoming board"

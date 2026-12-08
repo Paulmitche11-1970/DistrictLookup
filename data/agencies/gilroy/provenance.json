@@ -1,0 +1,363 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cityofgilroy.org/341/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 transition roster: Diana Sanchez Bentz (4), Christina Tovar (5) and Rebeca G. Armendáriz (6) won the first district elections. Greg Bozzo, Terence Fugazzi, Zach Hilton and Kelly Ramirez remain at large through December 2028 and represent every address. Districts 1, 2 and 3 first vote in 2028; those are transition areas, not vacancies. Registrar final-count reporting corroborates the incoming three; installation is pending agency confirmation.",
+  "profileSources": [
+    {
+      "name": "Diana Sanchez Bentz",
+      "url": "https://dianafromgilroyforgilroy.com/"
+    },
+    {
+      "name": "Christina Tovar",
+      "url": "https://www.christina4council.com/"
+    },
+    {
+      "name": "Rebeca G. Armendáriz",
+      "url": "https://www.rebecaforgilroy2026.com/"
+    },
+    {
+      "name": "Greg Bozzo",
+      "url": "https://www.cityofgilroy.org/m/directory/employee?eid=538"
+    },
+    {
+      "name": "Terence Fugazzi",
+      "url": "https://www.cityofgilroy.org/m/directory/employee?eid=537"
+    },
+    {
+      "name": "Zach Hilton",
+      "url": "https://www.cityofgilroy.org/341/City-Council"
+    },
+    {
+      "name": "Kelly Ramirez",
+      "url": "https://www.cityofgilroy.org/m/directory/employee?eid=539"
+    }
+  ],
+  "contactSource": "https://cityofgilroy.org/362/Elections-Voter-Information",
+  "supplementalRosterSources": [
+    "https://cityofgilroy.org/362/Elections-Voter-Information",
+    "https://theballotbook.com/results?county=Santa+Clara",
+    "https://www.cityofgilroy.org/DocumentCenter/View/16603/City-of-Gilroy-Transition-from-At-Large-to-By-District-Elections-Adopted-Map-Final-Report"
+  ],
+  "electionSource": "https://www.kqed.org/elections/results/santaclara",
+  "selectedBoundarySource": "City of Gilroy/Final Materials/City of Gilroy Adopted Map/Shapefile/Gilroy Adopted Map 2025.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2025/05/Draft-F-Fair-1.html",
+  "boundaryPage": "https://www.cityofgilroy.org/1069/Transition-to-District-Based-Elections",
+  "boundaryReview": "Use RP final adopted Map F shapefile. The city-linked adopted webmap confirms all six districts; minor webmap simplification differences affect no indexed addresses. All 14,223 accepted address assignments agree. City final report confirms formal adoption June 2, 2025. Preserve transition areas 1, 2 and 3 through the 2028 election.",
+  "topology": {
+    "validGeometry": true,
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "overlaps": [],
+    "originalRpComparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.99999999999999,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "2",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "3",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "4",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "5",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "6",
+        "iouPercent": 99.99999999999999,
+        "differenceM2": 0.0
+      }
+    ],
+    "selectedCoordinatesUnchanged": true,
+    "adoptedWebmapComparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.98295352614677,
+        "differenceM2": 1023.3024956332619
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.97698078817322,
+        "differenceM2": 563.2892082981564
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.92759240244195,
+        "differenceM2": 11050.26431290981
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.92079805790307,
+        "differenceM2": 7904.560980302052
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.98083167901537,
+        "differenceM2": 653.5976115023337
+      },
+      {
+        "district": "6",
+        "iouPercent": 99.91266365557308,
+        "differenceM2": 5013.461936285209
+      }
+    ],
+    "adoptedWebmapCrosswalk": {
+      "1": [
+        {
+          "area": "1",
+          "iouPercent": 99.98295352614677
+        },
+        {
+          "area": "2",
+          "iouPercent": 0.0005129697757847796
+        }
+      ],
+      "2": [
+        {
+          "area": "2",
+          "iouPercent": 99.97698078817322
+        },
+        {
+          "area": "6",
+          "iouPercent": 0.0013341786989765404
+        }
+      ],
+      "3": [
+        {
+          "area": "3",
+          "iouPercent": 99.92759240244195
+        },
+        {
+          "area": "5",
+          "iouPercent": 0.0008698329072058786
+        }
+      ],
+      "4": [
+        {
+          "area": "4",
+          "iouPercent": 99.92079805790307
+        },
+        {
+          "area": "5",
+          "iouPercent": 0.0007178794980873069
+        }
+      ],
+      "5": [
+        {
+          "area": "5",
+          "iouPercent": 99.98083167901537
+        },
+        {
+          "area": "4",
+          "iouPercent": 0.0006088927701331675
+        }
+      ],
+      "6": [
+        {
+          "area": "6",
+          "iouPercent": 99.91266365557308
+        },
+        {
+          "area": "4",
+          "iouPercent": 0.012098635825428283
+        }
+      ]
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Address_Points_Search_and_Labels_VIEW/FeatureServer/0",
+    "sourceCount": 784068,
+    "countyValidatedCount": 434458,
+    "acceptedCount": 14223,
+    "byDistrict": {
+      "4": 1470,
+      "5": 2455,
+      "6": 1797,
+      "2": 1875,
+      "3": 3511,
+      "1": 3115
+    },
+    "byCity": {
+      "Gilroy": 14223
+    },
+    "samples": [
+      {
+        "id": "gilroy-661960",
+        "label": "1003 Arapaho Dr",
+        "city": "Gilroy",
+        "zip": "",
+        "lon": -121.60001390985643,
+        "lat": 37.03027676716634,
+        "district": "1"
+      },
+      {
+        "id": "gilroy-672723",
+        "label": "1000 1St St",
+        "city": "Gilroy",
+        "zip": "",
+        "lon": -121.58922269897833,
+        "lat": 37.01281984649012,
+        "district": "2"
+      },
+      {
+        "id": "gilroy-658126",
+        "label": "1000 Byers St",
+        "city": "Gilroy",
+        "zip": "",
+        "lon": -121.58677132592533,
+        "lat": 37.00517673919269,
+        "district": "3"
+      },
+      {
+        "id": "gilroy-665415",
+        "label": "1 Lusitano Wy",
+        "city": "Gilroy",
+        "zip": "",
+        "lon": -121.56263829153167,
+        "lat": 36.99082410869416,
+        "district": "4"
+      },
+      {
+        "id": "gilroy-657021",
+        "label": "1 Monte Vista Wy",
+        "city": "Gilroy",
+        "zip": "",
+        "lon": -121.57992379909452,
+        "lat": 37.00685637930896,
+        "district": "5"
+      },
+      {
+        "id": "gilroy-664082",
+        "label": "10 Bennett Ct",
+        "city": "Gilroy",
+        "zip": "",
+        "lon": -121.58133587346607,
+        "lat": 37.03122283337289,
+        "district": "6"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "0419bd419076fdfbad1823609dc0c3445359c4f00f8da824bb07bbc23379ac23",
+    "excludedAdoptedWebmapDisagreements": 0,
+    "method": "Reclassify public county address points strictly inside the selected adopted city council districts. Preserve postal city separately; labels are not treated as jurisdiction boundaries. County-wide deduplication audit is retained in the Santa Clara County preview provenance. Gilroy addresses must also agree with the agency-linked adopted webmap."
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "gilroy",
+      "id": "logo",
+      "path": "/branding/agencies/gilroy.svg",
+      "source": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=10864",
+      "sourceSize": [
+        440,
+        178
+      ],
+      "presentationNote": "Original white agency wordmark placed on a solid agency accent background for legibility."
+    },
+    {
+      "agency": "gilroy",
+      "id": "diana-sanchez-bentz",
+      "path": "/portraits/gilroy/diana-sanchez-bentz.webp",
+      "source": "https://dianafromgilroyforgilroy.com/images/diana.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "agency": "gilroy",
+      "id": "christina-tovar",
+      "path": "/portraits/gilroy/christina-tovar.webp",
+      "source": "https://static.wixstatic.com/media/acbe88_19abd271a77c4245ab9f269c15a6385c~mv2.jpg/v1/fill/w_436,h_573,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_8163_JPG.jpg",
+      "sourceSize": [
+        436,
+        573
+      ]
+    },
+    {
+      "agency": "gilroy",
+      "id": "rebeca-armendariz",
+      "path": "/portraits/gilroy/rebeca-armendariz.webp",
+      "source": "https://static.wixstatic.com/media/e90802_e744598cd29b4d5aab953440479e48bf~mv2.png/v1/crop/x_0,y_39,w_1078,h_1140/fill/w_662,h_700,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rebeca%20Headshot%20(1).png",
+      "sourceSize": [
+        662,
+        700
+      ]
+    },
+    {
+      "agency": "gilroy",
+      "id": "greg-bozzo",
+      "path": "/portraits/gilroy/greg-bozzo.webp",
+      "source": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=15763",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "gilroy",
+      "id": "terence-fugazzi",
+      "path": "/portraits/gilroy/terence-fugazzi.webp",
+      "source": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=15762",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "gilroy",
+      "id": "zach-hilton",
+      "path": "/portraits/gilroy/zach-hilton.webp",
+      "source": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=11563",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "gilroy",
+      "id": "kelly-ramirez",
+      "path": "/portraits/gilroy/kelly-ramirez.webp",
+      "source": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=15764",
+      "sourceSize": [
+        200,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm incoming council installation and the next vice mayor selection.",
+    "Obtain city email addresses for Bentz, Tovar and Armendáriz and approve their interim portraits.",
+    "Confirm installation of the incoming members against city certification; final-count reporting used for roster preparation."
+  ],
+  "portraitCredit": "City-published portraits for continuing members. Incoming members use their campaign-published photographs pending city approval."
+}

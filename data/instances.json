@@ -1700,5 +1700,51 @@
     "previewDirectory": "/design-previews/santa-clara-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "san-jose",
+    "name": "City of San José",
+    "shortName": "San José",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/san-jose",
+    "bounds": [
+      -122.0560684752783,
+      37.11271835827012,
+      -121.57615025146947,
+      37.47921596690908
+    ],
+    "logo": "/branding/agencies/san-jose.svg",
+    "addressMode": "local",
+    "sampleAddress": "3750 Gleason Av",
+    "addressNote": "Search addresses within San José boundaries.",
+    "previewDirectory": "/design-previews/san-jose",
+    "districtCount": 10,
+    "officialCount": 11
+  },
+  {
+    "id": "gilroy",
+    "name": "City of Gilroy",
+    "shortName": "Gilroy",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/gilroy",
+    "bounds": [
+      -121.65352100000001,
+      36.962352,
+      -121.50868899999999,
+      37.058223999999996
+    ],
+    "logo": "/branding/agencies/gilroy.svg",
+    "addressMode": "local",
+    "sampleAddress": "1003 Arapaho Dr",
+    "addressNote": "Search addresses within Gilroy boundaries.",
+    "previewDirectory": "/design-previews/gilroy",
+    "districtCount": 6,
+    "officialCount": 7
   }
 ]
