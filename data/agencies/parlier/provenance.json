@@ -1,0 +1,201 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.parlier.ca.us/178/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 council uses the November 30, 2026 official county results: Lionel Lopez Jr. replaces Alma Beltran as at-large mayor; Yesenia Flores replaces Janie Molina in District 2; Diego Garza is re-elected in District 4. Sabrina Rodriguez and Kathy Solorio continue their 2024–2028 terms. The current city directory is stale for the mayor and District 2. Mayor pro tem is the currently published office and requires reorganization confirmation.",
+  "profileSources": [
+    {
+      "name": "Sabrina Rodriguez",
+      "url": "https://www.parlier.ca.us/178/City-Council"
+    },
+    {
+      "name": "Yesenia “Yesi” Flores",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+    },
+    {
+      "name": "Cathryn “Kathy” Solorio",
+      "url": "https://www.parlier.ca.us/178/City-Council"
+    },
+    {
+      "name": "Diego G. Garza",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+    },
+    {
+      "name": "Lionel Lopez Jr.",
+      "url": "https://www.lopezforparlier2026.com/about-5"
+    }
+  ],
+  "contactSource": "https://www.parlier.ca.us/204/Administration",
+  "supplementalRosterSources": [
+    "https://www.parlier.ca.us/178/City-Council",
+    "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+  "agencyComparisonSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+  "boundaryPage": "https://www.parlier.ca.us/174/Maps",
+  "boundaryReview": "The city’s current Maps page links directly to Fresno County election GIS, whose four Parlier records are selected by CD_CITY_LMT=609 and CD_CITYCNCLDIST 1–4. This is the current agency-published source. RP Resolution 2022-09 adopted Plan C on March 3, 2022; the RP final shape has perimeter and edge differences from the current county layer (district IoU 89.35–97.28%; maximum separation 402.24 m). Preserve the current agency-linked geometry. All 2,658 searchable parcel situs coordinates agree on the same district in both maps. One disagreement and district-crossing parcels are withheld; GIS refinements remain an agency approval item.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "sourceCount": 3492,
+    "acceptedCount": 2658,
+    "byDistrict": {
+      "2": 460,
+      "1": 879,
+      "4": 775,
+      "3": 544
+    },
+    "byCity": {
+      "Parlier": 2658
+    },
+    "exclusions": {
+      "outsideSelectedMap": 235,
+      "missingStreetOrCoordinate": 559,
+      "parcelCrossesDistrictEdge": 19,
+      "notActive": 18,
+      "mapDisagreement": 1,
+      "deduplicated": 0,
+      "distantOrCrossDistrictDuplicate": 2
+    },
+    "samples": [
+      {
+        "id": "fresno-parcel-117826",
+        "label": "100 J St",
+        "city": "Parlier",
+        "zip": "93648",
+        "lon": -119.52576122,
+        "lat": 36.6058304,
+        "district": "1"
+      },
+      {
+        "id": "fresno-parcel-118391",
+        "label": "100 Hadar Ave",
+        "city": "Parlier",
+        "zip": "93648",
+        "lon": -119.53543671,
+        "lat": 36.60570888,
+        "district": "2"
+      },
+      {
+        "id": "fresno-parcel-118723",
+        "label": "13481 8Th St",
+        "city": "Parlier",
+        "zip": "93648",
+        "lon": -119.54729462,
+        "lat": 36.61789966,
+        "district": "3"
+      },
+      {
+        "id": "fresno-parcel-123163",
+        "label": "12535 E Manning Ave",
+        "city": "Parlier",
+        "zip": "93648",
+        "lon": -119.5637788,
+        "lat": 36.60300065,
+        "district": "4"
+      }
+    ],
+    "sha256": "0561b1cfa03cd4bcab2b46ec5874433a26bc3cc876d7113df0d7f4aa108db1b2",
+    "method": "Fresno County public parcel situs addresses, active street addresses only. Uses the county published parcel latitude/longitude; this is parcel placement, not rooftop geocoding. Owner names and mailing addresses were not requested. Every included point agrees between the agency-linked current county election map and RP final map. Parcels spanning district lines, disputed map assignments, and distant/cross-district duplicates are withheld. Address coverage is partial where county situs records lack an address."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-parcel-116696",
+      "label": "13433 E South Ave",
+      "city": "Parlier",
+      "zip": "93648",
+      "lon": -119.5500606,
+      "lat": 36.61853468,
+      "district": "4",
+      "rpDistrict": ""
+    }
+  ],
+  "boundaryComparison": {
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 0.9728165888789999,
+        "edgeMeters": 60.67017089778787,
+        "differentSquareMeters": 48266.452531029085
+      },
+      {
+        "district": "2",
+        "iou": 0.9397911779339656,
+        "edgeMeters": 70.07036539936603,
+        "differentSquareMeters": 50624.45384772757
+      },
+      {
+        "district": "3",
+        "iou": 0.955039362983362,
+        "edgeMeters": 34.393844018829775,
+        "differentSquareMeters": 48940.44540200962
+      },
+      {
+        "district": "4",
+        "iou": 0.8934780968859471,
+        "edgeMeters": 402.2388548086653,
+        "differentSquareMeters": 308987.48305940663
+      }
+    ],
+    "overlaps": []
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "url": "https://www.parlier.ca.us/ImageRepository/Document?documentID=197",
+      "source": "https://www.parlier.ca.us/",
+      "agency": "parlier",
+      "path": "/branding/agencies/parlier-20261208.webp",
+      "sourceSize": [
+        406,
+        138
+      ]
+    },
+    {
+      "id": "lionel-lopez",
+      "url": "https://static.wixstatic.com/media/5f1f7c_48eb19c91ef5435cadf7126ca9517b86~mv2.jpg",
+      "source": "https://www.lopezforparlier2026.com/about-5",
+      "agency": "parlier",
+      "path": "/portraits/parlier/lionel-lopez-20261208.webp",
+      "sourceSize": [
+        861,
+        778
+      ]
+    },
+    {
+      "id": "sabrina-rodriguez",
+      "url": "https://voteyesons.com/nitropack_static/vwxuUIrfTnEUjKjjmxFpprDYPsaeeTGW/assets/images/optimized/rev-47e70cf/voteyesons.com/wp-content/uploads/2026/03/Sabrina-Rodriguez-180x180.jpg",
+      "source": "https://voteyesons.com/supporters/",
+      "agency": "parlier",
+      "path": "/portraits/parlier/sabrina-rodriguez-20261208.webp",
+      "sourceSize": [
+        180,
+        180
+      ]
+    },
+    {
+      "id": "diego-garza",
+      "url": "https://voteyesons.com/nitropack_static/vwxuUIrfTnEUjKjjmxFpprDYPsaeeTGW/assets/images/optimized/rev-47e70cf/voteyesons.com/wp-content/uploads/2026/03/Diego-Garcia-180x180.jpg",
+      "source": "https://voteyesons.com/supporters/",
+      "agency": "parlier",
+      "path": "/portraits/parlier/diego-garza-20261208.webp",
+      "sourceSize": [
+        180,
+        180
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Request approved headshots for Yesenia Flores and Cathryn “Kathy” Solorio; labeled grayscale avatars are shown. Approve interim campaign/endorsement portraits and provide higher-resolution copies.",
+    "Supply city email addresses for incoming Mayor Lionel Lopez Jr. and Councilmember Yesenia Flores; the city clerk contact is available in every result. Confirm the mayor pro tem after reorganization.",
+    "Confirm current county map refinements relative to RP’s March 3, 2022 adopted Plan C. One address disagreement, 19 parcels crossing a district edge and two distant duplicate address records are withheld.",
+    "Review parcel-based address placement and coverage. The index contains 2,658 active county situs addresses, not all apartment units or newly built addresses. Approve the preview before public launch."
+  ],
+  "portraitCredit": "Lionel Lopez Jr. portrait comes from his campaign biography. Sabrina Rodriguez and Diego Garza portraits come from a public endorsement page explicitly labeling their names and city. Two missing portraits use labeled grayscale avatars. All photos use a square frame.",
+  "adoptionRecord": "City of Parlier/Final Redistricting Materials/City of Parlier 2022 Final Map Materials/BERTHA-Folder_20220316_161140.pdf — Resolution 2022-09, March 3, 2022"
+}

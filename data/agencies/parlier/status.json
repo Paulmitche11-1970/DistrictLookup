@@ -1,0 +1,32 @@
+{
+  "slug": "parlier",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 3,
+  "missingPortraits": [
+    "Yesenia “Yesi” Flores",
+    "Cathryn “Kathy” Solorio"
+  ],
+  "addressCount": 2658,
+  "pending": [
+    "Request approved headshots for Yesenia Flores and Cathryn “Kathy” Solorio; labeled grayscale avatars are shown. Approve interim campaign/endorsement portraits and provide higher-resolution copies.",
+    "Supply city email addresses for incoming Mayor Lionel Lopez Jr. and Councilmember Yesenia Flores; the city clerk contact is available in every result. Confirm the mayor pro tem after reorganization.",
+    "Confirm current county map refinements relative to RP’s March 3, 2022 adopted Plan C. One address disagreement, 19 parcels crossing a district edge and two distant duplicate address records are withheld.",
+    "Review parcel-based address placement and coverage. The index contains 2,658 active county situs addresses, not all apartment units or newly built addresses. Approve the preview before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

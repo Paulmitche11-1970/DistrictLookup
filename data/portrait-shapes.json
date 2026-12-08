@@ -510,5 +510,9 @@
   "alameda-county-board-of-education": {
     "ratio": 0.8,
     "imageCount": 7
+  },
+  "parlier": {
+    "ratio": 1,
+    "imageCount": 3
   }
 }

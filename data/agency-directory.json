@@ -123,15 +123,15 @@
     "logoAlt": "Home page"
   },
   {
-    "name": "Parlier",
+    "name": "City of Parlier",
     "type": "cities",
-    "website": "https://parlier.ca.us/",
+    "website": "https://www.parlier.ca.us/",
     "state": "CA",
     "id": "parlier",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "",
-    "logoNote": "HTTPError"
+    "status": "in-progress",
+    "logo": "/branding/agencies/parlier-20261208.webp",
+    "logoSource": "https://www.parlier.ca.us/",
+    "logoNote": "Official city wordmark and seal"
   },
   {
     "name": "City of Redwood City",

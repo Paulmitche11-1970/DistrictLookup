@@ -2873,5 +2873,28 @@
     "previewDirectory": "/design-previews/alameda-county-board-of-education",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "parlier",
+    "name": "City of Parlier",
+    "shortName": "Parlier",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/parlier",
+    "bounds": [
+      -119.58487384441493,
+      36.585911225046395,
+      -119.50628579813547,
+      36.63231419307279
+    ],
+    "logo": "/branding/agencies/parlier-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 J St",
+    "addressNote": "Search addresses within Parlier boundaries.",
+    "previewDirectory": "/design-previews/parlier",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

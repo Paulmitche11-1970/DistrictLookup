@@ -5600,6 +5600,41 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "parlier",
+      "name": "City of Parlier",
+      "category": "Cities",
+      "sourceFile": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "sourceUrl": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/parlier",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Request approved headshots for Yesenia Flores and Cathryn “Kathy” Solorio; labeled grayscale avatars are shown. Approve interim campaign/endorsement portraits and provide higher-resolution copies.",
+        "Supply city email addresses for incoming Mayor Lionel Lopez Jr. and Councilmember Yesenia Flores; the city clerk contact is available in every result. Confirm the mayor pro tem after reorganization.",
+        "Confirm current county map refinements relative to RP’s March 3, 2022 adopted Plan C. One address disagreement, 19 parcels crossing a district edge and two distant duplicate address records are withheld.",
+        "Review parcel-based address placement and coverage. The index contains 2,658 active county situs addresses, not all apartment units or newly built addresses. Approve the preview before public launch."
+      ],
+      "nextSteps": [
+        "Request approved headshots for Yesenia Flores and Cathryn “Kathy” Solorio; labeled grayscale avatars are shown. Approve interim campaign/endorsement portraits and provide higher-resolution copies.",
+        "Supply city email addresses for incoming Mayor Lionel Lopez Jr. and Councilmember Yesenia Flores; the city clerk contact is available in every result. Confirm the mayor pro tem after reorganization.",
+        "Confirm current county map refinements relative to RP’s March 3, 2022 adopted Plan C. One address disagreement, 19 parcels crossing a district edge and two distant duplicate address records are withheld.",
+        "Review parcel-based address placement and coverage. The index contains 2,658 active county situs addresses, not all apartment units or newly built addresses. Approve the preview before public launch."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }
