@@ -294,5 +294,17 @@
   "westborough-water-district": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "foothill-de-anza-community-college-district": {
+    "ratio": 0.66783,
+    "imageCount": 5
+  },
+  "santa-clara-valley-open-space-authority": {
+    "ratio": 1,
+    "imageCount": 7
+  },
+  "santa-clara-county": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

@@ -1631,5 +1631,74 @@
     "previewDirectory": "/design-previews/westborough-water-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "foothill-de-anza-community-college-district",
+    "name": "Foothill–De Anza Community College District",
+    "shortName": "Foothill–De Anza CCD",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/foothill-de-anza-community-college-district",
+    "bounds": [
+      -122.212653,
+      37.254508,
+      -121.95639999999999,
+      37.487837999999996
+    ],
+    "logo": "/branding/agencies/foothill-de-anza-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Los Altos Sq",
+    "addressNote": "Search addresses within Foothill–De Anza CCD boundaries.",
+    "previewDirectory": "/design-previews/foothill-de-anza-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "santa-clara-valley-open-space-authority",
+    "name": "Santa Clara Valley Open Space Authority",
+    "shortName": "Santa Clara Valley Open Space",
+    "kind": "special",
+    "districtLabel": "District",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/santa-clara-valley-open-space-authority",
+    "bounds": [
+      -122.05604100000001,
+      36.883026,
+      -121.19838299999999,
+      37.494732
+    ],
+    "logo": "/branding/agencies/santa-clara-valley-open-space-authority.webp",
+    "addressMode": "local",
+    "sampleAddress": "102 Monterey Rd",
+    "addressNote": "Search addresses within Santa Clara Valley Open Space boundaries.",
+    "previewDirectory": "/design-previews/santa-clara-valley-open-space-authority",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "santa-clara-county",
+    "name": "County of Santa Clara",
+    "shortName": "Santa Clara County",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/santa-clara-county",
+    "bounds": [
+      -122.21267788281601,
+      36.883030726124204,
+      -121.198395912469,
+      37.494609361257396
+    ],
+    "logo": "/branding/agencies/santa-clara-county.webp",
+    "addressMode": "local",
+    "sampleAddress": "2744 Merlone Ct",
+    "addressNote": "Search addresses within Santa Clara County boundaries.",
+    "previewDirectory": "/design-previews/santa-clara-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "slug": "foothill-de-anza-community-college-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified â€” incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 99491,
+  "pending": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Confirm Bill Wilson’s district email and approve his interim portrait.",
+    "Confirm incoming trustee installation with the district; election outcomes are corroborated by published county-results reporting."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

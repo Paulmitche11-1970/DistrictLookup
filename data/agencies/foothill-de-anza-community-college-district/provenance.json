@@ -1,0 +1,245 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.fhda.edu/_about-us/_board/board-member-profiles.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster: Bill Wilson replaces Pearl Cheng in Area 4; Alexander Gvatua returns uncontested in Area 2. The other three trustees continue through 2028. The registrar’s result app blocked automated retrieval; KQED final-count reporting and Local News Matters’ uncontested-office list corroborate the incoming roster. Do not describe this as a directly downloaded certified canvass.",
+  "profileSources": [
+    {
+      "name": "Laura Casas",
+      "url": "https://www.fhda.edu/_about-us/_board/board-member-profiles.html"
+    },
+    {
+      "name": "Alexander Gvatua",
+      "url": "https://www.fhda.edu/_about-us/_board/board-member-profiles.html"
+    },
+    {
+      "name": "Peter Landsberger",
+      "url": "https://www.fhda.edu/_about-us/_board/board-member-profiles.html"
+    },
+    {
+      "name": "Bill Wilson",
+      "url": "https://wilson4fhda.org/about-2/"
+    },
+    {
+      "name": "Terry Godfrey",
+      "url": "https://www.fhda.edu/_about-us/_board/board-member-profiles.html"
+    }
+  ],
+  "contactSource": "https://site.boardable.com/foothill-de-anza-community-college-district",
+  "supplementalRosterSources": [
+    "https://localnewsmatters.org/santa-clara-november-3-2026/",
+    "https://theballotbook.com/results/county/Santa%20Clara/foothill-de-anza-ccd-trustee-area-4?print=1"
+  ],
+  "electionSource": "https://www.kqed.org/elections/results/santaclara",
+  "selectedBoundarySource": "Foothill De Anza CCD/Final Plan for Submission/Foothill DeAnza CCD Final Plan 2022.shp",
+  "agencyComparisonSource": "https://www.fhda.edu/trustee-areas/_draft_maps/Foothill%20De%20Anza%20CCD%20Final%20Plan%202022.pdf",
+  "boundaryPage": "https://www.fhda.edu/trustee-areas/A-DraftMaps.html",
+  "boundaryReview": "RP final shapefile exactly matches agency-linked adopted Draft Plan A after the documented letter-to-number crosswalk. The agency final numbered PDF confirms area numbering. Preserve the complete original map and its small extension beyond the current Santa Clara county outline; San Mateo address points inside the full map are included. Adopted February 14, 2022. Do not use the Foundation college extent layer.",
+  "topology": {
+    "validGeometry": true,
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "overlaps": [],
+    "originalRpComparison": [
+      {
+        "district": "1",
+        "iouPercent": 100.00000000000001,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "2",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "3",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "4",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "5",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      }
+    ],
+    "ringConversion": "Original selected coordinates unchanged."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Address_Points_Search_and_Labels_VIEW/FeatureServer/0",
+    "sourceFields": "OBJECTID,add_number,AGOL_Address_Display,AGOL_Situs_Search,st_name",
+    "sourceCount": 784068,
+    "acceptedCount": 99491,
+    "byDistrict": {
+      "3": 25329,
+      "4": 23580,
+      "5": 19347,
+      "1": 16530,
+      "2": 14705
+    },
+    "byCity": {
+      "Cupertino": 15257,
+      "La Honda": 2,
+      "Los Altos": 11661,
+      "Los Altos Hills": 3090,
+      "Los Gatos": 10,
+      "Menlo Park": 5,
+      "Mountain View": 15207,
+      "Palo Alto": 18499,
+      "Portola Valley": 2,
+      "Redwood City": 1,
+      "San Jose": 7036,
+      "Santa Clara": 2135,
+      "Saratoga": 2034,
+      "Stanford": 838,
+      "Sunnyvale": 23714
+    },
+    "exclusions": {
+      "missingRecognizedPostalCity": 1954,
+      "invalidAddressOrRange": 250,
+      "deduplicated": 52668,
+      "distantOrCrossDistrictDuplicate": 38164
+    },
+    "samples": [
+      {
+        "id": "foothill-de-anza-community-college-district-566249",
+        "label": "1 Los Altos Sq",
+        "city": "Los Altos",
+        "zip": "",
+        "lon": -122.1106307254288,
+        "lat": 37.39824105494508,
+        "district": "1"
+      },
+      {
+        "id": "foothill-de-anza-community-college-district-85614",
+        "label": "1 Oak Ct",
+        "city": "Sunnyvale",
+        "zip": "",
+        "lon": -122.02590000008337,
+        "lat": 37.38093000034736,
+        "district": "2"
+      },
+      {
+        "id": "foothill-de-anza-community-college-district-37879",
+        "label": "1 Rancho San Antonio Dr",
+        "city": "Cupertino",
+        "zip": "",
+        "lon": -122.08540959586746,
+        "lat": 37.33026252388432,
+        "district": "3"
+      },
+      {
+        "id": "foothill-de-anza-community-college-district-737681",
+        "label": "1000 Cranberry Dr",
+        "city": "Cupertino",
+        "zip": "",
+        "lon": -122.04789817113635,
+        "lat": 37.31045193855732,
+        "district": "4"
+      },
+      {
+        "id": "foothill-de-anza-community-college-district-smc-255389",
+        "label": "21150 Skyline Ranch Rd",
+        "city": "La Honda",
+        "zip": "95014",
+        "lon": -122.18617215750355,
+        "lat": 37.31388521408161,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "38ebbffaa16c85449eb966f235c477220779d05309bd30c77234a876d7b9f96f",
+    "method": "Public county address points strictly inside exactly one adopted area. No owners or resident data. Open Space Authority suggestions must match both the clean adopted RP map and current agency GIS. Ambiguous duplicates are excluded.",
+    "supplementalSource": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sanMateoCandidatePoints": 10,
+    "sanMateoAccepted": 10
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "foothill-de-anza-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/foothill-de-anza-community-college-district.webp",
+      "source": "https://www.fhda.edu/_resources/images/fhda-logo-2026.jpg",
+      "sourceSize": [
+        2048,
+        1460
+      ]
+    },
+    {
+      "agency": "foothill-de-anza-community-college-district",
+      "id": "laura-casas",
+      "path": "/portraits/foothill-de-anza-community-college-district/laura-casas.webp",
+      "source": "https://www.fhda.edu/_images/Photo_Laura_Casas-Board1000K.jpg",
+      "sourceSize": [
+        3589,
+        5376
+      ]
+    },
+    {
+      "agency": "foothill-de-anza-community-college-district",
+      "id": "alexander-gvatua",
+      "path": "/portraits/foothill-de-anza-community-college-district/alexander-gvatua.webp",
+      "source": "https://www.fhda.edu/_images/_Gvatua%20headshot_cropped2.jpeg",
+      "sourceSize": [
+        102,
+        170
+      ]
+    },
+    {
+      "agency": "foothill-de-anza-community-college-district",
+      "id": "peter-landsberger",
+      "path": "/portraits/foothill-de-anza-community-college-district/peter-landsberger.webp",
+      "source": "https://www.fhda.edu/_images/Photo_Peter_Landsberger.jpeg",
+      "sourceSize": [
+        300,
+        449
+      ]
+    },
+    {
+      "agency": "foothill-de-anza-community-college-district",
+      "id": "bill-wilson",
+      "path": "/portraits/foothill-de-anza-community-college-district/bill-wilson.webp",
+      "source": "https://i0.wp.com/wilson4fhda.org/wp-content/uploads/2026/07/Bill-wilson-MVHS-50th-anniversary-2.jpg?resize=1000%2C1001&ssl=1",
+      "sourceSize": [
+        1000,
+        1001
+      ]
+    },
+    {
+      "agency": "foothill-de-anza-community-college-district",
+      "id": "terry-godfrey",
+      "path": "/portraits/foothill-de-anza-community-college-district/terry-godfrey.webp",
+      "source": "https://www.fhda.edu/_images/TGodfrey%20Nov24_crop.jpeg",
+      "sourceSize": [
+        592,
+        883
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Confirm Bill Wilson’s district email and approve his interim portrait.",
+    "Confirm incoming trustee installation with the district; election outcomes are corroborated by published county-results reporting."
+  ],
+  "portraitCredit": "District-published portraits; Bill Wilson uses his campaign biography photo pending agency approval."
+}

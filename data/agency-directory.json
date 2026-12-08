@@ -405,13 +405,13 @@
     "logoDark": true
   },
   {
-    "name": "Santa Clara County",
-    "type": "counties",
-    "website": "https://www.santaclaracounty.gov/",
+    "name": "County of Santa Clara",
+    "type": "county",
+    "website": "https://www.santaclaracounty.gov",
     "state": "CA",
     "id": "santa-clara-county",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/santa-clara-county.webp",
     "logoSource": "",
     "logoNote": "HTTPError"
   },
@@ -1024,5 +1024,23 @@
     "status": "in-progress",
     "website": "https://www.westboroughwater.org",
     "logo": "/branding/agencies/westborough-water-district.webp"
+  },
+  {
+    "id": "foothill-de-anza-community-college-district",
+    "name": "Foothill–De Anza Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fhda.edu",
+    "logo": "/branding/agencies/foothill-de-anza-community-college-district.webp"
+  },
+  {
+    "id": "santa-clara-valley-open-space-authority",
+    "name": "Santa Clara Valley Open Space Authority",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.openspaceauthority.org",
+    "logo": "/branding/agencies/santa-clara-valley-open-space-authority.webp"
   }
 ]

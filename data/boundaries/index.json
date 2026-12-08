@@ -1174,7 +1174,7 @@
       "mapAvailable": true,
       "source": "Foothill De Anza CCD/Final Plan for Submission/Foothill DeAnza CCD Final Plan 2022.shp",
       "shapefile": "Foothill DeAnza CCD Final Plan 2022.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final shapefile exactly matches agency-linked adopted Draft Plan A after the documented letter-to-number crosswalk. The agency final numbered PDF confirms area numbering. Preserve the complete original map and its small extension beyond the current Santa Clara county outline; San Mateo address points inside the full map are included. Adopted February 14, 2022. Do not use the Foundation college extent layer.",
       "districts": [
         "1",
         "2",
@@ -1185,9 +1185,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm Bill Wilson’s district email and approve his interim portrait.",
+        "Confirm incoming trustee installation with the district; election outcomes are corroborated by published county-results reporting."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.202653,
@@ -1196,11 +1201,11 @@
         37.477838
       ],
       "parts": {
-        "3": 1,
-        "5": 1,
-        "4": 1,
         "1": 1,
-        "2": 1
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "086b9eeef85841120418361e4b210cba0f9dcc4e80ab08f83d1723442fffa5d6",
@@ -3242,7 +3247,7 @@
       "mapAvailable": true,
       "source": "Santa Clara Valley Open Space Authority/Final Plan Submission/Santa Clara Valley Open Space Authority Final Plan.shp",
       "shapefile": "Santa Clara Valley Open Space Authority Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Retain the clean RP final seven-area map, corroborated by the agency Final Approved Map on its 2022 redistricting archive. The current agency-linked parcel GIS has positive-area overlaps. Only single-area address assignments that agree with that GIS are included; 178 differing or ambiguous source records are excluded. Selected map coordinates are unchanged.",
       "districts": [
         "1",
         "2",
@@ -3255,9 +3260,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Reconcile adopted-plan versus current parcel-GIS differences with the agency; ambiguous or differing address assignments are excluded.",
+        "Confirm incoming unopposed director installation. The agency is also recruiting a new General Manager; outreach is directed to the Clerk."
+      ],
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.046041,
@@ -3266,13 +3276,13 @@
         37.484732
       ],
       "parts": {
-        "7": 1,
-        "6": 1,
-        "5": 3,
-        "4": 1,
-        "3": 3,
+        "1": 1,
         "2": 1,
-        "1": 1
+        "3": 3,
+        "4": 1,
+        "5": 3,
+        "6": 1,
+        "7": 1
       },
       "overlaps": [],
       "mapSha256": "2f6184eaabdcba1b194c949a0c7f3a80af31af54efa834e11d9b1a9d6f3e9713",
@@ -4962,9 +4972,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "Santa Clara County/Final Plan Documents/SCC DistrictR ID 90195 Shapefiles/Santa Clara County Final Plan from ID 90195.shp",
+      "source": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Supervisorial_Districts_2021_web_app_test/FeatureServer/0",
       "shapefile": "Santa Clara County Final Plan from ID 90195.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use the current county-published five-district layer linked by the official supervisor lookup, including the complete county geography. All five polygons are valid and have no positive-area overlaps. Retain the older RP shapefile reference and quantitative comparison in provenance. The county archive confirms January 13, 2022 effectiveness.",
       "districts": [
         "1",
         "2",
@@ -4975,15 +4985,19 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm the best direct implementation contact with Curtis Boone, Clerk of the Board; the listed email is the published shared records office."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -122.202653,
-        36.892976,
-        -121.208178,
-        37.484637
+        -122.202677882816,
+        36.8930307261242,
+        -121.208395912469,
+        37.4846093612574
       ],
       "parts": {
         "1": 1,
@@ -4993,8 +5007,9 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "34b948dcb6a507efc754259e53ef981afb1379da8a9486fc8d518445e3ee4b07",
-      "compressedBytes": 138624
+      "mapSha256": "3363bc25ec851903dfafc4e33ba1693f15d7a9d6f20414e00366fd70cd9d7666",
+      "compressedBytes": 665983,
+      "previousSource": "Santa Clara County/Final Plan Documents/SCC DistrictR ID 90195 Shapefiles/Santa Clara County Final Plan from ID 90195.shp"
     },
     {
       "id": "siskiyou-county",

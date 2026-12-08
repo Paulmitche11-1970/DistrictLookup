@@ -1,0 +1,248 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://bos.santaclaracounty.gov/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming board for January 2027: Sylvia Arenas won District 1 with 63.65% in the certified June 2026 summary; Susan Ellenberg won District 4 unopposed. Duong, Lee and Abe-Koga continue. Four-year county terms begin in January, so the displayed end months are January 2031 and January 2029. Current annual officer titles are intentionally not carried into the incoming board.",
+  "profileSources": [
+    {
+      "name": "Sylvia Arenas",
+      "url": "https://ballotpedia.org/Sylvia_Arenas"
+    },
+    {
+      "name": "Betty Duong",
+      "url": "https://d2.santaclaracounty.gov/about-betty/betty-duong"
+    },
+    {
+      "name": "Otto Lee",
+      "url": "https://d3.santaclaracounty.gov/about-otto/otto-lee"
+    },
+    {
+      "name": "Susan Ellenberg",
+      "url": "https://d4.santaclaracounty.gov/susan-ellenberg"
+    },
+    {
+      "name": "Margaret Abe-Koga",
+      "url": "https://mtc.ca.gov/sites/default/files/Margaret_Abe-Koga_bio.pdf"
+    }
+  ],
+  "contactSource": "https://cob.santaclaracounty.gov/records-and-filings/public-meeting-body-records",
+  "supplementalRosterSources": [
+    "https://bos.santaclaracounty.gov/",
+    "https://files.santaclaracounty.gov/exjcpb1296/2026-03/noe-statewide-direct-primary-election-june-2-2026.pdf"
+  ],
+  "electionSource": "https://legistar.granicus.com/sanjose/attachments/ed4fd6c6-58c2-42e9-bc0d-d26a0572dbd4.pdf",
+  "selectedBoundarySource": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Supervisorial_Districts_2021_web_app_test/FeatureServer/0",
+  "agencyComparisonSource": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Supervisorial_Districts_2021_web_app_test/FeatureServer/0",
+  "boundaryPage": "https://bos.santaclaracounty.gov/",
+  "boundaryReview": "Use the current county-published five-district layer linked by the official supervisor lookup, including the complete county geography. All five polygons are valid and have no positive-area overlaps. Retain the older RP shapefile reference and quantitative comparison in provenance. The county archive confirms January 13, 2022 effectiveness.",
+  "topology": {
+    "validGeometry": true,
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "overlaps": [],
+    "originalRpComparison": [
+      {
+        "district": "1",
+        "iouPercent": 98.9852589055682,
+        "differenceM2": 19100885.03877359
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.69474419025505,
+        "differenceM2": 316380.8518898325
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.34079120451396,
+        "differenceM2": 4394515.693573836
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.65995328953211,
+        "differenceM2": 431469.9784656639
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.30306271045666,
+        "differenceM2": 4264019.7227314515
+      }
+    ],
+    "ringConversion": "Original selected coordinates unchanged."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Address_Points_Search_and_Labels_VIEW/FeatureServer/0",
+    "sourceFields": "OBJECTID,add_number,AGOL_Address_Display,AGOL_Situs_Search,st_name",
+    "sourceCount": 784068,
+    "acceptedCount": 434458,
+    "byDistrict": {
+      "3": 74193,
+      "4": 90871,
+      "1": 102373,
+      "5": 102210,
+      "2": 64811
+    },
+    "byCity": {
+      "Alviso": 2,
+      "Campbell": 11047,
+      "Coyote": 9,
+      "Cupertino": 15264,
+      "Gilroy": 16359,
+      "Los Altos": 11661,
+      "Los Altos Hills": 3090,
+      "Los Gatos": 12822,
+      "Milpitas": 17877,
+      "Monte Sereno": 1271,
+      "Morgan Hill": 14907,
+      "Mount Hamilton": 1,
+      "Mountain View": 15207,
+      "Palo Alto": 18499,
+      "San Jose": 229519,
+      "San Martin": 1629,
+      "Santa Clara": 24962,
+      "Saratoga": 10869,
+      "Stanford": 838,
+      "Sunnyvale": 28625
+    },
+    "exclusions": {
+      "missingRecognizedPostalCity": 10453,
+      "invalidAddressOrRange": 2286,
+      "deduplicated": 167715,
+      "distantOrCrossDistrictDuplicate": 169156
+    },
+    "samples": [
+      {
+        "id": "santa-clara-county-207430",
+        "label": "2744 Merlone Ct",
+        "city": "Campbell",
+        "zip": "",
+        "lon": -121.93973968232008,
+        "lat": 37.27291339753545,
+        "district": "1"
+      },
+      {
+        "id": "santa-clara-county-137472",
+        "label": "1 Almaden Bl",
+        "city": "San Jose",
+        "zip": "",
+        "lon": -121.8955354502944,
+        "lat": 37.3333782494406,
+        "district": "2"
+      },
+      {
+        "id": "santa-clara-county-478355",
+        "label": "1490 Hope St",
+        "city": "Alviso",
+        "zip": "",
+        "lon": -121.9793342750422,
+        "lat": 37.426921190981425,
+        "district": "3"
+      },
+      {
+        "id": "santa-clara-county-525260",
+        "label": "1 Land Pl",
+        "city": "Campbell",
+        "zip": "",
+        "lon": -121.94492836307921,
+        "lat": 37.26819264270045,
+        "district": "4"
+      },
+      {
+        "id": "santa-clara-county-37879",
+        "label": "1 Rancho San Antonio Dr",
+        "city": "Cupertino",
+        "zip": "",
+        "lon": -122.08540959586746,
+        "lat": 37.33026252388432,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "df96fa8a531ed849db1c2317d18a9e0f0632726001bf03b1ffd4dde85ffa94bc",
+    "method": "Public county address points strictly inside exactly one adopted area. No owners or resident data. Open Space Authority suggestions must match both the clean adopted RP map and current agency GIS. Ambiguous duplicates are excluded."
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "santa-clara-county",
+      "id": "logo",
+      "path": "/branding/agencies/santa-clara-county.webp",
+      "source": "local:county-seal.png",
+      "sourceSize": [
+        392,
+        376
+      ]
+    },
+    {
+      "agency": "santa-clara-county",
+      "id": "sylvia-arenas",
+      "path": "/portraits/santa-clara-county/sylvia-arenas.webp",
+      "source": "https://stgenpln.blob.core.windows.net/document/supervisor-d1-arenas-gis.jpg",
+      "sourceSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "santa-clara-county",
+      "id": "betty-duong",
+      "path": "/portraits/santa-clara-county/betty-duong.webp",
+      "source": "https://stgenpln.blob.core.windows.net/document/supervisor-d2-duong-gis.jpg",
+      "sourceSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "santa-clara-county",
+      "id": "otto-lee",
+      "path": "/portraits/santa-clara-county/otto-lee.webp",
+      "source": "https://stgenpln.blob.core.windows.net/document/supervisor-d3-lee-gis.jpg",
+      "sourceSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "santa-clara-county",
+      "id": "susan-ellenberg",
+      "path": "/portraits/santa-clara-county/susan-ellenberg.webp",
+      "source": "https://stgenpln.blob.core.windows.net/document/supervisor-d4-ellenberg-gis.jpg",
+      "sourceSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "santa-clara-county",
+      "id": "margaret-abe-koga",
+      "path": "/portraits/santa-clara-county/margaret-abe-koga.webp",
+      "source": "https://stgenpln.blob.core.windows.net/document/supervisor-d5-abe-koga-gis.jpg",
+      "sourceSize": [
+        175,
+        175
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Confirm the best direct implementation contact with Curtis Boone, Clerk of the Board; the listed email is the published shared records office."
+  ],
+  "portraitCredit": "Portraits are published by county GIS in the current Board of Supervisors lookup. County seal extracted faithfully from the Clerk’s February 2026 public letter.",
+  "supersededSource": "Santa Clara County/Final Plan Documents/SCC DistrictR ID 90195 Shapefiles/Santa Clara County Final Plan from ID 90195.shp",
+  "effectiveDateSource": "https://sccbosarchive.org/s/home/item/3729"
+}

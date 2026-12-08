@@ -4165,6 +4165,114 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "foothill-de-anza-community-college-district",
+      "name": "Foothill–De Anza Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Foothill De Anza CCD/Final Plan for Submission/Foothill DeAnza CCD Final Plan 2022.shp",
+      "sourceUrl": "https://www.fhda.edu/trustee-areas/_draft_maps/Foothill%20De%20Anza%20CCD%20Final%20Plan%202022.pdf",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/foothill-de-anza-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Foothill De Anza CCD/Final Plan for Submission/Foothill DeAnza CCD Final Plan 2022.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm Bill Wilson’s district email and approve his interim portrait.",
+        "Confirm incoming trustee installation with the district; election outcomes are corroborated by published county-results reporting."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm Bill Wilson’s district email and approve his interim portrait.",
+        "Confirm incoming trustee installation with the district; election outcomes are corroborated by published county-results reporting."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified â€” incoming board"
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority",
+      "name": "Santa Clara Valley Open Space Authority",
+      "category": "Special districts",
+      "sourceFile": "Santa Clara Valley Open Space Authority/Final Plan Submission/Santa Clara Valley Open Space Authority Final Plan.shp",
+      "sourceUrl": "https://services1.arcgis.com/4ZKi1B1zTblbwgWB/arcgis/rest/services/SCVOSA_Districts/FeatureServer/7",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/santa-clara-valley-open-space-authority",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Santa Clara Valley Open Space Authority/Final Plan Submission/Santa Clara Valley Open Space Authority Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Reconcile adopted-plan versus current parcel-GIS differences with the agency; ambiguous or differing address assignments are excluded.",
+        "Confirm incoming unopposed director installation. The agency is also recruiting a new General Manager; outreach is directed to the Clerk."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Reconcile adopted-plan versus current parcel-GIS differences with the agency; ambiguous or differing address assignments are excluded.",
+        "Confirm incoming unopposed director installation. The agency is also recruiting a new General Manager; outreach is directed to the Clerk."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified â€” incoming board"
+    },
+    {
+      "id": "santa-clara-county",
+      "name": "County of Santa Clara",
+      "category": "Counties",
+      "sourceFile": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Supervisorial_Districts_2021_web_app_test/FeatureServer/0",
+      "sourceUrl": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Supervisorial_Districts_2021_web_app_test/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/santa-clara-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Supervisorial_Districts_2021_web_app_test/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm the best direct implementation contact with Curtis Boone, Clerk of the Board; the listed email is the published shared records office."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm the best direct implementation contact with Curtis Boone, Clerk of the Board; the listed email is the published shared records office."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified â€” incoming board"
     }
   ]
 }

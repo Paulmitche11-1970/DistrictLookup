@@ -79,6 +79,9 @@ const prefixes: Record<string, string> = {
   'north-coast-county-water-district': 'NCCWD',
   'sequoia-healthcare-district': 'SEQHD',
   'westborough-water-district': 'WWD',
+  'foothill-de-anza-community-college-district': 'FHDA',
+  'santa-clara-valley-open-space-authority': 'SCVOSA',
+  'santa-clara-county': 'SCC',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

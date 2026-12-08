@@ -1,0 +1,2191 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.openspaceauthority.org/board-directors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. The Authority lists Matthews (2), Hyde (5), Dominguez (6) and Gill (7) as the only qualified candidates; the county-results reporting lists all four offices as uncontested. Directors in Areas 1, 3 and 4 continue through 2028. Use Director pending organizational officer selection.",
+  "profileSources": [
+    {
+      "name": "Alex Kennett",
+      "url": "https://www.openspaceauthority.org/board-directors"
+    },
+    {
+      "name": "Margie Matthews",
+      "url": "https://www.openspaceauthority.org/board-directors"
+    },
+    {
+      "name": "Helen Chapman",
+      "url": "https://www.openspaceauthority.org/board-directors"
+    },
+    {
+      "name": "Kathy Sutherland",
+      "url": "https://www.openspaceauthority.org/board-directors"
+    },
+    {
+      "name": "Cathryn Ming Hyde",
+      "url": "https://www.openspaceauthority.org/whats-new/press-release-santa-clara-valley-open-space-authority-announces-updates-to-board"
+    },
+    {
+      "name": "Lisanna Dominguez",
+      "url": "https://www.openspaceauthority.org/board-directors"
+    },
+    {
+      "name": "Kalvin Gill",
+      "url": "https://www.openspaceauthority.org/board-directors"
+    }
+  ],
+  "contactSource": "https://www.openspaceauthority.org/board-committees",
+  "supplementalRosterSources": [
+    "https://localnewsmatters.org/santa-clara-november-3-2026/"
+  ],
+  "electionSource": "https://www.openspaceauthority.org/elections",
+  "selectedBoundarySource": "Santa Clara Valley Open Space Authority/Final Plan Submission/Santa Clara Valley Open Space Authority Final Plan.shp",
+  "agencyComparisonSource": "https://services1.arcgis.com/4ZKi1B1zTblbwgWB/arcgis/rest/services/SCVOSA_Districts/FeatureServer/7",
+  "boundaryPage": "https://news.openspaceauthority.org/redistricting2022",
+  "boundaryReview": "Retain the clean RP final seven-area map, corroborated by the agency Final Approved Map on its 2022 redistricting archive. The current agency-linked parcel GIS has positive-area overlaps. Only single-area address assignments that agree with that GIS are included; 178 differing or ambiguous source records are excluded. Selected map coordinates are unchanged.",
+  "topology": {
+    "validGeometry": true,
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "overlaps": [],
+    "originalRpComparison": [
+      {
+        "district": "1",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "2",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "3",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "4",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "5",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "6",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "7",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0
+      }
+    ],
+    "ringConversion": "Original selected coordinates unchanged.",
+    "agencyGisOverlaps": [
+      {
+        "a": "4",
+        "b": "3",
+        "areaM2": 1963.6237280374319
+      },
+      {
+        "a": "4",
+        "b": "5",
+        "areaM2": 2126.528454209812
+      },
+      {
+        "a": "4",
+        "b": "6",
+        "areaM2": 336.11892258254846
+      },
+      {
+        "a": "4",
+        "b": "1",
+        "areaM2": 4.2586738797960635
+      },
+      {
+        "a": "7",
+        "b": "5",
+        "areaM2": 1048.5928871408398
+      },
+      {
+        "a": "7",
+        "b": "6",
+        "areaM2": 3655.6522583986903
+      },
+      {
+        "a": "7",
+        "b": "1",
+        "areaM2": 8738.788790466948
+      },
+      {
+        "a": "7",
+        "b": "2",
+        "areaM2": 10753.748933342547
+      },
+      {
+        "a": "3",
+        "b": "6",
+        "areaM2": 1043.6887637400005
+      },
+      {
+        "a": "3",
+        "b": "2",
+        "areaM2": 2638.9826974947646
+      },
+      {
+        "a": "5",
+        "b": "6",
+        "areaM2": 358.9812810993109
+      },
+      {
+        "a": "5",
+        "b": "1",
+        "areaM2": 3073.2241702382953
+      },
+      {
+        "a": "6",
+        "b": "2",
+        "areaM2": 1201.6510723490198
+      }
+    ],
+    "agencyGisComparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.34715606232609
+      },
+      {
+        "district": "2",
+        "iouPercent": 98.24396671257766
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.76029755290703
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.74170216888473
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.85187500392597
+      },
+      {
+        "district": "6",
+        "iouPercent": 99.915977572682
+      },
+      {
+        "district": "7",
+        "iouPercent": 97.16261637774836
+      }
+    ],
+    "selectionNote": "Retain clean adopted RP final geometry. Current agency parcel GIS has 13 positive-area overlaps; do not copy or redraw those edges. Address suggestions require agreement between both maps. ESRI ring orientation is respected when reading the comparison layer."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Address_Points_Search_and_Labels_VIEW/FeatureServer/0",
+    "sourceFields": "OBJECTID,add_number,AGOL_Address_Display,AGOL_Situs_Search,st_name",
+    "sourceCount": 784068,
+    "acceptedCount": 303590,
+    "byDistrict": {
+      "3": 35452,
+      "4": 45118,
+      "5": 50609,
+      "1": 52182,
+      "2": 44725,
+      "7": 45091,
+      "6": 30413
+    },
+    "byCity": {
+      "Alviso": 2,
+      "Campbell": 10921,
+      "Coyote": 9,
+      "Cupertino": 1573,
+      "Gilroy": 2134,
+      "Los Gatos": 59,
+      "Milpitas": 17877,
+      "Morgan Hill": 14906,
+      "Mount Hamilton": 1,
+      "San Jose": 229515,
+      "San Martin": 1629,
+      "Santa Clara": 24962,
+      "Sunnyvale": 2
+    },
+    "exclusions": {
+      "missingRecognizedPostalCity": 7870,
+      "invalidAddressOrRange": 1884,
+      "agencyMapDisagreementOrAmbiguity": 178,
+      "deduplicated": 105709,
+      "distantOrCrossDistrictDuplicate": 125428
+    },
+    "samples": [
+      {
+        "id": "santa-clara-valley-open-space-authority-19403",
+        "label": "102 Monterey Rd",
+        "city": "Coyote",
+        "zip": "",
+        "lon": -121.73899578436692,
+        "lat": 37.21657873530879,
+        "district": "1"
+      },
+      {
+        "id": "santa-clara-valley-open-space-authority-50018",
+        "label": "1 Carnegie Dr",
+        "city": "Milpitas",
+        "zip": "",
+        "lon": -121.88188951920745,
+        "lat": 37.43593215525417,
+        "district": "2"
+      },
+      {
+        "id": "santa-clara-valley-open-space-authority-478355",
+        "label": "1490 Hope St",
+        "city": "Alviso",
+        "zip": "",
+        "lon": -121.9793342750422,
+        "lat": 37.426921190981425,
+        "district": "3"
+      },
+      {
+        "id": "santa-clara-valley-open-space-authority-525260",
+        "label": "1 Land Pl",
+        "city": "Campbell",
+        "zip": "",
+        "lon": -121.94492836307921,
+        "lat": 37.26819264270045,
+        "district": "4"
+      },
+      {
+        "id": "santa-clara-valley-open-space-authority-525151",
+        "label": "1808 Montemar Wy",
+        "city": "Campbell",
+        "zip": "",
+        "lon": -121.9182713304351,
+        "lat": 37.29027619634018,
+        "district": "5"
+      },
+      {
+        "id": "santa-clara-valley-open-space-authority-396230",
+        "label": "1 Birch Ln",
+        "city": "San Jose",
+        "zip": "",
+        "lon": -121.8342204330287,
+        "lat": 37.36328913916031,
+        "district": "6"
+      },
+      {
+        "id": "santa-clara-valley-open-space-authority-25196",
+        "label": "16100 Mt Hamilton Rd",
+        "city": "Mount Hamilton",
+        "zip": "",
+        "lon": -121.72482258892057,
+        "lat": 37.34820203766703,
+        "district": "7"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "da521f6f76a3f63d4922bb303a48010fd171591137340ef8eb79d005508bb244",
+    "method": "Public county address points strictly inside exactly one adopted area. No owners or resident data. Open Space Authority suggestions must match both the clean adopted RP map and current agency GIS. Ambiguous duplicates are excluded."
+  },
+  "addressDisagreements": [
+    {
+      "id": "santa-clara-valley-open-space-authority-18704",
+      "label": "45385 San Antonio Rd",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.49065529517681,
+      "lat": 37.369627572096526,
+      "district": "2",
+      "agencyMapAreas": [
+        "7"
+      ]
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-22473",
+      "label": "6500 Pacheco Pass Hy",
+      "city": "Gilroy",
+      "zip": "",
+      "lon": -121.43613877110047,
+      "lat": 36.977658789066105,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-23238",
+      "label": "12530 Poppy Ln",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.82537793480142,
+      "lat": 37.39434114466549,
+      "district": "7",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-23882",
+      "label": "6701 Pacheco Pass Hy",
+      "city": "Gilroy",
+      "zip": "",
+      "lon": -121.43420850176066,
+      "lat": 36.973442427213975,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-29031",
+      "label": "6100 Pacheco Pass Hy",
+      "city": "Gilroy",
+      "zip": "",
+      "lon": -121.44579780288667,
+      "lat": 36.98621618494502,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-31197",
+      "label": "23760 Alamitos Rd",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.84389950982218,
+      "lat": 37.15675497423328,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-35784",
+      "label": "23760 Alamitos Rd",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.84383398311215,
+      "lat": 37.15603882278722,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-35785",
+      "label": "23760 Alamitos Rd",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.84367825207276,
+      "lat": 37.15577003335086,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-35803",
+      "label": "23760 Alamitos Rd",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.84354613325068,
+      "lat": 37.15558841134042,
+      "district": "1",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-37975",
+      "label": "17655 Kincaid Rd",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.63360958634892,
+      "lat": 37.40626252928449,
+      "district": "7",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-280149",
+      "label": "399 Tasman Dr",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.9286400366857,
+      "lat": 37.41248577359707,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-345547",
+      "label": "5722 La Seyne Pl",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.76491217761883,
+      "lat": 37.27009134362494,
+      "district": "7",
+      "agencyMapAreas": [
+        "1"
+      ]
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-493240",
+      "label": "1597 Meridian Av",
+      "city": "San Jose",
+      "zip": "",
+      "lon": -121.91398414499616,
+      "lat": 37.2949252198258,
+      "district": "4",
+      "agencyMapAreas": [
+        "5"
+      ]
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-508917",
+      "label": "14565 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94980317696971,
+      "lat": 37.25686435694223,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-508990",
+      "label": "16125 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95012273197077,
+      "lat": 37.257303340806594,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509004",
+      "label": "14587 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95005416356514,
+      "lat": 37.256525672052405,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509073",
+      "label": "14573 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94995115015821,
+      "lat": 37.25665157323132,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509289",
+      "label": "16126 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95033674929901,
+      "lat": 37.2574013474808,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509454",
+      "label": "16154 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95078495382857,
+      "lat": 37.25689504669279,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509565",
+      "label": "14571 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94987739038861,
+      "lat": 37.256771886502406,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509585",
+      "label": "16142 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95071849287056,
+      "lat": 37.257222352251645,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509618",
+      "label": "203 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95288130549471,
+      "lat": 37.25680280508943,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509669",
+      "label": "16122 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94992915760348,
+      "lat": 37.25726223593694,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509935",
+      "label": "14583 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95018190579515,
+      "lat": 37.256592835437615,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509978",
+      "label": "16120 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94988197898306,
+      "lat": 37.25731118998232,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-509986",
+      "label": "14589 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95028265544755,
+      "lat": 37.25639491295268,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510096",
+      "label": "16135 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95027323751009,
+      "lat": 37.257119606369784,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510168",
+      "label": "14557 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94962293180458,
+      "lat": 37.25706171120368,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510412",
+      "label": "16134 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.950119020132,
+      "lat": 37.25704214897234,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510696",
+      "label": "16159 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9508776509827,
+      "lat": 37.257117271201984,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510813",
+      "label": "211 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95251800882751,
+      "lat": 37.2572681796639,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510948",
+      "label": "16127 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9501691254636,
+      "lat": 37.257491253910025,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-510962",
+      "label": "212 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95330673863012,
+      "lat": 37.257493819292904,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511087",
+      "label": "16153 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95068381969723,
+      "lat": 37.25701797716871,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511131",
+      "label": "210 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95316317886453,
+      "lat": 37.25742357224284,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511191",
+      "label": "14585 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95011875243408,
+      "lat": 37.25655963019918,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511448",
+      "label": "14550 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94969898856641,
+      "lat": 37.25724524057903,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511461",
+      "label": "16133 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95021634181326,
+      "lat": 37.25766924751706,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511714",
+      "label": "16144 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95077888301383,
+      "lat": 37.2572609367968,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511715",
+      "label": "14579 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95014496796897,
+      "lat": 37.256750872752505,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511765",
+      "label": "16136 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95015613582463,
+      "lat": 37.25699591673574,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511822",
+      "label": "16140 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.950658099134,
+      "lat": 37.257183775551546,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-511845",
+      "label": "201 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9529743520935,
+      "lat": 37.25668540476686,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512315",
+      "label": "16151 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95049494801042,
+      "lat": 37.256927420959165,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512357",
+      "label": "214 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95344551756175,
+      "lat": 37.25756548410055,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512368",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95079660138454,
+      "lat": 37.25586969137382,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512527",
+      "label": "16124 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94997635149521,
+      "lat": 37.25721328042977,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512562",
+      "label": "16158 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95091369947674,
+      "lat": 37.25696100069266,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512571",
+      "label": "16129 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95018515949315,
+      "lat": 37.257551711981904,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512588",
+      "label": "16148 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95046735895143,
+      "lat": 37.256738545493484,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512674",
+      "label": "16141 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9506040187573,
+      "lat": 37.25733956083476,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512686",
+      "label": "204 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95318355085857,
+      "lat": 37.25712351452248,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-512875",
+      "label": "16156 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9508500421608,
+      "lat": 37.25692839835736,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513087",
+      "label": "14570 Bascom St",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95003075077389,
+      "lat": 37.256850432401315,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513259",
+      "label": "14553 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94958231447902,
+      "lat": 37.2571126780854,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513316",
+      "label": "207 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95268654894448,
+      "lat": 37.2570466548639,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513448",
+      "label": "14562 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9498226856827,
+      "lat": 37.257090029240516,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513712",
+      "label": "16160 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95097878062246,
+      "lat": 37.25699435375804,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513753",
+      "label": "14575 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95001624298204,
+      "lat": 37.256684918568666,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513851",
+      "label": "16121 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95002836754342,
+      "lat": 37.25740124237726,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513872",
+      "label": "16157 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95081255366732,
+      "lat": 37.25708393463591,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-513966",
+      "label": "217 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95266433270916,
+      "lat": 37.25758976655173,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-514266",
+      "label": "215 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95251172870533,
+      "lat": 37.25750414517255,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-514431",
+      "label": "223 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95314133183683,
+      "lat": 37.25783219953553,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-514439",
+      "label": "219 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9528213312714,
+      "lat": 37.25767113365535,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-514655",
+      "label": "16147 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95036622571841,
+      "lat": 37.256861464069864,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-514896",
+      "label": "14577 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95007989041659,
+      "lat": 37.256717526729325,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-514944",
+      "label": "205 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95278403411912,
+      "lat": 37.25692460673874,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515058",
+      "label": "16139 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95034745003066,
+      "lat": 37.257027129808385,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515059",
+      "label": "14581 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9502464901725,
+      "lat": 37.25662678711916,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515372",
+      "label": "14566 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94995653915164,
+      "lat": 37.25694289630973,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515378",
+      "label": "16137 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9503103415246,
+      "lat": 37.25707337132075,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515460",
+      "label": "218 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9534742564643,
+      "lat": 37.25722337898045,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515484",
+      "label": "16123 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95007554885879,
+      "lat": 37.25735229554025,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515696",
+      "label": "14568 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94999365394592,
+      "lat": 37.256896668302204,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-515849",
+      "label": "16155 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95074889994464,
+      "lat": 37.25705133020886,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516388",
+      "label": "208 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95297840888536,
+      "lat": 37.257346933107684,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516390",
+      "label": "202 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95329885591347,
+      "lat": 37.25701238448417,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516408",
+      "label": "16150 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95052650402974,
+      "lat": 37.25677001178163,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516442",
+      "label": "16149 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95042987315293,
+      "lat": 37.25689406929419,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516471",
+      "label": "16145 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95030113289464,
+      "lat": 37.256828130250625,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516522",
+      "label": "14601 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95065478165564,
+      "lat": 37.256217557691066,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516600",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94940845364057,
+      "lat": 37.25730851090958,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516771",
+      "label": "14569 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94984027200101,
+      "lat": 37.25681811673152,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516912",
+      "label": "16131 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95020083419654,
+      "lat": 37.257610817247034,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516921",
+      "label": "16128 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95035278871839,
+      "lat": 37.257461784890154,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516977",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94939264418991,
+      "lat": 37.25774743713161,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-516981",
+      "label": "209 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95259903147621,
+      "lat": 37.257156425650244,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-517248",
+      "label": "16132 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95038397283517,
+      "lat": 37.25757934058534,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-517485",
+      "label": "16130 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95036846791338,
+      "lat": 37.25752089737572,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-517606",
+      "label": "14561 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94966447798812,
+      "lat": 37.25700959886668,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-517949",
+      "label": "16146 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9504022760091,
+      "lat": 37.25670520232491,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-517970",
+      "label": "221 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95298133918979,
+      "lat": 37.2577516691409,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-518278",
+      "label": "16152 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9505960911249,
+      "lat": 37.256804496770485,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-518291",
+      "label": "206 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95309500571767,
+      "lat": 37.25722785983647,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-518337",
+      "label": "16138 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9501932389408,
+      "lat": 37.256949681610735,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-518543",
+      "label": "16143 Loretta Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95066440261235,
+      "lat": 37.257378137455035,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-518782",
+      "label": "213 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95237438617987,
+      "lat": 37.25740978222351,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-518817",
+      "label": "14558 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94978114488904,
+      "lat": 37.25714215153178,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519186",
+      "label": "14554 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9497405239702,
+      "lat": 37.25719311549911,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519187",
+      "label": "14549 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94954078177017,
+      "lat": 37.257164795356,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519280",
+      "label": "16240 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95326611321971,
+      "lat": 37.2564222488305,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519281",
+      "label": "16220 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95299559635167,
+      "lat": 37.256241123430264,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519282",
+      "label": "16200 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95279254835138,
+      "lat": 37.256112302924116,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519283",
+      "label": "16180 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9526029894534,
+      "lat": 37.25599865958561,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519541",
+      "label": "225 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95329549351939,
+      "lat": 37.25791678667258,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519570",
+      "label": "16160 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9518205316881,
+      "lat": 37.25569489674474,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519631",
+      "label": "200 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95347075123803,
+      "lat": 37.25689080319542,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519654",
+      "label": "16244 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95390051335481,
+      "lat": 37.25616435224665,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519934",
+      "label": "216 Beethoven Ln",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95346475498351,
+      "lat": 37.257368399280466,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519949",
+      "label": "16146 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95137071647922,
+      "lat": 37.25549640346875,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-519950",
+      "label": "14701 Los Gatos Bl",
+      "city": "Los Gatos",
+      "zip": "",
+      "lon": -121.95163570511502,
+      "lat": 37.254999844089575,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527144",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94942265151367,
+      "lat": 37.2573905832978,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527145",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94947747030555,
+      "lat": 37.25741882470704,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527146",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94953098294704,
+      "lat": 37.25745153121865,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527147",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94963505097607,
+      "lat": 37.25750276095279,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527148",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94968700324391,
+      "lat": 37.257531909641415,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527149",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94975024014832,
+      "lat": 37.257563703063035,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527150",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94980366026331,
+      "lat": 37.25759164196715,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527151",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94944047498721,
+      "lat": 37.25770235288313,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527152",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94916381993083,
+      "lat": 37.2576802869306,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527153",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9492031086481,
+      "lat": 37.25757927480639,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527154",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94916844984782,
+      "lat": 37.25781138985261,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527155",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94921628064512,
+      "lat": 37.25776630492741,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527189",
+      "label": "16146 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95158971766068,
+      "lat": 37.25558289300441,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-527190",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95092103511938,
+      "lat": 37.255867518473444,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529319",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95101562682048,
+      "lat": 37.255892156114385,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529320",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95086563691412,
+      "lat": 37.25588562239982,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529321",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95073352078694,
+      "lat": 37.25581630049732,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529322",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95090535682273,
+      "lat": 37.255718795125425,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529323",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95107017162621,
+      "lat": 37.25580068334413,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529324",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95107314684643,
+      "lat": 37.255928103689364,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529325",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9511786521799,
+      "lat": 37.25580042451205,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529326",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95103122876036,
+      "lat": 37.25573548909509,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529327",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95094143316456,
+      "lat": 37.2556889142833,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529328",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95087097380521,
+      "lat": 37.25565497576417,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529329",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95079688974374,
+      "lat": 37.25561869772549,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529330",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95075371401626,
+      "lat": 37.255730345339366,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529342",
+      "label": "14651 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95074686975208,
+      "lat": 37.25579566543388,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529473",
+      "label": "14547 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94936865557857,
+      "lat": 37.257360696683875,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529666",
+      "label": "16162 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95201024599461,
+      "lat": 37.25575394769628,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529667",
+      "label": "16164 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95220970612367,
+      "lat": 37.25584285007918,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529668",
+      "label": "16166 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95237144689229,
+      "lat": 37.25592749951048,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529683",
+      "label": "14511 Bascom Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.94904468895112,
+      "lat": 37.25777842538695,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529734",
+      "label": "200 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95260707319464,
+      "lat": 37.25669429361292,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529735",
+      "label": "202 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95248571439306,
+      "lat": 37.25683504712122,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529736",
+      "label": "204 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95238545701746,
+      "lat": 37.25695646405118,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529737",
+      "label": "206 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95231319923094,
+      "lat": 37.2570451054722,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529738",
+      "label": "208 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9522228556628,
+      "lat": 37.257185474373955,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529739",
+      "label": "210 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9521084677878,
+      "lat": 37.25731660389685,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529740",
+      "label": "212 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95194266124426,
+      "lat": 37.25725761994952,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529741",
+      "label": "214 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95178595373616,
+      "lat": 37.25717563321556,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529742",
+      "label": "207 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9516511255952,
+      "lat": 37.2571143576046,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529743",
+      "label": "209 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95150862314672,
+      "lat": 37.257026471298815,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529744",
+      "label": "211 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95138550364712,
+      "lat": 37.256953605502154,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529745",
+      "label": "213 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95155957379298,
+      "lat": 37.25682364436579,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529746",
+      "label": "215 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95166240394354,
+      "lat": 37.25671173382334,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529747",
+      "label": "217 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95173671348216,
+      "lat": 37.25660589916846,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529748",
+      "label": "219 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95182757537822,
+      "lat": 37.256492230119605,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529749",
+      "label": "221 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95191866095477,
+      "lat": 37.256390002332054,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529750",
+      "label": "218 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95204954998326,
+      "lat": 37.25661728050689,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529751",
+      "label": "216 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95188437854857,
+      "lat": 37.256836783846225,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529752",
+      "label": "205 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95200958752952,
+      "lat": 37.256894363872284,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529753",
+      "label": "203 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95215108655984,
+      "lat": 37.25668469119951,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529754",
+      "label": "201 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95228621024654,
+      "lat": 37.256761222328976,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529755",
+      "label": "16151 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.9520105074044,
+      "lat": 37.25623668184058,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529756",
+      "label": "16157 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95235188158539,
+      "lat": 37.25638392912074,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529757",
+      "label": "16153 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95211391068008,
+      "lat": 37.25627736398918,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529758",
+      "label": "16155 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95225602505637,
+      "lat": 37.256345224721294,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529759",
+      "label": "200 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95266931746069,
+      "lat": 37.256742526595644,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529760",
+      "label": "218 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95212737642619,
+      "lat": 37.256536828893324,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529761",
+      "label": "203 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95222891300277,
+      "lat": 37.25660423965793,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529762",
+      "label": "216 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95182146593596,
+      "lat": 37.25689770719037,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529763",
+      "label": "205 Oak Tree Cl",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95194667491688,
+      "lat": 37.25695528716986,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529935",
+      "label": "16164 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95226386106056,
+      "lat": 37.25577063021804,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529936",
+      "label": "16162 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95205526416677,
+      "lat": 37.25568800908471,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529937",
+      "label": "16166 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95243305335444,
+      "lat": 37.255841617410034,
+      "district": "4",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "santa-clara-valley-open-space-authority-529938",
+      "label": "16160 Mozart Av",
+      "city": "Campbell",
+      "zip": "",
+      "lon": -121.95185944940113,
+      "lat": 37.255632734035196,
+      "district": "4",
+      "agencyMapAreas": []
+    }
+  ],
+  "assets": [
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "logo",
+      "path": "/branding/agencies/santa-clara-valley-open-space-authority.webp",
+      "source": "https://www.openspaceauthority.org/themes/custom/osa_theme/logo.svg",
+      "sourceSize": [
+        900,
+        222
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "alex-kennett",
+      "path": "/portraits/santa-clara-valley-open-space-authority/alex-kennett.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2024-11/Alex-Kennett.jpg?h=7f412c8f&itok=I7nYYtvH",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "margie-matthews",
+      "path": "/portraits/santa-clara-valley-open-space-authority/margie-matthews.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2025-05/048A7113.JPG?h=1dd3cf61&itok=Fr8v9NbK",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "helen-chapman",
+      "path": "/portraits/santa-clara-valley-open-space-authority/helen-chapman.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2024-11/Helen-Chapman.jpg?h=7f412c8f&itok=x8E8ZacV",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "kathy-sutherland",
+      "path": "/portraits/santa-clara-valley-open-space-authority/kathy-sutherland.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2024-11/Kathy-Sutherland.jpg?h=7f412c8f&itok=MJWSL7fz",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "cathryn-ming-hyde",
+      "path": "/portraits/santa-clara-valley-open-space-authority/cathryn-ming-hyde.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2026-01/Director%20Cathryn%20Ming%20Hyde.jpg?h=35d33456&itok=doPDscDR",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "lisanna-dominguez",
+      "path": "/portraits/santa-clara-valley-open-space-authority/lisanna-dominguez.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2025-08/Lisanna_Dominguez_crop.jpg?h=fbf7a813&itok=g824LuMB",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "santa-clara-valley-open-space-authority",
+      "id": "kalvin-gill",
+      "path": "/portraits/santa-clara-valley-open-space-authority/kalvin-gill.webp",
+      "source": "https://www.openspaceauthority.org/sites/default/files/styles/1_1_350x350/public/2024-11/Kalvin-Gill.jpg?h=7f412c8f&itok=xnbneF6C",
+      "sourceSize": [
+        350,
+        350
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Reconcile adopted-plan versus current parcel-GIS differences with the agency; ambiguous or differing address assignments are excluded.",
+    "Confirm incoming unopposed director installation. The agency is also recruiting a new General Manager; outreach is directed to the Clerk."
+  ],
+  "portraitCredit": "Agency-published portraits."
+}
