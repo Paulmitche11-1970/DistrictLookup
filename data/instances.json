@@ -2367,5 +2367,74 @@
     "previewDirectory": "/design-previews/napa-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "foster-city",
+    "name": "City of Foster City",
+    "shortName": "Foster City",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/foster-city",
+    "bounds": [
+      -122.297888,
+      37.523119,
+      -122.23459799999999,
+      37.585879
+    ],
+    "logo": "/branding/agencies/foster-city-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Barkentine St",
+    "addressNote": "Search addresses within Foster City boundaries.",
+    "previewDirectory": "/design-previews/foster-city",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "redwood-city",
+    "name": "City of Redwood City",
+    "shortName": "Redwood City",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/redwood-city",
+    "bounds": [
+      -122.30088271556616,
+      37.4371589197157,
+      -122.12854308426965,
+      37.580200425362605
+    ],
+    "logo": "/branding/agencies/redwood-city-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Admiralty Pl",
+    "addressNote": "Search addresses within Redwood City boundaries.",
+    "previewDirectory": "/design-previews/redwood-city",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "davis",
+    "name": "City of Davis",
+    "shortName": "Davis",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/davis",
+    "bounds": [
+      -121.80395321322402,
+      38.52132484302177,
+      -121.66579019620893,
+      38.585560059342704
+    ],
+    "logo": "/branding/agencies/davis-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 Barkley St",
+    "addressNote": "Search addresses within Davis boundaries.",
+    "previewDirectory": "/design-previews/davis",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1,0 +1,481 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.redwoodcity.org/city-hall/city-council/members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified December 3, 2026 results confirm Chris Sturken in District 2, Kaia Eakin in District 5 and Diane Howard in District 6 for new four-year terms. Jeff Gee, Isabella Chu, Elmer Martínez Saballos and Marcella Padilla continue through 2028. Current council contacts are cross-checked against the county directory; stale struck-through former-member emails on the city page are not used. Annual mayor and vice-mayor roles remain to be confirmed.",
+  "profileSources": [
+    {
+      "name": "Jeff Gee",
+      "url": "https://www.tjpa.org/about-tjpa/team-vision/board-directors/jeff-gee-chair"
+    },
+    {
+      "name": "Chris Sturken",
+      "url": "https://www.chrisforrwc.com/"
+    },
+    {
+      "name": "Isabella Chu",
+      "url": "https://profiles.stanford.edu/isabella-chu"
+    },
+    {
+      "name": "Elmer Martínez Saballos",
+      "url": "https://www.canadacollege.edu/commencement/docs/canada-college-commencment-program-2025.pdf#page=4"
+    },
+    {
+      "name": "Kaia Eakin",
+      "url": "https://www.kaiaeakin.org/about-kaia/"
+    },
+    {
+      "name": "Diane Howard",
+      "url": "https://www.dianehoward2026.org/about"
+    },
+    {
+      "name": "Marcella Padilla",
+      "url": "https://www.marcellapadilla.com/about"
+    }
+  ],
+  "contactSource": "https://smcacre.gov/elections/city-clerks-within-san-mateo-county",
+  "supplementalRosterSources": [
+    "https://smcacre.gov/elections/november-3-2026-election-results",
+    "https://smcacre.gov/elections/city-offices",
+    "https://smcacre.gov/elections/city-clerks-within-san-mateo-county"
+  ],
+  "electionSource": "https://smcacre.gov/elections/november-3-2026-election-results",
+  "selectedBoundarySource": "City of Redwood City/Final Plan Folder/Redwood City Final Plan.shp",
+  "agencyComparisonSource": "https://services2.arcgis.com/Uh0ljpjBCHfLDhav/arcgis/rest/services/Council_Election_Districts_FS_v4/FeatureServer/0",
+  "boundaryPage": "https://www.redwoodcity.org/departments/city-clerk/redistricting-process",
+  "boundaryReview": "Retain the adopted RP Redwood City Final Plan, corresponding to Plan C3 adopted February 28, 2022. The city’s current Council Election Districts FS v4 layer contains overlapping polygons and adjusted parcel/street/shoreline edges. Every accepted county address must agree uniquely in both versions; 11 disagreeing or overlapping points are withheld. A small Bay-water intersection with the generalized Alameda County polygon does not add Alameda addresses; the municipal footprint is not clipped to county generalization.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceFetchedAt": "2026-12-06",
+    "sourceCount": 270948,
+    "acceptedCount": 25472,
+    "byDistrict": {
+      "1": 4950,
+      "7": 4237,
+      "5": 3562,
+      "2": 2796,
+      "3": 3021,
+      "4": 2460,
+      "6": 4446
+    },
+    "byCity": {
+      "Redwood City": 25472
+    },
+    "exclusions": {
+      "missingOrAmbiguousAddress": 225,
+      "agencyMapDisagreementOrAmbiguity": 11,
+      "deduplicated": 1861,
+      "distantOrCrossDistrictDuplicate": 27
+    },
+    "samples": [
+      {
+        "id": "redwood-city-127035",
+        "label": "1 Admiralty Pl",
+        "city": "Redwood City",
+        "zip": "94065",
+        "lon": -122.24877863769396,
+        "lat": 37.533131145181805,
+        "district": "1"
+      },
+      {
+        "id": "redwood-city-63060",
+        "label": "1 Bair Island Rd",
+        "city": "Redwood City",
+        "zip": "94063",
+        "lon": -122.22737103799265,
+        "lat": 37.49587730168886,
+        "district": "2"
+      },
+      {
+        "id": "redwood-city-169589",
+        "label": "1 Delmar Ct",
+        "city": "Redwood City",
+        "zip": "94063",
+        "lon": -122.18917493629385,
+        "lat": 37.4823412003856,
+        "district": "3"
+      },
+      {
+        "id": "redwood-city-25825",
+        "label": "1 Hope Ct",
+        "city": "Redwood City",
+        "zip": "94061",
+        "lon": -122.22948121814034,
+        "lat": 37.47772380192608,
+        "district": "4"
+      },
+      {
+        "id": "redwood-city-99314",
+        "label": "1 Atherwood Pl",
+        "city": "Redwood City",
+        "zip": "94061",
+        "lon": -122.2215131976424,
+        "lat": 37.45891801978331,
+        "district": "5"
+      },
+      {
+        "id": "redwood-city-96500",
+        "label": "1 Shaw Ct",
+        "city": "Redwood City",
+        "zip": "94061",
+        "lon": -122.24100508310525,
+        "lat": 37.46722470760578,
+        "district": "6"
+      },
+      {
+        "id": "redwood-city-76913",
+        "label": "1 Alverno Ct",
+        "city": "Redwood City",
+        "zip": "94061",
+        "lon": -122.26030306823702,
+        "lat": 37.45283454426567,
+        "district": "7"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "61a4d47c3de5d553ee259c224b5ea9a02569d30dabf16122ae47f768fa37279c",
+    "method": "County public address points inside exactly one adopted final-plan district. Where an agency publishes parcel-adjusted GIS, require matching single-district assignment in both maps. Exclude ambiguous address duplicates and address ranges."
+  },
+  "addressDisagreements": [
+    {
+      "id": "redwood-city-66132",
+      "label": "455 Seaport Ct",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21357401056196,
+      "lat": 37.503193655214844,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "redwood-city-72094",
+      "label": "1279 Shasta St",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21919981127496,
+      "lat": 37.47790410261597,
+      "district": "4",
+      "agencyMapAreas": [
+        "5"
+      ]
+    },
+    {
+      "id": "redwood-city-86713",
+      "label": "1203 Shasta St",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21922494704869,
+      "lat": 37.47791366236147,
+      "district": "4",
+      "agencyMapAreas": [
+        "5"
+      ]
+    },
+    {
+      "id": "redwood-city-135998",
+      "label": "451 Seaport Ct",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21339575089577,
+      "lat": 37.50313237511287,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "redwood-city-137548",
+      "label": "1207 Shasta St",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21919981127496,
+      "lat": 37.47790410261597,
+      "district": "4",
+      "agencyMapAreas": [
+        "5"
+      ]
+    },
+    {
+      "id": "redwood-city-147263",
+      "label": "457 Seaport Ct",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21372374918164,
+      "lat": 37.503229481890294,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "redwood-city-168999",
+      "label": "1600 Cordilleras Rd",
+      "city": "Redwood City",
+      "zip": "94062",
+      "lon": -122.2614024686495,
+      "lat": 37.47604597577867,
+      "district": "7",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "redwood-city-175408",
+      "label": "1205 Shasta St",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21919981127496,
+      "lat": 37.47790410261597,
+      "district": "4",
+      "agencyMapAreas": [
+        "5"
+      ]
+    },
+    {
+      "id": "redwood-city-175440",
+      "label": "441 Seaport Ct",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.21232619217952,
+      "lat": 37.502915535583604,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "redwood-city-258387",
+      "label": "150 Northpoint Ct",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.19640511841774,
+      "lat": 37.51364352928609,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    },
+    {
+      "id": "redwood-city-258388",
+      "label": "160 Northpoint Ct",
+      "city": "Redwood City",
+      "zip": "94063",
+      "lon": -122.19626684974385,
+      "lat": 37.51369977055564,
+      "district": "3",
+      "agencyMapAreas": [
+        "2"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "RP archived adopted final submission",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 95.39056381645835,
+        "differenceM2": 425388.56346959947,
+        "hausdorffMeters": 666.34390309088
+      },
+      {
+        "district": "2",
+        "iouPercent": 98.6664887030334,
+        "differenceM2": 756001.7086880647,
+        "hausdorffMeters": 666.1570880785674
+      },
+      {
+        "district": "3",
+        "iouPercent": 96.40170656462222,
+        "differenceM2": 387626.20199782954,
+        "hausdorffMeters": 238.01861631177184
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.48789054677103,
+        "differenceM2": 9002.545464796087,
+        "hausdorffMeters": 66.29448265799742
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.60581399566247,
+        "differenceM2": 9431.256389189555,
+        "hausdorffMeters": 24.178469373439686
+      },
+      {
+        "district": "6",
+        "iouPercent": 99.60478774623586,
+        "differenceM2": 14831.643470766456,
+        "hausdorffMeters": 65.95786374085007
+      },
+      {
+        "district": "7",
+        "iouPercent": 99.19926717798673,
+        "differenceM2": 52408.36233254738,
+        "hausdorffMeters": 47.157791168415386
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Alameda County",
+        "areaKm2": 0.2281651916322406,
+        "bounds": [
+          -122.15361119913557,
+          37.53450450756178,
+          -122.13854308426966,
+          37.551492560505395
+        ]
+      },
+      {
+        "county": "San Mateo County",
+        "areaKm2": 90.11648452572906,
+        "bounds": [
+          -122.29088271556616,
+          37.4471589197157,
+          -122.1399127965937,
+          37.57020042536261
+        ]
+      }
+    ],
+    "excludedFeatures": [],
+    "comparisonSource": "Current agency-owned GIS"
+  },
+  "assets": [
+    {
+      "agency": "redwood-city",
+      "id": "jeff-gee",
+      "path": "/portraits/redwood-city/jeff-gee-20261208.webp",
+      "source": "https://www.tjpa.org/files/styles/square/public/images/2024-10/Jeff%20Gee%20b.jpg?itok=YM7jU3Ry",
+      "sourcePage": "https://www.tjpa.org/about-tjpa/team-vision/board-directors/jeff-gee-chair",
+      "sourceSize": [
+        1822,
+        1822
+      ],
+      "crop": null
+    },
+    {
+      "agency": "redwood-city",
+      "id": "chris-sturken",
+      "path": "/portraits/redwood-city/chris-sturken-20261208.webp",
+      "source": "https://static.wixstatic.com/media/9e6384_d9cd0606cd2844028bb9b16e997a4d55~mv2.jpg/v1/crop/x_0,y_203,w_2333,h_1863/fill/w_671,h_535,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/RWC-ChrisS-2.jpg",
+      "sourcePage": "https://www.chrisforrwc.com/",
+      "sourceSize": [
+        671,
+        535
+      ],
+      "crop": null
+    },
+    {
+      "agency": "redwood-city",
+      "id": "isabella-chu",
+      "path": "/portraits/redwood-city/isabella-chu-20261208.webp",
+      "source": "https://profiles.stanford.edu/proxy/api/cap/profiles/26126/resources/profilephoto/350x350.1596409842403.jpg",
+      "sourcePage": "https://profiles.stanford.edu/isabella-chu",
+      "sourceSize": [
+        350,
+        350
+      ],
+      "crop": null
+    },
+    {
+      "agency": "redwood-city",
+      "id": "kaia-eakin",
+      "path": "/portraits/redwood-city/kaia-eakin-20261208.webp",
+      "source": "https://www.kaiaeakin.org/wp-content/uploads/2022/07/KaiaEakinPicture-e1785010427457-683x1024.jpg",
+      "sourcePage": "https://www.kaiaeakin.org/",
+      "sourceSize": [
+        683,
+        1024
+      ],
+      "crop": null
+    },
+    {
+      "agency": "redwood-city",
+      "id": "diane-howard",
+      "path": "/portraits/redwood-city/diane-howard-20261208.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a436540a14be869fc1ac0f4/31f6f3eb-9209-4b46-95ff-a3146c7e0579/IMG_4799.jpeg",
+      "sourcePage": "https://www.dianehoward2026.org/about",
+      "sourceSize": [
+        2500,
+        3333
+      ],
+      "crop": null
+    },
+    {
+      "agency": "redwood-city",
+      "id": "marcella-padilla",
+      "path": "/portraits/redwood-city/marcella-padilla-20261208.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/66a7e27c89fe5437e0241485/ac6ba228-57f7-4344-9951-5c983c7373aa/IMG_0953.jpeg",
+      "sourcePage": "https://www.marcellapadilla.com/about",
+      "sourceSize": [
+        2016,
+        1440
+      ],
+      "crop": {
+        "left": 595,
+        "top": 225,
+        "width": 410,
+        "height": 547
+      }
+    },
+    {
+      "agency": "redwood-city",
+      "id": "elmer-martinez-saballos",
+      "path": "/portraits/redwood-city/elmer-martinez-saballos-20261208.webp",
+      "source": "https://www.canadacollege.edu/commencement/docs/canada-college-commencment-program-2025.pdf",
+      "sourcePage": "https://www.canadacollege.edu/commencement/docs/canada-college-commencment-program-2025.pdf#page=4",
+      "sourceSize": [
+        230,
+        331
+      ],
+      "crop": null
+    },
+    {
+      "agency": "redwood-city",
+      "id": "logo",
+      "path": "/branding/agencies/redwood-city-20261208.webp",
+      "source": "https://rwc.maps.arcgis.com/sharing/rest/content/items/00723cce733649a6bc98c2c4de1b50d1/resources/inConfig/11236015489362505.png",
+      "sourcePage": "https://webgis.redwoodcity.org/storymap/councildistricts/",
+      "sourceSize": [
+        800,
+        825
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+    "Approve photographs, biographies and branding before public launch.",
+    "Eleven address points are withheld where current city GIS disagrees with the adopted RP plan or contains overlapping districts.",
+    "Replace cropped campaign photos with preferred official portraits if supplied by the city.",
+    "City GIS and RP differ along shoreline, parcel and street edges; all accepted addresses agree uniquely in both maps."
+  ],
+  "portraitCredit": "Foster City agency portraits; Redwood City agency, university and campaign portraits; Davis city portraits credited to Jenny Tan as republished by The California Aggie, plus Linda Deos’s professional portrait and Judy Ennis’s campaign photograph. Exact URLs and crops retained; agency approval pending."
+}

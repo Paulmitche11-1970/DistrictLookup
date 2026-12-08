@@ -4806,6 +4806,120 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "foster-city",
+      "name": "City of Foster City",
+      "category": "Cities",
+      "sourceFile": "City of Foster City/Final Submission Folder/Foster City Adopted Map for San Mateo County/Final Shapefile/FC Final Map 2024.shp",
+      "sourceUrl": "https://services7.arcgis.com/CYn8XGt0yVlPlS5X/arcgis/rest/services/Foster_City_Election_Districts_-_Final_Less_Water/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/foster-city",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Foster City/Final Submission Folder/Foster City Adopted Map for San Mateo County/Final Shapefile/FC Final Map 2024.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Preserve the three continuing at-large representatives in every district result until the 2028 transition is completed.",
+        "Four distant duplicate address records are withheld; all accepted addresses agree between the adopted RP map and current city GIS."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Preserve the three continuing at-large representatives in every district result until the 2028 transition is completed.",
+        "Four distant duplicate address records are withheld; all accepted addresses agree between the adopted RP map and current city GIS."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "redwood-city",
+      "name": "City of Redwood City",
+      "category": "Cities",
+      "sourceFile": "City of Redwood City/Final Plan Folder/Redwood City Final Plan.shp",
+      "sourceUrl": "https://services2.arcgis.com/Uh0ljpjBCHfLDhav/arcgis/rest/services/Council_Election_Districts_FS_v4/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:2227",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/redwood-city",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Redwood City/Final Plan Folder/Redwood City Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Eleven address points are withheld where current city GIS disagrees with the adopted RP plan or contains overlapping districts.",
+        "Replace cropped campaign photos with preferred official portraits if supplied by the city.",
+        "City GIS and RP differ along shoreline, parcel and street edges; all accepted addresses agree uniquely in both maps."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Eleven address points are withheld where current city GIS disagrees with the adopted RP plan or contains overlapping districts.",
+        "Replace cropped campaign photos with preferred official portraits if supplied by the city.",
+        "City GIS and RP differ along shoreline, parcel and street edges; all accepted addresses agree uniquely in both maps."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "davis",
+      "name": "City of Davis",
+      "category": "Cities",
+      "sourceFile": "https://gis.cityofdavis.org/arcgis/rest/services/ElectionDistricts/MapServer/0",
+      "sourceUrl": "https://gis.cityofdavis.org/arcgis/rest/services/ElectionDistricts/MapServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/davis",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gis.cityofdavis.org/arcgis/rest/services/ElectionDistricts/MapServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Confirm Judy Ennis’s new official email and preferred portrait; interim constituent contact is the City Clerk’s office.",
+        "Replace the cropped Judy Ennis campaign photo and republished city portraits with the agency’s preferred originals if supplied.",
+        "Map date uses April 2024 as the annexation month; the exact effective day requires city confirmation."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Confirm Judy Ennis’s new official email and preferred portrait; interim constituent contact is the City Clerk’s office.",
+        "Replace the cropped Judy Ennis campaign photo and republished city portraits with the agency’s preferred originals if supplied.",
+        "Map date uses April 2024 as the annexation month; the exact effective day requires city confirmation."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

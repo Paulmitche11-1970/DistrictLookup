@@ -134,13 +134,13 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "Redwood City",
-    "type": "cities",
+    "name": "City of Redwood City",
+    "type": "city",
     "website": "https://www.redwoodcity.org/",
     "state": "CA",
     "id": "redwood-city",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/redwood-city-20261208.webp",
     "logoSource": "",
     "logoNote": "HTTPError"
   },
@@ -166,13 +166,13 @@
     "logoSource": ""
   },
   {
-    "name": "Davis",
-    "type": "cities",
+    "name": "City of Davis",
+    "type": "city",
     "website": "https://www.cityofdavis.org/",
     "state": "CA",
     "id": "davis",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/davis-20261208.webp",
     "logoSource": "",
     "logoNote": "HTTPError"
   },
@@ -1267,5 +1267,14 @@
     "status": "in-progress",
     "website": "https://www.westminster-ca.gov",
     "logo": "/branding/agencies/westminster.webp"
+  },
+  {
+    "id": "foster-city",
+    "name": "City of Foster City",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fostercity.org/",
+    "logo": "/branding/agencies/foster-city-20261208.webp"
   }
 ]

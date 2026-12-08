@@ -111,6 +111,9 @@ const prefixes: Record<string, string> = {
   'san-luis-obispo-county': 'SANLUISOBISPOCOUNTY',
   'napa': 'NAPA',
   'napa-county': 'NAPACOUNTY',
+  'foster-city': 'FOSTERCITY',
+  'redwood-city': 'REDWOODCITY',
+  'davis': 'DAVIS',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

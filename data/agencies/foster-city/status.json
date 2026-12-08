@@ -1,0 +1,29 @@
+{
+  "slug": "foster-city",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 12369,
+  "pending": [
+    "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+    "Approve photographs, biographies and branding before public launch.",
+    "Preserve the three continuing at-large representatives in every district result until the 2028 transition is completed.",
+    "Four distant duplicate address records are withheld; all accepted addresses agree between the adopted RP map and current city GIS."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

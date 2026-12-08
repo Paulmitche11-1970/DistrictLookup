@@ -1,0 +1,272 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.cityofdavis.org/city-hall/city-council/who-s-who",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official Yolo County results certified November 30, 2026 show Judy Ennis elected in District 1 with 4,272 votes and Gloria Partida reelected in District 4 with 4,501 votes. Ennis replaces Bapu Vaitla. Linda Deos, Donna Neville and Josh Chapman continue through 2028. Annual 2027 mayor and vice-mayor assignments are not assumed from 2026 titles. The current city election layer includes the April 2024 Promenade annexation assigned to District 5.",
+  "profileSources": [
+    {
+      "name": "Judy Ennis",
+      "url": "https://judyfordavis.com/about"
+    },
+    {
+      "name": "Linda Deos",
+      "url": "https://www.cityofdavis.org/city-hall/city-council/who-s-who"
+    },
+    {
+      "name": "Donna Neville",
+      "url": "https://www.cityofdavis.org/city-hall/city-council/who-s-who"
+    },
+    {
+      "name": "Gloria Partida",
+      "url": "https://www.cityofdavis.org/city-hall/city-council/who-s-who"
+    },
+    {
+      "name": "Josh Chapman",
+      "url": "https://www.cityofdavis.org/city-hall/city-council/who-s-who"
+    }
+  ],
+  "contactSource": "https://ace.yolocounty.gov/BusinessDirectoryII.aspx?lngBusinessCategoryID=23",
+  "supplementalRosterSources": [
+    "https://elections.yolocounty.gov/426/Official-Election-Results-for-the-Novemb",
+    "https://www.cityofdavis.org/city-hall/city-clerk/elections/november-3-2026-general-municipal-election",
+    "https://elections.yolocounty.gov/DocumentCenter/View/633/Unofficial-election-results?bidId="
+  ],
+  "electionSource": "https://elections.yolocounty.gov/426/Official-Election-Results-for-the-Novemb",
+  "selectedBoundarySource": "https://gis.cityofdavis.org/arcgis/rest/services/ElectionDistricts/MapServer/0",
+  "agencyComparisonSource": "https://gis.cityofdavis.org/arcgis/rest/services/ElectionDistricts/MapServer/0",
+  "boundaryPage": "https://www.cityofdavis.org/city-hall/city-clerk/city-council-districts/redistricting-2022",
+  "boundaryReview": "Use the current city-owned ElectionDistricts GIS layer. Districts 1–4 differ from archived RP geometry by an approximately 1.28-metre alignment; District 5 also includes the Promenade reorganization annexation effective April 2024, which the city assigns to District 5. The five polygons are valid and non-overlapping. County public address points are tested against this current city layer; the old RP exterior does not exclude the annexed area.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://gis.yolocounty.gov/ext/rest/services/Public/Addresses/MapServer/0",
+    "sourceFields": "OBJECTID,FULLADDRESS,UNIT,UNITTYPE,ADDRESSTYPE,PRIMARYAD,Post_Comm,Post_Code,Inc_Muni",
+    "sourceFetchedAt": "2026-12-07",
+    "sourceCount": 94979,
+    "acceptedCount": 31734,
+    "byDistrict": {
+      "3": 7387,
+      "4": 5952,
+      "2": 6223,
+      "5": 6263,
+      "1": 5909
+    },
+    "byCity": {
+      "Davis": 31733,
+      "West Sacramento": 1
+    },
+    "exclusions": {
+      "deduplicated": 4,
+      "distantOrCrossDistrictDuplicate": 28
+    },
+    "samples": [
+      {
+        "id": "davis-16449",
+        "label": "1001 Barkley St",
+        "city": "Davis",
+        "zip": "95616",
+        "lon": -121.77388893895696,
+        "lat": 38.55153662505284,
+        "district": "1"
+      },
+      {
+        "id": "davis-16076",
+        "label": "1 Parkside Dr",
+        "city": "Davis",
+        "zip": "95616",
+        "lon": -121.7544391842777,
+        "lat": 38.5509623480326,
+        "district": "2"
+      },
+      {
+        "id": "davis-14593",
+        "label": "1 Dickens Ter",
+        "city": "Davis",
+        "zip": "95616",
+        "lon": -121.7371232781519,
+        "lat": 38.548883901914955,
+        "district": "3"
+      },
+      {
+        "id": "davis-37911",
+        "label": "1 Outer Cir",
+        "city": "Davis",
+        "zip": "95618",
+        "lon": -121.7266179317072,
+        "lat": 38.55112423458803,
+        "district": "4"
+      },
+      {
+        "id": "davis-36068",
+        "label": "1000 Clark Ct",
+        "city": "Davis",
+        "zip": "95618",
+        "lon": -121.71693027877947,
+        "lat": 38.5442953941414,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "20074914a85da6574388b56a754124bc362b73ee7b766570cae6cba2e929dd31",
+    "method": "Yolo County public address points strictly inside exactly one current city council district. The April 2024 Promenade annexation is included in District 5. Ambiguous distant duplicate addresses are withheld; no owner or voter records are used."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "Current agency-owned GIS election districts",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.80857831416384,
+        "differenceM2": 8499.961614542372,
+        "hausdorffMeters": 1.2801545285038056
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.79446511385554,
+        "differenceM2": 9297.579577733773,
+        "hausdorffMeters": 1.279958194621109
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.72270722413283,
+        "differenceM2": 14004.568371865791,
+        "hausdorffMeters": 1.2798408259101255
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.82318195385477,
+        "differenceM2": 11245.58051021202,
+        "hausdorffMeters": 1.27962602719864
+      },
+      {
+        "district": "5",
+        "iouPercent": 95.41308718653366,
+        "differenceM2": 266829.57064805226,
+        "hausdorffMeters": 1102.2270046833032
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Yolo County",
+        "areaKm2": 26.156682844764187,
+        "bounds": [
+          -121.79395321322401,
+          38.53132484302177,
+          -121.67579019620894,
+          38.575560059342706
+        ]
+      }
+    ],
+    "excludedFeatures": []
+  },
+  "assets": [
+    {
+      "agency": "davis",
+      "id": "judy-ennis",
+      "path": "/portraits/davis/judy-ennis-20261208.webp",
+      "source": "https://judyfordavis.com/assets/campaign-7-C6V2Qa45.jpg",
+      "sourcePage": "https://judyfordavis.com/about",
+      "sourceSize": [
+        1600,
+        1143
+      ],
+      "crop": {
+        "left": 500,
+        "top": 205,
+        "width": 300,
+        "height": 400
+      }
+    },
+    {
+      "agency": "davis",
+      "id": "linda-deos",
+      "path": "/portraits/davis/linda-deos-20261208.webp",
+      "source": "https://lirp.cdn-website.com/a639e744/dms3rep/multi/opt/LD2020-19684e-1920w.jpeg",
+      "sourcePage": "https://www.deoslaw.com/linda-deos",
+      "sourceSize": [
+        1920,
+        2880
+      ],
+      "crop": null
+    },
+    {
+      "agency": "davis",
+      "id": "josh-chapman",
+      "path": "/portraits/davis/josh-chapman-20261208.webp",
+      "source": "https://theaggie.org/api/media/file/daviscouncilmembers_ci_Chapman_Courtesy_Jenny_Tan.jpg",
+      "sourcePage": "https://theaggie.org/2023/10/05/meet-the-davis-city-council",
+      "sourceSize": [
+        2983,
+        3921
+      ],
+      "crop": null
+    },
+    {
+      "agency": "davis",
+      "id": "donna-neville",
+      "path": "/portraits/davis/donna-neville-20261208.webp",
+      "source": "https://theaggie.org/api/media/file/daviscouncilmembers_ci_Neville_Courtesy_Jenny_Tan.jpg",
+      "sourcePage": "https://theaggie.org/2023/10/05/meet-the-davis-city-council",
+      "sourceSize": [
+        2896,
+        3786
+      ],
+      "crop": null
+    },
+    {
+      "agency": "davis",
+      "id": "gloria-partida",
+      "path": "/portraits/davis/gloria-partida-20261208.webp",
+      "source": "https://theaggie.org/api/media/file/daviscouncilmembers_ci_Gloria_Partida_Courtesy_Jenny_Tan.jpg",
+      "sourcePage": "https://theaggie.org/2023/10/05/meet-the-davis-city-council",
+      "sourceSize": [
+        3091,
+        4122
+      ],
+      "crop": null
+    },
+    {
+      "agency": "davis",
+      "id": "logo",
+      "path": "/branding/agencies/davis-20261208.webp",
+      "source": "https://documents.cityofdavis.org/Media/Default/Documents/PDF/ASD/Human-Resources/Personnel%20Rules.pdf",
+      "sourcePage": "https://www.cityofdavis.org/about-davis/history-symbols/highwheel-bicycle",
+      "sourceSize": [
+        684,
+        312
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+    "Approve photographs, biographies and branding before public launch.",
+    "Confirm Judy Ennis’s new official email and preferred portrait; interim constituent contact is the City Clerk’s office.",
+    "Replace the cropped Judy Ennis campaign photo and republished city portraits with the agency’s preferred originals if supplied.",
+    "Map date uses April 2024 as the annexation month; the exact effective day requires city confirmation."
+  ],
+  "portraitCredit": "Foster City agency portraits; Redwood City agency, university and campaign portraits; Davis city portraits credited to Jenny Tan as republished by The California Aggie, plus Linda Deos’s professional portrait and Judy Ennis’s campaign photograph. Exact URLs and crops retained; agency approval pending."
+}

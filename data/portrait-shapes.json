@@ -422,5 +422,17 @@
   "napa-county": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "foster-city": {
+    "ratio": 0.66711,
+    "imageCount": 5
+  },
+  "redwood-city": {
+    "ratio": 1,
+    "imageCount": 7
+  },
+  "davis": {
+    "ratio": 0.75646,
+    "imageCount": 5
   }
 }

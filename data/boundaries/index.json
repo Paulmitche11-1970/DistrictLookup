@@ -3542,9 +3542,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "City of Davis/Davis Final Submission Folder/Davis Final Approved Lines 2022.shp",
+      "source": "https://gis.cityofdavis.org/arcgis/rest/services/ElectionDistricts/MapServer/0",
       "shapefile": "Davis Final Approved Lines 2022.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use the current city-owned ElectionDistricts GIS layer. Districts 1–4 differ from archived RP geometry by an approximately 1.28-metre alignment; District 5 also includes the Promenade reorganization annexation effective April 2024, which the city assigns to District 5. The five polygons are valid and non-overlapping. County public address points are tested against this current city layer; the old RP exterior does not exclude the annexed area.",
       "districts": [
         "1",
         "2",
@@ -3555,15 +3555,21 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Confirm Judy Ennis’s new official email and preferred portrait; interim constituent contact is the City Clerk’s office.",
+        "Replace the cropped Judy Ennis campaign photo and republished city portraits with the agency’s preferred originals if supplied.",
+        "Map date uses April 2024 as the annexation month; the exact effective day requires city confirmation."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -121.79394,
-        38.53487,
-        -121.675777,
-        38.575555
+        -121.79395321322401,
+        38.53132484302177,
+        -121.67579019620894,
+        38.575560059342706
       ],
       "parts": {
         "1": 1,
@@ -3573,8 +3579,9 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "c5fbfaacee286bef0a86dff2d5b5979236091b43a759f9becb0fa7aeeab79018",
-      "compressedBytes": 6048
+      "mapSha256": "5fd7e6355f25b82d31df434a0a5c57cdcee686f396d1bf0ea854547c7d3cb2e7",
+      "compressedBytes": 13358,
+      "previousSource": "City of Davis/Davis Final Submission Folder/Davis Final Approved Lines 2022.shp"
     },
     {
       "id": "duarte",
@@ -3671,7 +3678,7 @@
       "mapAvailable": true,
       "source": "City of Foster City/Final Submission Folder/Foster City Adopted Map for San Mateo County/Final Shapefile/FC Final Map 2024.shp",
       "shapefile": "FC Final Map 2024.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Retain RP FC Final Map 2024, corresponding to Final Map B2 Live Edits adopted December 2, 2024. The city’s current Final Less Water GIS has tiny shared-edge overlaps and different shoreline/water extents. All 12,369 accepted county address points agree uniquely in both versions; no address assignment conflicts were found. The five adopted districts phase in over 2026 and 2028.",
       "districts": [
         "1",
         "2",
@@ -3682,9 +3689,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 6,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Preserve the three continuing at-large representatives in every district result until the 2028 transition is completed.",
+        "Four distant duplicate address records are withheld; all accepted addresses agree between the adopted RP map and current city GIS."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.287888,
@@ -3693,11 +3705,11 @@
         37.575879
       ],
       "parts": {
+        "1": 1,
         "2": 1,
-        "5": 1,
         "3": 1,
         "4": 1,
-        "1": 1
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "c352fe88d27dbd9759149e48014292acaf49a1a6b3aafe2833741459003c8f4d",
@@ -4335,7 +4347,7 @@
       "mapAvailable": true,
       "source": "City of Redwood City/Final Plan Folder/Redwood City Final Plan.shp",
       "shapefile": "Redwood City Final Plan.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Retain the adopted RP Redwood City Final Plan, corresponding to Plan C3 adopted February 28, 2022. The city’s current Council Election Districts FS v4 layer contains overlapping polygons and adjusted parcel/street/shoreline edges. Every accepted county address must agree uniquely in both versions; 11 disagreeing or overlapping points are withheld. A small Bay-water intersection with the generalized Alameda County polygon does not add Alameda addresses; the municipal footprint is not clipped to county generalization.",
       "districts": [
         "1",
         "2",
@@ -4348,9 +4360,15 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+        "Approve photographs, biographies and branding before public launch.",
+        "Eleven address points are withheld where current city GIS disagrees with the adopted RP plan or contains overlapping districts.",
+        "Replace cropped campaign photos with preferred official portraits if supplied by the city.",
+        "City GIS and RP differ along shoreline, parcel and street edges; all accepted addresses agree uniquely in both maps."
+      ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2227",
       "bounds": [
         -122.29088271556616,
@@ -4359,13 +4377,13 @@
         37.57020042536261
       ],
       "parts": {
-        "7": 1,
         "1": 1,
         "2": 1,
+        "3": 1,
+        "4": 1,
         "5": 1,
         "6": 1,
-        "3": 1,
-        "4": 1
+        "7": 1
       },
       "overlaps": [],
       "mapSha256": "218f0d744e316832c9408edb03d2cdd38771f7951055f44d34c3a1595be17f6f",

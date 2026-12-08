@@ -1,0 +1,30 @@
+{
+  "slug": "redwood-city",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 25472,
+  "pending": [
+    "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+    "Approve photographs, biographies and branding before public launch.",
+    "Eleven address points are withheld where current city GIS disagrees with the adopted RP plan or contains overlapping districts.",
+    "Replace cropped campaign photos with preferred official portraits if supplied by the city.",
+    "City GIS and RP differ along shoreline, parcel and street edges; all accepted addresses agree uniquely in both maps."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

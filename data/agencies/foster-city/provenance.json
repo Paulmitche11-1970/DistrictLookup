@@ -1,0 +1,267 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.fostercity.org/228/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified December 3, 2026 results elect Art Kiesel in District 1 and Stacy Jimenez in District 2. Suzy Niederhofer, Patrick Sullivan and Phoebe Venkat retain their 2024 at-large seats through 2028. Phoebe’s unsuccessful District 1 candidacy does not end her continuing at-large term. Districts 3, 4 and 5 first elect their own members in 2028. Annual mayor and vice-mayor titles are not assumed for 2027.",
+  "profileSources": [
+    {
+      "name": "Art Kiesel",
+      "url": "https://www.fostercity.org/1228/Art-Kiesel"
+    },
+    {
+      "name": "Stacy Jimenez",
+      "url": "https://www.fostercity.org/1231/Stacy-Jimenez"
+    },
+    {
+      "name": "Suzy Niederhofer",
+      "url": "https://www.fostercity.org/1230/Suzy-Niederhofer"
+    },
+    {
+      "name": "Patrick Sullivan",
+      "url": "https://www.fostercity.org/1232/Patrick-Sullivan"
+    },
+    {
+      "name": "Phoebe Venkat",
+      "url": "https://www.fostercity.org/1233/Phoebe-Venkat"
+    }
+  ],
+  "contactSource": "https://www.fostercity.org/359/City-Clerk",
+  "supplementalRosterSources": [
+    "https://smcacre.gov/elections/november-3-2026-election-results",
+    "https://smcacre.gov/elections/city-offices",
+    "https://smcacre.gov/elections/city-clerks-within-san-mateo-county"
+  ],
+  "electionSource": "https://smcacre.gov/elections/november-3-2026-election-results",
+  "selectedBoundarySource": "City of Foster City/Final Submission Folder/Foster City Adopted Map for San Mateo County/Final Shapefile/FC Final Map 2024.shp",
+  "agencyComparisonSource": "https://services7.arcgis.com/CYn8XGt0yVlPlS5X/arcgis/rest/services/Foster_City_Election_Districts_-_Final_Less_Water/FeatureServer/0",
+  "boundaryPage": "https://www.fostercity.org/195/District-Elections",
+  "boundaryReview": "Retain RP FC Final Map 2024, corresponding to Final Map B2 Live Edits adopted December 2, 2024. The city’s current Final Less Water GIS has tiny shared-edge overlaps and different shoreline/water extents. All 12,369 accepted county address points agree uniquely in both versions; no address assignment conflicts were found. The five adopted districts phase in over 2026 and 2028.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceFetchedAt": "2026-12-06",
+    "sourceCount": 270948,
+    "acceptedCount": 12369,
+    "byDistrict": {
+      "2": 2424,
+      "5": 2411,
+      "3": 2394,
+      "1": 2671,
+      "4": 2469
+    },
+    "byCity": {
+      "Foster City": 12369
+    },
+    "exclusions": {
+      "missingOrAmbiguousAddress": 2,
+      "deduplicated": 1056,
+      "distantOrCrossDistrictDuplicate": 4
+    },
+    "samples": [
+      {
+        "id": "foster-city-53881",
+        "label": "100 Barkentine St",
+        "city": "Foster City",
+        "zip": "94404",
+        "lon": -122.26033345703718,
+        "lat": 37.55217798696389,
+        "district": "1"
+      },
+      {
+        "id": "foster-city-144448",
+        "label": "1 Binnacle Ln",
+        "city": "Foster City",
+        "zip": "94404",
+        "lon": -122.2638408481711,
+        "lat": 37.535790304984346,
+        "district": "2"
+      },
+      {
+        "id": "foster-city-173043",
+        "label": "1 Plaza View Ln",
+        "city": "Foster City",
+        "zip": "94404",
+        "lon": -122.27033866706785,
+        "lat": 37.56511563865805,
+        "district": "3"
+      },
+      {
+        "id": "foster-city-108722",
+        "label": "100 Bonita Ln",
+        "city": "Foster City",
+        "zip": "94404",
+        "lon": -122.25049282457846,
+        "lat": 37.5579296190877,
+        "district": "4"
+      },
+      {
+        "id": "foster-city-163612",
+        "label": "1 Commons Ln",
+        "city": "Foster City",
+        "zip": "94404",
+        "lon": -122.27857854040441,
+        "lat": 37.556234700288485,
+        "district": "5"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "08e7e10ccb67c80dbbf84b093f7627353ba60f3d8ad18c4d1d3087be347cb9c3",
+    "method": "County public address points inside exactly one adopted final-plan district. Where an agency publishes parcel-adjusted GIS, require matching single-district assignment in both maps. Exclude ambiguous address duplicates and address ranges."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "RP archived adopted final submission",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 91.27181846544788,
+        "differenceM2": 155982.19290717773,
+        "hausdorffMeters": 142.31548023148582
+      },
+      {
+        "district": "2",
+        "iouPercent": 93.3198879545002,
+        "differenceM2": 156123.44918915775,
+        "hausdorffMeters": 178.73098607131064
+      },
+      {
+        "district": "3",
+        "iouPercent": 97.97413215506019,
+        "differenceM2": 28440.412310663458,
+        "hausdorffMeters": 29.26629983761594
+      },
+      {
+        "district": "4",
+        "iouPercent": 55.59206513587133,
+        "differenceM2": 2370533.4676558604,
+        "hausdorffMeters": 479.57408390016326
+      },
+      {
+        "district": "5",
+        "iouPercent": 96.44743247139208,
+        "differenceM2": 97134.11423682005,
+        "hausdorffMeters": 316.3880986637243
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "San Mateo County",
+        "areaKm2": 11.079991185829199,
+        "bounds": [
+          -122.287888,
+          37.533119,
+          -122.244598,
+          37.575879
+        ]
+      }
+    ],
+    "excludedFeatures": [],
+    "comparisonSource": "Current agency-owned GIS"
+  },
+  "assets": [
+    {
+      "agency": "foster-city",
+      "id": "art-kiesel",
+      "path": "/portraits/foster-city/art-kiesel-20261208.webp",
+      "source": "https://www.fostercity.org/ImageRepository/Document?documentID=3819",
+      "sourcePage": "https://www.fostercity.org/1228/Art-Kiesel",
+      "sourceSize": [
+        300,
+        450
+      ],
+      "crop": null
+    },
+    {
+      "agency": "foster-city",
+      "id": "stacy-jimenez",
+      "path": "/portraits/foster-city/stacy-jimenez-20261208.webp",
+      "source": "https://www.fostercity.org/ImageRepository/Document?documentID=3822",
+      "sourcePage": "https://www.fostercity.org/1231/Stacy-Jimenez",
+      "sourceSize": [
+        300,
+        450
+      ],
+      "crop": null
+    },
+    {
+      "agency": "foster-city",
+      "id": "suzy-niederhofer",
+      "path": "/portraits/foster-city/suzy-niederhofer-20261208.webp",
+      "source": "https://www.fostercity.org/ImageRepository/Document?documentID=3821",
+      "sourcePage": "https://www.fostercity.org/1230/Suzy-Niederhofer",
+      "sourceSize": [
+        301,
+        450
+      ],
+      "crop": null
+    },
+    {
+      "agency": "foster-city",
+      "id": "patrick-sullivan",
+      "path": "/portraits/foster-city/patrick-sullivan-20261208.webp",
+      "source": "https://www.fostercity.org/ImageRepository/Document?documentID=3823",
+      "sourcePage": "https://www.fostercity.org/1232/Patrick-Sullivan",
+      "sourceSize": [
+        300,
+        450
+      ],
+      "crop": null
+    },
+    {
+      "agency": "foster-city",
+      "id": "phoebe-venkat",
+      "path": "/portraits/foster-city/phoebe-venkat-20261208.webp",
+      "source": "https://www.fostercity.org/ImageRepository/Document?documentID=3825",
+      "sourcePage": "https://www.fostercity.org/1233/Phoebe-Venkat",
+      "sourceSize": [
+        300,
+        450
+      ],
+      "crop": null
+    },
+    {
+      "agency": "foster-city",
+      "id": "logo",
+      "path": "/branding/agencies/foster-city-20261208.webp",
+      "source": "https://fostercity.maps.arcgis.com/sharing/rest/portals/CYn8XGt0yVlPlS5X/resources/thumbnail1572288316776.png",
+      "sourcePage": "https://fostercity.maps.arcgis.com/",
+      "sourceSize": [
+        65,
+        65
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the 2027 mayor/vice-mayor selection.",
+    "Approve photographs, biographies and branding before public launch.",
+    "Preserve the three continuing at-large representatives in every district result until the 2028 transition is completed.",
+    "Four distant duplicate address records are withheld; all accepted addresses agree between the adopted RP map and current city GIS."
+  ],
+  "portraitCredit": "Foster City agency portraits; Redwood City agency, university and campaign portraits; Davis city portraits credited to Jenny Tan as republished by The California Aggie, plus Linda Deos’s professional portrait and Judy Ennis’s campaign photograph. Exact URLs and crops retained; agency approval pending."
+}
