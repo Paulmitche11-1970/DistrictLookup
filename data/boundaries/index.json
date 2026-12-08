@@ -5271,11 +5271,11 @@
       "name": "City of Costa Mesa",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The six county election-district polygons are compared with the adopted NDC Map 115 displayed by the city’s redistricting website, adopted March 15, 2022. Polygon intersection-over-union is 98.27–99.25 percent; differences follow shifted edges. Four conflicting address points are withheld. All accepted addresses agree with the adopted map. Valid, non-overlapping district polygons retain the adopted city exterior.",
       "districts": [
         "1",
         "2",
@@ -5288,10 +5288,15 @@
       "sourceRecords": 6,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch.",
+        "Confirm the District 1 replacement or vacancy handling after Mike Buley becomes mayor.",
+        "Confirm official city emails for Cara Stewart, Angely Andrade Vallarta and Kelly Brown; campaign emails are not used.",
+        "Review four address points withheld because Registrar and adopted-map assignments disagree.",
+        "Approve higher-resolution official portraits for Mike Buley, Loren Gameros and Jeff Pettis."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -5959,11 +5964,11 @@
       "name": "City of San Clemente",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Four county election-district polygons are compared with the city-owned Election_Districts2 GIS layer linked from the current district election page and the amended Map 120 adopted May 7, 2024. Most exterior differences are coastal water strips. Three apartment points at 266 Avenida Victoria differ between sources, and a fourth point at 613 Avenida Victoria is outside the county map. All four points are withheld pending agency review. All accepted addresses agree with both sources. The selected polygons are valid and non-overlapping.",
       "districts": [
         "1",
         "2",
@@ -5974,10 +5979,14 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch.",
+        "Confirm Steve Camp’s official city email; council office contact is provided.",
+        "Review three apartment addresses at 266 Avenida Victoria with conflicting district assignments and one exterior-only point at 613 Avenida Victoria; all four are withheld.",
+        "Approve higher-resolution portraits for continuing members; the available official budget portraits are 297 × 371 pixels."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -6176,11 +6185,11 @@
       "name": "City of Westminster",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The four county election-district polygons are compared with adopted Map 402 from the city’s consultant webmap and March 23, 2022 adoption record. The alternative five-district plan is excluded. Polygon intersection-over-union is 98.37–99.17 percent. One conflicting accepted-candidate address is withheld; all accepted addresses agree with the adopted map. Four districts and one citywide mayor are retained.",
       "districts": [
         "1",
         "2",
@@ -6191,10 +6200,15 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch.",
+        "Confirm the District 2 replacement or vacancy handling after Carlos Manzo becomes mayor.",
+        "Confirm David Johnson’s city email; his school district email is not used for the city office.",
+        "Review the one address withheld because Registrar and adopted-map assignments disagree.",
+        "Approve the official NamQuan Nguyen portrait reproduced by Council Brief and David Johnson’s school-district portrait for city use."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,

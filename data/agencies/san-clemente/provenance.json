@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.sanclemente.gov/159/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 25 results elect Victor Cabral to the citywide mayor’s two-year term, Steve Camp in District 1 and Steve Knoblock in District 2 to four-year terms. Rick Loeffler (District 3) and Zhen Wu (District 4) continue through November 2028. December 8 council packet confirms the incoming composition. The former rotating mayor title does not make Loeffler an at-large representative.",
+  "profileSources": [
+    {
+      "name": "Victor Cabral",
+      "url": "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_12082026-1637?packet=true"
+    },
+    {
+      "name": "Steve Camp",
+      "url": "https://campforcitycouncil.com/"
+    },
+    {
+      "name": "Steve Knoblock",
+      "url": "https://www.sanclemente.gov/159/City-Council"
+    },
+    {
+      "name": "Rick Loeffler",
+      "url": "https://www.sanclemente.gov/268/Candidate-Officeholders-Campaign-Financi"
+    },
+    {
+      "name": "Zhen Wu",
+      "url": "https://static1.squarespace.com/static/587121d0ebbd1ae2e3a080b3/t/6791c3374cdea4624b92b4e9/1737605953125/OCCOG%2BJanuary%2B2025%2BBoard%2BPacket.pdf#page=36"
+    }
+  ],
+  "contactSource": "https://www.sanclemente.gov/185/City-Clerk",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+    "https://www.sanclemente.gov/268/Candidate-Officeholders-Campaign-Financi",
+    "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_05192026-1579?packet=true#page=9",
+    "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_12082026-1637?packet=true"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+  "agencyComparisonSource": "https://services3.arcgis.com/x68DaqVkReQwi0Vd/arcgis/rest/services/Election_Districts2/FeatureServer/0",
+  "boundaryPage": "https://www.sanclemente.gov/266/Information-Regarding-District-Elections",
+  "boundaryReview": "Four county election-district polygons are compared with the city-owned Election_Districts2 GIS layer linked from the current district election page and the amended Map 120 adopted May 7, 2024. Most exterior differences are coastal water strips. Three apartment points at 266 Avenida Victoria differ between sources, and a fourth point at 613 Avenida Victoria is outside the county map. All four points are withheld pending agency review. All accepted addresses agree with both sources. The selected polygons are valid and non-overlapping.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned.",
+    "overlaps": [],
+    "valid": true,
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 30488,
+    "byDistrict": {
+      "2": 6895,
+      "1": 5955,
+      "4": 7413,
+      "3": 10225
+    },
+    "exclusions": {
+      "deduplicated": 0,
+      "sourceDisagreement": 3
+    },
+    "sha256": "99ac50d6bff71c0eae40a88e935af98ad5153558cb12fc2754f07733acbbcae7",
+    "samples": [
+      {
+        "label": "1 Avenida Fortuna",
+        "city": "San Clemente",
+        "zip": "92673",
+        "lon": -117.6372938,
+        "lat": 33.4699239,
+        "district": "1",
+        "id": "770e8b87e4d1cfd99c7e"
+      },
+      {
+        "label": "1 Albergar St",
+        "city": "San Clemente",
+        "zip": "92672",
+        "lon": -117.593916,
+        "lat": 33.4438102,
+        "district": "2",
+        "id": "90562363f4108e72bdb9"
+      },
+      {
+        "label": "1 Senda De La Playa",
+        "city": "San Clemente",
+        "zip": "92672",
+        "lon": -117.6328993,
+        "lat": 33.4317448,
+        "district": "3",
+        "id": "483d816b5c7be7a84a53"
+      },
+      {
+        "label": "1 Calle Ameno",
+        "city": "San Clemente",
+        "zip": "92672",
+        "lon": -117.5969913,
+        "lat": 33.4301128,
+        "district": "4",
+        "id": "cb96f950a121f31221df"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "613 AVENIDA VICTORIA    ",
+      "lon": -117.6233239,
+      "lat": 33.417914,
+      "countyDistricts": [],
+      "agencyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "266 AVENIDA VICTORIA  APT  C",
+      "lon": -117.6164853,
+      "lat": 33.4223405,
+      "countyDistricts": [
+        "3"
+      ],
+      "agencyDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "266 AVENIDA VICTORIA  APT  A",
+      "lon": -117.6164274,
+      "lat": 33.422439,
+      "countyDistricts": [
+        "3"
+      ],
+      "agencyDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "266 AVENIDA VICTORIA  APT  D",
+      "lon": -117.6164596,
+      "lat": 33.4223888,
+      "countyDistricts": [
+        "3"
+      ],
+      "agencyDistricts": [
+        "4"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selectedSource": "Orange County City_Subdistrict.zip",
+    "comparisonSource": "https://services3.arcgis.com/x68DaqVkReQwi0Vd/arcgis/rest/services/Election_Districts2/FeatureServer/0",
+    "agencyPage": "https://www.sanclemente.gov/266/Information-Regarding-District-Elections",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.5632135321173,
+        "differenceM2": 61212.45867867183,
+        "hausdorffMeters": 133.68762586429074
+      },
+      {
+        "district": "2",
+        "iouPercent": 98.8866656415616,
+        "differenceM2": 178468.29139758824,
+        "hausdorffMeters": 136.47275543884476
+      },
+      {
+        "district": "3",
+        "iouPercent": 87.33313001440526,
+        "differenceM2": 1006589.0071823936,
+        "hausdorffMeters": 352.0542574935158
+      },
+      {
+        "district": "4",
+        "iouPercent": 89.77505049177975,
+        "differenceM2": 1201272.157174459,
+        "hausdorffMeters": 434.695315534266
+      }
+    ],
+    "adoptionDate": "2024-05-07",
+    "adoptedMap": "Map 120 as amended by Ordinance 1775",
+    "withheldSourceConflicts": 4
+  },
+  "assets": [
+    {
+      "agency": "san-clemente",
+      "id": "rick-loeffler",
+      "path": "/portraits/san-clemente/rick-loeffler.webp",
+      "source": "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_05262026-1582?packet=true#page=36",
+      "sourceSize": [
+        297,
+        371
+      ],
+      "note": "Original embedded city portrait, PDF page 36; no resampling during extraction."
+    },
+    {
+      "agency": "san-clemente",
+      "id": "steve-knoblock",
+      "path": "/portraits/san-clemente/steve-knoblock.webp",
+      "source": "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_05262026-1582?packet=true#page=36",
+      "sourceSize": [
+        297,
+        371
+      ],
+      "note": "Original embedded city portrait, PDF page 36; no resampling during extraction."
+    },
+    {
+      "agency": "san-clemente",
+      "id": "victor-cabral",
+      "path": "/portraits/san-clemente/victor-cabral.webp",
+      "source": "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_05262026-1582?packet=true#page=36",
+      "sourceSize": [
+        297,
+        371
+      ],
+      "note": "Original embedded city portrait, PDF page 36; no resampling during extraction."
+    },
+    {
+      "agency": "san-clemente",
+      "id": "zhen-wu",
+      "path": "/portraits/san-clemente/zhen-wu.webp",
+      "source": "https://www.sanclemente.gov/AgendaCenter/ViewFile/Agenda/_05262026-1582?packet=true#page=36",
+      "sourceSize": [
+        297,
+        371
+      ],
+      "note": "Original embedded city portrait, PDF page 36; no resampling during extraction."
+    },
+    {
+      "agency": "san-clemente",
+      "id": "steve-camp",
+      "path": "/portraits/san-clemente/steve-camp.webp",
+      "source": "https://campforcitycouncil.com/images/headshot.jpg",
+      "sourcePage": "https://campforcitycouncil.com/",
+      "sourceSize": [
+        2451,
+        3277
+      ]
+    },
+    {
+      "agency": "san-clemente",
+      "id": "logo",
+      "path": "/branding/agencies/san-clemente.webp",
+      "source": "https://sanclementeca.maps.arcgis.com/sharing/rest/content/items/7e41404cc9b342dc85958b210441d6cd/resources/media/instantAppsConfigPanel_1760636779883_City-Seal_-_Color-_Transparent.png",
+      "sourcePage": "https://www.sanclemente.gov/266/Information-Regarding-District-Elections",
+      "sourceSize": [
+        355,
+        363
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch.",
+    "Confirm Steve Camp’s official city email; council office contact is provided.",
+    "Review three apartment addresses at 266 Avenida Victoria with conflicting district assignments and one exterior-only point at 613 Avenida Victoria; all four are withheld.",
+    "Approve higher-resolution portraits for continuing members; the available official budget portraits are 297 × 371 pixels."
+  ],
+  "portraitCredit": "Source credits and dimensions are recorded for each image. Some official portraits are reproduced from Council Brief because direct city image endpoints were unavailable. Campaign portraits are interim images for agency review."
+}

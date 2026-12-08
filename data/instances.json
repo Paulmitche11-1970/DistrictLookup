@@ -2229,5 +2229,74 @@
     "previewDirectory": "/design-previews/vista",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "san-clemente",
+    "name": "City of San Clemente",
+    "shortName": "San Clemente",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/san-clemente",
+    "bounds": [
+      -117.67628937536853,
+      33.37694101841353,
+      -117.56117691370929,
+      33.50084355932182
+    ],
+    "logo": "/branding/agencies/san-clemente.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Avenida Fortuna",
+    "addressNote": "Search addresses within San Clemente boundaries.",
+    "previewDirectory": "/design-previews/san-clemente",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "costa-mesa",
+    "name": "City of Costa Mesa",
+    "shortName": "Costa Mesa",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/costa-mesa",
+    "bounds": [
+      -117.96472644664141,
+      33.61512294809295,
+      -117.85398200262699,
+      33.71209276782127
+    ],
+    "logo": "/branding/agencies/costa-mesa.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 S Coast Dr",
+    "addressNote": "Search addresses within Costa Mesa boundaries.",
+    "previewDirectory": "/design-previews/costa-mesa",
+    "districtCount": 6,
+    "officialCount": 6
+  },
+  {
+    "id": "westminster",
+    "name": "City of Westminster",
+    "shortName": "Westminster",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/westminster",
+    "bounds": [
+      -118.05333164802808,
+      33.70990365383179,
+      -117.93462930199952,
+      33.78409854898307
+    ],
+    "logo": "/branding/agencies/westminster.webp",
+    "addressMode": "local",
+    "sampleAddress": "13010 Zuni Pl",
+    "addressNote": "Search addresses within Westminster boundaries.",
+    "previewDirectory": "/design-previews/westminster",
+    "districtCount": 4,
+    "officialCount": 4
   }
 ]

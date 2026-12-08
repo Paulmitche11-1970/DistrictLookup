@@ -1,0 +1,314 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.westminster-ca.gov/government/mayor-and-city-council-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 25 results elect Carlos Manzo mayor, David Johnson in District 1 and NamQuan Nguyen in District 4. Mark Nguyen (District 3) continues through 2028. Manzo moves from District 2 to mayor, creating a vacancy in the incoming council; no successor is verified. Chi Charlie Nguyen and Amy Phan West are excluded from the incoming roster.",
+  "profileSources": [
+    {
+      "name": "Carlos Manzo",
+      "url": "https://www.westminster-ca.gov/government/mayor-and-city-council-members/council-member-carlos-manzo-district-2"
+    },
+    {
+      "name": "David Johnson",
+      "url": "https://www.wsdk8.us/aboutboard-of-education/board-of-trustees"
+    },
+    {
+      "name": "Vacant",
+      "url": "https://www.westminster-ca.gov/government/mayor-and-city-council-members"
+    },
+    {
+      "name": "Mark Nguyen",
+      "url": "https://www.westminster-ca.gov/government/mayor-and-city-council-members/council-member-mark-nguyen-district-3"
+    },
+    {
+      "name": "NamQuan Nguyen",
+      "url": "https://www.westminster-ca.gov/government/mayor-and-city-council-members/vice-mayor-namquan-nguyen-district-4"
+    }
+  ],
+  "contactSource": "https://www.westminster-ca.gov/government/mayor-and-city-council-members/council-member-mark-nguyen-district-3",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+    "https://westminsterca.legistar.com/DepartmentDetail.aspx?G=2D721B41-D6CA-4217-B024-33FD740B8F7E&GUID=D1871A77-BC22-4E49-96BE-E58B58FBBBED&ID=31775",
+    "https://orangecountytribune.com/2026/12/04/manzo-to-be-sworn-in-as-mayor/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+  "agencyComparisonSource": "https://www.arcgis.com/home/item.html?id=4c94eae5f33a4dd6833d4844e3968564",
+  "boundaryPage": "https://www.westminster-ca.gov/departments/city-clerk/election-and-voter-services",
+  "boundaryReview": "The four county election-district polygons are compared with adopted Map 402 from the city’s consultant webmap and March 23, 2022 adoption record. The alternative five-district plan is excluded. Polygon intersection-over-union is 98.37–99.17 percent. One conflicting accepted-candidate address is withheld; all accepted addresses agree with the adopted map. Four districts and one citywide mayor are retained.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned.",
+    "overlaps": [],
+    "valid": true,
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 33140,
+    "byDistrict": {
+      "2": 8868,
+      "4": 8717,
+      "1": 8126,
+      "3": 7429
+    },
+    "exclusions": {
+      "deduplicated": 0,
+      "sourceDisagreement": 1
+    },
+    "sha256": "488fa89c4991aa99aa5a5c956a2b9d007fded8ed8d58e35c5b1728ca282b7d94",
+    "samples": [
+      {
+        "label": "13010 Zuni Pl",
+        "city": "Westminster",
+        "zip": "92683",
+        "lon": -118.0167932,
+        "lat": 33.7736958,
+        "district": "1",
+        "id": "21d3d5819119ad3a9714"
+      },
+      {
+        "label": "10 French Ct",
+        "city": "Westminster",
+        "zip": "92683",
+        "lon": -118.0101663,
+        "lat": 33.7576544,
+        "district": "2",
+        "id": "65fa6336e330ab3af9a9"
+      },
+      {
+        "label": "13501 Jefferson St",
+        "city": "Westminster",
+        "zip": "92683",
+        "lon": -117.9849557,
+        "lat": 33.7663791,
+        "district": "3",
+        "id": "78b6a210ba020e76cdb7"
+      },
+      {
+        "label": "10 Sorbonne St",
+        "city": "Westminster",
+        "zip": "92683",
+        "lon": -117.9684178,
+        "lat": 33.7474991,
+        "district": "4",
+        "id": "b27673c7e77f750819d6"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "address": "15022 PACIFIC ST    129",
+      "city": "1-WS-1",
+      "unit": "129",
+      "lon": -117.9908372,
+      "lat": 33.7443578,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15022 PACIFIC ST    127",
+      "city": "1-WS-1",
+      "unit": "127",
+      "lon": -117.9908238,
+      "lat": 33.7444818,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15022 PACIFIC ST    131",
+      "city": "1-WS-1",
+      "unit": "131",
+      "lon": -117.9908378,
+      "lat": 33.7443233,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15022 PACIFIC ST    227",
+      "city": "1-WS-1",
+      "unit": "227",
+      "lon": -117.9908249,
+      "lat": 33.744463,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15022 PACIFIC ST    128",
+      "city": "1-WS-1",
+      "unit": "128",
+      "lon": -117.9908365,
+      "lat": 33.7443934,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15022 PACIFIC ST    133",
+      "city": "1-WS-1",
+      "unit": "133",
+      "lon": -117.9908358,
+      "lat": 33.7442911,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15122 BEACH BLVD    ",
+      "city": "1-WS-2",
+      "unit": null,
+      "lon": -117.9892262,
+      "lat": 33.7427994,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15086 BEACH BLVD    ",
+      "city": "1-WS-2",
+      "unit": null,
+      "lon": -117.9892209,
+      "lat": 33.7433785,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15022 BEACH BLVD    ",
+      "city": "1-WS-2",
+      "unit": null,
+      "lon": -117.9892496,
+      "lat": 33.7444238,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15132 BEACH BLVD    ",
+      "city": "1-WS-2",
+      "unit": null,
+      "lon": -117.9892082,
+      "lat": 33.742589,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "15002 BEACH BLVD    ",
+      "city": "1-WS-2",
+      "unit": null,
+      "lon": -117.9892532,
+      "lat": 33.7443444,
+      "cityDistrict": "2",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "14603 COLONIAL DR    ",
+      "city": "WESTMINSTER",
+      "unit": null,
+      "lon": -117.9766103,
+      "lat": 33.7506452,
+      "cityDistrict": "outside",
+      "countyDistrict": "3"
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "Orange County City_Subdistrict.zip",
+    "comparisonItem": "4c94eae5f33a4dd6833d4844e3968564",
+    "comparisonLayer": "Adopted Four-District Map",
+    "field": "DISTRICT",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 98.88073053977985,
+        "differenceM2": 77430.96575334165,
+        "hausdorffMeters": 42.261600639876235
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.17082108403166,
+        "differenceM2": 62608.25292931274,
+        "hausdorffMeters": 19.653766685074327
+      },
+      {
+        "district": "3",
+        "iouPercent": 98.37202649312191,
+        "differenceM2": 102436.56349816483,
+        "hausdorffMeters": 16.46988581451487
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.16965282904654,
+        "differenceM2": 45028.474527230275,
+        "hausdorffMeters": 17.220627353741186
+      }
+    ],
+    "overlaps": [],
+    "checkedAt": "2026-12-08"
+  },
+  "assets": [
+    {
+      "agency": "westminster",
+      "id": "carlos-manzo",
+      "path": "/portraits/westminster/carlos-manzo.webp",
+      "source": "https://streamline.imgix.net/1cca8323-3187-498c-8b25-aaba2dd01e48/a70f947f-3317-4b50-827c-27c024afc7ec/C._Manzo_2025.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=10e86c3a115ed3549608760d8050bf0a",
+      "sourcePage": "https://www.ocvector.org/carlos-manzo",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "westminster",
+      "id": "mark-nguyen",
+      "path": "/portraits/westminster/mark-nguyen.webp",
+      "source": "https://streamline.imgix.net/7bef5bd2-e640-447e-9d5b-d39f4b949a52/e25c8600-9854-458a-895b-a58c1faceb41/4.%201K8A8441%20website.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=f301103643f2e149685a64fdb7031849",
+      "sourcePage": "https://www.midwaycitysanitaryca.gov/mark-nguyen",
+      "sourceSize": [
+        1615,
+        2000
+      ]
+    },
+    {
+      "agency": "westminster",
+      "id": "david-johnson",
+      "path": "/portraits/westminster/david-johnson.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1763136907/ztqe86bzatqihfqaoxaf/JohnsonDavidCrop.jpg",
+      "sourcePage": "https://www.wsdk8.us/aboutboard-of-education/board-of-trustees",
+      "sourceSize": [
+        600,
+        636
+      ]
+    },
+    {
+      "agency": "westminster",
+      "id": "namquan-nguyen",
+      "path": "/portraits/westminster/namquan-nguyen.webp",
+      "source": "https://councilbrief.com/brand/photos/westminster-namquan-nguyen.jpg",
+      "sourcePage": "https://councilbrief.com/westminster/council/namquan-nguyen/",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "westminster",
+      "id": "logo",
+      "path": "/branding/agencies/westminster.webp",
+      "source": "https://www.governmentjobs.com/AgencyPages/westminster/agencyImages/download/Westminster%20CA%20Logo%20Compressed.JPG",
+      "sourcePage": "https://www.governmentjobs.com/careers/westminster/privacypolicy",
+      "sourceSize": [
+        336,
+        336
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch.",
+    "Confirm the District 2 replacement or vacancy handling after Carlos Manzo becomes mayor.",
+    "Confirm David Johnson’s city email; his school district email is not used for the city office.",
+    "Review the one address withheld because Registrar and adopted-map assignments disagree.",
+    "Approve the official NamQuan Nguyen portrait reproduced by Council Brief and David Johnson’s school-district portrait for city use."
+  ],
+  "portraitCredit": "Source credits and dimensions are recorded for each image. Some official portraits are reproduced from Council Brief because direct city image endpoints were unavailable. Campaign portraits are interim images for agency review."
+}

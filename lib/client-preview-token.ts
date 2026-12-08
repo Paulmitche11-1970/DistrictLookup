@@ -105,6 +105,9 @@ const prefixes: Record<string, string> = {
   'national-city': 'NATIONALCITY',
   'solana-beach': 'SOLANABEACH',
   'vista': 'VISTA',
+  'san-clemente': 'SANCLEMENTE',
+  'costa-mesa': 'COSTAMESA',
+  'westminster': 'WESTMINSTER',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -1,0 +1,30 @@
+{
+  "slug": "san-clemente",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 30488,
+  "pending": [
+    "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch.",
+    "Confirm Steve Camp’s official city email; council office contact is provided.",
+    "Review three apartment addresses at 266 Avenida Victoria with conflicting district assignments and one exterior-only point at 613 Avenida Victoria; all four are withheld.",
+    "Approve higher-resolution portraits for continuing members; the available official budget portraits are 297 × 371 pixels."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

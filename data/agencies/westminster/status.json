@@ -1,0 +1,31 @@
+{
+  "slug": "westminster",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 1,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 4,
+  "portraitCount": 4,
+  "missingPortraits": [],
+  "addressCount": 33140,
+  "pending": [
+    "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch.",
+    "Confirm the District 2 replacement or vacancy handling after Carlos Manzo becomes mayor.",
+    "Confirm David Johnson’s city email; his school district email is not used for the city office.",
+    "Review the one address withheld because Registrar and adopted-map assignments disagree.",
+    "Approve the official NamQuan Nguyen portrait reproduced by Council Brief and David Johnson’s school-district portrait for city use."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

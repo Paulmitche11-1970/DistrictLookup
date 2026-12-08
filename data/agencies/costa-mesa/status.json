@@ -1,0 +1,31 @@
+{
+  "slug": "costa-mesa",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 1,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 6,
+  "officialCount": 6,
+  "portraitCount": 6,
+  "missingPortraits": [],
+  "addressCount": 33458,
+  "pending": [
+    "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch.",
+    "Confirm the District 1 replacement or vacancy handling after Mike Buley becomes mayor.",
+    "Confirm official city emails for Cara Stewart, Angely Andrade Vallarta and Kelly Brown; campaign emails are not used.",
+    "Review four address points withheld because Registrar and adopted-map assignments disagree.",
+    "Approve higher-resolution official portraits for Mike Buley, Loren Gameros and Jeff Pettis."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

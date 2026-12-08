@@ -1240,5 +1240,32 @@
     "status": "in-progress",
     "website": "https://www.vista.gov",
     "logo": "/branding/agencies/vista.webp"
+  },
+  {
+    "id": "san-clemente",
+    "name": "City of San Clemente",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.sanclemente.gov",
+    "logo": "/branding/agencies/san-clemente.webp"
+  },
+  {
+    "id": "costa-mesa",
+    "name": "City of Costa Mesa",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.costamesaca.gov",
+    "logo": "/branding/agencies/costa-mesa.webp"
+  },
+  {
+    "id": "westminster",
+    "name": "City of Westminster",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.westminster-ca.gov",
+    "logo": "/branding/agencies/westminster.webp"
   }
 ]

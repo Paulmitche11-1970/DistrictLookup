@@ -1,0 +1,306 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.costamesaca.gov/government/mayor-city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 25 results elect Mike Buley mayor, Cara Stewart (3), Angely Andrade Vallarta (4) and Kelly Brown (5). Loren Gameros (2) and Jeff Pettis (6) continue through 2028. The citywide mayor serves a two-year term through 2028; district terms elected in 2026 extend through 2030. Buley leaves District 1, whose replacement has not been verified; the incoming preview explicitly leaves that seat vacant.",
+  "profileSources": [
+    {
+      "name": "Mike Buley",
+      "url": "https://www.costamesaca.gov/government/mayor-city-council/council-member-mike-buley"
+    },
+    {
+      "name": "Vacant",
+      "url": "https://www.costamesaca.gov/government/mayor-city-council"
+    },
+    {
+      "name": "Loren Gameros",
+      "url": "https://www.costamesaca.gov/government/mayor-city-council/council-member-loren-gameros"
+    },
+    {
+      "name": "Cara Stewart",
+      "url": "https://caraforcostamesa.com/"
+    },
+    {
+      "name": "Angely Andrade Vallarta",
+      "url": "https://angely4costamesa.com/"
+    },
+    {
+      "name": "Kelly Brown",
+      "url": "https://kellyforcostamesa.com/meet-kelly"
+    },
+    {
+      "name": "Jeff Pettis",
+      "url": "https://www.costamesaca.gov/government/mayor-city-council/council-member-jeff-pettis"
+    }
+  ],
+  "contactSource": "https://www.costamesaca.gov/government/departments-and-divisions/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+    "https://www.cityofcostamesanews.com/costa-mesa-voters-re-elect-stephens-and-gameros-and-add-new-council-members-buley-and-pettis/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+  "agencyComparisonSource": "https://www.arcgis.com/home/item.html?id=2916679a9b694f3583981cf13286d574",
+  "boundaryPage": "https://redistrictcostamesa.org/",
+  "boundaryReview": "The six county election-district polygons are compared with the adopted NDC Map 115 displayed by the city’s redistricting website, adopted March 15, 2022. Polygon intersection-over-union is 98.27–99.25 percent; differences follow shifted edges. Four conflicting address points are withheld. All accepted addresses agree with the adopted map. Valid, non-overlapping district polygons retain the adopted city exterior.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned.",
+    "overlaps": [],
+    "valid": true,
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 33458,
+    "byDistrict": {
+      "1": 6368,
+      "2": 7494,
+      "3": 4517,
+      "4": 2766,
+      "5": 5713,
+      "6": 6600
+    },
+    "exclusions": {
+      "deduplicated": 0,
+      "sourceDisagreement": 4
+    },
+    "sha256": "2d625436293984513b82bd11ce2c4aa0e0be3d41554b795020d341413a7baaf0",
+    "samples": [
+      {
+        "label": "1000 S Coast Dr",
+        "city": "Costa Mesa",
+        "zip": "92626",
+        "lon": -117.8997341,
+        "lat": 33.6888572,
+        "district": "1",
+        "id": "e2e06ae9d9f11197df6d"
+      },
+      {
+        "label": "100 Kalmus Dr",
+        "city": "Costa Mesa",
+        "zip": "92626",
+        "lon": -117.8830867,
+        "lat": 33.6732079,
+        "district": "2",
+        "id": "ee2e8fd955184115cb4d"
+      },
+      {
+        "label": "100 Aspen Ln",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.8987264,
+        "lat": 33.6609471,
+        "district": "3",
+        "id": "dab05800daca52cc82fc"
+      },
+      {
+        "label": "1700 Placentia Ave",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.9317424,
+        "lat": 33.6364433,
+        "district": "4",
+        "id": "7da10470d3fe12fa4864"
+      },
+      {
+        "label": "1000 Arbor St",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.940814,
+        "lat": 33.6441499,
+        "district": "5",
+        "id": "939d21426270bfaac44e"
+      },
+      {
+        "label": "105 E 18Th St",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.9191775,
+        "lat": 33.6402993,
+        "district": "6",
+        "id": "1748a487125698d34cd2"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "address": "2453 IRVINE AVE    ",
+      "city": "COSTA MESA",
+      "unit": null,
+      "lon": -117.8910993,
+      "lat": 33.6518117,
+      "cityDistrict": "outside",
+      "countyDistrict": "6"
+    },
+    {
+      "address": "2451 IRVINE AVE    ",
+      "city": "COSTA MESA",
+      "unit": null,
+      "lon": -117.8911252,
+      "lat": 33.6517528,
+      "cityDistrict": "outside",
+      "countyDistrict": "6"
+    },
+    {
+      "address": "2297 HARBOR BLVD    ",
+      "city": "COSTA MESA",
+      "unit": null,
+      "lon": -117.9195459,
+      "lat": 33.6580768,
+      "cityDistrict": "4",
+      "countyDistrict": "1"
+    },
+    {
+      "address": "2899 MENDOZA DR    ",
+      "city": "COSTA MESA",
+      "unit": null,
+      "lon": -117.901264,
+      "lat": 33.6777914,
+      "cityDistrict": "3",
+      "countyDistrict": "2"
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "Orange County City_Subdistrict.zip",
+    "comparisonItem": "2916679a9b694f3583981cf13286d574",
+    "comparisonLayer": "Adopted Map",
+    "field": "DISTRICT",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 98.94110234140335,
+        "differenceM2": 113423.31612544526,
+        "hausdorffMeters": 28.106402791514576
+      },
+      {
+        "district": "2",
+        "iouPercent": 98.33143709990786,
+        "differenceM2": 146178.8606210214,
+        "hausdorffMeters": 45.927039382840235
+      },
+      {
+        "district": "3",
+        "iouPercent": 98.78721121888331,
+        "differenceM2": 85673.69440593448,
+        "hausdorffMeters": 34.25385691639553
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.25365190357913,
+        "differenceM2": 17765.224638403466,
+        "hausdorffMeters": 26.76773020853316
+      },
+      {
+        "district": "5",
+        "iouPercent": 98.9275877291851,
+        "differenceM2": 76764.46532095701,
+        "hausdorffMeters": 37.34397889830379
+      },
+      {
+        "district": "6",
+        "iouPercent": 98.2709359204707,
+        "differenceM2": 89853.29770408552,
+        "hausdorffMeters": 37.34397889830379
+      }
+    ],
+    "overlaps": [],
+    "checkedAt": "2026-12-08"
+  },
+  "assets": [
+    {
+      "agency": "costa-mesa",
+      "id": "mike-buley",
+      "path": "/portraits/costa-mesa/mike-buley.webp",
+      "source": "https://cdn.lawlytics.com/law-media/uploads/5330/365298/large/Logo-Hi-Res--7-.png?1788454379",
+      "sourcePage": "https://www.klw-law.com/michael-j-buley",
+      "sourceSize": [
+        450,
+        450
+      ],
+      "note": "Interim professional portrait from the attorney’s current firm profile. Agency approval pending."
+    },
+    {
+      "agency": "costa-mesa",
+      "id": "jeff-pettis",
+      "path": "/portraits/costa-mesa/jeff-pettis.webp",
+      "source": "https://councilbrief.com/brand/photos/costa-mesa-jeff-pettis.jpg",
+      "sourcePage": "https://www.costamesaca.gov/government/mayor-city-council/council-member-jeff-pettis",
+      "sourceSize": [
+        266,
+        400
+      ],
+      "note": "Official city portrait reproduced by Council Brief. Direct city image was unavailable; agency approval remains pending."
+    },
+    {
+      "agency": "costa-mesa",
+      "id": "loren-gameros",
+      "path": "/portraits/costa-mesa/loren-gameros.webp",
+      "source": "https://councilbrief.com/brand/photos/costa-mesa-loren-gameros.jpg",
+      "sourcePage": "https://www.costamesaca.gov/government/mayor-city-council/council-member-loren-gameros",
+      "sourceSize": [
+        267,
+        400
+      ],
+      "note": "Official city portrait reproduced by Council Brief. Direct city image was unavailable; agency approval remains pending."
+    },
+    {
+      "agency": "costa-mesa",
+      "id": "cara-stewart",
+      "path": "/portraits/costa-mesa/cara-stewart.webp",
+      "source": "https://static.wixstatic.com/media/551de6_68759952d112463bbad7985487d93de8~mv2.jpg",
+      "sourcePage": "https://caraforcostamesa.com/",
+      "sourceSize": [
+        1024,
+        1365
+      ]
+    },
+    {
+      "agency": "costa-mesa",
+      "id": "angely-vallarta",
+      "path": "/portraits/costa-mesa/angely-vallarta.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/696ee72aea3e667a315b233b/b97c730e-79e2-45f8-8c87-eca0f97e4405/901742010021.jpg",
+      "sourcePage": "https://angely4costamesa.com/",
+      "sourceSize": [
+        1905,
+        2666
+      ]
+    },
+    {
+      "agency": "costa-mesa",
+      "id": "kelly-brown",
+      "path": "/portraits/costa-mesa/kelly-brown.webp",
+      "source": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,h=1920,fit=crop/95J7yjWqagWTyg7E/logo-kb-7-WNbMDDQ0fY90t8g9.png",
+      "sourcePage": "https://kellyforcostamesa.com/",
+      "sourceSize": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "agency": "costa-mesa",
+      "id": "logo",
+      "path": "/branding/agencies/costa-mesa.webp",
+      "source": "https://www.governmentjobs.com/AgencyPages/costamesa/agencyImages/download/Seal_of_Costa_Mesa_California.png",
+      "sourcePage": "https://www.governmentjobs.com/careers/costamesa/privacypolicy",
+      "sourceSize": [
+        578,
+        582
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and annual mayor-pro-tem or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch.",
+    "Confirm the District 1 replacement or vacancy handling after Mike Buley becomes mayor.",
+    "Confirm official city emails for Cara Stewart, Angely Andrade Vallarta and Kelly Brown; campaign emails are not used.",
+    "Review four address points withheld because Registrar and adopted-map assignments disagree.",
+    "Approve higher-resolution official portraits for Mike Buley, Loren Gameros and Jeff Pettis."
+  ],
+  "portraitCredit": "Source credits and dimensions are recorded for each image. Some official portraits are reproduced from Council Brief because direct city image endpoints were unavailable. Campaign portraits are interim images for agency review."
+}

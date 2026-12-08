@@ -398,5 +398,17 @@
   "vista": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "san-clemente": {
+    "ratio": 0.80054,
+    "imageCount": 5
+  },
+  "costa-mesa": {
+    "ratio": 0.66625,
+    "imageCount": 6
+  },
+  "westminster": {
+    "ratio": 0.8025,
+    "imageCount": 4
   }
 }
