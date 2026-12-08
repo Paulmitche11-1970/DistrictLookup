@@ -6,6 +6,7 @@ import {
   clientPreviewCookie,
   createClientPreviewToken,
   matchesClientPreviewPassword,
+  matchesStaffPreviewPassword,
   previewSessionSeconds,
 } from '@/lib/client-preview-token';
 import { hasClientPreviewAccess } from '@/lib/client-preview-access';
@@ -64,7 +65,11 @@ export async function POST(request: Request, context: Context) {
           return reject('incorrect');
         (await cookies()).set(
           clientPreviewCookie(agency),
-          createClientPreviewToken(agency),
+          createClientPreviewToken(
+            agency,
+            Date.now(),
+            matchesStaffPreviewPassword(body.get('password') || ''),
+          ),
           {
             httpOnly: true,
             secure: process.env.NODE_ENV === 'production',

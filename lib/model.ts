@@ -77,6 +77,7 @@ export type Agency = {
   showTerm: boolean;
   showBiographies?: boolean;
   showStaff: boolean;
+  officialSort?: 'district' | 'title-district';
   lookupDesign?: 'classic' | 'concierge' | 'explorer' | 'directory';
 };
 export type Content = {

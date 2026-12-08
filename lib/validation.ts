@@ -82,6 +82,7 @@ export const agencySchema = z.object({
   showTerm: z.boolean(),
   showBiographies: z.boolean().optional(),
   showStaff: z.boolean(),
+  officialSort: z.enum(['district', 'title-district']).optional(),
   lookupDesign: z
     .enum(['classic', 'concierge', 'explorer', 'directory'])
     .optional(),

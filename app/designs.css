@@ -1051,6 +1051,17 @@
   max-width: 1140px;
   margin-inline: auto;
 }
+.council-portraits[data-official-sort='title-district'] .council-person {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  row-gap: 0;
+  align-self: stretch;
+}
+.council-portraits[data-official-sort='title-district'] .council-seat-label {
+  align-self: end;
+  overflow-wrap: anywhere;
+}
 .council-photo-wrap {
   position: relative;
   height: 245px;

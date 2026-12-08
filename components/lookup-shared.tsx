@@ -24,6 +24,7 @@ export { Portrait } from './official-portrait';
 import { biographyPath } from '@/lib/biography';
 import { trackActivity } from '@/lib/activity-client';
 import { apiPath, instanceFor } from '@/lib/instances';
+import { rosterOfficials, rosterSeatLabel } from '@/lib/roster-order';
 import { agencyLabels, districtName } from '@/lib/agency-labels';
 import {
   atLargeOfficials,
@@ -610,14 +611,7 @@ export function CouncilList({
   lookup: LookupState;
 }) {
   if (lookup.hasResult) return null;
-  const officials = [
-    ...atLargeOfficials(content),
-    ...content.officials.filter(
-      (o) =>
-        o.district !== null &&
-        content.districtElections?.[o.district]?.status !== 'transition',
-    ),
-  ];
+  const officials = rosterOfficials(content);
   return (
     <div className="district-list">
       <div className="row space-between list-heading">
@@ -643,7 +637,7 @@ export function CouncilList({
                 ? 'Vacant seat'
                 : (hasTitle(o, 'Mayor') ? 'Mayor ' : '') + o.name}
             </strong>
-            <span>{constituencyLabel(o, lookup.a)}</span>
+            <span>{rosterSeatLabel(o, lookup.a)}</span>
           </div>
           {o.district !== null && (
             <i

@@ -297,7 +297,7 @@
       "mapAvailable": true,
       "source": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp",
       "shapefile": "Lompoc USD Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "December 8: all five stored RP final areas match the current agency-linked Plan B webmap (minimum IoU 99.9999999998%). Incoming roster and CDE exterior review remain pending.",
       "districts": [
         "1",
         "2",
@@ -308,9 +308,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm the incoming 2026 Area 3 and Area 4 appointment records before assigning new terms. Current site lists Erika Floyd and Brenda Villa through 2026; certified county contested-results report does not list these seats.",
+        "Reconcile the school exterior with CDE: stored service-area comparison is 97.75% overlap with up to 2,359 m separation. Agency-linked adopted election map matches the RP final map, but CA Official badge is not available.",
+        "Confirm board officer titles after annual reorganization; current About and Meet the Board pages disagree on clerk/vice president.",
+        "Complete four-layout/editor/production QA after roster and exterior review."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -120.653439,

@@ -9,18 +9,25 @@ export function reviewHash(scope: ReviewScope) {
     ] || ''
   );
 }
-function signature(payload: string, scope: ReviewScope) {
+function signature(payload: string, scope: ReviewScope, staff = false) {
   const secret = process.env.APP_SECRET;
-  if (!secret || secret.length < 32 || !reviewHash(scope)) return '';
+  const credential = staff
+    ? process.env.STAFF_PREVIEW_PASSWORD
+    : reviewHash(scope);
+  if (!secret || secret.length < 32 || !credential) return '';
   return createHmac('sha256', secret)
-    .update(payload + ':' + reviewHash(scope))
+    .update((staff ? 'staff:' : '') + payload + ':' + credential)
     .digest('hex');
 }
-export function createReviewToken(scope: ReviewScope, now = Date.now()) {
+export function createReviewToken(
+  scope: ReviewScope,
+  now = Date.now(),
+  staff = false,
+) {
   const payload = `${scope}:${now + 24 * 60 * 60 * 1000}`;
-  const sig = signature(payload, scope);
+  const sig = signature(payload, scope, staff);
   if (!sig) throw Error('Review access is not configured.');
-  return `${payload}:${sig}`;
+  return `${staff ? 'staff:' : ''}${payload}:${sig}`;
 }
 export function validReviewToken(
   token: string | undefined,
@@ -28,7 +35,10 @@ export function validReviewToken(
   now = Date.now(),
 ) {
   if (!token) return false;
-  const [providedScope, expiry, supplied] = token.split(':');
+  const parts = token.split(':');
+  const staff = parts[0] === 'staff';
+  if (parts.length !== (staff ? 4 : 3)) return false;
+  const [providedScope, expiry, supplied] = staff ? parts.slice(1) : parts;
   if (
     providedScope !== scope ||
     !/^\d{13}$/.test(expiry || '') ||
@@ -37,7 +47,7 @@ export function validReviewToken(
     Number(expiry) > now + 24 * 60 * 60 * 1000
   )
     return false;
-  const expected = signature(`${scope}:${expiry}`, scope);
+  const expected = signature(`${scope}:${expiry}`, scope, staff);
   return (
     !!expected && timingSafeEqual(Buffer.from(supplied), Buffer.from(expected))
   );

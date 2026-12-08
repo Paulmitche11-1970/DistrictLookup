@@ -4,14 +4,10 @@ import { ArrowRight, Compass, MapPin } from 'lucide-react';
 import type { Content } from '@/lib/model';
 import { ManagementProfiles } from './management-profiles';
 import { colorFor } from '@/lib/model';
+import { rosterOfficials, rosterSeatLabel } from '@/lib/roster-order';
 import { agencyLabels, agencyLookupHeadings } from '@/lib/agency-labels';
 import { portraitStyle } from '@/lib/portrait-shape';
-import {
-  atLargeOfficials,
-  constituencyLabel,
-  hasTitle,
-  titleLabel,
-} from '@/lib/representation';
+import { constituencyLabel, titleLabel } from '@/lib/representation';
 import type { DesignId } from '@/lib/designs';
 import DistrictMapView from './district-map';
 import { LookupHeader } from './lookup-header';
@@ -39,14 +35,7 @@ export default function LookupVariant({
   const labels = agencyLabels(content.agency);
   const headings = agencyLookupHeadings(content.agency);
   const answer = useRef<HTMLDivElement>(null);
-  const officials = [
-    ...atLargeOfficials(content),
-    ...content.officials.filter(
-      (o) =>
-        o.district !== null &&
-        content.districtElections?.[o.district]?.status !== 'transition',
-    ),
-  ];
+  const officials = rosterOfficials(content);
   useEffect(() => {
     if (
       lookup.hasResult &&
@@ -156,7 +145,7 @@ export default function LookupVariant({
                     <Portrait official={official} className="avatar" />
                   )}
                   <span>
-                    <small>{constituencyLabel(official, content.agency)}</small>
+                    <small>{rosterSeatLabel(official, content.agency)}</small>
                     <strong>
                       {official.vacant ? 'Vacant seat' : official.name}
                     </strong>
@@ -250,6 +239,7 @@ export default function LookupVariant({
             className="council-portraits"
             aria-label={`Representatives by ${labels.districtLower}`}
             data-count={officials.length}
+            data-official-sort={content.agency.officialSort || 'district'}
             style={
               {
                 '--portrait-columns': officials.length === 6 ? 3 : 4,
@@ -273,11 +263,7 @@ export default function LookupVariant({
                 }
               >
                 <span className="council-seat-label">
-                  {official.district !== null
-                    ? `${labels.presentationDistrict} ${official.district}`
-                    : hasTitle(official, 'Mayor')
-                      ? 'Mayor'
-                      : 'At Large'}
+                  {rosterSeatLabel(official, content.agency, true)}
                 </span>
                 <div className="council-photo-wrap">
                   {content.agency.showPhotos ? (

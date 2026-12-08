@@ -1403,6 +1403,30 @@ function DisplayOptions({
       }}
     >
       <h3>Representative information</h3>
+      <label className="field">
+        Representative order
+        <select
+          aria-label="Representative order"
+          value={draft.officialSort || 'district'}
+          disabled={busy}
+          onChange={(e) =>
+            setDraft({
+              ...draft,
+              officialSort: e.target.value as Agency['officialSort'],
+            })
+          }
+          aria-describedby="official-sort-help"
+        >
+          <option value="district">Sort by District (default)</option>
+          <option value="title-district">Sort by Title &amp; District</option>
+        </select>
+      </label>
+      <p id="official-sort-help" className="small muted">
+        Title &amp; District puts the mayor, president or chair first, followed
+        by vice officers, clerk or secretary, and treasurer. Remaining members
+        follow in district order. Officer headings include their title and
+        district. Applies to all four layouts.
+      </p>
       {options
         .filter(
           ([key]) =>

@@ -1,4 +1,4 @@
-import { createHmac, timingSafeEqual } from 'node:crypto';
+import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { instanceFor } from './instances';
 
 // Server-only preview credentials. These grant no access to live administration.
@@ -145,6 +145,8 @@ export function clientPreviewPassword(id: string) {
 }
 export function matchesClientPreviewPassword(id: string, password: string) {
   const expected = clientPreviewPassword(id);
+  if (!expected || password.length > 128) return false;
+  if (matchesStaffPreviewPassword(password)) return true;
   const supplied = Buffer.from(password);
   return (
     !!expected &&
@@ -152,32 +154,47 @@ export function matchesClientPreviewPassword(id: string, password: string) {
     timingSafeEqual(supplied, Buffer.from(expected))
   );
 }
-function signature(id: string, expiry: string) {
+export function matchesStaffPreviewPassword(password: string) {
+  const expected = process.env.STAFF_PREVIEW_PASSWORD;
+  if (!expected || !password || password.length > 128) return false;
+  const hash = (value: string) => createHash('sha256').update(value).digest();
+  return timingSafeEqual(hash(password), hash(expected));
+}
+function signature(id: string, expiry: string, staff = false) {
   const secret = process.env.APP_SECRET;
   if (!secret || secret.length < 32 || !clientPreviewPassword(id)) return '';
+  if (staff && !process.env.STAFF_PREVIEW_PASSWORD) return '';
   const revision =
     process.env[
       'AGENCY_PREVIEW_REVISION_' + id.replaceAll('-', '_').toUpperCase()
     ] || '1';
   return createHmac('sha256', secret)
     .update(
-      `client-preview-editor:v1:${id}:${expiry}:${revision}:${clientPreviewPassword(id)}`,
+      `client-preview-editor:v1:${id}:${expiry}:${revision}:${clientPreviewPassword(id)}` +
+        (staff ? `:staff:${process.env.STAFF_PREVIEW_PASSWORD}` : ''),
     )
     .digest('hex');
 }
 export const previewSessionSeconds = 7 * 24 * 60 * 60;
-export function createClientPreviewToken(id: string, now = Date.now()) {
+export function createClientPreviewToken(
+  id: string,
+  now = Date.now(),
+  staff = false,
+) {
   const expiry = String(now + previewSessionSeconds * 1000);
-  const sig = signature(id, expiry);
+  const sig = signature(id, expiry, staff);
   if (!sig) throw Error('Preview access is not configured.');
-  return `${expiry}:${sig}`;
+  return `${staff ? 'staff:' : ''}${expiry}:${sig}`;
 }
 export function validClientPreviewToken(
   id: string,
   token?: string,
   now = Date.now(),
 ) {
-  const [expiry, supplied] = (token || '').split(':');
+  const parts = (token || '').split(':');
+  const staff = parts[0] === 'staff';
+  if (parts.length !== (staff ? 3 : 2)) return false;
+  const [expiry, supplied] = staff ? parts.slice(1) : parts;
   if (
     !/^\d{13}$/.test(expiry || '') ||
     !/^[a-f0-9]{64}$/.test(supplied || '') ||
@@ -185,7 +202,7 @@ export function validClientPreviewToken(
     Number(expiry) > now + previewSessionSeconds * 1000
   )
     return false;
-  const expected = signature(id, expiry);
+  const expected = signature(id, expiry, staff);
   return (
     !!expected && timingSafeEqual(Buffer.from(supplied), Buffer.from(expected))
   );

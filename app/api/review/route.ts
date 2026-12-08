@@ -1,6 +1,7 @@
 import { reviewDestination } from '@/lib/review-destination';
 import { cookies } from 'next/headers';
 import { createReviewToken, reviewHash } from '@/lib/review-token';
+import { matchesStaffPreviewPassword } from '@/lib/client-preview-token';
 import {
   boundedBody,
   checkOrigin,
@@ -37,12 +38,17 @@ export async function POST(request: Request) {
       if (e instanceof HttpError && e.status === 429) return reject('limited');
       throw e;
     }
-    if (!reviewHash(scope)) return reject('unavailable');
+    if (!reviewHash(scope) && !process.env.STAFF_PREVIEW_PASSWORD)
+      return reject('unavailable');
     const password = body.get('password') || '';
-    if (password.length > 128 || !passwordMatches(password, reviewHash(scope)))
+    const staff = matchesStaffPreviewPassword(password);
+    if (
+      password.length > 128 ||
+      (!staff && !passwordMatches(password, reviewHash(scope)))
+    )
       return reject('incorrect');
     const jar = await cookies();
-    jar.set(`${scope}_review`, createReviewToken(scope), {
+    jar.set(`${scope}_review`, createReviewToken(scope, Date.now(), staff), {
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
       sameSite: 'lax',
