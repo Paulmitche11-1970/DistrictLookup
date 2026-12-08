@@ -494,5 +494,9 @@
   "san-bernardino-community-college-district": {
     "ratio": 1.00072,
     "imageCount": 7
+  },
+  "inland-empire-utilities-agency": {
+    "ratio": 0.70588,
+    "imageCount": 5
   }
 }

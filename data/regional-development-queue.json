@@ -5454,6 +5454,42 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "inland-empire-utilities-agency",
+      "name": "Inland Empire Utilities Agency",
+      "category": "Special districts",
+      "sourceFile": "https://services1.arcgis.com/hhmcFCfcrrEc26ex/arcgis/rest/services/IEUA_DivisionBoundaries/FeatureServer/0",
+      "sourceUrl": "https://services1.arcgis.com/hhmcFCfcrrEc26ex/arcgis/rest/services/IEUA_DivisionBoundaries/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/inland-empire-utilities-agency",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services1.arcgis.com/hhmcFCfcrrEc26ex/arcgis/rest/services/IEUA_DivisionBoundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm incoming directors’ start dates and 2027 annual officer titles before public launch.",
+        "Confirm the current agency-linked GIS extent relative to final H3. Eighty-five otherwise usable addresses with differing source assignments are withheld pending agency GIS confirmation.",
+        "Approve the two incoming directors’ candidate-provided portraits and biographies; supply preferred official email addresses and higher-resolution images for Tule and Camacho.",
+        "Review public contact preferences, shared portrait framing and county address coverage."
+      ],
+      "nextSteps": [
+        "Confirm incoming directors’ start dates and 2027 annual officer titles before public launch.",
+        "Confirm the current agency-linked GIS extent relative to final H3. Eighty-five otherwise usable addresses with differing source assignments are withheld pending agency GIS confirmation.",
+        "Approve the two incoming directors’ candidate-provided portraits and biographies; supply preferred official email addresses and higher-resolution images for Tule and Camacho.",
+        "Review public contact preferences, shared portrait framing and county address coverage."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

@@ -1366,5 +1366,14 @@
     "status": "in-progress",
     "website": "https://sbccd.edu/",
     "logo": "/branding/agencies/san-bernardino-community-college-district-20261208.webp"
+  },
+  {
+    "id": "inland-empire-utilities-agency",
+    "name": "Inland Empire Utilities Agency",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ieua.org/",
+    "logo": "/branding/agencies/inland-empire-utilities-agency-20261208.webp"
   }
 ]

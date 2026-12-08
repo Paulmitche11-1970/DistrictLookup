@@ -2781,5 +2781,28 @@
     "previewDirectory": "/design-previews/san-bernardino-community-college-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "inland-empire-utilities-agency",
+    "name": "Inland Empire Utilities Agency",
+    "shortName": "Inland Empire Utilities Agency",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/inland-empire-utilities-agency",
+    "bounds": [
+      -117.81255110644601,
+      33.860894868181205,
+      -117.390858684273,
+      34.1898418438284
+    ],
+    "logo": "/branding/agencies/inland-empire-utilities-agency-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "11186 Vernon Ave",
+    "addressNote": "Search addresses within Inland Empire Utilities Agency boundaries.",
+    "previewDirectory": "/design-previews/inland-empire-utilities-agency",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -49,11 +49,11 @@
   },
   "addressAudit": {
     "checkedAt": "2026-12-08",
-    "acceptedCount": 298602,
+    "acceptedCount": 298501,
     "byDistrict": {
       "7": 42767,
-      "6": 66266,
-      "1": 33694,
+      "6": 66246,
+      "1": 33613,
       "2": 32933,
       "4": 46996,
       "5": 41687,
@@ -61,35 +61,35 @@
     },
     "byCounty": {
       "San Bernardino": 296094,
-      "Riverside": 2508
+      "Riverside": 2407
     },
     "pointStatuses": {
       "Current": 297942,
       "Retired": 5312,
       "Other": 227,
       "Pending": 621,
-      "Riverside 1": 2137,
-      "Riverside 8": 16,
-      "Riverside 2": 49,
-      "Riverside 4": 128,
+      "Riverside 1": 2063,
+      "Riverside 8": 6,
       "Riverside 5": 19,
+      "Riverside 3": 24,
+      "Riverside 2": 49,
+      "Riverside 4": 127,
       "Riverside 6": 103,
-      "Riverside 3": 41,
-      "Riverside 10": 430,
+      "Riverside 10": 357,
       "Riverside 7": 11
     },
     "exclusions": {
       "nonCurrent": 6160,
-      "invalidLabel": 824,
+      "invalidLabel": 751,
       "nonStreetAddress": 480,
-      "deduplicated": 722,
-      "conflictingDuplicate": 248
+      "deduplicated": 723,
+      "conflictingDuplicate": 246
     },
     "sourceCounts": {
       "San Bernardino": 304102,
-      "Riverside": 2934
+      "Riverside": 2759
     },
-    "sha256": "6dc9408dab8f5757c1806fe387c9000a848bb5838d164b21ae3e47cfdff15750",
+    "sha256": "ff24f9cda3f0ad816f63539c8e884b59aa21e12b3c12f375d2dfe204f6a60d8c",
     "samples": [
       {
         "id": "san-bernardino-community-college-district-sanbernardino-3521",
@@ -164,17 +164,22 @@
     ],
     "crossCountySamples": [
       {
-        "id": "san-bernardino-community-college-district-riverside-849397",
-        "label": "8295 Oak Glen Rd",
-        "city": "Beaumont",
-        "zip": "92223",
-        "lon": -116.99988,
-        "lat": 34.004037,
+        "id": "san-bernardino-community-college-district-riverside-189427",
+        "label": "100 W Country Club Dr",
+        "city": "Calimesa",
+        "zip": "92320",
+        "lon": -117.03884299004153,
+        "lat": 33.99211100671493,
         "district": "6",
         "sourceCounty": "Riverside"
       }
     ],
-    "method": "Public county situs address points, limited to full adopted trustee areas across county lines. Addresses use geometry verified against each agency’s published final map atlas: February 2022 final Map B for Victor Valley, and agency-published Plan D for San Bernardino. Older map differences are separately documented. Conflicting and distant duplicates excluded. Riverside supplies its published latitude/longitude attributes because spatial queries return service errors. No ownership or voter records."
+    "method": "Public county situs address points, limited to full adopted trustee areas across county lines. Addresses use geometry verified against each agency’s published final map atlas: February 2022 final Map B for Victor Valley, and agency-published Plan D for San Bernardino. Older map differences are separately documented. Conflicting and distant duplicates excluded. Riverside uses the actual current GIS point geometry. Its stale LAT_COORDINATE/LONG_COORDINATE attributes are explicitly ignored; spatial queries use the indexed OBJECTID > 0 filter. No ownership or voter records.",
+    "byAddressSourceCounty": {
+      "San Bernardino": 296094,
+      "Riverside": 2407
+    },
+    "physicalCountyMethod": "Point-in-polygon comparison with the California county footprint reference; GIS source publisher is tracked separately from physical county."
   },
   "addressDisagreements": [],
   "boundaryComparison": [
@@ -397,5 +402,6 @@
   "addressSourceUrls": [
     "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
     "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/FeatureServer/8"
-  ]
+  ],
+  "addressCoordinateCorrection": "2026-12-08: rebuilt Riverside records from actual current GIS geometry, ignoring stale latitude/longitude attribute columns."
 }

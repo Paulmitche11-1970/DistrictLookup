@@ -1,0 +1,1250 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.ieua.org/leadership/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming 2027 board: Michael Dueñas replaces Paul Hofer in Division 2, and Victor Hugo Rodriguez replaces Jasmin Hall in Division 4. October 6 appointment-in-lieu notice confirms Dueñas and Steven Elie for four-year terms; certified November 25 county results elect Rodriguez. Tule and Camacho continue through 2028. Annual officer roles require agency confirmation.",
+  "profileSources": [
+    {
+      "name": "Marco Tule",
+      "url": "https://www.ieua.org/marco-tule/"
+    },
+    {
+      "name": "Michael Dueñas",
+      "url": "https://www.votemichaelduenas.com/"
+    },
+    {
+      "name": "Steven J. Elie",
+      "url": "https://www.ieua.org/steven-elie/"
+    },
+    {
+      "name": "Victor Hugo Rodriguez",
+      "url": "https://polllookup.rov.sbcounty.gov/2026/1103/docs/SB-499ES.pdf"
+    },
+    {
+      "name": "Michael Camacho",
+      "url": "https://www.ieua.org/michael-camacho/"
+    }
+  ],
+  "contactSource": "https://www.ieua.org/leadership/",
+  "supplementalRosterSources": [
+    "https://uploads.rov.sbcounty.gov/rov/News/2026/1103/PublicNotice_AppointmentsInLieuSpecials.pdf",
+    "https://www.votemichaelduenas.com/",
+    "https://polllookup.rov.sbcounty.gov/2026/1103/docs/SB-499ES.pdf"
+  ],
+  "electionSource": "https://victorvilleca.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=41bcd680-0cc8-43e8-8715-ea51a23922d0",
+  "selectedBoundarySource": "https://services1.arcgis.com/hhmcFCfcrrEc26ex/arcgis/rest/services/IEUA_DivisionBoundaries/FeatureServer/0",
+  "agencyComparisonSource": "https://services1.arcgis.com/hhmcFCfcrrEc26ex/arcgis/rest/services/IEUA_DivisionBoundaries/FeatureServer/0",
+  "boundaryPage": "https://www.ieua.org/redistricting/",
+  "boundaryReview": "Selected the current Division Boundaries GIS linked from IEUA’s leadership page, compared against RP final H3 and the agency’s adopted H3 PDF. The April 6, 2022 adoption is documented in the May 18 board packet. Current GIS and RP H3 differ mainly at outer service limits; 85 otherwise usable differing-address records are withheld for agency GIS confirmation. Full geometry is retained across county lines, with neighboring-county points checked using actual geometry. No accepted addresses lie in the tiny adjacent-county fragments. Sub-square-meter shared-edge numerical overlaps are removed within 5 cm; no substantive boundaries are reshaped.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "numericalEdgeOverlapRemoved": [
+      {
+        "district": "2",
+        "areaM2": 0.12116772414468713
+      },
+      {
+        "district": "3",
+        "areaM2": 0.033892468173462476
+      },
+      {
+        "district": "4",
+        "areaM2": 0.054981692586519415
+      },
+      {
+        "district": "5",
+        "areaM2": 0.18124075525586036
+      }
+    ],
+    "method": "Remove only shared-edge numerical overlaps smaller than 2 square meters and within 5 cm of the polygon boundary; exclude any ambiguous address point."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "acceptedCount": 315255,
+    "byDistrict": {
+      "5": 66880,
+      "4": 57421,
+      "1": 62215,
+      "3": 64372,
+      "2": 64367
+    },
+    "byCounty": {
+      "San Bernardino": 315255
+    },
+    "pointStatuses": {
+      "Current": 316313,
+      "Retired": 4697,
+      "Other": 10,
+      "Pending": 143
+    },
+    "exclusions": {
+      "nonCurrent": 4850,
+      "sourceDisagreement": 85,
+      "invalidLabel": 529,
+      "nonStreetAddress": 153,
+      "deduplicated": 271,
+      "conflictingDuplicate": 20
+    },
+    "sourceCounts": {
+      "San Bernardino": 321163
+    },
+    "sha256": "2402468d22eda25b01e7ddea763a02400f36fc3e8cdb4601a6622c0c0c162eda",
+    "samples": [
+      {
+        "id": "inland-empire-utilities-agency-sanbernardino-824695",
+        "label": "11186 Vernon Ave",
+        "city": "Chino",
+        "zip": "91762",
+        "lon": -117.68596157086832,
+        "lat": 34.05065397008803,
+        "district": "1",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "inland-empire-utilities-agency-sanbernardino-836358",
+        "label": "7954 Merrill Ave",
+        "city": "Chino",
+        "zip": "91710",
+        "lon": -117.63122169276176,
+        "lat": 33.984134043701914,
+        "district": "2",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "inland-empire-utilities-agency-sanbernardino-255316",
+        "label": "11337 Vernon Ave",
+        "city": "Chino",
+        "zip": "91710",
+        "lon": -117.68448650961088,
+        "lat": 34.04748670795142,
+        "district": "3",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "inland-empire-utilities-agency-sanbernardino-15146",
+        "label": "1512 W Athol St",
+        "city": "Bloomington",
+        "zip": "92316",
+        "lon": -117.40112224689743,
+        "lat": 34.088487684864404,
+        "district": "4",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "inland-empire-utilities-agency-sanbernardino-593423",
+        "label": "7193 Amethyst Ave",
+        "city": "Alta Loma",
+        "zip": "91701",
+        "lon": -117.59758188809187,
+        "lat": 34.12417025377537,
+        "district": "5",
+        "sourceCounty": "San Bernardino"
+      }
+    ],
+    "crossCountySamples": [],
+    "method": "Public county situs address points, limited to full adopted trustee areas across county lines. Addresses use the agency-linked current Division Boundaries GIS. Entries whose assignments differ from RP final H3 are withheld and separately documented for agency GIS confirmation. County-border portions are preserved and tested with neighboring county address sources. Orange County border fragment has no address points in its countywide situs source. Conflicting and distant duplicates excluded. Riverside uses the actual current GIS point geometry. Its stale LAT_COORDINATE/LONG_COORDINATE attributes are explicitly ignored; spatial queries use the indexed OBJECTID > 0 filter. No ownership or voter records.",
+    "byAddressSourceCounty": {
+      "San Bernardino": 315255
+    },
+    "physicalCountyMethod": "Point-in-polygon comparison with the California county footprint reference; GIS source publisher is tracked separately from physical county."
+  },
+  "addressDisagreements": [
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-177876",
+      "label": "2664 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67306962405986,
+      "lat": 34.1625595806104,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-177658",
+      "label": "2658 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67319541877215,
+      "lat": 34.16218393088671,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-181311",
+      "label": "2662 N Holly Dr",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.66074409234653,
+      "lat": 34.16225501006263,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-181875",
+      "label": "2676 N Holly Dr",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.66112186424056,
+      "lat": 34.162839516167566,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-182185",
+      "label": "4402 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48548534815377,
+      "lat": 34.173758397307914,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-183129",
+      "label": "4117 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48603366485916,
+      "lat": 34.177823817081126,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-183198",
+      "label": "4804 London Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59056078206248,
+      "lat": 34.16710733812191,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-182452",
+      "label": "4326 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48624998522088,
+      "lat": 34.174948242343326,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-182832",
+      "label": "2682 N Holly Dr",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.6602110717997,
+      "lat": 34.163755475128966,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-182388",
+      "label": "2677 N Holly Dr",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.66175080171489,
+      "lat": 34.162479644189894,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-187139",
+      "label": "4171 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48710783959397,
+      "lat": 34.177565341043625,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186560",
+      "label": "4227 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48679592839481,
+      "lat": 34.17701211953245,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186315",
+      "label": "4288 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48630856005008,
+      "lat": 34.17519837166427,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186758",
+      "label": "4125 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48626547251362,
+      "lat": 34.177985190889366,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186770",
+      "label": "4137 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48649212321885,
+      "lat": 34.178086987589495,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186094",
+      "label": "4374 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48588494248771,
+      "lat": 34.1742279521475,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186383",
+      "label": "4272 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48637813140556,
+      "lat": 34.17539381727496,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186385",
+      "label": "4362 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48599553998642,
+      "lat": 34.17446493627768,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186433",
+      "label": "4350 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48618741288264,
+      "lat": 34.174691399803194,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186831",
+      "label": "4193 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48699574624897,
+      "lat": 34.17723911919847,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-185892",
+      "label": "4462 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48540720505812,
+      "lat": 34.172894785002775,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186152",
+      "label": "4448 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48543764946125,
+      "lat": 34.17314657559957,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186185",
+      "label": "4426 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48540997286919,
+      "lat": 34.17343025774916,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-186752",
+      "label": "4149 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48697747816622,
+      "lat": 34.177966172821364,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-316295",
+      "label": "4703 London Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59065524354848,
+      "lat": 34.16770753454791,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-316966",
+      "label": "4254 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48643202958434,
+      "lat": 34.17564122317219,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-344208",
+      "label": "2670 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67253308126897,
+      "lat": 34.163051082589405,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-345964",
+      "label": "4808 East Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.51555033639137,
+      "lat": 34.16738989287036,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-345669",
+      "label": "4887 Etiwanda Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91730",
+      "lon": -117.52220922529729,
+      "lat": 34.16495853400645,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-344938",
+      "label": "4882 East Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.5155487884727,
+      "lat": 34.165661456796684,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-350990",
+      "label": "4530 London Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59204822865162,
+      "lat": 34.17177648443685,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-349762",
+      "label": "14142 Summit Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.49552979575951,
+      "lat": 34.166593574147214,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-350490",
+      "label": "14216 Summit Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.49450334667983,
+      "lat": 34.16768364121433,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-355356",
+      "label": "2665 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67363657971106,
+      "lat": 34.163204855660936,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-360484",
+      "label": "4552 Haven Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5763164472112,
+      "lat": 34.17144966234591,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-432038",
+      "label": "10139 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58361879707608,
+      "lat": 34.171640437789335,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-432165",
+      "label": "9976 Santina St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58715315077896,
+      "lat": 34.17248922675446,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-432191",
+      "label": "10288 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58045418077738,
+      "lat": 34.17260855741896,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-432200",
+      "label": "9922 Santina St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58769305825713,
+      "lat": 34.17260590665314,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-435384",
+      "label": "9992 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58726055931491,
+      "lat": 34.171894055294025,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-476545",
+      "label": "4571 Archibald Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59224323118212,
+      "lat": 34.171112476460046,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-484543",
+      "label": "2676 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67247042751673,
+      "lat": 34.16343355601499,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-484967",
+      "label": "10148 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58532212490874,
+      "lat": 34.17389043115312,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-485421",
+      "label": "10049 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58496494265432,
+      "lat": 34.17023899463654,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-488403",
+      "label": "10220 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58059779755119,
+      "lat": 34.174075086675806,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-488890",
+      "label": "13310 Chestnut Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "lon": -117.51456344087364,
+      "lat": 34.10538676523951,
+      "district": "2",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-490323",
+      "label": "2659 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.6736672864259,
+      "lat": 34.162536860367794,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-491833",
+      "label": "10448 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.57639565445406,
+      "lat": 34.17310692041544,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-493896",
+      "label": "201 W 26Th St",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.65310497545222,
+      "lat": 34.163593886376034,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-495208",
+      "label": "10150 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58168683878635,
+      "lat": 34.17414034236784,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-495895",
+      "label": "9988 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58631157180514,
+      "lat": 34.17258136390062,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-494871",
+      "label": "13590 Wardman Bullock Rd",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.5079258770437,
+      "lat": 34.1667363643245,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-499060",
+      "label": "9945 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5882882589537,
+      "lat": 34.17164283901027,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-571635",
+      "label": "10320 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5793628395487,
+      "lat": 34.172739011066604,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-572802",
+      "label": "10095 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5849591471518,
+      "lat": 34.17163214209098,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-575818",
+      "label": "4888 Archibald Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59455612476842,
+      "lat": 34.16512481434401,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-575545",
+      "label": "2680 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67286247002428,
+      "lat": 34.164484420165834,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-589498",
+      "label": "4576 Santina St",
+      "city": "Alta Loma",
+      "zip": "91737",
+      "lon": -117.5903701810662,
+      "lat": 34.17098855873586,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-597447",
+      "label": "13938 Decliff Dr",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.50027718290593,
+      "lat": 34.166767536520986,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-598291",
+      "label": "4579 Snowdrop Rd",
+      "city": "Alta Loma",
+      "zip": "91737",
+      "lon": -117.58920271330729,
+      "lat": 34.17086554251312,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-598655",
+      "label": "4580 Robinhood Rd",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58292026213962,
+      "lat": 34.17043782166563,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-674326",
+      "label": "4651 Liberty Vista Ln",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5849497805631,
+      "lat": 34.16899210169293,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-680764",
+      "label": "2684 N Holly Dr",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.66122418550319,
+      "lat": 34.16380766445327,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-737825",
+      "label": "4228 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48712578790183,
+      "lat": 34.17683562312232,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-758770",
+      "label": "9945 Santina St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.588645140533,
+      "lat": 34.1725060084619,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-759392",
+      "label": "10039 Santina St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58573398065651,
+      "lat": 34.17049880436244,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-758702",
+      "label": "14142 Banyan St",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.49613068772287,
+      "lat": 34.167494571841914,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-766888",
+      "label": "4386 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48567647929892,
+      "lat": 34.174016983835806,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-766649",
+      "label": "4103 Foxborough Dr",
+      "city": "Fontana",
+      "zip": "92336",
+      "lon": -117.48579509768392,
+      "lat": 34.17770117928306,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-781126",
+      "label": "10330 Jaybird Rd",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5806307179782,
+      "lat": 34.16817547034682,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-795280",
+      "label": "2679 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67411305173486,
+      "lat": 34.16393604843851,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-795936",
+      "label": "2677 N Mountain Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "lon": -117.67385971090597,
+      "lat": 34.16320545769299,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-814079",
+      "label": "4626 Santina St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59035091460811,
+      "lat": 34.170373134026164,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-814308",
+      "label": "10330 Snowdrop St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5788017308132,
+      "lat": 34.172678770229616,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-816344",
+      "label": "4592 Haven Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5765303212111,
+      "lat": 34.170346101101245,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-818395",
+      "label": "14288 Summit Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.49290610506172,
+      "lat": 34.16640364294791,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-818168",
+      "label": "4762 East Ave",
+      "city": "Rancho Cucamonga",
+      "zip": "91739",
+      "lon": -117.51770576820057,
+      "lat": 34.167389922704444,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-834845",
+      "label": "4575 Santina St",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.59026340627081,
+      "lat": 34.17114051749723,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-836596",
+      "label": "10149 Snow Drop Rd",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.582942707611,
+      "lat": 34.17178681227794,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-900956",
+      "label": "4654 Robinhood Rd",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.58258461163337,
+      "lat": 34.16992158315414,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-999151",
+      "label": "4970 Day Dr",
+      "city": "San Antonio Heights",
+      "zip": "91784",
+      "lon": -117.66510159876155,
+      "lat": 34.16488474418855,
+      "district": "0",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-1039876",
+      "label": "2000 E Inland Empire Blvd Unit 1231",
+      "city": "Ontario",
+      "zip": "91764",
+      "lon": -117.60675006773084,
+      "lat": 34.0703947246601,
+      "district": "2",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-1040539",
+      "label": "1900 E Inland Empire Blvd Unit 4034",
+      "city": "Ontario",
+      "zip": "91764",
+      "lon": -117.60980104230019,
+      "lat": 34.07204117915203,
+      "district": "1",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "2"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-1040525",
+      "label": "1900 E Inland Empire Blvd Unit 2030",
+      "city": "Ontario",
+      "zip": "91764",
+      "lon": -117.60959548708833,
+      "lat": 34.071821723675974,
+      "district": "1",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "2"
+    },
+    {
+      "id": "inland-empire-utilities-agency-sanbernardino-1077881",
+      "label": "9995 Snowdrop Rd",
+      "city": "Rancho Cucamonga",
+      "zip": "91737",
+      "lon": -117.5871176527421,
+      "lat": 34.171036494281196,
+      "district": "5",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "0"
+    }
+  ],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iou": 0.9856863472325933,
+      "hausdorffM": 427.1346215871496
+    },
+    {
+      "district": "2",
+      "iou": 0.9995035285392853,
+      "hausdorffM": 71.94256096870113
+    },
+    {
+      "district": "3",
+      "iou": 0.9996988336115811,
+      "hausdorffM": 1.2424909110874962
+    },
+    {
+      "district": "4",
+      "iou": 0.9878562310524114,
+      "hausdorffM": 802.2594851164556
+    },
+    {
+      "district": "5",
+      "iou": 0.963798371651879,
+      "hausdorffM": 1594.5868707195257
+    }
+  ],
+  "assets": [
+    {
+      "id": "logo",
+      "url": "https://www.ieua.org/wp-content/uploads/2014/01/favicon.png",
+      "agency": "inland-empire-utilities-agency",
+      "path": "/branding/agencies/inland-empire-utilities-agency-20261208.webp",
+      "source": "https://www.ieua.org/wp-content/uploads/2014/01/favicon.png",
+      "sourceSize": [
+        80,
+        80
+      ]
+    },
+    {
+      "id": "marco-tule",
+      "url": "https://www.ieua.org/wp-content/uploads/2020/10/Marco-Tule-Headshot..jpg",
+      "agency": "inland-empire-utilities-agency",
+      "path": "/portraits/inland-empire-utilities-agency/marco-tule-20261208.webp",
+      "source": "https://www.ieua.org/wp-content/uploads/2020/10/Marco-Tule-Headshot..jpg",
+      "sourceSize": [
+        120,
+        170
+      ]
+    },
+    {
+      "id": "steven-elie",
+      "url": "https://www.ieua.org/wp-content/uploads/2025/05/Director-Elie-400x552.jpg",
+      "agency": "inland-empire-utilities-agency",
+      "path": "/portraits/inland-empire-utilities-agency/steven-elie-20261208.webp",
+      "source": "https://www.ieua.org/wp-content/uploads/2025/05/Director-Elie-400x552.jpg",
+      "sourceSize": [
+        400,
+        552
+      ]
+    },
+    {
+      "id": "michael-camacho",
+      "url": "https://www.ieua.org/wp-content/uploads/2014/04/MichaelCamacho.jpg",
+      "agency": "inland-empire-utilities-agency",
+      "path": "/portraits/inland-empire-utilities-agency/michael-camacho-20261208.webp",
+      "source": "https://www.ieua.org/wp-content/uploads/2014/04/MichaelCamacho.jpg",
+      "sourceSize": [
+        120,
+        170
+      ]
+    },
+    {
+      "id": "michael-duenas",
+      "url": "https://images.squarespace-cdn.com/content/v1/62dc2c5f19cd710cd48a458d/05d2e76d-7599-4891-bff2-80adcb639213/Duenas+Family+2021-14.jpg?format=1000w",
+      "agency": "inland-empire-utilities-agency",
+      "path": "/portraits/inland-empire-utilities-agency/michael-duenas-20261208.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/62dc2c5f19cd710cd48a458d/073814f0-8d20-4282-bbdb-35703548869d/Duenas+Family+2021-19.jpg",
+      "sourceSize": [
+        2500,
+        3750
+      ],
+      "crop": [
+        725,
+        581,
+        1400,
+        1481
+      ],
+      "note": "Cropped from the incoming director’s own campaign family photograph; request an agency-approved replacement portrait."
+    },
+    {
+      "id": "victor-rodriguez",
+      "url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Vrodriguez_20261017_004259_37178_1.jpeg",
+      "agency": "inland-empire-utilities-agency",
+      "path": "/portraits/inland-empire-utilities-agency/victor-rodriguez-20261208.webp",
+      "source": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Vrodriguez_20261017_004259_37178_1.jpeg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming directors’ start dates and 2027 annual officer titles before public launch.",
+    "Confirm the current agency-linked GIS extent relative to final H3. Eighty-five otherwise usable addresses with differing source assignments are withheld pending agency GIS confirmation.",
+    "Approve the two incoming directors’ candidate-provided portraits and biographies; supply preferred official email addresses and higher-resolution images for Tule and Camacho.",
+    "Review public contact preferences, shared portrait framing and county address coverage."
+  ],
+  "portraitCredit": "Three portraits and the logo come from IEUA. Dueñas’s portrait is cropped from his campaign photograph; Rodriguez’s image was supplied with his candidate survey. Shared 3:4 framing preserves proportions. Agency approval and higher-resolution replacements are requested.",
+  "adoptionRecord": "https://www.ieua.org/wp-content/uploads/2022/03/05-18-2022-IEUA-Board-Meeting-Packet.pdf",
+  "neighboringCountyReview": {
+    "sourceRecords": 1165670,
+    "withinAgency": [
+      {
+        "attributes": {
+          "OBJECTID": 1069640,
+          "Address": "16231 CANON LN    ",
+          "FullNumber": null,
+          "StreetName": "CANON LN",
+          "Unit": null,
+          "City": null,
+          "ZipCode": "91709"
+        },
+        "geometry": {
+          "x": -117.76794077225325,
+          "y": 33.95942228691515
+        }
+      },
+      {
+        "attributes": {
+          "OBJECTID": 1069641,
+          "Address": "13707 PEYTON DR    ",
+          "FullNumber": null,
+          "StreetName": "PEYTON DR",
+          "Unit": null,
+          "City": null,
+          "ZipCode": "91709"
+        },
+        "geometry": {
+          "x": -117.73346804836102,
+          "y": 34.00399503465843
+        }
+      },
+      {
+        "attributes": {
+          "OBJECTID": 1069642,
+          "Address": "5551 BUTTERFIELD RANCH RD    ",
+          "FullNumber": null,
+          "StreetName": "BUTTERFIELD RANCH RD",
+          "Unit": null,
+          "City": null,
+          "ZipCode": "91709"
+        },
+        "geometry": {
+          "x": -117.68249794965725,
+          "y": 33.95008000191725
+        }
+      }
+    ],
+    "withinOrangeCountyFragment": []
+  }
+}

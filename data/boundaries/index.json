@@ -2545,9 +2545,9 @@
       "category": "Special districts",
       "status": "imported",
       "mapAvailable": true,
-      "source": "Inland Empire Utility Agency/Final Plan Folder/Inland Empire Utility Agency Final Plan from H3.shp",
+      "source": "https://services1.arcgis.com/hhmcFCfcrrEc26ex/arcgis/rest/services/IEUA_DivisionBoundaries/FeatureServer/0",
       "shapefile": "Inland Empire Utility Agency Final Plan from H3.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Selected the current Division Boundaries GIS linked from IEUA’s leadership page, compared against RP final H3 and the agency’s adopted H3 PDF. The April 6, 2022 adoption is documented in the May 18 board packet. Current GIS and RP H3 differ mainly at outer service limits; 85 otherwise usable differing-address records are withheld for agency GIS confirmation. Full geometry is retained across county lines, with neighboring-county points checked using actual geometry. No accepted addresses lie in the tiny adjacent-county fragments. Sub-square-meter shared-edge numerical overlaps are removed within 5 cm; no substantive boundaries are reshaped.",
       "districts": [
         "1",
         "2",
@@ -2555,18 +2555,23 @@
         "4",
         "5"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "District",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "warnings": [
+        "Confirm incoming directors’ start dates and 2027 annual officer titles before public launch.",
+        "Confirm the current agency-linked GIS extent relative to final H3. Eighty-five otherwise usable addresses with differing source assignments are withheld pending agency GIS confirmation.",
+        "Approve the two incoming directors’ candidate-provided portraits and biographies; supply preferred official email addresses and higher-resolution images for Tule and Camacho.",
+        "Review public contact preferences, shared portrait framing and county address coverage."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -117.802539,
-        33.87089,
-        -117.400826,
-        34.179399
+        -117.802551106446,
+        33.8708948681812,
+        -117.400858684273,
+        34.1798418438284
       ],
       "parts": {
         "1": 1,
@@ -2576,8 +2581,9 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "e20f8218083beaebb126dc058a4c9c1d2fc7db048d54bb9a980115a3f8b37aa8",
-      "compressedBytes": 25325
+      "mapSha256": "0ce3243b3c377bbc7e289012a078e484ea38614981d39bae0f27a255a88626c7",
+      "compressedBytes": 51758,
+      "previousSource": "Inland Empire Utility Agency/Final Plan Folder/Inland Empire Utility Agency Final Plan from H3.shp"
     },
     {
       "id": "midpeninsula-water-district",
