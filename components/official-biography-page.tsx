@@ -86,7 +86,7 @@ export async function OfficialBiographyPage({
         )}
         <main>
           <section className="biography-hero" aria-labelledby="official-name">
-            {a.showPhotos && official.photo && (
+            {a.showPhotos && (
               <Portrait className="biography-portrait" official={official} />
             )}
             <div>

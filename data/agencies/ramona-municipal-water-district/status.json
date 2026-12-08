@@ -33,5 +33,17 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitPlaceholderPolicy": {
+    "approvedAt": "2026-12-08",
+    "display": "Grayscale avatar labeled Photo needed",
+    "missingOfficials": [
+      "Casey Lynch",
+      "Jim Hickle",
+      "Jim Piva",
+      "Brandon Powell",
+      "Princess Norman"
+    ],
+    "blocksClientPreview": false
+  }
 }

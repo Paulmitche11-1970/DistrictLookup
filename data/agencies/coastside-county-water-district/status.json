@@ -11,7 +11,7 @@
   "portraitCount": 0,
   "pending": [
     "Confirm installation and officers after the December 8 meeting.",
-    "Director headshots are optional and not currently published; preview remains configured without photos.",
+    "Director headshots are not currently published; labeled grayscale avatars are shown pending approved photos.",
     "Add Silva’s official email when published."
   ],
   "sourceCheckedAt": "2026-12-07",
@@ -26,5 +26,17 @@
     "Ken Coverdell",
     "John Muller",
     "Joey P. Silva"
-  ]
+  ],
+  "portraitPlaceholderPolicy": {
+    "approvedAt": "2026-12-08",
+    "display": "Grayscale avatar labeled Photo needed",
+    "missingOfficials": [
+      "David Dickson",
+      "Chris Mickelsen",
+      "Ken Coverdell",
+      "John Muller",
+      "Joey P. Silva"
+    ],
+    "blocksClientPreview": false
+  }
 }

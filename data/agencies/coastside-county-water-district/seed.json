@@ -10,7 +10,7 @@
     "contactPhone": "(650) 726-4405",
     "accent": "#236b86",
     "showMayor": false,
-    "showPhotos": false,
+    "showPhotos": true,
     "showEmail": true,
     "showPhone": true,
     "showWebsite": true,

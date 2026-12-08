@@ -19,9 +19,17 @@
   "pending": [
     "Confirm annual mayor / vice mayor / mayor pro tem assignments after the organizational meeting; district representatives currently use Councilmember.",
     "Agency approval of layout, portrait framing and contact details is required before public launch.",
-    "Matt Waugh’s official headshot, expanded biography and city email are pending; initials and a brief election biography are shown with the council office contact."
+    "Matt Waugh’s official headshot, expanded biography and city email are pending; a labeled grayscale avatar and a brief election biography are shown with the council office contact."
   ],
   "localBrowserVerified": true,
   "editorVerified": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitPlaceholderPolicy": {
+    "approvedAt": "2026-12-08",
+    "display": "Grayscale avatar labeled Photo needed",
+    "missingOfficials": [
+      "Matt Waugh"
+    ],
+    "blocksClientPreview": false
+  }
 }

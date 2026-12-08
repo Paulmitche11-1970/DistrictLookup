@@ -30,5 +30,14 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitPlaceholderPolicy": {
+    "approvedAt": "2026-12-08",
+    "display": "Grayscale avatar labeled Photo needed",
+    "missingOfficials": [
+      "Monique Heredia",
+      "Gabby Garcia"
+    ],
+    "blocksClientPreview": false
+  }
 }

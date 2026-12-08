@@ -4,6 +4,7 @@
   overflow: hidden;
   flex-shrink: 0;
   background: #edf2f5;
+  container-type: inline-size;
 }
 .official-portrait > img {
   display: block;
@@ -22,6 +23,33 @@
   place-items: center;
   font-weight: 700;
   color: #597583;
+}
+.portrait-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: linear-gradient(145deg, #f0f0f0, #dedede);
+  color: #555;
+}
+.portrait-placeholder > svg {
+  width: 85%;
+  height: 75%;
+  min-height: 0;
+  fill: #8b8b8b;
+}
+.portrait-placeholder-label {
+  display: block;
+  width: 100%;
+  padding: 6% 3%;
+  background: #f4f4f4;
+  color: #454545;
+  font: 600 clamp(8px, 14cqw, 16px)/1.15 system-ui, sans-serif;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: none;
 }
 .council-photo-wrap {
   height: auto;

@@ -4363,7 +4363,61 @@
         "logo": "/branding/agencies/coastside-county-water-district.png",
         "showBiographies": true
       }
-    }
+    },
+    "followups": [
+      {
+        "before": {
+          "agency": {
+            "name": "Coastside County Water District",
+            "shortName": "Coastside Water",
+            "state": "California",
+            "heading": "Find your water district director",
+            "intro": "Enter your street address to find your election zone and connect with the director who represents you.",
+            "website": "https://coastsidewater.org",
+            "contactEmail": "customerservice@coastsidewater.org",
+            "contactPhone": "(650) 726-4405",
+            "accent": "#236b86",
+            "showMayor": false,
+            "showPhotos": false,
+            "showEmail": true,
+            "showPhone": true,
+            "showWebsite": true,
+            "showTerm": true,
+            "showStaff": true,
+            "lookupDesign": "classic",
+            "kind": "special",
+            "districtLabel": "Zone",
+            "logo": "/branding/agencies/coastside-county-water-district.png",
+            "showBiographies": true
+          }
+        },
+        "after": {
+          "agency": {
+            "name": "Coastside County Water District",
+            "shortName": "Coastside Water",
+            "state": "California",
+            "heading": "Find your water district director",
+            "intro": "Enter your street address to find your election zone and connect with the director who represents you.",
+            "website": "https://coastsidewater.org",
+            "contactEmail": "customerservice@coastsidewater.org",
+            "contactPhone": "(650) 726-4405",
+            "accent": "#236b86",
+            "showMayor": false,
+            "showPhotos": true,
+            "showEmail": true,
+            "showPhone": true,
+            "showWebsite": true,
+            "showTerm": true,
+            "showStaff": true,
+            "lookupDesign": "classic",
+            "kind": "special",
+            "districtLabel": "Zone",
+            "logo": "/branding/agencies/coastside-county-water-district.png",
+            "showBiographies": true
+          }
+        }
+      }
+    ]
   },
   "montara-water-and-sanitary-district": {
     "before": {
@@ -4649,7 +4703,61 @@
     },
     "identityReplacements": {
       "leah-champion": "ginny-mcshane"
-    }
+    },
+    "followups": [
+      {
+        "before": {
+          "agency": {
+            "name": "Montara Water & Sanitary District",
+            "shortName": "Montara Water & Sanitary",
+            "state": "California",
+            "heading": "Find your district representatives",
+            "intro": "Enter your street address to find your division and connect with the people who represent you.",
+            "website": "https://www.mwsd.net",
+            "contactEmail": "info@mwsd.net",
+            "contactPhone": "(650) 728-3545",
+            "accent": "#235f76",
+            "showMayor": false,
+            "showPhotos": false,
+            "showEmail": true,
+            "showPhone": true,
+            "showWebsite": true,
+            "showTerm": true,
+            "showBiographies": true,
+            "showStaff": true,
+            "lookupDesign": "classic",
+            "kind": "special",
+            "districtLabel": "Division",
+            "logo": "/branding/agencies/montara-water-and-sanitary-district.png"
+          }
+        },
+        "after": {
+          "agency": {
+            "name": "Montara Water & Sanitary District",
+            "shortName": "Montara Water & Sanitary",
+            "state": "California",
+            "heading": "Find your district representatives",
+            "intro": "Enter your street address to find your division and connect with the people who represent you.",
+            "website": "https://www.mwsd.net",
+            "contactEmail": "info@mwsd.net",
+            "contactPhone": "(650) 728-3545",
+            "accent": "#235f76",
+            "showMayor": false,
+            "showPhotos": true,
+            "showEmail": true,
+            "showPhone": true,
+            "showWebsite": true,
+            "showTerm": true,
+            "showBiographies": true,
+            "showStaff": true,
+            "lookupDesign": "classic",
+            "kind": "special",
+            "districtLabel": "Division",
+            "logo": "/branding/agencies/montara-water-and-sanitary-district.png"
+          }
+        }
+      }
+    ]
   },
   "belmont-redwood-shores-school-district": {
     "before": {

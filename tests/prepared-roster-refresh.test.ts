@@ -130,7 +130,8 @@ void test('Later portraits reach both older and already-refreshed databases with
       db.prepare('UPDATE app_state SET draft=?,published=?').run(raw, raw);
       if (alreadyRefreshed) db.prepare('INSERT INTO app_migrations VALUES(?)').run('prepared-rosters-20261207-v1:millbrae:app_state');
       refreshPreparedRoster(db, 'millbrae');
-      assert.deepEqual(JSON.parse(row(db, 'app_state').published), update.after);
+      const expected = Object.assign({}, change.after, ...change.followups.map((step: { after: Partial<Content> }) => step.after));
+      assert.deepEqual(JSON.parse(row(db, 'app_state').published), expected);
       const saved = row(db, 'app_state');
       refreshPreparedRoster(db, 'millbrae');
       assert.deepEqual(row(db, 'app_state'), saved);
@@ -142,4 +143,29 @@ void test('Later portraits reach both older and already-refreshed databases with
   const preserved = mergePreparedRoster(custom, update);
   assert.equal(preserved.content.officials.find(o => o.id === incoming.id)!.photo, '/agency-upload.webp');
   assert.ok(preserved.conflicts.includes('official.' + incoming.id + '.photo'));
+});
+
+void test('Enabling avatar defaults preserves client content and updates the reset baseline once', () => {
+  for (const slug of ['coastside-county-water-district', 'montara-water-and-sanitary-district']) {
+    const db = fixture();
+    try {
+      const seed = JSON.parse(readFileSync(`data/agencies/${slug}/seed.json`, 'utf8')) as Content;
+      const before = structuredClone(seed);
+      before.agency.showPhotos = false;
+      const draft = structuredClone(before);
+      draft.officials[0].bio = 'Agency supplied biography';
+      draft.officials[0].photo = '/agency-supplied-photo.webp';
+      db.prepare('UPDATE client_preview_state SET draft=?,published=?,baseline=?').run(JSON.stringify(draft), JSON.stringify(before), JSON.stringify(before));
+      refreshPreparedRoster(db, slug, 'client_preview_state');
+      const after = row(db, 'client_preview_state');
+      assert.equal(JSON.parse(after.draft).agency.showPhotos, true);
+      assert.equal(JSON.parse(after.published).agency.showPhotos, true);
+      assert.equal(JSON.parse(after.baseline!).agency.showPhotos, true);
+      assert.equal(JSON.parse(after.draft).officials[0].photo, '/agency-supplied-photo.webp');
+      assert.equal(JSON.parse(after.draft).officials[0].bio, 'Agency supplied biography');
+      assert.notEqual(after.draft, after.published);
+      refreshPreparedRoster(db, slug, 'client_preview_state');
+      assert.deepEqual(row(db, 'client_preview_state'), after);
+    } finally { db.close(); }
+  }
 });

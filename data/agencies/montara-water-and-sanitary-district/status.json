@@ -11,7 +11,7 @@
   "portraitCount": 0,
   "pending": [
     "Confirm installation and officer selections at the organizational meeting.",
-    "Optional director headshots remain unavailable; photos are disabled.",
+    "Director headshots remain unavailable; labeled grayscale avatars are shown pending approved photos.",
     "The 107.28-square-meter Division 2 edge discrepancy affects none of the 2,534 accepted addresses; obtain agency boundary signoff before public launch."
   ],
   "sourceCheckedAt": "2026-12-07",
@@ -26,5 +26,17 @@
     "Scott Boyd",
     "Carlysle Ann (Cid) Young",
     "Virginia “Ginny” McShane"
-  ]
+  ],
+  "portraitPlaceholderPolicy": {
+    "approvedAt": "2026-12-08",
+    "display": "Grayscale avatar labeled Photo needed",
+    "missingOfficials": [
+      "Bill Softky",
+      "Kathryn Slater-Carter",
+      "Scott Boyd",
+      "Carlysle Ann (Cid) Young",
+      "Virginia “Ginny” McShane"
+    ],
+    "blocksClientPreview": false
+  }
 }

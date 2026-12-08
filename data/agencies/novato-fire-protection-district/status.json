@@ -22,7 +22,7 @@
   ],
   "addressCount": 25798,
   "pending": [
-    "Obtain the five directors’ current portraits; initials are displayed until approved images are supplied. District logo is now sourced from its published 2026 letterhead.",
+    "Obtain the five directors’ current portraits; grayscale avatars labeled Photo needed are displayed until approved images are supplied. District logo is now sourced from its published 2026 letterhead.",
     "Confirm 2027 board officer titles and public launch date.",
     "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
     "Approve bios, current county boundary alignment and branding before public launch."
@@ -31,5 +31,17 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitPlaceholderPolicy": {
+    "approvedAt": "2026-12-08",
+    "display": "Grayscale avatar labeled Photo needed",
+    "missingOfficials": [
+      "Lj Silverman",
+      "Michael Hadfield",
+      "Shane Francisco",
+      "Bruce Goines",
+      "William Davis"
+    ],
+    "blocksClientPreview": false
+  }
 }
