@@ -1,0 +1,30 @@
+{
+  "slug": "rincon-del-diablo-municipal-water-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 36656,
+  "pending": [
+    "Confirm installation of incoming members and the next annual board officer assignments.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Confirm Abel Martinez’s district email and approve his interim campaign portrait.",
+    "Confirm the newly installed board roster and unopposed full-term appointments.",
+    "Review 85 address records withheld at discrepant map edges; 84 have no county election-division assignment."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

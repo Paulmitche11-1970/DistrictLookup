@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "agencies": [
     {
       "id": "aliso-viejo",
@@ -4477,6 +4477,156 @@
         "Confirm official trustee email addresses for Devon Graves and Oranit Limmaneeprasert; board staff contact is available.",
         "Approve biographies, branding and interim portraits before public launch.",
         "Review El Dorado address postal labels, which supplement the county’s street-only parcel records using the CDT-linked postal-area dataset."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "southwestern-community-college-district",
+      "name": "Southwestern Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Southwestern CCD/Final Plan for Submission/Southwestern CCD B2 Final Plan.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Southwestern-CCD-B2.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/southwestern-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Southwestern CCD/Final Plan for Submission/Southwestern CCD B2 Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm Aimee Cuellar-Martinez’s college email and approve her interim campaign portrait.",
+        "Review 22 address records withheld at map edges, including four East J Street records whose county assignment differs from the adopted map."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm Aimee Cuellar-Martinez’s college email and approve her interim campaign portrait.",
+        "Review 22 address records withheld at map edges, including four East J Street records whose county assignment differs from the adopted map."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "ramona-municipal-water-district",
+      "name": "Ramona Municipal Water District",
+      "category": "Special districts",
+      "sourceFile": "Ramona Water District/Final Plan Submission/Ramona Municipal Water District Final Plan.shp",
+      "sourceUrl": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/ramona-municipal-water-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Ramona Water District/Final Plan Submission/Ramona Municipal Water District Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Provide approved portraits for all five incoming directors and a higher-resolution logo.",
+        "Confirm Brandon Powell’s district email and biography.",
+        "Confirm Casey Lynch’s short-term expiration in 2028 and the new board’s installed roster.",
+        "Review four address records withheld where the adopted plan and county precinct assignment differ."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Provide approved portraits for all five incoming directors and a higher-resolution logo.",
+        "Confirm Brandon Powell’s district email and biography.",
+        "Confirm Casey Lynch’s short-term expiration in 2028 and the new board’s installed roster.",
+        "Review four address records withheld where the adopted plan and county precinct assignment differ."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "rincon-del-diablo-municipal-water-district",
+      "name": "Rincon del Diablo Municipal Water District",
+      "category": "Special districts",
+      "sourceFile": "Rincon del Diablo Municipal Water District/Rincon Final Plan for Submission/Rincon Del Diablo Final Plan from C.shp",
+      "sourceUrl": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/rincon-del-diablo-municipal-water-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Rincon del Diablo Municipal Water District/Rincon Final Plan for Submission/Rincon Del Diablo Final Plan from C.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm Abel Martinez’s district email and approve his interim campaign portrait.",
+        "Confirm the newly installed board roster and unopposed full-term appointments.",
+        "Review 85 address records withheld at discrepant map edges; 84 have no county election-division assignment."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm Abel Martinez’s district email and approve his interim campaign portrait.",
+        "Confirm the newly installed board roster and unopposed full-term appointments.",
+        "Review 85 address records withheld at discrepant map edges; 84 have no county election-division assignment."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "vista-fire-protection-district",
+      "name": "Vista Fire Protection District",
+      "category": "Special districts",
+      "sourceFile": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+      "sourceUrl": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+      "districts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/vista-fire-protection-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm the December 9 installation and Brendan Farrelly’s district email; approve his interim professional portrait.",
+        "Confirm current county election-map exterior exclusions relative to the RP 2022 map and the district’s older October 2024 PDF."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm the December 9 installation and Brendan Farrelly’s district email; approve his interim professional portrait.",
+        "Confirm current county election-map exterior exclusions relative to the RP 2022 map and the district’s older October 2024 PDF."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"

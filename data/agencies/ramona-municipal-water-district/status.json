@@ -1,0 +1,37 @@
+{
+  "slug": "ramona-municipal-water-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Casey Lynch",
+    "Jim Hickle",
+    "Jim Piva",
+    "Brandon Powell",
+    "Princess Norman"
+  ],
+  "addressCount": 12234,
+  "pending": [
+    "Confirm installation of incoming members and the next annual board officer assignments.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Provide approved portraits for all five incoming directors and a higher-resolution logo.",
+    "Confirm Brandon Powell’s district email and biography.",
+    "Confirm Casey Lynch’s short-term expiration in 2028 and the new board’s installed roster.",
+    "Review four address records withheld where the adopted plan and county precinct assignment differ."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

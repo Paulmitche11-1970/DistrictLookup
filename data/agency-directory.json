@@ -1168,5 +1168,41 @@
     "status": "in-progress",
     "website": "https://www.elcajon.gov",
     "logo": "/branding/agencies/el-cajon.webp"
+  },
+  {
+    "id": "southwestern-community-college-district",
+    "name": "Southwestern Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.swccd.edu",
+    "logo": "/branding/agencies/southwestern-community-college-district.webp"
+  },
+  {
+    "id": "ramona-municipal-water-district",
+    "name": "Ramona Municipal Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.rmwd.org",
+    "logo": "/branding/agencies/ramona-municipal-water-district.webp"
+  },
+  {
+    "id": "rincon-del-diablo-municipal-water-district",
+    "name": "Rincon del Diablo Municipal Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://rinconwater.org",
+    "logo": "/branding/agencies/rincon-del-diablo-municipal-water-district.webp"
+  },
+  {
+    "id": "vista-fire-protection-district",
+    "name": "Vista Fire Protection District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.vistafireprotectiondistrict.org",
+    "logo": "/branding/agencies/vista-fire-protection-district.svg"
   }
 ]

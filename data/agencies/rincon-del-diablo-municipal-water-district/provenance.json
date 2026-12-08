@@ -1,0 +1,1088 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://rinconwater.org/governance/board-of-directors/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 election results elect Abel Martinez in Division 3, replacing Ken Hoving. Tom Kennedy and Evan Wahl were unopposed qualified candidates for full terms; the October 6 county action appoints unopposed nominees. Drake and Welch continue through 2028. Current agency biographies, portrait files and published emails support the continuing members.",
+  "profileSources": [
+    {
+      "name": "Tom Kennedy",
+      "url": "https://rinconwater.org/tom-kennedy/"
+    },
+    {
+      "name": "David Drake",
+      "url": "https://rinconwater.org/governance/board-of-directors/david-drake/"
+    },
+    {
+      "name": "Abel Martinez",
+      "url": "https://www.abel4waterboard.com/"
+    },
+    {
+      "name": "Evan Wahl",
+      "url": "https://rinconwater.org/governance/board-of-directors/evan-wahl/"
+    },
+    {
+      "name": "Inki Kim Welch",
+      "url": "https://rinconwater.org/governance/board-of-directors/inki-kim-welch/"
+    }
+  ],
+  "contactSource": "https://rinconwater.org/about-us/contact-us/",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.sdvote.com/content/dam/rov/en/election/nov-3-2026-gubernatorial-general-election/candidate-list.pdf",
+    "https://www.sandiegocounty.gov/content/dam/sdc/bos/agenda/sop/10062026%20General%20Legislative%20Session%20SOP.pdf#page=7"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "Rincon del Diablo Municipal Water District/Rincon Final Plan for Submission/Rincon Del Diablo Final Plan from C.shp",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+  "boundaryPage": "https://rinconwater.org/wp-content/uploads/2022/03/Current-Division-Map.pdf",
+  "boundaryReview": "The selected RP final plan visually matches the current division map linked by Rincon Water. Five valid, non-overlapping divisions retain the adopted detached service areas. Eighty-five addresses conflicting with current county election precincts are withheld; the elected division map is not replaced by a general water-service exterior.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one agency election district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Full NG911 street components, including premodifiers, pretypes and separators, are retained.",
+    "acceptedCount": 36656,
+    "byDistrict": {
+      "2": 5291,
+      "3": 7977,
+      "4": 10076,
+      "5": 5524,
+      "1": 7788
+    },
+    "bySource": {
+      "sandag-ng911": 36656
+    },
+    "exclusions": {
+      "boundarySourceDisagreement": 85,
+      "invalidLabel": 1428,
+      "deduplicated": 402,
+      "conflictingDuplicate": 634
+    },
+    "sha256": "de159008e34341ddbb1820846011e9cce683c6c51ff2222d0b25572b0507f724",
+    "samples": [
+      {
+        "label": "1000 Daisy Street",
+        "city": "Escondido",
+        "zip": "92027",
+        "lon": -117.0618858,
+        "lat": 33.1459093,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "528aa257d0e0932e01fd"
+      },
+      {
+        "label": "1480 Cloverdale Road",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.014183,
+        "lat": 33.1217563,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "1e4b467f9189d97b45a2"
+      },
+      {
+        "label": "1670 Laslo Drive",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.0571486,
+        "lat": 33.1112146,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "35b3e3ad0c82f61a3942"
+      },
+      {
+        "label": "21735 Amble Drive",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.1301097,
+        "lat": 33.1079918,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "3b9b091ef75de02f060a"
+      },
+      {
+        "label": "100 Espanas Glen",
+        "city": "Escondido",
+        "zip": "92026",
+        "lon": -117.0888333,
+        "lat": 33.1374693,
+        "district": "5",
+        "source": "sandag-ng911",
+        "id": "35f217dcf497edccc437"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [
+    {
+      "label": "1868 North Broadway",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0914565,
+      "lat": 33.1518605,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "524 Chestnut Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0673745,
+      "lat": 33.1212578,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "522 Chestnut Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0676249,
+      "lat": 33.121355,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "859 Rock Springs Road",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0990114,
+      "lat": 33.1273099,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "895 Rock Springs Road",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0991664,
+      "lat": 33.1278057,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1596 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.073647,
+      "lat": 33.1066236,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "946 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0989265,
+      "lat": 33.1264842,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "900 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0979841,
+      "lat": 33.1268105,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "950 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0995057,
+      "lat": 33.1265793,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1070 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1010789,
+      "lat": 33.1263618,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1114 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1022443,
+      "lat": 33.1255979,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1120 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1022443,
+      "lat": 33.1255952,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1155 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1022623,
+      "lat": 33.1238195,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1105 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.101671,
+      "lat": 33.1247853,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "715 San Pasqual Valley Road",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0619971,
+      "lat": 33.1224671,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "852 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1017632,
+      "lat": 33.1268197,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "854 Metcalf Street Unit I",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1017084,
+      "lat": 33.1271863,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "851 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1023064,
+      "lat": 33.126552,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "837 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1023012,
+      "lat": 33.1259881,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "675 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1010698,
+      "lat": 33.1234191,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "665 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1009378,
+      "lat": 33.1231072,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "645 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1007135,
+      "lat": 33.1225931,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1596 Orange Place",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0757579,
+      "lat": 33.1054917,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1567 Orange Place",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0764454,
+      "lat": 33.1053383,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1573 Orange Place",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0763642,
+      "lat": 33.1052232,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1416 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1105923,
+      "lat": 33.1491803,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1415 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1115779,
+      "lat": 33.149703,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1415 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1114196,
+      "lat": 33.1492979,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1355 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1113142,
+      "lat": 33.1489622,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2103 Rancho Verde Drive",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0601498,
+      "lat": 33.0979629,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1435 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.111585,
+      "lat": 33.1497,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2165 Cloverdale Road",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.022703,
+      "lat": 33.1073995,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2164 Cloverdale Road",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.020595,
+      "lat": 33.1058232,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "516 Chestnut Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0679224,
+      "lat": 33.1215322,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "871 Rock Springs Road",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0983144,
+      "lat": 33.1276932,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "883 Rock Springs Road",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0983507,
+      "lat": 33.1279094,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "948 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0992077,
+      "lat": 33.1269657,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "940 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0986233,
+      "lat": 33.1268471,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1018 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.100239,
+      "lat": 33.1269064,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1150 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1027054,
+      "lat": 33.1252156,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "860 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1013223,
+      "lat": 33.1273365,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "845 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1023339,
+      "lat": 33.1263662,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "775 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.101296,
+      "lat": 33.1239126,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "655 Metcalf Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1008261,
+      "lat": 33.1228512,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1408 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1106142,
+      "lat": 33.1489585,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1439 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1120843,
+      "lat": 33.1496937,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2149 Rancho Verde Drive",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0601498,
+      "lat": 33.0979657,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1571 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0746764,
+      "lat": 33.1061746,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1567 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0744954,
+      "lat": 33.1061629,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1611 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0746266,
+      "lat": 33.1060975,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1563 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0744333,
+      "lat": 33.1060781,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1613 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0745674,
+      "lat": 33.1059998,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1609 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0745726,
+      "lat": 33.1062243,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1589 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0748155,
+      "lat": 33.1059552,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1585 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0748618,
+      "lat": 33.1060122,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1581 South Escondido Boulevard",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0748999,
+      "lat": 33.1060746,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1441 Leland Way",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.1120869,
+      "lat": 33.1497252,
+      "district": "5",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "3101 Pomegranate Court",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0115866,
+      "lat": 33.1223945,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2205 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0126984,
+      "lat": 33.122993,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2206 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0127601,
+      "lat": 33.1235359,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2201 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0128876,
+      "lat": 33.1231399,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2213 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0123171,
+      "lat": 33.1231019,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2209 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0124762,
+      "lat": 33.1230227,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2210 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0125445,
+      "lat": 33.1235658,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "103 Howell Heights Drive",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0950713,
+      "lat": 33.1131229,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2349 Amber Oak Lane",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0084118,
+      "lat": 33.1183741,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1593 South Maple Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0731418,
+      "lat": 33.1068751,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "3110 Pomegranate Court",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0119516,
+      "lat": 33.1227902,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "120 Howell Heights Drive",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0953344,
+      "lat": 33.1136431,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1597 South Maple Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0730801,
+      "lat": 33.1068013,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1109 West Valley Parkway",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0974456,
+      "lat": 33.1149695,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "859 Rock Springs Road",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0991904,
+      "lat": 33.1281928,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2345 Amber Oak Lane",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0084466,
+      "lat": 33.1185029,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2202 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0129084,
+      "lat": 33.1233466,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1100 West Washington Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1005408,
+      "lat": 33.1222452,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "3102 Pomegranate Court",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0119048,
+      "lat": 33.1224293,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "3106 Pomegranate Court",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.011994,
+      "lat": 33.1226327,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1110 West Washington Avenue",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.1014183,
+      "lat": 33.122798,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2217 Orange Grove Place",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0121513,
+      "lat": 33.123135,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1107 West Valley Parkway",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.097574,
+      "lat": 33.1156359,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1589 South Maple Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0731901,
+      "lat": 33.1069544,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "2353 Amber Oak Lane",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0083639,
+      "lat": 33.1182305,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "3100 Amberwood Lane",
+      "city": "Escondido",
+      "zip": "92027",
+      "lon": -117.0111943,
+      "lat": 33.1218285,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "245 South Vine Street",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0944537,
+      "lat": 33.1121504,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1018 West Mission Avenue",
+      "city": "Escondido",
+      "zip": "",
+      "lon": -117.100239,
+      "lat": 33.1269064,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "source": "RP final submission shapefile",
+    "currentSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "currentField": "wmwdd",
+    "valid": true,
+    "overlaps": [],
+    "pending": "Compare adopted district map and inspect any address disagreement.",
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9955102644129142,
+        "differenceM2": 109325.98535488332
+      },
+      {
+        "district": "2",
+        "iou": 0.9867412352809217,
+        "differenceM2": 279690.39633942774
+      },
+      {
+        "district": "3",
+        "iou": 0.9827711070656329,
+        "differenceM2": 427904.13740003237
+      },
+      {
+        "district": "4",
+        "iou": 0.9756104607923551,
+        "differenceM2": 762614.0490574186
+      },
+      {
+        "district": "5",
+        "iou": 0.994445579933702,
+        "differenceM2": 52596.998436493755
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "rincon-del-diablo-municipal-water-district",
+      "id": "tom-kennedy",
+      "path": "/portraits/rincon-del-diablo-municipal-water-district/tom-kennedy.webp",
+      "source": "https://rinconwater.org/wp-content/uploads/2026/04/Kennedy-for-web.jpg.webp",
+      "sourcePage": "https://rinconwater.org/tom-kennedy/",
+      "sourceSize": [
+        195,
+        247
+      ]
+    },
+    {
+      "agency": "rincon-del-diablo-municipal-water-district",
+      "id": "david-drake",
+      "path": "/portraits/rincon-del-diablo-municipal-water-district/david-drake.webp",
+      "source": "https://rinconwater.org/wp-content/uploads/2021/05/Drake.jpg.webp",
+      "sourcePage": "https://rinconwater.org/governance/board-of-directors/david-drake/",
+      "sourceSize": [
+        237,
+        300
+      ]
+    },
+    {
+      "agency": "rincon-del-diablo-municipal-water-district",
+      "id": "evan-wahl",
+      "path": "/portraits/rincon-del-diablo-municipal-water-district/evan-wahl.webp",
+      "source": "https://rinconwater.org/wp-content/uploads/2023/10/EWahl.jpg.webp",
+      "sourcePage": "https://rinconwater.org/governance/board-of-directors/evan-wahl/",
+      "sourceSize": [
+        180,
+        180
+      ]
+    },
+    {
+      "agency": "rincon-del-diablo-municipal-water-district",
+      "id": "inki-kim-welch",
+      "path": "/portraits/rincon-del-diablo-municipal-water-district/inki-kim-welch.webp",
+      "source": "https://rinconwater.org/wp-content/uploads/2021/01/iwelch-245x300.jpg.webp",
+      "sourcePage": "https://rinconwater.org/governance/board-of-directors/inki-kim-welch/",
+      "sourceSize": [
+        245,
+        300
+      ]
+    },
+    {
+      "agency": "rincon-del-diablo-municipal-water-district",
+      "id": "abel-martinez",
+      "path": "/portraits/rincon-del-diablo-municipal-water-district/abel-martinez.webp",
+      "source": "https://static.wixstatic.com/media/ed9eee_0e9683b90f304ce59a6cb5c10db06594~mv2.jpg/v1/crop/x_1,y_0,w_1214,h_1418/fill/w_497,h_581,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Dad%20in%20Suit%20Hallway_edited.jpg",
+      "sourcePage": "https://www.abel4waterboard.com/",
+      "sourceSize": [
+        497,
+        581
+      ]
+    },
+    {
+      "agency": "rincon-del-diablo-municipal-water-district",
+      "id": "logo",
+      "path": "/branding/agencies/rincon-del-diablo-municipal-water-district.webp",
+      "source": "https://rinconwater.org/wp-content/uploads/2020/09/cropped-RinConWater-192x192.png",
+      "sourcePage": "https://rinconwater.org/",
+      "sourceSize": [
+        192,
+        192
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming members and the next annual board officer assignments.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Confirm Abel Martinez’s district email and approve his interim campaign portrait.",
+    "Confirm the newly installed board roster and unopposed full-term appointments.",
+    "Review 85 address records withheld at discrepant map edges; 84 have no county election-division assignment."
+  ],
+  "portraitCredit": "Image sources and dimensions are recorded individually. Campaign and professional portraits are interim images for agency approval; no image is substituted for an unverified person."
+}

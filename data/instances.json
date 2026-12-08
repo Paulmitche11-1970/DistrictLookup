@@ -2045,5 +2045,97 @@
     "previewDirectory": "/design-previews/el-cajon",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "southwestern-community-college-district",
+    "name": "Southwestern Community College District",
+    "shortName": "Southwestern",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Governing Board",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/southwestern-community-college-district",
+    "bounds": [
+      -117.237904,
+      32.524307,
+      -116.812016,
+      32.726223999999995
+    ],
+    "logo": "/branding/agencies/southwestern-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Corso Di Italia Unit 110",
+    "addressNote": "Search addresses within Southwestern boundaries.",
+    "previewDirectory": "/design-previews/southwestern-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "ramona-municipal-water-district",
+    "name": "Ramona Municipal Water District",
+    "shortName": "Ramona Water",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/ramona-municipal-water-district",
+    "bounds": [
+      -117.029273,
+      32.920813,
+      -116.744092,
+      33.105115999999995
+    ],
+    "logo": "/branding/agencies/ramona-municipal-water-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "102 Page Place",
+    "addressNote": "Search addresses within Ramona Water boundaries.",
+    "previewDirectory": "/design-previews/ramona-municipal-water-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "rincon-del-diablo-municipal-water-district",
+    "name": "Rincon del Diablo Municipal Water District",
+    "shortName": "Rincon Water",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/rincon-del-diablo-municipal-water-district",
+    "bounds": [
+      -117.149952,
+      33.04824,
+      -116.996973,
+      33.206129999999995
+    ],
+    "logo": "/branding/agencies/rincon-del-diablo-municipal-water-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Daisy Street",
+    "addressNote": "Search addresses within Rincon Water boundaries.",
+    "previewDirectory": "/design-previews/rincon-del-diablo-municipal-water-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "vista-fire-protection-district",
+    "name": "Vista Fire Protection District",
+    "shortName": "Vista Fire",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/vista-fire-protection-district",
+    "bounds": [
+      -117.2919145713656,
+      33.12692887134559,
+      -117.16467757216486,
+      33.27869779324235
+    ],
+    "logo": "/branding/agencies/vista-fire-protection-district.svg",
+    "addressMode": "local",
+    "sampleAddress": "1909 Vista Del Mar",
+    "addressNote": "Search addresses within Vista Fire boundaries.",
+    "previewDirectory": "/design-previews/vista-fire-protection-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

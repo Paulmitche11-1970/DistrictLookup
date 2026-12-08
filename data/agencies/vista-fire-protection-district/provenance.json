@@ -1,0 +1,246 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.vistafireprotectiondistrict.org/board-of-directors-da8c073",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The December 9, 2026 agenda expressly schedules oaths for Jose Torre-Bueno (B), Brendan Farrelly (D) and Jerry Hill (E), and recognizes departing James Elliott. The county candidate list identifies B as a two-year short term and D/E as four-year full terms. Miller (A) and Ploetz (C) continue through 2028. The board completes its transition from at-large seats to all five geographic divisions.",
+  "profileSources": [
+    {
+      "name": "Read Miller",
+      "url": "https://www.vistafireprotectiondistrict.org/read-miller"
+    },
+    {
+      "name": "Jose Torre-Bueno",
+      "url": "https://www.vistafireprotectiondistrict.org/jose-torre-bueno"
+    },
+    {
+      "name": "John Ploetz",
+      "url": "https://www.vistafireprotectiondistrict.org/john-ploetz"
+    },
+    {
+      "name": "Brendan Farrelly",
+      "url": "https://www.onepacificfs.com/team/brendan-farrelly-cfs"
+    },
+    {
+      "name": "Jerry Hill",
+      "url": "https://www.vistafireprotectiondistrict.org/jerry-hill"
+    }
+  ],
+  "contactSource": "https://www.vistafireprotectiondistrict.org/2026-12-09-board-of-directors-meeting",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.sdvote.com/content/dam/rov/en/election/nov-3-2026-gubernatorial-general-election/candidate-list.pdf",
+    "https://www.sandiegocounty.gov/content/dam/sdc/bos/agenda/sop/10062026%20General%20Legislative%20Session%20SOP.pdf#page=7"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+  "boundaryPage": "https://www.vistafireprotectiondistrict.org/voter-division-map",
+  "boundaryReview": "The selected map uses the county’s August 2026 fire-election precinct assignments, dissolved into divisions A–E. Current numbering is independently checked against the agency’s 2024 voter-division map. The older RP final map includes 316 address records excluded by current election precincts; 315 also fall outside the separate current fire-district exterior. No retained address changes division. All five geometries are valid and non-overlapping, with legitimate detached areas retained. The old RP map and comparison evidence are preserved; the agency should confirm exterior updates before public launch.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one agency election district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Full NG911 street components, including premodifiers, pretypes and separators, are retained.",
+    "acceptedCount": 6455,
+    "byDistrict": {
+      "A": 1551,
+      "E": 1088,
+      "B": 1429,
+      "D": 1076,
+      "C": 1311
+    },
+    "bySource": {
+      "sandag-ng911": 6455
+    },
+    "exclusions": {
+      "invalidLabel": 584,
+      "deduplicated": 49,
+      "conflictingDuplicate": 70
+    },
+    "sha256": "944d11ab6b9fcf0efb98024ee9ad89a48aa0e8aeb38fb55ae2fbe361fd48c6db",
+    "samples": [
+      {
+        "label": "1909 Vista Del Mar",
+        "city": "Bonsall",
+        "zip": "92003",
+        "lon": -117.2059919,
+        "lat": 33.2612748,
+        "district": "A",
+        "source": "sandag-ng911",
+        "id": "b2c619ad18e10320e4c1"
+      },
+      {
+        "label": "145 South Bent Avenue",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.2079255,
+        "lat": 33.1984652,
+        "district": "B",
+        "source": "sandag-ng911",
+        "id": "ea4178da3fd23a283715"
+      },
+      {
+        "label": "2116 Doreen Lane",
+        "city": "San Marcos",
+        "zip": "92069",
+        "lon": -117.1751406,
+        "lat": 33.1835489,
+        "district": "C",
+        "source": "sandag-ng911",
+        "id": "32fba191137d2436c6e2"
+      },
+      {
+        "label": "718 Sycamore Avenue Unit 01",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.2149914,
+        "lat": 33.1640319,
+        "district": "D",
+        "source": "sandag-ng911",
+        "id": "18d8bb248b8e502a78a8"
+      },
+      {
+        "label": "109 Woodland Drive",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.2139793,
+        "lat": 33.17588,
+        "district": "E",
+        "source": "sandag-ng911",
+        "id": "b22a1e4fc2866c3fe3e2"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "currentSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "currentField": "fired",
+    "valid": true,
+    "overlaps": [],
+    "pending": "Agency to confirm current exterior changes from the older RP plan and its October 2024 PDF.",
+    "precinctComparison": [
+      {
+        "district": "A",
+        "iou": 1.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "B",
+        "iou": 1.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "C",
+        "iou": 1.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "D",
+        "iou": 1.0,
+        "differenceM2": 0.0
+      },
+      {
+        "district": "E",
+        "iou": 1.0,
+        "differenceM2": 0.0
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "previousSource": "Vista Fire Protection District/Final Submission Folder/VFPD FINAL DISTRICTED MAP AND MATERIALS/VFPD districted shapefile/Vista Fire Protection Final.shp",
+    "mapDate": "2026-08-03",
+    "agencyMap": "https://www.vistafireprotectiondistrict.org/files/fa6664133/VFPDVoterDivisions_2024.pdf",
+    "previousAddressReview": "All 316 disagreements with the RP 2022 geometry were outside the 2026 county election footprint; 315 were also outside the separate current fire-district exterior. No address was assigned a different division. The selected map now uses complete current county election precincts, preserving divisions A–E and current district exclusions."
+  },
+  "assets": [
+    {
+      "agency": "vista-fire-protection-district",
+      "id": "john-ploetz",
+      "path": "/portraits/vista-fire-protection-district/john-ploetz.webp",
+      "source": "https://streamline.imgix.net/c0ab7618-1d6b-4e08-9882-676bbeded995/eb97459a-756a-47e4-b016-738909e37129/WCP_4770.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=db92c58e99726d35056a76d98eb4a9db",
+      "sourcePage": "https://www.vistafireprotectiondistrict.org/john-ploetz",
+      "sourceSize": [
+        1335,
+        2000
+      ]
+    },
+    {
+      "agency": "vista-fire-protection-district",
+      "id": "read-miller",
+      "path": "/portraits/vista-fire-protection-district/read-miller.webp",
+      "source": "https://streamline.imgix.net/c0ab7618-1d6b-4e08-9882-676bbeded995/378ae622-8c47-46d4-a10f-c5d95b0fec1d/WCP_4759.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=545c8f28f249c7e4f734ffc14d63238a",
+      "sourcePage": "https://www.vistafireprotectiondistrict.org/read-miller",
+      "sourceSize": [
+        1335,
+        2000
+      ]
+    },
+    {
+      "agency": "vista-fire-protection-district",
+      "id": "jose-torre-bueno",
+      "path": "/portraits/vista-fire-protection-district/jose-torre-bueno.webp",
+      "source": "https://streamline.imgix.net/c0ab7618-1d6b-4e08-9882-676bbeded995/efcff96e-b760-42dc-b51a-b6cde4b77c84/Torre-Buena.jpeg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=4992c352abcdbcce6fe42a880d0c34df",
+      "sourcePage": "https://vistafire.specialdistrict.org/jose-torre-bueno",
+      "sourceSize": [
+        198,
+        188
+      ]
+    },
+    {
+      "agency": "vista-fire-protection-district",
+      "id": "jerry-hill",
+      "path": "/portraits/vista-fire-protection-district/jerry-hill.webp",
+      "source": "https://streamline.imgix.net/c0ab7618-1d6b-4e08-9882-676bbeded995/4e363bbb-4e20-4a5c-8dd0-dddeed2f137e/Hill%2C%20Jerry.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=ab4dfbffb2da4efa2664a3c76eea1486",
+      "sourcePage": "https://www.vistafireprotectiondistrict.org/jerry-hill",
+      "sourceSize": [
+        600,
+        763
+      ]
+    },
+    {
+      "agency": "vista-fire-protection-district",
+      "id": "brendan-farrelly",
+      "path": "/portraits/vista-fire-protection-district/brendan-farrelly.webp",
+      "source": "https://static.fmgsuite.com/media/TeamMemberPortrait/variantSize/d7bbdf64-531b-49d3-9ae7-a073628a965b.jpg?v=1",
+      "sourcePage": "https://www.onepacificfs.com/team/brendan-farrelly-cfs",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "vista-fire-protection-district",
+      "id": "logo",
+      "path": "/branding/agencies/vista-fire-protection-district.svg",
+      "source": "https://d2blwilx4xw5sk.cloudfront.net/c0ab7618-1d6b-4e08-9882-676bbeded995/43a3fb80-f7ab-4b72-98f5-4bc3bf7a4438/VFPD%20Name%20and%20LOGO%20-%20Color.jpg?response-content-disposition=attachment%3B%20filename%3D%22VFPD%20Name%20and%20LOGO%20-%20Color.jpg%22%3B%20filename%2A%3DUTF-8%27%27VFPD%2520Name%2520and%2520LOGO%2520-%2520Color.jpg&response-content-type=image%2Fjpeg&Expires=2147483647&Signature=aVddRBQtadTNo0l8lYVKhYervyyATyqw9tmTZOe7pHpQxQEtLTinXjpxYhx07ckF6R9h8jcesREc3cnpqGbfWS214UCtWdr24YTjcMF6CXbEtDpb1VJDGb~8WmOwP9DuwIC34uhIOqDKLOfqKk1WlIJmzKk61UXjno7-0-upERBXLLjr710U3mwOR0A8~AJ8SJitfa5xIZemyo6N15BhFet~bviXATKllFrA6qhPT2hy5mHapSu7Hu3-4ax9TcDMOrhrZGhWceFax6lZe8GXdBR5sBhUvyofMYC9ystYzW28qqzlYlVGTZ1i-YkBCwuamx7bk5QxoVID4jzsBzthvQ__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+      "sourcePage": "https://www.vistafireprotectiondistrict.org/board-of-directors-da8c073",
+      "sourceSize": [
+        3072,
+        481
+      ],
+      "displayNote": "SVG viewport displays the existing official shield at the left of the original horizontal wordmark; the embedded source image is unchanged."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming members and the next annual board officer assignments.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Confirm the December 9 installation and Brendan Farrelly’s district email; approve his interim professional portrait.",
+    "Confirm current county election-map exterior exclusions relative to the RP 2022 map and the district’s older October 2024 PDF."
+  ],
+  "portraitCredit": "Image sources and dimensions are recorded individually. Campaign and professional portraits are interim images for agency approval; no image is substituted for an unverified person.",
+  "supersededSource": "Vista Fire Protection District/Final Submission Folder/VFPD FINAL DISTRICTED MAP AND MATERIALS/VFPD districted shapefile/Vista Fire Protection Final.shp"
+}

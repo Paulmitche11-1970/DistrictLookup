@@ -2066,7 +2066,7 @@
       "mapAvailable": true,
       "source": "Southwestern CCD/Final Plan for Submission/Southwestern CCD B2 Final Plan.shp",
       "shapefile": "Southwestern CCD B2 Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The RP Southwestern B2 final shapefile matches every polygon in the adopted webmap linked from the college’s current trustee-area election page. All five polygons are valid and non-overlapping. Twenty-two addresses conflicting with current county election precincts are withheld, including four East J Street records. Differences at San Diego Bay are retained as adopted; no Foundation college extent is used.",
       "districts": [
         "1",
         "2",
@@ -2077,9 +2077,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm Aimee Cuellar-Martinez’s college email and approve her interim campaign portrait.",
+        "Review 22 address records withheld at map edges, including four East J Street records whose county assignment differs from the adopted map."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -117.227904,
@@ -2966,7 +2971,7 @@
       "mapAvailable": true,
       "source": "Ramona Water District/Final Plan Submission/Ramona Municipal Water District Final Plan.shp",
       "shapefile": "Ramona Municipal Water District Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The RP final plan is independently confirmed by signed Resolution 22-1566, adopted March 8, 2022, and its Exhibit A. The current agency transparency page identifies the same map revision date. Blank contextual features are excluded. Five valid, non-overlapping divisions retain legitimate detached service areas. Four address records conflicting with current election precincts are withheld.",
       "districts": [
         "1",
         "2",
@@ -2978,10 +2983,15 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Provide approved portraits for all five incoming directors and a higher-resolution logo.",
+        "Confirm Brandon Powell’s district email and biography.",
+        "Confirm Casey Lynch’s short-term expiration in 2028 and the new board’s installed roster.",
+        "Review four address records withheld where the adopted plan and county precinct assignment differ."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -117.019273,
@@ -3008,7 +3018,7 @@
       "mapAvailable": true,
       "source": "Rincon del Diablo Municipal Water District/Rincon Final Plan for Submission/Rincon Del Diablo Final Plan from C.shp",
       "shapefile": "Rincon Del Diablo Final Plan from C.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The selected RP final plan visually matches the current division map linked by Rincon Water. Five valid, non-overlapping divisions retain the adopted detached service areas. Eighty-five addresses conflicting with current county election precincts are withheld; the elected division map is not replaced by a general water-service exterior.",
       "districts": [
         "1",
         "2",
@@ -3019,9 +3029,15 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm Abel Martinez’s district email and approve his interim campaign portrait.",
+        "Confirm the newly installed board roster and unopposed full-term appointments.",
+        "Review 85 address records withheld at discrepant map edges; 84 have no county election-division assignment."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -117.139952,
@@ -3389,9 +3405,9 @@
       "category": "Special districts",
       "status": "imported",
       "mapAvailable": true,
-      "source": "Vista Fire Protection District/Final Submission Folder/VFPD FINAL DISTRICTED MAP AND MATERIALS/VFPD districted shapefile/Vista Fire Protection Final.shp",
+      "source": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
       "shapefile": "Vista Fire Protection Final.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The selected map uses the county’s August 2026 fire-election precinct assignments, dissolved into divisions A–E. Current numbering is independently checked against the agency’s 2024 voter-division map. The older RP final map includes 316 address records excluded by current election precincts; 315 also fall outside the separate current fire-district exterior. No retained address changes division. All five geometries are valid and non-overlapping, with legitimate detached areas retained. The old RP map and comparison evidence are preserved; the agency should confirm exterior updates before public launch.",
       "districts": [
         "A",
         "B",
@@ -3399,29 +3415,35 @@
         "D",
         "E"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "fired",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "warnings": [
+        "Confirm installation of incoming members and the next annual board officer assignments.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm the December 9 installation and Brendan Farrelly’s district email; approve his interim professional portrait.",
+        "Confirm current county election-map exterior exclusions relative to the RP 2022 map and the district’s older October 2024 PDF."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -117.28162095887728,
-        33.136823537982586,
-        -117.17467431918767,
-        33.26860938536626
+        -117.28191457136559,
+        33.13692887134559,
+        -117.17467757216487,
+        33.26869779324235
       ],
       "parts": {
         "A": 1,
         "B": 1,
         "C": 1,
         "D": 2,
-        "E": 7
+        "E": 4
       },
       "overlaps": [],
-      "mapSha256": "ce1ffa2e7cdfa9cf928a6b52155d9d50828f56dc59e55106760bc7437a610fe4",
-      "compressedBytes": 73146
+      "mapSha256": "58a637ad7a00ce8c42fff7e52eb48ab9cd7a57bb1988fab26e211063a964d394",
+      "compressedBytes": 147912,
+      "previousSource": "Vista Fire Protection District/Final Submission Folder/VFPD FINAL DISTRICTED MAP AND MATERIALS/VFPD districted shapefile/Vista Fire Protection Final.shp"
     },
     {
       "id": "westborough-water-district",

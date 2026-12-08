@@ -97,6 +97,10 @@ const prefixes: Record<string, string> = {
   'escondido': 'ESCONDIDO',
   'oceanside': 'OCEANSIDE',
   'el-cajon': 'ELCAJON',
+  'southwestern-community-college-district': 'SOUTHWESTERN',
+  'ramona-municipal-water-district': 'RAMONA',
+  'rincon-del-diablo-municipal-water-district': 'RINCON',
+  'vista-fire-protection-district': 'VISTAFIRE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
