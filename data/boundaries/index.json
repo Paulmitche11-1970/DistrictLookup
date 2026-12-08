@@ -4617,7 +4617,7 @@
       "mapAvailable": true,
       "source": "City of Victorville/Final Plan Submission Folder/Victorville Final Plan 2021.shp",
       "shapefile": "Victorville Final Plan 2021.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Original RP adopted December 22, 2021 map (Ordinance 2422) retained. Current city-linked GIS explicitly credits RP and the same ordinance. District footprint overlap ranges 98.87595%–99.61448%; differences largely follow road geometry. All included county street-address points have identical district assignments in both maps. One city-only street address, 13494 Foxborough Way, is withheld for GIS review. City GIS contains a 321.22 m² overlap between Districts 2/4; original RP map has no overlaps and is retained without synthetic boundary edits.",
       "districts": [
         "1",
         "2",
@@ -4628,9 +4628,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Confirm the mayor and mayor pro tem selected December 8 and public launch timing.",
+        "Confirm Derek Marshall’s official city email and city-approved portrait; preview uses his published campaign portrait and clerk contact.",
+        "Ask GIS to confirm the city-only boundary address 13494 Foxborough Way. It is withheld from this preview; all included address assignments agree with the city’s currently linked GIS.",
+        "Review brief biographies, shared photo framing, and county address coverage."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -117.468734,
@@ -4639,10 +4644,10 @@
         34.645491
       ],
       "parts": {
-        "2": 1,
-        "4": 1,
         "1": 1,
+        "2": 1,
         "3": 1,
+        "4": 1,
         "5": 1
       },
       "overlaps": [],

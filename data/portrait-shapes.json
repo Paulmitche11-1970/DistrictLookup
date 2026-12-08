@@ -482,5 +482,9 @@
   "ojai": {
     "ratio": 0.78364,
     "imageCount": 5
+  },
+  "victorville": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

@@ -1,0 +1,238 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.victorvilleca.gov/Government/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "December 8, 2026 city report cites certified county results electing Corrine Mora in District 2 and Derek Marshall in District 4 for full four-year terms; Marshall replaces Bob Harriman. Districts 1, 3, 5 remain through 2028. Mayor and mayor pro tem will be selected December 8; all are shown as Councilmembers pending confirmation of those rotating titles.",
+  "profileSources": [
+    {
+      "name": "Tiffany Gaudin",
+      "url": "https://www.victorvilleca.gov/Government/City-Council/Tiffany-Gaudin"
+    },
+    {
+      "name": "Corrine Mora",
+      "url": "https://www.victorvilleca.gov/Government/City-Council/Corrine-Mora"
+    },
+    {
+      "name": "Elizabeth “Liz” Becerra",
+      "url": "https://www.victorvilleca.gov/Government/City-Council/Elizabeth-Becerra"
+    },
+    {
+      "name": "Derek Marshall",
+      "url": "https://www.derekforvictorville.com/about-me"
+    },
+    {
+      "name": "Leslie Irving",
+      "url": "https://www.victorvilleca.gov/Government/City-Council/Leslie-Irving"
+    }
+  ],
+  "contactSource": "https://www.victorvilleca.gov/Government/City-Departments/City-Clerk",
+  "supplementalRosterSources": [
+    "https://victorvilleca.primegov.com/Public/CompiledDocument/14265",
+    "https://victorvilleca.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=41bcd680-0cc8-43e8-8715-ea51a23922d0",
+    "https://www.derekforvictorville.com/about-me"
+  ],
+  "electionSource": "https://victorvilleca.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=9f16d81f-e189-49c1-9a9e-85f00dac03d1",
+  "selectedBoundarySource": "City of Victorville/Final Plan Submission Folder/Victorville Final Plan 2021.shp",
+  "agencyComparisonSource": "https://gis1.victorvilleca.gov/arcgis/rest/services/Redistricting_Map_MIL1/MapServer/0",
+  "boundaryPage": "https://www.victorvilleca.gov/Government/City-Departments/City-Clerk/Election-Voter-Information/District-Candidate-Information",
+  "boundaryReview": "Original RP adopted December 22, 2021 map (Ordinance 2422) retained. Current city-linked GIS explicitly credits RP and the same ordinance. District footprint overlap ranges 98.87595%–99.61448%; differences largely follow road geometry. All included county street-address points have identical district assignments in both maps. One city-only street address, 13494 Foxborough Way, is withheld for GIS review. City GIS contains a 321.22 m² overlap between Districts 2/4; original RP map has no overlaps and is retained without synthetic boundary edits.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
+    "sourceRecords": 86091,
+    "sourceEnvelope": [
+      -117.48,
+      34.43,
+      -117.24,
+      34.66
+    ],
+    "acceptedCount": 45844,
+    "byDistrict": {
+      "5": 8506,
+      "1": 9906,
+      "2": 9533,
+      "4": 8732,
+      "3": 9167
+    },
+    "pointStatuses": {
+      "Current": 45938,
+      "Retired": 104,
+      "Other": 44,
+      "Pending": 495
+    },
+    "exclusions": {
+      "nonCurrent": 643,
+      "nonStreetAddress": 42,
+      "invalidLabel": 19,
+      "deduplicated": 20,
+      "conflictingDuplicate": 13
+    },
+    "sha256": "c5abbef919e42c166cffca2833e0f5d91df8d0ab73a90c9cf461fbc4b71169d6",
+    "samples": [
+      {
+        "id": "victorville-822985",
+        "label": "10 Kemper Campbell Ranch St",
+        "city": "Victorville",
+        "zip": "92395",
+        "lon": -117.2904892091357,
+        "lat": 34.525619465588186,
+        "district": "1"
+      },
+      {
+        "id": "victorville-335170",
+        "label": "10075 Dos Palmas Rd",
+        "city": "Victorville",
+        "zip": "92392",
+        "lon": -117.44377558386013,
+        "lat": 34.499033026540275,
+        "district": "2"
+      },
+      {
+        "id": "victorville-255587",
+        "label": "13310 Amargosa Rd",
+        "city": "Victorville",
+        "zip": "92392",
+        "lon": -117.33163559437234,
+        "lat": 34.49257478120277,
+        "district": "3"
+      },
+      {
+        "id": "victorville-240540",
+        "label": "11306 Newland Ct",
+        "city": "Victorville",
+        "zip": "92392",
+        "lon": -117.39018700863518,
+        "lat": 34.456196494724985,
+        "district": "4"
+      },
+      {
+        "id": "victorville-337159",
+        "label": "12576 Calleja Rd",
+        "city": "Adelanto",
+        "zip": "92301",
+        "lon": -117.39013684234104,
+        "lat": 34.62410052554814,
+        "district": "5"
+      }
+    ],
+    "method": "San Bernardino County public current situs address points, excluding utility assets and mile markers. Every included address falls in the same district in the adopted RP map and the city-linked election GIS. Conflicting or distant duplicates are excluded. City-only 13494 Foxborough Way is withheld pending GIS confirmation. No owner or voter records."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iou": 0.9887595458971206,
+      "hausdorffMeters": 134.81432793668841,
+      "symmetricDifferenceSquareMeters": 276830.4758841203
+    },
+    {
+      "district": "2",
+      "iou": 0.9961448212107712,
+      "hausdorffMeters": 30.773273167486995,
+      "symmetricDifferenceSquareMeters": 155674.01833089342
+    },
+    {
+      "district": "3",
+      "iou": 0.9931822145909891,
+      "hausdorffMeters": 134.81432793668841,
+      "symmetricDifferenceSquareMeters": 125219.04399637406
+    },
+    {
+      "district": "4",
+      "iou": 0.9897339102703983,
+      "hausdorffMeters": 295.1459201415372,
+      "symmetricDifferenceSquareMeters": 201374.16854912284
+    },
+    {
+      "district": "5",
+      "iou": 0.9952023614808181,
+      "hausdorffMeters": 94.46724698210572,
+      "symmetricDifferenceSquareMeters": 428118.8498828119
+    }
+  ],
+  "assets": [
+    {
+      "agency": "victorville",
+      "id": "elizabeth-becerra",
+      "path": "/portraits/victorville/elizabeth-becerra-20261208.webp",
+      "source": "https://www.victorvilleca.gov/files/assets/city/v/2/city-clerk/images/council-members/becerra.jpg?dimension=pageimage&w=480",
+      "sourceSize": [
+        480,
+        480
+      ],
+      "crop": null
+    },
+    {
+      "agency": "victorville",
+      "id": "tiffany-gaudin",
+      "path": "/portraits/victorville/tiffany-gaudin-20261208.webp",
+      "source": "https://www.victorvilleca.gov/files/assets/city/v/2/city-clerk/images/council-members/gaudin.jpg?dimension=pageimage&w=480",
+      "sourceSize": [
+        480,
+        480
+      ],
+      "crop": null
+    },
+    {
+      "agency": "victorville",
+      "id": "corrine-mora",
+      "path": "/portraits/victorville/corrine-mora-20261208.webp",
+      "source": "https://www.victorvilleca.gov/files/assets/city/v/2/city-clerk/images/council-members/mora.jpg?dimension=pageimage&w=480",
+      "sourceSize": [
+        480,
+        480
+      ],
+      "crop": null
+    },
+    {
+      "agency": "victorville",
+      "id": "leslie-irving",
+      "path": "/portraits/victorville/leslie-irving-20261208.webp",
+      "source": "https://www.victorvilleca.gov/files/assets/city/v/2/city-clerk/images/council-members/irving.jpg?dimension=pageimage&w=480",
+      "sourceSize": [
+        480,
+        480
+      ],
+      "crop": null
+    },
+    {
+      "agency": "victorville",
+      "id": "derek-marshall",
+      "path": "/portraits/victorville/derek-marshall-20261208.webp",
+      "source": "https://run.imgix.net/802ddf81-ea6e-4bc0-9ce3-3cdf311db2d9/5dc3f513-921f-4cbc-a5ae-4b96fe3dbc54/5dc3f513-921f-4cbc-a5ae-4b96fe3dbc54.jpg?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C4000%2C6000&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=699aa669590542dbbd4155393bbb31aa",
+      "sourceSize": [
+        2048,
+        3072
+      ],
+      "crop": null
+    },
+    {
+      "agency": "victorville",
+      "id": "logo",
+      "path": "/branding/agencies/victorville-20261208.webp",
+      "source": "https://www.victorvilleca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/6425e531-0bfd-4440-89c9-de665ac85844/v/77/logo-sprite.png",
+      "sourceSize": [
+        358,
+        278
+      ],
+      "crop": [
+        0,
+        0,
+        358,
+        180
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the mayor and mayor pro tem selected December 8 and public launch timing.",
+    "Confirm Derek Marshall’s official city email and city-approved portrait; preview uses his published campaign portrait and clerk contact.",
+    "Ask GIS to confirm the city-only boundary address 13494 Foxborough Way. It is withheld from this preview; all included address assignments agree with the city’s currently linked GIS.",
+    "Review brief biographies, shared photo framing, and county address coverage."
+  ],
+  "portraitCredit": "Four portraits and logo from the City of Victorville. Derek Marshall’s photograph comes from his public campaign biography, pending replacement with a city-approved image. A shared 1:1 display ratio preserves source proportions."
+}

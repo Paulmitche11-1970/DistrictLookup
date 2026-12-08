@@ -2712,5 +2712,28 @@
     "previewDirectory": "/design-previews/ojai",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "victorville",
+    "name": "City of Victorville",
+    "shortName": "Victorville",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/victorville",
+    "bounds": [
+      -117.478734,
+      34.425586,
+      -117.243512,
+      34.655491
+    ],
+    "logo": "/branding/agencies/victorville-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Kemper Campbell Ranch St",
+    "addressNote": "Search addresses within Victorville boundaries.",
+    "previewDirectory": "/design-previews/victorville",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

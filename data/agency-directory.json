@@ -293,13 +293,13 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "Victorville",
-    "type": "cities",
+    "name": "City of Victorville",
+    "type": "city",
     "website": "https://www.victorvilleca.gov/",
     "state": "CA",
     "id": "victorville",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/victorville-20261208.webp",
     "logoSource": "https://www.victorvilleca.gov/files/content/city/v/6/government/city-departments/recreation/special-events/hallow-boo/untitled-design-3.png?dimension=homepagelisting&w=385&h=273",
     "logoAlt": "",
     "logoNote": "Downloaded candidate was not the agency brand; logo pending verification"
