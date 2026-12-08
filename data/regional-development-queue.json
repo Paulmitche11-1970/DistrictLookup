@@ -1010,21 +1010,30 @@
       "sourceCrs": "EPSG:4269",
       "coverageReview": null,
       "warnings": [
-        "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 4. Added 876.74 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Preserve the Orange County Area 4 fragment alongside the complete RP plan.",
+        "Confirm individual trustee email addresses; the verified board office is available."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Preserve the Orange County Area 4 fragment alongside the complete RP plan.",
+        "Confirm individual trustee email addresses; the verified board office is available."
       ],
       "existingBoundaryPreserved": true,
-      "crossCountyFragmentIncluded": true
+      "crossCountyFragmentIncluded": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/cerritos-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Cerritos CCD/Cerritos CCD Final Plan/Cerritos CCD Final Plan Shapefile/Cerritos CCD Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "coast-community-college-district",
@@ -3817,14 +3826,16 @@
         "Confirm annual board officer titles after the December organizational meeting.",
         "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
         "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
-        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2.",
+        "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
       ],
       "nextSteps": [
         "Obtain agency approval of the layout, content and portraits before public launch.",
         "Confirm annual board officer titles after the December organizational meeting.",
         "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
         "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
-        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2.",
+        "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
@@ -3854,13 +3865,15 @@
         "Obtain agency approval of the layout, content and portraits before public launch.",
         "Confirm annual board officer titles after the December organizational meeting.",
         "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
-        "Catalina Island remains included in Area 4. The map and address index must retain the island."
+        "Catalina Island remains included in Area 4. The map and address index must retain the island.",
+        "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
       ],
       "nextSteps": [
         "Obtain agency approval of the layout, content and portraits before public launch.",
         "Confirm annual board officer titles after the December organizational meeting.",
         "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
-        "Catalina Island remains included in Area 4. The map and address index must retain the island."
+        "Catalina Island remains included in Area 4. The map and address index must retain the island.",
+        "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
@@ -3901,6 +3914,116 @@
         "Confirm district email addresses for incoming Melinda Newfarmer and Karen Cogswell. Newfarmer’s employer portrait is interim pending approval.",
         "Confirm the RP final-plan/current county GIS edge differences with the board office. Addresses with differing assignments between the two maps are omitted from suggestions.",
         "Area 7 spans Santa Cruz, Monterey and San Benito counties. Retain the complete geometry; San Benito parcel-based locations need agency confirmation."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "pasadena-area-community-college-district",
+      "name": "Pasadena Area Community College District",
+      "category": "Community colleges",
+      "sourceFile": "Pasadena CCD/PCCD Final Plan Submission Folder/Pasadena CCD Approved Map 12.15.shp",
+      "sourceUrl": "https://www.pasadena.edu/about/board-of-trustees/docs/Trustee_Districts_PACC_2022.zip",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/pasadena-area-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Pasadena CCD/PCCD Final Plan Submission Folder/Pasadena CCD Approved Map 12.15.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Replace Geoff Baum’s interim campaign portrait with the district-approved portrait when available."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Replace Geoff Baum’s interim campaign portrait with the district-approved portrait when available."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "mt-san-antonio-community-college-district",
+      "name": "Mt. San Antonio Community College District",
+      "category": "Community colleges",
+      "sourceFile": "Mt. San Antonio CCD/Mt Sac 2022 Final Plan Submission Folder/Mt Sac Current Lines.zip :: Mt Sac Current Lines.shp",
+      "sourceUrl": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/mt-san-antonio-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Mt. San Antonio CCD/Mt Sac 2022 Final Plan Submission Folder/Mt Sac Current Lines.zip :: Mt Sac Current Lines.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "rio-hondo-community-college-district",
+      "name": "Río Hondo Community College District",
+      "category": "Community colleges",
+      "sourceFile": "Rio Hondo CCD/Final Map Folder/Rio Hondo Final Plan from A2.shp",
+      "sourceUrl": "https://www.riohondo.edu/wp-content/uploads/2025/03/trustee-areas.pdf",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:2229",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/rio-hondo-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Rio Hondo CCD/Final Map Folder/Rio Hondo Final Plan from A2.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Replace Manuel Urteaga’s interim campaign portrait with an agency-approved portrait; confirm individual trustee emails."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Replace Manuel Urteaga’s interim campaign portrait with an agency-approved portrait; confirm individual trustee emails."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"

@@ -14,12 +14,13 @@
   "officialCount": 5,
   "portraitCount": 5,
   "missingPortraits": [],
-  "addressCount": 198327,
+  "addressCount": 198317,
   "pending": [
     "Obtain agency approval of the layout, content and portraits before public launch.",
     "Confirm annual board officer titles after the December organizational meeting.",
     "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
-    "Catalina Island remains included in Area 4. The map and address index must retain the island."
+    "Catalina Island remains included in Area 4. The map and address index must retain the island.",
+    "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
   ],
   "currentOfficialBoundaryVerified": true,
   "localBrowserVerified": true,

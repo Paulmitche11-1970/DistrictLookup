@@ -71,6 +71,10 @@ const prefixes: Record<string, string> = {
   'compton-community-college-district': 'COMPTON',
   'long-beach-community-college-district': 'LBCCD',
   'cabrillo-community-college-district': 'CABRILLO',
+  'cerritos-community-college-district': 'CERRITOS',
+  'pasadena-area-community-college-district': 'PCC',
+  'mt-san-antonio-community-college-district': 'MTSAC',
+  'rio-hondo-community-college-district': 'RIOHONDO',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

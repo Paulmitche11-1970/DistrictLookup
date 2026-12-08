@@ -1057,11 +1057,11 @@
       "id": "cerritos-community-college-district",
       "name": "Cerritos Community College District",
       "category": "Community colleges",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Cerritos CCD/Cerritos CCD Final Plan/Cerritos CCD Final Plan Shapefile/Cerritos CCD Final Plan.shp",
       "shapefile": "Cerritos CCD Final Plan.shp",
-      "selectionNote": "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 4. Added 876.74 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch.",
+      "selectionNote": "RP final plan and current district-published Registrar map show the same seven area assignments. Retain the supplemental Orange County Area 4 fragment. Current LA election GIS has small edge differences; differing LA address assignments are excluded. OC coverage is checked separately.",
       "districts": [
         "1",
         "2",
@@ -1075,10 +1075,14 @@
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 4. Added 876.74 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Preserve the Orange County Area 4 fragment alongside the complete RP plan.",
+        "Confirm individual trustee email addresses; the verified board office is available."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -118.177839,
@@ -1388,7 +1392,7 @@
       "mapAvailable": true,
       "source": "Mt. San Antonio CCD/Mt Sac 2022 Final Plan Submission Folder/Mt Sac Current Lines.zip :: Mt Sac Current Lines.shp",
       "shapefile": "Mt Sac Current Lines.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final submission uses Mt Sac Current Lines. The district records final-map adoption on February 23, 2022; current county election GIS corroborates all seven trustee areas with at least 99.6023% per-area overlap. Addresses with differing area assignments are excluded.",
       "districts": [
         "1",
         "2",
@@ -1401,9 +1405,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 8,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions."
+      ],
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "bounds": [
         -118.01489370100244,
@@ -1412,17 +1420,17 @@
         34.22329483893953
       ],
       "parts": {
-        "7": 1,
         "1": 1,
         "2": 1,
+        "3": 1,
+        "4": 1,
         "5": 1,
         "6": 1,
-        "3": 1,
-        "4": 1
+        "7": 1
       },
       "overlaps": [],
-      "mapSha256": "8a7680a8c6f6958c6676bf771503db751514eec9babb0105e99932ffa916b783",
-      "compressedBytes": 112111
+      "mapSha256": "7c40b483f036a79ef48e6a01b466c343377fc4176195a87acdd17c4107ca0652",
+      "compressedBytes": 112099
     },
     {
       "id": "mt-san-jacinto-community-college-district",
@@ -1519,7 +1527,7 @@
       "mapAvailable": true,
       "source": "Pasadena CCD/PCCD Final Plan Submission Folder/Pasadena CCD Approved Map 12.15.shp",
       "shapefile": "Pasadena CCD Approved Map 12.15.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final map is corroborated by the district’s current downloadable ApprovedMap shapefile: 99.9246%–99.9849% per-area footprint coverage. Current county election GIS also corroborates the area numbering. Addresses must agree across RP, agency GIS and county GIS.",
       "districts": [
         "1",
         "2",
@@ -1532,9 +1540,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Replace Geoff Baum’s interim campaign portrait with the district-approved portrait when available."
+      ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -118.223438,
@@ -1559,11 +1572,11 @@
       "id": "rio-hondo-community-college-district",
       "name": "Rio Hondo Community College District",
       "category": "Community colleges",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Rio Hondo CCD/Final Map Folder/Rio Hondo Final Plan from A2.shp",
       "shapefile": "Rio Hondo Final Plan from A2.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final A2 plan matches the area numbering and geographic layout in the district’s current February 2025 map and district-linked county lookup. Current county GIS has small edge differences; differing addresses are excluded. A 0.012m2 numerical shared-edge overlap is removed under the audited 5cm criterion.",
       "districts": [
         "1",
         "2",
@@ -1575,10 +1588,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "District polygons overlap. Review the recorded overlap areas before address lookup."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+        "Replace Manuel Urteaga’s interim campaign portrait with an agency-approved portrait; confirm individual trustee emails."
       ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2229",
       "bounds": [
         -118.12290484251045,
@@ -1593,17 +1609,9 @@
         "4": 1,
         "5": 1
       },
-      "overlaps": [
-        {
-          "districts": [
-            "3",
-            "5"
-          ],
-          "squareMeters": 0.012
-        }
-      ],
-      "mapSha256": "f0d6daec0d1981a6c477956eee98ecc58de9e11e999fbf6c800a83ce94b6411b",
-      "compressedBytes": 93983
+      "overlaps": [],
+      "mapSha256": "15c3fd6365bc5d29ead871028664ef031318c3d56d3c8a25d71d5d5309a5a1d8",
+      "compressedBytes": 94182
     },
     {
       "id": "riverside-community-college-district",

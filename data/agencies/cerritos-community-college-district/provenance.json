@@ -1,0 +1,326 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cerritos.edu/about/board/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Certified results confirm James Cody Birkey (3); the final qualified-candidates-off-ballot list confirms Shin Liu (5) and Zurich Lewis (7). These terms end 2030; areas 1, 2, 4 and 6 continue through 2028.",
+  "profileSources": [
+    {
+      "name": "Mariana Pacheco",
+      "url": "https://www.cerritos.edu/about/board/bios/Area1.htm"
+    },
+    {
+      "name": "Dr. Dawn Green",
+      "url": "https://www.cerritos.edu/about/board/bios/dawn-green.htm"
+    },
+    {
+      "name": "James Cody Birkey",
+      "url": "https://www.cerritos.edu/about/board/bios/Area3.htm"
+    },
+    {
+      "name": "Mariana Rios",
+      "url": "https://www.cerritos.edu/about/board/bios/Mariana-Rios.htm"
+    },
+    {
+      "name": "Dr. Shin Liu",
+      "url": "https://www.cerritos.edu/about/board/bios/dr.-shin-liu.htm"
+    },
+    {
+      "name": "Dr. Sandra Salazar",
+      "url": "https://www.cerritos.edu/about/board/bios/dr.-sandra-salazar.htm"
+    },
+    {
+      "name": "Zurich Lewis",
+      "url": "https://www.cerritos.edu/about/board/bios/zurich-lewis.htm"
+    }
+  ],
+  "contactSource": "https://www.cerritos.edu/about/president/office-of-the-president---staff.htm",
+  "supplementalRosterSources": [
+    "https://content.lavote.gov/docs/rrcc/documents/final-list-of-qualified-candidates-whose-name-will-not-appear-on-the-ballot65913067-2fc1-4efe-ae9a-42a03f7695ce.pdf"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "Cerritos CCD/Cerritos CCD Final Plan/Cerritos CCD Final Plan Shapefile/Cerritos CCD Final Plan.shp",
+  "agencyComparisonSource": "https://www.cerritos.edu/about/board/_includes/docs/DistrictMapOct2022.pdf",
+  "boundaryPage": "https://www.cerritos.edu/about/board/",
+  "boundaryReview": "RP final plan and current district-published Registrar map show the same seven area assignments. Retain the supplemental Orange County Area 4 fragment. Current LA election GIS has small edge differences; differing LA address assignments are excluded. OC coverage is checked separately.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Preserve RP final-plan geography; remove only numerical shared-edge overlaps smaller than 2m2 and within 5cm of the boundary. Exclude addresses in removed slivers."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+      "oc": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0"
+    },
+    "method": "Public county address points strictly in one RP final-plan trustee area. LA points additionally require the same area in current county election GIS. Pasadena also requires matching assignment in its currently published GIS download. Cerritos retains its separate OC Area 4 fragment. No owner or voter records.",
+    "acceptedCount": 105659,
+    "byDistrict": {
+      "5": 21528,
+      "1": 12461,
+      "3": 9281,
+      "2": 12438,
+      "4": 18575,
+      "6": 14497,
+      "7": 16879
+    },
+    "bySource": {
+      "la": 105658,
+      "oc": 1
+    },
+    "exclusions": {
+      "invalidLabel": 759,
+      "boundarySourceDisagreement": 3,
+      "deduplicated": 228,
+      "conflictingDuplicate": 141,
+      "additionalVerificationHolds": 0
+    },
+    "sha256": "cb3d09b97aa18879f46d999ea50cf722fb35f00ff76f5e5407bf42185af56ef1",
+    "samples": [
+      {
+        "label": "6342 Gotham St",
+        "city": "Bell Gardens",
+        "zip": "90201",
+        "lon": -118.1531025,
+        "lat": 33.9595858,
+        "district": "1",
+        "source": "la",
+        "id": "38e711e4051bcb241ea8"
+      },
+      {
+        "label": "10003 Arthurdale St",
+        "city": "Bellflower",
+        "zip": "90706",
+        "lon": -118.1207855,
+        "lat": 33.9066191,
+        "district": "2",
+        "source": "la",
+        "id": "1d0ee24767e567793e6a"
+      },
+      {
+        "label": "10000 Flower St",
+        "city": "Bellflower",
+        "zip": "90706",
+        "lon": -118.1206836,
+        "lat": 33.8819087,
+        "district": "3",
+        "source": "la",
+        "id": "dba6b746ffad82fc5256"
+      },
+      {
+        "label": "10201 Artesia Blvd",
+        "city": "Bellflower",
+        "zip": "90706",
+        "lon": -118.1169318,
+        "lat": 33.8734595,
+        "district": "4",
+        "source": "la",
+        "id": "59b5acbe2edfd771099b"
+      },
+      {
+        "label": "11402 176Th St",
+        "city": "Artesia",
+        "zip": "90701",
+        "lon": -118.0907451,
+        "lat": 33.8710566,
+        "district": "5",
+        "source": "la",
+        "id": "1674a88b451daaf19047"
+      },
+      {
+        "label": "12602 Alondra Blvd",
+        "city": "Cerritos",
+        "zip": "90703",
+        "lon": -118.0635486,
+        "lat": 33.887441,
+        "district": "6",
+        "source": "la",
+        "id": "a7aa57c886262a345c42"
+      },
+      {
+        "label": "4002 Castaway Cv",
+        "city": "Fullerton",
+        "zip": "92833",
+        "lon": -117.9835264,
+        "lat": 33.9027148,
+        "district": "7",
+        "source": "oc",
+        "id": "dd82dbd88ad6fba4d276"
+      }
+    ],
+    "crossCountyOrIslandSamples": [
+      {
+        "label": "4002 Castaway Cv",
+        "city": "Fullerton",
+        "zip": "92833",
+        "lon": -117.9835264,
+        "lat": 33.9027148,
+        "district": "7",
+        "source": "oc",
+        "id": "dd82dbd88ad6fba4d276"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "8540 Century Blvd Unit B",
+      "city": "Paramount",
+      "zip": "90723",
+      "lon": -118.1491192,
+      "lat": 33.9053361,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "8568 Century Blvd Unit D",
+      "city": "Paramount",
+      "zip": "90723",
+      "lon": -118.1486116,
+      "lat": 33.9050763,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "8316 S Somerset Ranch Rd Unit A",
+      "city": "Paramount",
+      "zip": "90723",
+      "lon": -118.1504088,
+      "lat": 33.9119723,
+      "district": "2",
+      "source": "la"
+    }
+  ],
+  "assets": [
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/cerritos-community-college-district.webp",
+      "source": "https://www.cerritos.edu/_resources/images/common/cerritos-college-logo.svg",
+      "sourceSize": [
+        900,
+        935
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "mariana-pacheco",
+      "path": "/portraits/cerritos-community-college-district/mariana-pacheco.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Pacheco22.jpg",
+      "sourceSize": [
+        525,
+        350
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "dawn-green",
+      "path": "/portraits/cerritos-community-college-district/dawn-green.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Green_24.jpg",
+      "sourceSize": [
+        500,
+        333
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "james-birkey",
+      "path": "/portraits/cerritos-community-college-district/james-birkey.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Birkey22.jpg",
+      "sourceSize": [
+        525,
+        350
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "mariana-rios",
+      "path": "/portraits/cerritos-community-college-district/mariana-rios.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Mariana_Rios_2025.jpg",
+      "sourceSize": [
+        350,
+        525
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "shin-liu",
+      "path": "/portraits/cerritos-community-college-district/shin-liu.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Liu22.jpg",
+      "sourceSize": [
+        350,
+        525
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "sandra-salazar",
+      "path": "/portraits/cerritos-community-college-district/sandra-salazar.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Salazar_24_2.jpg",
+      "sourceSize": [
+        500,
+        750
+      ]
+    },
+    {
+      "agency": "cerritos-community-college-district",
+      "id": "zurich-lewis",
+      "path": "/portraits/cerritos-community-college-district/zurich-lewis.webp",
+      "source": "https://www.cerritos.edu/about/board/_includes/images/Lewis_24.jpg",
+      "sourceSize": [
+        500,
+        750
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+    "Preserve the Orange County Area 4 fragment alongside the complete RP plan.",
+    "Confirm individual trustee email addresses; the verified board office is available."
+  ],
+  "countyComparison": [
+    {
+      "district": "1",
+      "rpOutsideCountyM2": 12363.296,
+      "countyOutsideRpM2": 266435.448,
+      "countyCoveredPercent": 98.56664
+    },
+    {
+      "district": "2",
+      "rpOutsideCountyM2": 53683.874,
+      "countyOutsideRpM2": 98737.647,
+      "countyCoveredPercent": 99.42453
+    },
+    {
+      "district": "3",
+      "rpOutsideCountyM2": 17760.119,
+      "countyOutsideRpM2": 36096.27,
+      "countyCoveredPercent": 99.7022
+    },
+    {
+      "district": "4",
+      "rpOutsideCountyM2": 35504.769,
+      "countyOutsideRpM2": 105448.356,
+      "countyCoveredPercent": 99.34035
+    },
+    {
+      "district": "5",
+      "rpOutsideCountyM2": 30327.949,
+      "countyOutsideRpM2": 39971.919,
+      "countyCoveredPercent": 99.83883
+    },
+    {
+      "district": "6",
+      "rpOutsideCountyM2": 16759.87,
+      "countyOutsideRpM2": 19320.611,
+      "countyCoveredPercent": 99.87437
+    },
+    {
+      "district": "7",
+      "rpOutsideCountyM2": 70343.519,
+      "countyOutsideRpM2": 46527.583,
+      "countyCoveredPercent": 99.84493
+    }
+  ],
+  "portraitCredit": "District-published portraits, except incoming Geoff Baum and Manuel Urteaga use campaign portraits pending agency approval."
+}

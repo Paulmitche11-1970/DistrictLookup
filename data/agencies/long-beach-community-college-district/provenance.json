@@ -35,7 +35,7 @@
   "selectedBoundarySource": "Long Beach City College/Final Submissions Folder/Long Beach CCD Final Plan - D5.shp",
   "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Long-Beach-CCD-D5-Adopted.html",
   "boundaryPage": "https://www.lbcc.edu/board-trustees",
-  "boundaryReview": "Every trustee polygon equals the current district-linked RP D5 adopted web map numerically (zero symmetric-difference area). Catalina Island is preserved in Area 4.",
+  "boundaryReview": "Every trustee polygon equals the current district-linked RP D5 adopted web map numerically (zero symmetric-difference area). Catalina Island is preserved in Area 4. Secondary check against current LA County election GIS found edge discrepancies; affected address suggestions are excluded pending agency GIS review.",
   "topology": {
     "overlaps": [],
     "method": "Preserve final RP geometry without simplification or clipping; district identifiers checked against official sources."
@@ -46,23 +46,24 @@
       "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
     },
     "method": "Public county address points strictly inside one final-plan trustee area. Cabrillo additionally requires the same area in current county election GIS. San Benito uses interior points of parcels wholly within one matching area; no owner or voter data.",
-    "acceptedCount": 198327,
+    "acceptedCount": 198317,
     "byDistrict": {
       "4": 50482,
-      "1": 31613,
+      "1": 31604,
       "5": 39485,
-      "3": 43058,
+      "3": 43057,
       "2": 33689
     },
     "bySource": {
-      "la": 198327
+      "la": 198317
     },
     "exclusions": {
       "invalidLabel": 3027,
       "deduplicated": 351,
-      "conflictingDuplicate": 219
+      "conflictingDuplicate": 219,
+      "additionalVerificationHolds": 10
     },
-    "sha256": "9668cd23d7fd2da9c616de144ac40d790a68b05bbba21560def341635b07fbd9",
+    "sha256": "c066c65d34f5b92ba479388c9518e006ac95fdedaab7da4345329559b2b64349",
     "samples": [
       {
         "label": "129 E Victoria St",
@@ -195,7 +196,152 @@
     "Obtain agency approval of the layout, content and portraits before public launch.",
     "Confirm annual board officer titles after the December organizational meeting.",
     "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
-    "Catalina Island remains included in Area 4. The map and address index must retain the island."
+    "Catalina Island remains included in Area 4. The map and address index must retain the island.",
+    "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
   ],
-  "portraitCredit": "Four district-published portraits and Huy “Henry” Nguyen’s campaign portrait."
+  "portraitCredit": "Four district-published portraits and Huy “Henry” Nguyen’s campaign portrait.",
+  "countyComparison": [
+    {
+      "district": "1",
+      "rpOutsideCountyM2": 257094.725,
+      "countyOutsideRpM2": 66491.533,
+      "countyCoveredPercent": 99.70241
+    },
+    {
+      "district": "2",
+      "rpOutsideCountyM2": 481254.227,
+      "countyOutsideRpM2": 556001.456,
+      "countyCoveredPercent": 98.95563
+    },
+    {
+      "district": "3",
+      "rpOutsideCountyM2": 563053.186,
+      "countyOutsideRpM2": 472.48,
+      "countyCoveredPercent": 99.99605
+    },
+    {
+      "district": "4",
+      "rpOutsideCountyM2": 155636.608,
+      "countyOutsideRpM2": 705041.649,
+      "countyCoveredPercent": 99.70977
+    },
+    {
+      "district": "5",
+      "rpOutsideCountyM2": 175207.89,
+      "countyOutsideRpM2": 242152.128,
+      "countyCoveredPercent": 99.50168
+    }
+  ],
+  "additionalAddressHolds": [
+    {
+      "label": "17828U S Susana Rd",
+      "city": "Compton",
+      "zip": "90221",
+      "lon": -118.2060255,
+      "lat": 33.8698226,
+      "district": "1",
+      "source": "la",
+      "id": "d614839bb7496c1195a3",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4010 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.1447999,
+      "lat": 33.8687085,
+      "district": "1",
+      "source": "la",
+      "id": "097b72e69e5d35d55377",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4020 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.144622,
+      "lat": 33.8686899,
+      "district": "1",
+      "source": "la",
+      "id": "7af009438690fca836c3",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4102 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.1444309,
+      "lat": 33.8686853,
+      "district": "1",
+      "source": "la",
+      "id": "33c8370e18d0a8f2a79e",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4108 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.1442563,
+      "lat": 33.8686824,
+      "district": "1",
+      "source": "la",
+      "id": "c27963f6740d200b0f7a",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4112 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.1440885,
+      "lat": 33.8687726,
+      "district": "1",
+      "source": "la",
+      "id": "4b747c2bb9b476be99ef",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4118 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.143917,
+      "lat": 33.8686838,
+      "district": "1",
+      "source": "la",
+      "id": "3ff639541300a59e10f0",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4122 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.1437457,
+      "lat": 33.8686823,
+      "district": "1",
+      "source": "la",
+      "id": "b0a85478415431457aec",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "4128 Kima Ct",
+      "city": "Lakewood",
+      "zip": "90712",
+      "lon": -118.143576,
+      "lat": 33.8686303,
+      "district": "1",
+      "source": "la",
+      "id": "8157dce04bf6a869a7b5",
+      "reason": "county election GIS disagreement"
+    },
+    {
+      "label": "1036 W Anaheim St",
+      "city": "Long Beach",
+      "zip": "90813",
+      "lon": -118.2053947,
+      "lat": 33.7835834,
+      "district": "3",
+      "source": "la",
+      "id": "a1c8bb2d670f4257348b",
+      "reason": "county election GIS disagreement"
+    }
+  ]
 }

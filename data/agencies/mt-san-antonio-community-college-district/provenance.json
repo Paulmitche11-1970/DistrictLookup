@@ -1,0 +1,366 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.mtsac.edu/governance/trustees/index.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Certified county results confirm Laura Santos (3); the final off-ballot list confirms Gary Chow (2), Robert Hidalgo (4) and Judy Chen Haggerty (6). The current trustee profiles corroborate 2026 reelection. Areas 1, 5 and 7 continue through 2028.",
+  "profileSources": [
+    {
+      "name": "Peter Hidalgo",
+      "url": "https://www.mtsac.edu/governance/trustees/members/peter-hidalgo.html"
+    },
+    {
+      "name": "Gary Chow",
+      "url": "https://www.mtsac.edu/governance/trustees/members/chow.html"
+    },
+    {
+      "name": "Laura Santos",
+      "url": "https://www.mtsac.edu/governance/trustees/members/santos.html"
+    },
+    {
+      "name": "Dr. Robert F. Hidalgo",
+      "url": "https://www.mtsac.edu/governance/trustees/members/hidalgo.html"
+    },
+    {
+      "name": "Jay F. Chen",
+      "url": "https://www.mtsac.edu/governance/trustees/members/chen-jay.html"
+    },
+    {
+      "name": "Judy Chen Haggerty, Esq.",
+      "url": "https://www.mtsac.edu/governance/trustees/members/chen.html"
+    },
+    {
+      "name": "Dr. Manuel Baca",
+      "url": "https://www.mtsac.edu/governance/trustees/members/baca.html"
+    }
+  ],
+  "contactSource": "https://www.mtsac.edu/governance/trustees/index.html",
+  "supplementalRosterSources": [
+    "https://content.lavote.gov/docs/rrcc/documents/final-list-of-qualified-candidates-whose-name-will-not-appear-on-the-ballot65913067-2fc1-4efe-ae9a-42a03f7695ce.pdf",
+    "https://www.mtsac.edu/newsroom/announcements/posts/board_briefs_2-23-22.html"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "Mt. San Antonio CCD/Mt Sac 2022 Final Plan Submission Folder/Mt Sac Current Lines.zip :: Mt Sac Current Lines.shp",
+  "agencyComparisonSource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "boundaryPage": "https://www.mtsac.edu/governance/trustees/index.html",
+  "boundaryReview": "RP final submission uses Mt Sac Current Lines. The district records final-map adoption on February 23, 2022; current county election GIS corroborates all seven trustee areas with at least 99.6023% per-area overlap. Addresses with differing area assignments are excluded.",
+  "topology": {
+    "overlapRemovedM2": 0.00083594066693915,
+    "method": "Preserve RP final-plan geography; remove only numerical shared-edge overlaps smaller than 2m2 and within 5cm of the boundary. Exclude addresses in removed slivers."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+    },
+    "method": "Public county address points strictly in one RP final-plan trustee area. LA points additionally require the same area in current county election GIS. Pasadena also requires matching assignment in its currently published GIS download. Cerritos retains its separate OC Area 4 fragment. No owner or voter records.",
+    "acceptedCount": 195907,
+    "byDistrict": {
+      "1": 29711,
+      "2": 30634,
+      "3": 23474,
+      "7": 23596,
+      "4": 25582,
+      "6": 33119,
+      "5": 29791
+    },
+    "bySource": {
+      "la": 195907
+    },
+    "exclusions": {
+      "invalidLabel": 749,
+      "boundarySourceDisagreement": 9,
+      "deduplicated": 598,
+      "conflictingDuplicate": 423,
+      "additionalVerificationHolds": 0
+    },
+    "sha256": "ed93ee4900ef2182b8271d0b4b5c738d0fdfb9a3134cc3fc31c004ece633252e",
+    "samples": [
+      {
+        "label": "1520 First St",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.780678,
+        "lat": 34.1008171,
+        "district": "1",
+        "source": "la",
+        "id": "b0ad1a4023247dc57ec3"
+      },
+      {
+        "label": "870 Citrus Ave",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.88983,
+        "lat": 34.1079062,
+        "district": "2",
+        "source": "la",
+        "id": "3d5ff068ea298ce2921e"
+      },
+      {
+        "label": "1001 Alpine Cir",
+        "city": "Baldwin Park",
+        "zip": "91706",
+        "lon": -117.9534216,
+        "lat": 34.0814681,
+        "district": "3",
+        "source": "la",
+        "id": "24b2bb78e577ba1d2050"
+      },
+      {
+        "label": "530 N Azusa Ave",
+        "city": "Covina",
+        "zip": "91722",
+        "lon": -117.9073415,
+        "lat": 34.0802943,
+        "district": "4",
+        "source": "la",
+        "id": "804ccf3f5dbf3ec2bfaf"
+      },
+      {
+        "label": "18450 Gale Ave",
+        "city": "Glendora",
+        "zip": "91740",
+        "lon": -117.9023619,
+        "lat": 33.9953036,
+        "district": "5",
+        "source": "la",
+        "id": "bab84dd23af0988d0249"
+      },
+      {
+        "label": "100 Diamond Ranch Rd",
+        "city": "Diamond Bar",
+        "zip": "91765",
+        "lon": -117.7786405,
+        "lat": 34.0218408,
+        "district": "6",
+        "source": "la",
+        "id": "93782f3ef128a8ad610a"
+      },
+      {
+        "label": "12827 Rock Crest Ln",
+        "city": "Chino Hills",
+        "zip": "91709",
+        "lon": -117.7484062,
+        "lat": 34.0206699,
+        "district": "7",
+        "source": "la",
+        "id": "83841bac991150e72d18"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "505 Peckam Dr",
+      "city": "La Puente",
+      "zip": "91746",
+      "lon": -118.0083611,
+      "lat": 34.0451264,
+      "district": "5",
+      "source": "la"
+    },
+    {
+      "label": "2930 Deerbrook St",
+      "city": "Pomona",
+      "zip": "91767",
+      "lon": -117.7550721,
+      "lat": 34.0993576,
+      "district": "1",
+      "source": "la"
+    },
+    {
+      "label": "2157 Murchison Ave",
+      "city": "Pomona",
+      "zip": "91768",
+      "lon": -117.7910585,
+      "lat": 34.0714115,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "2801 Hillside Dr",
+      "city": "West Covina",
+      "zip": "91791",
+      "lon": -117.8947502,
+      "lat": 34.0466524,
+      "district": "4",
+      "source": "la"
+    },
+    {
+      "label": "2118 E Baseline Rd",
+      "city": "Glendora",
+      "zip": "91740",
+      "lon": -117.8236924,
+      "lat": 34.1210919,
+      "district": "1",
+      "source": "la"
+    },
+    {
+      "label": "2145 Murchison Ave",
+      "city": "Pomona",
+      "zip": "91768",
+      "lon": -117.7892912,
+      "lat": 34.0719549,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "2155 Murchison Ave",
+      "city": "Pomona",
+      "zip": "91768",
+      "lon": -117.7900836,
+      "lat": 34.0717938,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "2101 Murchison Ave",
+      "city": "Pomona",
+      "zip": "91768",
+      "lon": -117.7883865,
+      "lat": 34.0719337,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "976 Sandstone Dr",
+      "city": "Glendora",
+      "zip": "91740",
+      "lon": -117.8253879,
+      "lat": 34.1210663,
+      "district": "1",
+      "source": "la"
+    }
+  ],
+  "assets": [
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/mt-san-antonio-community-college-district.webp",
+      "source": "https://www.mtsac.edu/_resources/_assets/images/mtsac-web-logo.svg",
+      "sourceSize": [
+        900,
+        540
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "peter-hidalgo",
+      "path": "/portraits/mt-san-antonio-community-college-district/peter-hidalgo.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/2021-peter-hidalgo.jpg",
+      "sourceSize": [
+        468,
+        576
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "gary-chow",
+      "path": "/portraits/mt-san-antonio-community-college-district/gary-chow.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/chow-gary.jpg",
+      "sourceSize": [
+        234,
+        288
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "laura-santos",
+      "path": "/portraits/mt-san-antonio-community-college-district/laura-santos.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/2021-laura-santos.jpg",
+      "sourceSize": [
+        468,
+        576
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "robert-hidalgo",
+      "path": "/portraits/mt-san-antonio-community-college-district/robert-hidalgo.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/2021-robert-hidalgo.jpg",
+      "sourceSize": [
+        468,
+        576
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "jay-chen",
+      "path": "/portraits/mt-san-antonio-community-college-district/jay-chen.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/2021-jay-chen.jpg",
+      "sourceSize": [
+        468,
+        576
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "judy-chen-haggerty",
+      "path": "/portraits/mt-san-antonio-community-college-district/judy-chen-haggerty.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/2021-judy-chen-haggerty.jpg",
+      "sourceSize": [
+        468,
+        576
+      ]
+    },
+    {
+      "agency": "mt-san-antonio-community-college-district",
+      "id": "manuel-baca",
+      "path": "/portraits/mt-san-antonio-community-college-district/manuel-baca.webp",
+      "source": "https://www.mtsac.edu/governance/trustees/images/2021-manuel-baca.jpg",
+      "sourceSize": [
+        468,
+        576
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions."
+  ],
+  "countyComparison": [
+    {
+      "district": "1",
+      "rpOutsideCountyM2": 126008.255,
+      "countyOutsideRpM2": 239601.117,
+      "countyCoveredPercent": 99.79769
+    },
+    {
+      "district": "2",
+      "rpOutsideCountyM2": 48340.281,
+      "countyOutsideRpM2": 116275.046,
+      "countyCoveredPercent": 99.83373
+    },
+    {
+      "district": "3",
+      "rpOutsideCountyM2": 75457.333,
+      "countyOutsideRpM2": 74689.087,
+      "countyCoveredPercent": 99.79474
+    },
+    {
+      "district": "4",
+      "rpOutsideCountyM2": 52622.457,
+      "countyOutsideRpM2": 76864.574,
+      "countyCoveredPercent": 99.77138
+    },
+    {
+      "district": "5",
+      "rpOutsideCountyM2": 170076.15,
+      "countyOutsideRpM2": 251201.53,
+      "countyCoveredPercent": 99.60234
+    },
+    {
+      "district": "6",
+      "rpOutsideCountyM2": 75610.931,
+      "countyOutsideRpM2": 91956.911,
+      "countyCoveredPercent": 99.90427
+    },
+    {
+      "district": "7",
+      "rpOutsideCountyM2": 169326.435,
+      "countyOutsideRpM2": 32532.135,
+      "countyCoveredPercent": 99.93075
+    }
+  ],
+  "adoptionRecord": "https://www.mtsac.edu/newsroom/announcements/posts/board_briefs_2-23-22.html",
+  "portraitCredit": "District-published portraits, except incoming Geoff Baum and Manuel Urteaga use campaign portraits pending agency approval."
+}

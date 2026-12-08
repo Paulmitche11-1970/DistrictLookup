@@ -952,5 +952,41 @@
     "status": "in-progress",
     "website": "https://www.cabrillo.edu",
     "logo": "/branding/agencies/cabrillo-community-college-district.webp"
+  },
+  {
+    "id": "cerritos-community-college-district",
+    "name": "Cerritos Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cerritos.edu",
+    "logo": "/branding/agencies/cerritos-community-college-district.webp"
+  },
+  {
+    "id": "pasadena-area-community-college-district",
+    "name": "Pasadena Area Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.pasadena.edu",
+    "logo": "/branding/agencies/pasadena-area-community-college-district.webp"
+  },
+  {
+    "id": "mt-san-antonio-community-college-district",
+    "name": "Mt. San Antonio Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.mtsac.edu",
+    "logo": "/branding/agencies/mt-san-antonio-community-college-district.webp"
+  },
+  {
+    "id": "rio-hondo-community-college-district",
+    "name": "Río Hondo Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.riohondo.edu",
+    "logo": "/branding/agencies/rio-hondo-community-college-district.webp"
   }
 ]

@@ -1447,5 +1447,97 @@
     "previewDirectory": "/design-previews/cabrillo-community-college-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "cerritos-community-college-district",
+    "name": "Cerritos Community College District",
+    "shortName": "Cerritos College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/cerritos-community-college-district",
+    "bounds": [
+      -118.18783900000001,
+      33.805494,
+      -117.96649599999999,
+      33.983312
+    ],
+    "logo": "/branding/agencies/cerritos-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "6342 Gotham St",
+    "addressNote": "Search addresses within Cerritos College boundaries.",
+    "previewDirectory": "/design-previews/cerritos-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "pasadena-area-community-college-district",
+    "name": "Pasadena Area Community College District",
+    "shortName": "Pasadena City College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/pasadena-area-community-college-district",
+    "bounds": [
+      -118.233438,
+      34.052676000000005,
+      -117.861166,
+      34.391912999999995
+    ],
+    "logo": "/branding/agencies/pasadena-area-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 Lehigh St",
+    "addressNote": "Search addresses within Pasadena City College boundaries.",
+    "previewDirectory": "/design-previews/pasadena-area-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "mt-san-antonio-community-college-district",
+    "name": "Mt. San Antonio Community College District",
+    "shortName": "Mt. San Antonio College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/mt-san-antonio-community-college-district",
+    "bounds": [
+      -118.02489370100244,
+      33.935762313878854,
+      -117.70106834508512,
+      34.23329483893953
+    ],
+    "logo": "/branding/agencies/mt-san-antonio-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1520 First St",
+    "addressNote": "Search addresses within Mt. San Antonio College boundaries.",
+    "previewDirectory": "/design-previews/mt-san-antonio-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "rio-hondo-community-college-district",
+    "name": "Río Hondo Community College District",
+    "shortName": "Río Hondo College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/rio-hondo-community-college-district",
+    "bounds": [
+      -118.13290484251046,
+      33.906673978207074,
+      -117.96550604409231,
+      34.12284541669563
+    ],
+    "logo": "/branding/agencies/rio-hondo-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "11605 Goldring Rd",
+    "addressNote": "Search addresses within Río Hondo College boundaries.",
+    "previewDirectory": "/design-previews/rio-hondo-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

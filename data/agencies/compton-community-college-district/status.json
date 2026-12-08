@@ -16,13 +16,14 @@
   "missingPortraits": [
     "Sharon R. Whitaker"
   ],
-  "addressCount": 58632,
+  "addressCount": 58511,
   "pending": [
     "Obtain agency approval of the layout, content and portraits before public launch.",
     "Confirm annual board officer titles after the December organizational meeting.",
     "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
     "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
-    "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+    "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2.",
+    "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
   ],
   "currentOfficialBoundaryVerified": true,
   "localBrowserVerified": true,

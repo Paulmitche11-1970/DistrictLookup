@@ -1,0 +1,494 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.pasadena.edu/about/board-of-trustees/members/index.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Certified county results confirm Geoff Baum (1), Steve Gibson (3), Kristine Kwong (5); the final off-ballot list confirms Alton Wang (7). James Aragon (2), Tammy Silver (4) and Ryan Liu (6) continue through 2028. The current district directory publishes Baum’s official email.",
+  "profileSources": [
+    {
+      "name": "Geoff Baum",
+      "url": "https://www.geoffreybaum.com/"
+    },
+    {
+      "name": "James Aragon",
+      "url": "https://www.pasadena.edu/about/board-of-trustees/members/area-2-bio.php"
+    },
+    {
+      "name": "Steve Gibson",
+      "url": "https://www.pasadena.edu/about/board-of-trustees/members/area-3-bio.php"
+    },
+    {
+      "name": "Tammy Silver",
+      "url": "https://www.pasadena.edu/about/board-of-trustees/members/area-4-bio.php"
+    },
+    {
+      "name": "Kristine Kwong",
+      "url": "https://www.pasadena.edu/about/board-of-trustees/members/area-5-bio.php"
+    },
+    {
+      "name": "Ryan Liu",
+      "url": "https://www.pasadena.edu/about/board-of-trustees/members/area-6-bio.php"
+    },
+    {
+      "name": "Alton Wang",
+      "url": "https://www.pasadena.edu/about/board-of-trustees/members/area-7-bio.php"
+    }
+  ],
+  "contactSource": "https://pasadena.edu/directory/",
+  "supplementalRosterSources": [
+    "https://content.lavote.gov/docs/rrcc/documents/final-list-of-qualified-candidates-whose-name-will-not-appear-on-the-ballot65913067-2fc1-4efe-ae9a-42a03f7695ce.pdf",
+    "https://pasadena.edu/directory/",
+    "https://pasadena.edu/about/structure/"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "Pasadena CCD/PCCD Final Plan Submission Folder/Pasadena CCD Approved Map 12.15.shp",
+  "agencyComparisonSource": "https://www.pasadena.edu/about/board-of-trustees/docs/Trustee_Districts_PACC_2022.zip",
+  "boundaryPage": "https://www.pasadena.edu/about/board-of-trustees/members/index.php",
+  "boundaryReview": "RP final map is corroborated by the district’s current downloadable ApprovedMap shapefile: 99.9246%–99.9849% per-area footprint coverage. Current county election GIS also corroborates the area numbering. Addresses must agree across RP, agency GIS and county GIS.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Preserve RP final-plan geography; remove only numerical shared-edge overlaps smaller than 2m2 and within 5cm of the boundary. Exclude addresses in removed slivers."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+    },
+    "method": "Public county address points strictly in one RP final-plan trustee area. LA points additionally require the same area in current county election GIS. Pasadena also requires matching assignment in its currently published GIS download. Cerritos retains its separate OC Area 4 fragment. No owner or voter records.",
+    "acceptedCount": 156599,
+    "byDistrict": {
+      "2": 23117,
+      "3": 22520,
+      "1": 35227,
+      "7": 16871,
+      "4": 28821,
+      "6": 13925,
+      "5": 16118
+    },
+    "bySource": {
+      "la": 156599
+    },
+    "exclusions": {
+      "invalidLabel": 856,
+      "boundarySourceDisagreement": 19,
+      "deduplicated": 817,
+      "conflictingDuplicate": 432,
+      "additionalVerificationHolds": 0
+    },
+    "sha256": "b8c171758010eea3755f743d04d5ed51c52c60523edae377e3f4d2c9d2b4a96d",
+    "samples": [
+      {
+        "label": "1001 Lehigh St",
+        "city": "Altadena",
+        "zip": "91001",
+        "lon": -118.1696605,
+        "lat": 34.1921317,
+        "district": "1",
+        "source": "la",
+        "id": "5e79e78bce94a79d391e"
+      },
+      {
+        "label": "1 E Altadena Dr",
+        "city": "Altadena",
+        "zip": "91001",
+        "lon": -118.1470587,
+        "lat": 34.1946953,
+        "district": "2",
+        "source": "la",
+        "id": "92d66ca08a8ab395a656"
+      },
+      {
+        "label": "100 E Harriet St",
+        "city": "Altadena",
+        "zip": "91001",
+        "lon": -118.1473741,
+        "lat": 34.1894481,
+        "district": "3",
+        "source": "la",
+        "id": "0a666f11e4976a6316cd"
+      },
+      {
+        "label": "10 Carol Pine Ln",
+        "city": "Arcadia",
+        "zip": "91007",
+        "lon": -118.0681359,
+        "lat": 34.1462161,
+        "district": "4",
+        "source": "la",
+        "id": "7d3aaa9705e84f8b6a58"
+      },
+      {
+        "label": "4902 Collis Ave",
+        "city": "Los Angeles",
+        "zip": "90032",
+        "lon": -118.1779835,
+        "lat": 34.1014784,
+        "district": "5",
+        "source": "la",
+        "id": "f45d32153e0e5e833168"
+      },
+      {
+        "label": "100 E Live Oak Ave",
+        "city": "Arcadia",
+        "zip": "91006",
+        "lon": -118.0271171,
+        "lat": 34.1076298,
+        "district": "6",
+        "source": "la",
+        "id": "3796c9154258cbb1b6cd"
+      },
+      {
+        "label": "1 E Foothill Blvd",
+        "city": "Arcadia",
+        "zip": "91006",
+        "lon": -118.031119,
+        "lat": 34.1513057,
+        "district": "7",
+        "source": "la",
+        "id": "bc9161d2eb06898b90b6"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "1176 E Lexington St",
+      "city": "Pasadena",
+      "zip": "91104",
+      "lon": -118.126337,
+      "lat": 34.1753469,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "546 La Paz Dr",
+      "city": "Pasadena",
+      "zip": "91107",
+      "lon": -118.0978887,
+      "lat": 34.1369842,
+      "district": "4",
+      "source": "la"
+    },
+    {
+      "label": "1168 E Lexington St",
+      "city": "Pasadena",
+      "zip": "91104",
+      "lon": -118.1265698,
+      "lat": 34.1753748,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "817 Waldorf Rd",
+      "city": "La Canada Flintridge",
+      "zip": "91011",
+      "lon": -118.1914385,
+      "lat": 34.1803705,
+      "district": "1",
+      "source": "la"
+    },
+    {
+      "label": "545 La Paz Dr",
+      "city": "Pasadena",
+      "zip": "91107",
+      "lon": -118.0981847,
+      "lat": 34.1369769,
+      "district": "4",
+      "source": "la"
+    },
+    {
+      "label": "555 S Santa Anita Ave",
+      "city": "Pasadena",
+      "zip": "91107",
+      "lon": -118.0991184,
+      "lat": 34.1368453,
+      "district": "4",
+      "source": "la"
+    },
+    {
+      "label": "544 Winston Ave",
+      "city": "Pasadena",
+      "zip": "91107",
+      "lon": -118.099878,
+      "lat": 34.1368817,
+      "district": "4",
+      "source": "la"
+    },
+    {
+      "label": "1441 Glengarry Rd",
+      "city": "Pasadena",
+      "zip": "91105",
+      "lon": -118.1836909,
+      "lat": 34.139462,
+      "district": "1",
+      "source": "la"
+    },
+    {
+      "label": "301 Terrace View Dr",
+      "city": "Monrovia",
+      "zip": "91016",
+      "lon": -118.0212268,
+      "lat": 34.1554987,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "1001 W Hillcrest Blvd",
+      "city": "Monrovia",
+      "zip": "91016",
+      "lon": -118.021046,
+      "lat": 34.1548993,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "915 E Boley St",
+      "city": "Arcadia",
+      "zip": "91006",
+      "lon": -118.0138181,
+      "lat": 34.1174335,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "205 Terrace View Dr",
+      "city": "Monrovia",
+      "zip": "91016",
+      "lon": -118.0210651,
+      "lat": 34.1551246,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "1447 Glengarry Rd",
+      "city": "Pasadena",
+      "zip": "91105",
+      "lon": -118.1835204,
+      "lat": 34.1395376,
+      "district": "1",
+      "source": "la"
+    },
+    {
+      "label": "1680 Ramiro Rd",
+      "city": "San Marino",
+      "zip": "91108",
+      "lon": -118.1338743,
+      "lat": 34.1173773,
+      "district": "5",
+      "source": "la"
+    },
+    {
+      "label": "915 Ventura St",
+      "city": "Altadena",
+      "zip": "91001",
+      "lon": -118.1678814,
+      "lat": 34.1941047,
+      "district": "3",
+      "source": "la"
+    },
+    {
+      "label": "368 Whispering Pines Summit",
+      "city": "Arcadia",
+      "zip": "91006",
+      "lon": -118.0209794,
+      "lat": 34.1578571,
+      "district": "7",
+      "source": "la"
+    },
+    {
+      "label": "4945 Collis Ave",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "lon": -118.1779731,
+      "lat": 34.1027474,
+      "district": "5",
+      "source": "la"
+    },
+    {
+      "label": "546 La Paz Dr",
+      "city": "San Marino",
+      "zip": "91108",
+      "lon": -118.0978881,
+      "lat": 34.1369209,
+      "district": "4",
+      "source": "la"
+    },
+    {
+      "label": "2065 Verdugo Blvd",
+      "city": "Montrose",
+      "zip": "91020",
+      "lon": -118.2224371,
+      "lat": 34.2053563,
+      "district": "1",
+      "source": "la"
+    }
+  ],
+  "assets": [
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/pasadena-area-community-college-district.webp",
+      "source": "https://www.pasadena.edu/_resources/img/logos/pcc-logo-dark-125.png",
+      "sourceSize": [
+        250,
+        166
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "geoff-baum",
+      "path": "/portraits/pasadena-area-community-college-district/geoff-baum.webp",
+      "source": "https://static.wixstatic.com/media/ff703b_5c95064ae1eb4d4a99e2c008ed6a7d88~mv2.jpg",
+      "sourceSize": [
+        3989,
+        3997
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "james-aragon",
+      "path": "/portraits/pasadena-area-community-college-district/james-aragon.webp",
+      "source": "https://www.pasadena.edu/about/board-of-trustees/images/members/james-aragon.png",
+      "sourceSize": [
+        1027,
+        929
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "steve-gibson",
+      "path": "/portraits/pasadena-area-community-college-district/steve-gibson.webp",
+      "source": "https://www.pasadena.edu/about/board-of-trustees/images/members/Steve-Gibson_400x500.jpg",
+      "sourceSize": [
+        400,
+        500
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "tammy-silver",
+      "path": "/portraits/pasadena-area-community-college-district/tammy-silver.webp",
+      "source": "https://www.pasadena.edu/about/board-of-trustees/images/members/Tammy-SIlver.png",
+      "sourceSize": [
+        1305,
+        1631
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "kristine-kwong",
+      "path": "/portraits/pasadena-area-community-college-district/kristine-kwong.webp",
+      "source": "https://www.pasadena.edu/about/board-of-trustees/images/members/Kristine-Kwong_400x500.jpg",
+      "sourceSize": [
+        400,
+        500
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "ryan-liu",
+      "path": "/portraits/pasadena-area-community-college-district/ryan-liu.webp",
+      "source": "https://www.pasadena.edu/about/board-of-trustees/images/members/Ryan-Liu.jpg",
+      "sourceSize": [
+        1200,
+        1501
+      ]
+    },
+    {
+      "agency": "pasadena-area-community-college-district",
+      "id": "alton-wang",
+      "path": "/portraits/pasadena-area-community-college-district/alton-wang.webp",
+      "source": "https://www.pasadena.edu/about/board-of-trustees/images/members/Alton-Wang_400x500.jpg",
+      "sourceSize": [
+        400,
+        500
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+    "Replace Geoff Baum’s interim campaign portrait with the district-approved portrait when available."
+  ],
+  "countyComparison": [
+    {
+      "district": "1",
+      "rpOutsideCountyM2": 4932372.548,
+      "countyOutsideRpM2": 682111.905,
+      "countyCoveredPercent": 99.82325
+    },
+    {
+      "district": "2",
+      "rpOutsideCountyM2": 122859.136,
+      "countyOutsideRpM2": 405284.273,
+      "countyCoveredPercent": 99.69707
+    },
+    {
+      "district": "3",
+      "rpOutsideCountyM2": 37638.164,
+      "countyOutsideRpM2": 19725.012,
+      "countyCoveredPercent": 99.86813
+    },
+    {
+      "district": "4",
+      "rpOutsideCountyM2": 53597.213,
+      "countyOutsideRpM2": 44995.487,
+      "countyCoveredPercent": 99.77575
+    },
+    {
+      "district": "5",
+      "rpOutsideCountyM2": 115484.358,
+      "countyOutsideRpM2": 88208.306,
+      "countyCoveredPercent": 99.62604
+    },
+    {
+      "district": "6",
+      "rpOutsideCountyM2": 59882.855,
+      "countyOutsideRpM2": 315184.882,
+      "countyCoveredPercent": 98.30215
+    },
+    {
+      "district": "7",
+      "rpOutsideCountyM2": 85193.564,
+      "countyOutsideRpM2": 73156.676,
+      "countyCoveredPercent": 99.77937
+    }
+  ],
+  "agencyShapefileComparison": [
+    {
+      "district": "1",
+      "symmetricDifferenceM2": 117431.75873605598,
+      "agencyCoverage": 99.9849405012454
+    },
+    {
+      "district": "2",
+      "symmetricDifferenceM2": 57150.952624581885,
+      "agencyCoverage": 99.97858484487442
+    },
+    {
+      "district": "3",
+      "symmetricDifferenceM2": 15275.274594636661,
+      "agencyCoverage": 99.94898824873772
+    },
+    {
+      "district": "4",
+      "symmetricDifferenceM2": 30270.110162110603,
+      "agencyCoverage": 99.92459055215657
+    },
+    {
+      "district": "5",
+      "symmetricDifferenceM2": 32633.48305574447,
+      "agencyCoverage": 99.93089431070871
+    },
+    {
+      "district": "6",
+      "symmetricDifferenceM2": 24353.77804359448,
+      "agencyCoverage": 99.93347888193472
+    },
+    {
+      "district": "7",
+      "symmetricDifferenceM2": 35296.07456786743,
+      "agencyCoverage": 99.94678441598745
+    }
+  ],
+  "portraitCredit": "District-published portraits, except incoming Geoff Baum and Manuel Urteaga use campaign portraits pending agency approval."
+}

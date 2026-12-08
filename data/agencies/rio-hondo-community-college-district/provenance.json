@@ -1,0 +1,332 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.riohondo.edu/administration/board-of-trustees/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Certified county results confirm Anais Medina Diaz (1) and Manuel Urteaga (3); the final off-ballot list confirms Oscar Valladares (5). Yarisma Rocha (2) and Kristal Orozco (4) continue through 2028.",
+  "profileSources": [
+    {
+      "name": "Anais Medina Diaz",
+      "url": "https://www.riohondo.edu/administration/board-of-trustees/anais-medina-diaz/"
+    },
+    {
+      "name": "Yarisma Rocha",
+      "url": "https://www.riohondo.edu/administration/board-of-trustees/yarisma-rocha/"
+    },
+    {
+      "name": "Dr. Manuel Urteaga",
+      "url": "https://www.urteaga4riohondo.com/about-5-1"
+    },
+    {
+      "name": "Kristal Orozco",
+      "url": "https://www.riohondo.edu/administration/board-of-trustees/kristal-orozco/"
+    },
+    {
+      "name": "Oscar Valladares",
+      "url": "https://www.riohondo.edu/administration/board-of-trustees/oscar-valladares/"
+    }
+  ],
+  "contactSource": "https://www.riohondo.edu/administration/president/contact-us/",
+  "supplementalRosterSources": [
+    "https://content.lavote.gov/docs/rrcc/documents/final-list-of-qualified-candidates-whose-name-will-not-appear-on-the-ballot65913067-2fc1-4efe-ae9a-42a03f7695ce.pdf",
+    "https://www.riohondo.edu/administration/president/governance/college-officials/",
+    "https://schooldirectory.lacoe.edu/SchoolDirectory/lacoe_schooldistrictdetails.aspx?dsid=92&mid=3&pageid=1&skin=printerfriendly"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "Rio Hondo CCD/Final Map Folder/Rio Hondo Final Plan from A2.shp",
+  "agencyComparisonSource": "https://www.riohondo.edu/wp-content/uploads/2025/03/trustee-areas.pdf",
+  "boundaryPage": "https://www.riohondo.edu/administration/board-of-trustees/",
+  "boundaryReview": "RP final A2 plan matches the area numbering and geographic layout in the district’s current February 2025 map and district-linked county lookup. Current county GIS has small edge differences; differing addresses are excluded. A 0.012m2 numerical shared-edge overlap is removed under the audited 5cm criterion.",
+  "topology": {
+    "overlapRemovedM2": 0.02023550455978322,
+    "method": "Preserve RP final-plan geography; remove only numerical shared-edge overlaps smaller than 2m2 and within 5cm of the boundary. Exclude addresses in removed slivers."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+    },
+    "method": "Public county address points strictly in one RP final-plan trustee area. LA points additionally require the same area in current county election GIS. Pasadena also requires matching assignment in its currently published GIS download. Cerritos retains its separate OC Area 4 fragment. No owner or voter records.",
+    "acceptedCount": 90792,
+    "byDistrict": {
+      "1": 13642,
+      "4": 20829,
+      "3": 15837,
+      "5": 21257,
+      "2": 19227
+    },
+    "bySource": {
+      "la": 90792
+    },
+    "exclusions": {
+      "invalidLabel": 485,
+      "boundarySourceDisagreement": 12,
+      "deduplicated": 328,
+      "conflictingDuplicate": 273,
+      "additionalVerificationHolds": 0
+    },
+    "sha256": "229254a6b0342887e60091acc22a4412a7505753c738984978bb288c0eb5210e",
+    "samples": [
+      {
+        "label": "11605 Goldring Rd",
+        "city": "Arcadia",
+        "zip": "91006",
+        "lon": -118.0085719,
+        "lat": 34.1019401,
+        "district": "1",
+        "source": "la",
+        "id": "65bf6792f813a7a062ea"
+      },
+      {
+        "label": "100 San Gabriel Blvd",
+        "city": "Montebello",
+        "zip": "90640",
+        "lon": -118.0725578,
+        "lat": 34.0311724,
+        "district": "2",
+        "source": "la",
+        "id": "83b466eb55f09660e97e"
+      },
+      {
+        "label": "11302 Elliott Ave",
+        "city": "El Monte",
+        "zip": "91732",
+        "lon": -118.0303018,
+        "lat": 34.0582022,
+        "district": "3",
+        "source": "la",
+        "id": "8b17d81d7e61bded3448"
+      },
+      {
+        "label": "10645 Studebaker Rd",
+        "city": "Downey",
+        "zip": "90241",
+        "lon": -118.0974103,
+        "lat": 33.9368719,
+        "district": "4",
+        "source": "la",
+        "id": "4fc351dfc0e1fa3a3bb1"
+      },
+      {
+        "label": "15207 Metropol Dr",
+        "city": "Hacienda Heights",
+        "zip": "91745",
+        "lon": -117.9881095,
+        "lat": 33.9784025,
+        "district": "5",
+        "source": "la",
+        "id": "fc5ce4d87bb145d8c62c"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "7015 Shubin Ln",
+      "city": "Whittier",
+      "zip": "90606",
+      "lon": -118.0572891,
+      "lat": 33.9778393,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "7035 Shubin Ln",
+      "city": "Whittier",
+      "zip": "90606",
+      "lon": -118.0577159,
+      "lat": 33.9774001,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "7045 Shubin Ln",
+      "city": "Whittier",
+      "zip": "90606",
+      "lon": -118.0579513,
+      "lat": 33.9771676,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "7025 Shubin Ln",
+      "city": "Whittier",
+      "zip": "90606",
+      "lon": -118.0574537,
+      "lat": 33.9776672,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "7005 Shubin Ln",
+      "city": "Whittier",
+      "zip": "90606",
+      "lon": -118.0570572,
+      "lat": 33.9781278,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "2970U Workman Mill Rd",
+      "city": "Hacienda Heights",
+      "zip": "91745",
+      "lon": -118.0166451,
+      "lat": 34.0163969,
+      "district": "3",
+      "source": "la"
+    },
+    {
+      "label": "224 San Gabriel Blvd",
+      "city": "Rosemead",
+      "zip": "91770",
+      "lon": -118.0740935,
+      "lat": 34.0325321,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "9900 Tagus St Unit 1",
+      "city": "Pico Rivera",
+      "zip": "90660",
+      "lon": -118.0648614,
+      "lat": 34.0094007,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "1521 Le Flore Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.976554,
+      "lat": 33.9582424,
+      "district": "5",
+      "source": "la"
+    },
+    {
+      "label": "9900 Tagus St Unit 3",
+      "city": "Pico Rivera",
+      "zip": "90660",
+      "lon": -118.0650008,
+      "lat": 34.0092622,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "9900 Tagus St Unit 2",
+      "city": "Pico Rivera",
+      "zip": "90660",
+      "lon": -118.0649218,
+      "lat": 34.0093343,
+      "district": "2",
+      "source": "la"
+    },
+    {
+      "label": "11964 Grande Vista Dr",
+      "city": "Whittier",
+      "zip": "90601",
+      "lon": -118.0464067,
+      "lat": 33.9992631,
+      "district": "3",
+      "source": "la"
+    }
+  ],
+  "assets": [
+    {
+      "agency": "rio-hondo-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/rio-hondo-community-college-district.webp",
+      "source": "https://www.riohondo.edu/wp-content/themes/rio-custom-theme/assets/images/Rio-Hondo-College-logo.png",
+      "sourceSize": [
+        792,
+        168
+      ]
+    },
+    {
+      "agency": "rio-hondo-community-college-district",
+      "id": "anais-medina-diaz",
+      "path": "/portraits/rio-hondo-community-college-district/anais-medina-diaz.webp",
+      "source": "https://www.riohondo.edu/wp-content/uploads/2025/01/anais-medianadiaz.webp",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "rio-hondo-community-college-district",
+      "id": "yarisma-rocha",
+      "path": "/portraits/rio-hondo-community-college-district/yarisma-rocha.webp",
+      "source": "https://www.riohondo.edu/wp-content/uploads/2025/01/yarisma-rocha.webp",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "rio-hondo-community-college-district",
+      "id": "manuel-urteaga",
+      "path": "/portraits/rio-hondo-community-college-district/manuel-urteaga.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a56bc4e4e1850580707ea37/6c45aea3-a289-46a7-96bc-f26cc7cdfcf3/1-195.jpg",
+      "sourceSize": [
+        2500,
+        1667
+      ]
+    },
+    {
+      "agency": "rio-hondo-community-college-district",
+      "id": "kristal-orozco",
+      "path": "/portraits/rio-hondo-community-college-district/kristal-orozco.webp",
+      "source": "https://www.riohondo.edu/wp-content/uploads/2025/01/Orozco_Kristal.webp",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "rio-hondo-community-college-district",
+      "id": "oscar-valladares",
+      "path": "/portraits/rio-hondo-community-college-district/oscar-valladares.webp",
+      "source": "https://www.riohondo.edu/wp-content/uploads/2025/01/oscar-valladares.webp",
+      "sourceSize": [
+        518,
+        648
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Reconcile the small adopted-plan/county-GIS edge differences with agency GIS staff; differing address assignments are omitted from suggestions.",
+    "Replace Manuel Urteaga’s interim campaign portrait with an agency-approved portrait; confirm individual trustee emails."
+  ],
+  "countyComparison": [
+    {
+      "district": "1",
+      "rpOutsideCountyM2": 58610.556,
+      "countyOutsideRpM2": 135590.459,
+      "countyCoveredPercent": 99.41723
+    },
+    {
+      "district": "2",
+      "rpOutsideCountyM2": 143225.634,
+      "countyOutsideRpM2": 156470.259,
+      "countyCoveredPercent": 99.5545
+    },
+    {
+      "district": "3",
+      "rpOutsideCountyM2": 125894.245,
+      "countyOutsideRpM2": 131570.211,
+      "countyCoveredPercent": 99.6794
+    },
+    {
+      "district": "4",
+      "rpOutsideCountyM2": 121452.8,
+      "countyOutsideRpM2": 41640.566,
+      "countyCoveredPercent": 99.87859
+    },
+    {
+      "district": "5",
+      "rpOutsideCountyM2": 24787.341,
+      "countyOutsideRpM2": 32370.911,
+      "countyCoveredPercent": 99.90524
+    }
+  ],
+  "portraitCredit": "District-published portraits, except incoming Geoff Baum and Manuel Urteaga use campaign portraits pending agency approval."
+}
