@@ -1,0 +1,1606 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.gcccd.edu/governing-board/biographies.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board: Cindy Page and Debbie Justeson were elected unopposed; Mary Gwin replaces Brad Monroe. The district’s December 7 announcement schedules all three oaths for December 15, 2026. Julie Schorr and Elena Adams continue through 2028. Organizational titles are not carried forward without confirmation.",
+  "profileSources": [
+    {
+      "name": "Cindy Page",
+      "url": "https://www.gcccd.edu/news/articles/2026/2026-12-07-welcome-new-returning-board-trustees.php"
+    },
+    {
+      "name": "Debbie Justeson",
+      "url": "https://www.gcccd.edu/news/articles/2026/2026-12-07-welcome-new-returning-board-trustees.php"
+    },
+    {
+      "name": "Julie Schorr",
+      "url": "https://www.gcccd.edu/governing-board/biographies.php"
+    },
+    {
+      "name": "Elena Adams",
+      "url": "https://www.gcccd.edu/governing-board/biographies.php"
+    },
+    {
+      "name": "Mary Gwin",
+      "url": "https://www.gcccd.edu/news/articles/2026/2026-12-07-welcome-new-returning-board-trustees.php"
+    }
+  ],
+  "contactSource": "https://www.gcccd.edu/governing-board/contacts.php",
+  "supplementalRosterSources": [
+    "https://www.gcccd.edu/news/articles/2026/2026-12-07-welcome-new-returning-board-trustees.php",
+    "https://www.gcccd.edu/governing-board/trustee-area.php"
+  ],
+  "electionSource": "https://www.gcccd.edu/news/articles/2026/2026-12-07-welcome-new-returning-board-trustees.php",
+  "selectedBoundarySource": "Grossmont Cuyamaca CCD/Final/GCCCD_Adopted_Plan.shp",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+  "boundaryPage": "https://www.gcccd.edu/governing-board/trustee-area.php",
+  "boundaryReview": "The agency confirms retaining existing trustee boundaries in its 2021 redistricting. RP GCCCD_Adopted_Plan field DATA gives five valid, non-overlapping trustee areas. Current August 2026 SANDAG election precincts confirm district numbering and largely matching boundaries (98.21–99.79% area overlap); 133 conflicting public address records are withheld. Full RP geometry retained; the thin Imperial border discrepancy is not filled or treated as a new service area.",
+  "topology": {
+    "overlaps": [],
+    "valid": true,
+    "excludedBlankFeatures": 0,
+    "blankOverlapM2": 0,
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sd": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one agency election district. Grossmont additionally requires agreement with current SANDAG election precinct assignments. No owner or voter records.",
+    "acceptedCount": 148172,
+    "byDistrict": {
+      "4": 35785,
+      "5": 28769,
+      "1": 34237,
+      "2": 29233,
+      "3": 20148
+    },
+    "bySource": {
+      "sd": 148172
+    },
+    "exclusions": {
+      "boundarySourceDisagreement": 133,
+      "invalidLabel": 8771,
+      "deduplicated": 2030,
+      "conflictingDuplicate": 1245
+    },
+    "sha256": "18a30252bcc334988738723a87a102395e7350689f28bb25b5120b1dfbb3c891",
+    "samples": [
+      {
+        "label": "10030 Marathon Parkway",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -116.952152,
+        "lat": 32.8542673,
+        "district": "1",
+        "source": "sd",
+        "id": "321118e27516ca48de5b"
+      },
+      {
+        "label": "10227 Ramona Drive",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -116.9730163,
+        "lat": 32.7470294,
+        "district": "2",
+        "source": "sd",
+        "id": "4f3208175fc878eac3f2"
+      },
+      {
+        "label": "1315 East Pepper Drive Unit 43",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -116.9329435,
+        "lat": 32.8189439,
+        "district": "3",
+        "source": "sd",
+        "id": "b4845ccaa8b3f835090d"
+      },
+      {
+        "label": "100 Willowside Terrace",
+        "city": "Alpine",
+        "zip": "91901",
+        "lon": -116.7212675,
+        "lat": 32.8372878,
+        "district": "4",
+        "source": "sd",
+        "id": "223b591a8bd0202dc876"
+      },
+      {
+        "label": "1001 Leland Street",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.004884,
+        "lat": 32.7123062,
+        "district": "5",
+        "source": "sd",
+        "id": "e3318af73251fae0cd07"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [
+    {
+      "label": "2627 Jamacha Road",
+      "city": "El Cajon",
+      "zip": "92019",
+      "lon": -116.9324551,
+      "lat": 32.7437646,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "8360 Paradise Valley Road",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0192034,
+      "lat": 32.6975171,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4369 Alamo Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0536533,
+      "lat": 32.7569007,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4345 Alamo Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0536922,
+      "lat": 32.756433,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4329 Alamo Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0537212,
+      "lat": 32.7561167,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4321 Alamo Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0537357,
+      "lat": 32.7559302,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4469 Alamo Way",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0536317,
+      "lat": 32.759193,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4459 Alamo Way",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0536555,
+      "lat": 32.7590092,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4439 Alamo Way",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0535952,
+      "lat": 32.7586159,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4431 Alamo Way",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0535806,
+      "lat": 32.7583897,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3706 Aragon Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0514865,
+      "lat": 32.7443162,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3710 Aragon Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0515506,
+      "lat": 32.7444816,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3701 Aragon Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0510414,
+      "lat": 32.7443925,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "7641 Viewcrest Drive",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.036094,
+      "lat": 32.7150737,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "7661 Viewcrest Drive",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0357342,
+      "lat": 32.7150734,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8400 Magnolia Avenue",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9637526,
+      "lat": 32.8281802,
+      "district": "3",
+      "source": "sd",
+      "countyDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2687 Ferdinand Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0016054,
+      "lat": 32.7951961,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "2671 Ferdinand Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0011064,
+      "lat": 32.795384,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "6802 University Avenue",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.049784,
+      "lat": 32.7554647,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "6515 Lemarand Avenue",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0570045,
+      "lat": 32.7442562,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3487 Meridian Avenue",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0573357,
+      "lat": 32.744265,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3702 Nassau Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0525189,
+      "lat": 32.7444609,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3678 Nassau Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0525289,
+      "lat": 32.7442911,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3675 Nassau Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0520571,
+      "lat": 32.744323,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8590 Noeline Avenue",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.021265,
+      "lat": 32.7041993,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8577 Noeline Avenue",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0216056,
+      "lat": 32.7036774,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8569 Noeline Avenue",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0218042,
+      "lat": 32.7036112,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "10111 Prospect Avenue",
+      "city": "Santee",
+      "zip": "92071",
+      "lon": -116.9762726,
+      "lat": 32.829817,
+      "district": "3",
+      "source": "sd",
+      "countyDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "8576 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0209708,
+      "lat": 32.7016932,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8555 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.020798,
+      "lat": 32.7012428,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8579 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0204277,
+      "lat": 32.7012204,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8582 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0205819,
+      "lat": 32.7016926,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8588 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0203894,
+      "lat": 32.701636,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8594 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0201988,
+      "lat": 32.7016003,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8597 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0200149,
+      "lat": 32.7010858,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4561 Patria Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0535121,
+      "lat": 32.7604512,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8621 Potrero Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0231282,
+      "lat": 32.7144326,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8611 Potrero Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0233295,
+      "lat": 32.7145447,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3705 Racine Road",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0528989,
+      "lat": 32.7445199,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3642 Suffolk Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0503485,
+      "lat": 32.7442568,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3650 Suffolk Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0504408,
+      "lat": 32.744388,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "111 Thrasher Way",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0033648,
+      "lat": 32.7946399,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "107 Thrasher Way",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0036052,
+      "lat": 32.7945218,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1915 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9893294,
+      "lat": 32.7956597,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1899 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.989096,
+      "lat": 32.7957696,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1989 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9903753,
+      "lat": 32.7952476,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1967 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9901031,
+      "lat": 32.7953078,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "2015 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9909472,
+      "lat": 32.7951365,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "8547 Noeline Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0216707,
+      "lat": 32.7027425,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8561 Noeline Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0214553,
+      "lat": 32.7027632,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8578 Noeline Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0214361,
+      "lat": 32.7032575,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8552 Noeline Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0217797,
+      "lat": 32.7032071,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8561 Miguel Vista Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0215199,
+      "lat": 32.7027943,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8572 Miguel Vista Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0212597,
+      "lat": 32.7024261,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8356 Cacus Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0201886,
+      "lat": 32.6987883,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8364 Cacus Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0199756,
+      "lat": 32.6987234,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8380 Cacus Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0195924,
+      "lat": 32.6986672,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8388 Cacus Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0193911,
+      "lat": 32.6986734,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8371 Holt Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0198815,
+      "lat": 32.6990624,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8689 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0208767,
+      "lat": 32.707102,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8681 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0208646,
+      "lat": 32.7069414,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8667 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0207412,
+      "lat": 32.7066658,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8659 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0206914,
+      "lat": 32.7065398,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8643 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.020606,
+      "lat": 32.7062584,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "234 Charise Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0200622,
+      "lat": 32.6999454,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "233 Charise Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0198386,
+      "lat": 32.6999011,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "221 Charise Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0197202,
+      "lat": 32.6996066,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "215 Charise Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0198164,
+      "lat": 32.6994802,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "463 Ridgeway Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0184349,
+      "lat": 32.6964907,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "203 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0206354,
+      "lat": 32.7022264,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "185 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0207648,
+      "lat": 32.7025384,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "179 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0208386,
+      "lat": 32.7027303,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "167 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0210103,
+      "lat": 32.702975,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "161 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0210974,
+      "lat": 32.7031443,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "17047 Rio Maria Road",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9622488,
+      "lat": 32.953149,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "17059 Rio Maria Road",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9625374,
+      "lat": 32.9539603,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "375 Canyon Road",
+      "city": "Julian",
+      "zip": "92036",
+      "lon": -116.2505253,
+      "lat": 32.902359,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8370 Holt Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0198164,
+      "lat": 32.6994829,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "202 Tarango Place",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0194111,
+      "lat": 32.6986389,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "17082 Rio Maria Road",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9628274,
+      "lat": 32.9568378,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "17080 Rio Maria Road",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9627416,
+      "lat": 32.9557924,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "16883 Rio Maria Road",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9629523,
+      "lat": 32.950074,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "16885 Deer Hill Estates",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9629523,
+      "lat": 32.9500768,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8715 Ranza Road",
+      "city": "Bonita",
+      "zip": "91902",
+      "lon": -117.008638,
+      "lat": 32.6932189,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "14097 Lazy Acres Drive",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9623977,
+      "lat": 32.9491059,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8300 Paradise Valley Road",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0197987,
+      "lat": 32.6981948,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4337 Alamo Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0537019,
+      "lat": 32.7562271,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4449 Alamo Way",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0536182,
+      "lat": 32.7588213,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "4421 Alamo Way",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0535453,
+      "lat": 32.7580633,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3651 Aragon Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0509212,
+      "lat": 32.7442738,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "7651 Viewcrest Drive",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0359138,
+      "lat": 32.7150735,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "1776 Essex Street",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9872732,
+      "lat": 32.79467,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "2679 Ferdinand Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0012905,
+      "lat": 32.795275,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "3479 Meridian Avenue",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0573475,
+      "lat": 32.7441091,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3708 Nassau Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0525212,
+      "lat": 32.7446315,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "3703 Nassau Drive",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0521094,
+      "lat": 32.7445081,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8597 Noeline Avenue",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0213613,
+      "lat": 32.7037034,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8551 Noeline Avenue",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0220169,
+      "lat": 32.7036263,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8567 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0206058,
+      "lat": 32.7012635,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8581 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0205819,
+      "lat": 32.7016899,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8631 Potrero Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0229432,
+      "lat": 32.7145438,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "101 Thrasher Way",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0038571,
+      "lat": 32.7944808,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "6648 Vigo Drive",
+      "city": "La Mesa",
+      "zip": "91942",
+      "lon": -117.0535419,
+      "lat": 32.7573954,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "1927 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.989558,
+      "lat": 32.7955518,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1883 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9889369,
+      "lat": 32.7958454,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1993 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9906435,
+      "lat": 32.7952017,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "1945 Wedgemere Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9897459,
+      "lat": 32.7954241,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "104 Westdale Court",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -116.9876761,
+      "lat": 32.7951741,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "8564 Noeline Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0215991,
+      "lat": 32.7032409,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8573 Miguel Vista Place",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0210908,
+      "lat": 32.7020008,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8372 Cacus Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0198104,
+      "lat": 32.6987035,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8379 Holt Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0194681,
+      "lat": 32.6989604,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8367 Holt Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0200376,
+      "lat": 32.6991112,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8695 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0209292,
+      "lat": 32.7072397,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8673 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0207871,
+      "lat": 32.706809,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8651 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.020639,
+      "lat": 32.7063966,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8627 Innsdale Lane",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0205593,
+      "lat": 32.7059552,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "227 Charise Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0197176,
+      "lat": 32.6998082,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "448 Ridgeway Court",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0184991,
+      "lat": 32.6964731,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "223 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0205192,
+      "lat": 32.7019175,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "191 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0206838,
+      "lat": 32.7023859,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "173 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.020946,
+      "lat": 32.7028341,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "155 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0212254,
+      "lat": 32.7032292,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "410 Canyon Road",
+      "city": "Julian",
+      "zip": "92036",
+      "lon": -116.2514788,
+      "lat": 32.9022832,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "210 Tarango Place",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0195191,
+      "lat": 32.6989773,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "2692 Ferdinand Road",
+      "city": "El Cajon",
+      "zip": "92020",
+      "lon": -117.0018088,
+      "lat": 32.7953141,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "8375 Holt Street",
+      "city": "Spring Valley",
+      "zip": "91977",
+      "lon": -117.0196774,
+      "lat": 32.6990342,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "213 Parkbrook Way",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.0205695,
+      "lat": 32.7020657,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8587 Parkbrook Street",
+      "city": "San Diego",
+      "zip": "92114",
+      "lon": -117.020245,
+      "lat": 32.7011244,
+      "district": "5",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "17045 Rio Maria Road",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9622755,
+      "lat": 32.9530369,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "6802 University Avenue",
+      "city": "San Diego",
+      "zip": "92115",
+      "lon": -117.0492996,
+      "lat": 32.7555083,
+      "district": "2",
+      "source": "sd",
+      "countyDistricts": []
+    },
+    {
+      "label": "8526 Bracs Drive",
+      "city": "Santee",
+      "zip": "92071",
+      "lon": -116.978061,
+      "lat": 32.8298864,
+      "district": "3",
+      "source": "sd",
+      "countyDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "16925 Deer Hill Estates",
+      "city": "Lakeside",
+      "zip": "92040",
+      "lon": -116.9623077,
+      "lat": 32.9501613,
+      "district": "4",
+      "source": "sd",
+      "countyDistricts": []
+    }
+  ],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iou": 0.9821386844828961,
+      "symmetricDifferenceM2": 1871536.5735025848,
+      "hausdorffM": 2916.8951342827886
+    },
+    {
+      "district": "2",
+      "iou": 0.9965088019895172,
+      "symmetricDifferenceM2": 178783.91554820558,
+      "hausdorffM": 1654.0053656436583
+    },
+    {
+      "district": "3",
+      "iou": 0.9945525498439798,
+      "symmetricDifferenceM2": 173492.91814631372,
+      "hausdorffM": 59.66763663248793
+    },
+    {
+      "district": "4",
+      "iou": 0.9978951053789459,
+      "symmetricDifferenceM2": 5652450.243606086,
+      "hausdorffM": 479.16423630217605
+    },
+    {
+      "district": "5",
+      "iou": 0.985554895361698,
+      "symmetricDifferenceM2": 1110438.2751813207,
+      "hausdorffM": 317.1252717417224
+    }
+  ],
+  "assets": [
+    {
+      "agency": "grossmont-cuyamaca-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/grossmont-cuyamaca-community-college-district.webp",
+      "source": "https://www.gcccd.edu/_resources/images/_sys/logos/gcccd-logo.svg",
+      "sourceSize": [
+        900,
+        130
+      ]
+    },
+    {
+      "agency": "grossmont-cuyamaca-community-college-district",
+      "id": "cindy-page",
+      "path": "/portraits/grossmont-cuyamaca-community-college-district/cindy-page.webp",
+      "source": "https://www.gcccd.edu/_resources/images/governing-board/PageCindy25.jpg",
+      "sourceSize": [
+        2550,
+        3300
+      ]
+    },
+    {
+      "agency": "grossmont-cuyamaca-community-college-district",
+      "id": "debbie-justeson",
+      "path": "/portraits/grossmont-cuyamaca-community-college-district/debbie-justeson.webp",
+      "source": "https://www.gcccd.edu/_resources/images/governing-board/Justeson%20Debbie%2025.jpg",
+      "sourceSize": [
+        2550,
+        3300
+      ]
+    },
+    {
+      "agency": "grossmont-cuyamaca-community-college-district",
+      "id": "julie-schorr",
+      "path": "/portraits/grossmont-cuyamaca-community-college-district/julie-schorr.webp",
+      "source": "https://www.gcccd.edu/_resources/images/governing-board/Schorr%20Julie%2025.jpg",
+      "sourceSize": [
+        2550,
+        3300
+      ]
+    },
+    {
+      "agency": "grossmont-cuyamaca-community-college-district",
+      "id": "elena-adams",
+      "path": "/portraits/grossmont-cuyamaca-community-college-district/elena-adams.webp",
+      "source": "https://www.gcccd.edu/_resources/images/governing-board/Elena%20Adams%2023.jpg",
+      "sourceSize": [
+        2550,
+        3300
+      ]
+    },
+    {
+      "agency": "grossmont-cuyamaca-community-college-district",
+      "id": "mary-gwin",
+      "path": "/portraits/grossmont-cuyamaca-community-college-district/mary-gwin.webp",
+      "source": "https://www.gcccd.edu/_resources/images/marygwin.png",
+      "sourceSize": [
+        166,
+        182
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming-board installation and the next organizational selections for board officers.",
+    "Approve content, branding and portraits before public launch.",
+    "Confirm 133 public address records where RP and current SANDAG election GIS disagree; those records are withheld from autocomplete.",
+    "Confirm Mary Gwin’s official trustee email; the board office contact is provided."
+  ],
+  "portraitCredit": "All five portraits and the logo are from Grossmont–Cuyamaca’s official website."
+}

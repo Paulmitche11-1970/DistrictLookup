@@ -86,6 +86,8 @@ const prefixes: Record<string, string> = {
   'gilroy': 'GILROY',
   'cypress': 'CYPRESS',
   'orange': 'ORANGE',
+  'grossmont-cuyamaca-community-college-district': 'GCCCD',
+  'san-luis-obispo-county-community-college-district-cuesta': 'CUESTA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -1,0 +1,239 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cuesta.edu/about/boardtrustees/index.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster replaces outgoing Patrick Mullen with Scott R. Lathrop, the unopposed Area 3 candidate listed for appointment in lieu of election. December 2 final county results confirm Pete Sysak’s Area 4 reelection (11,017 to 10,094). Danna Stroud, Debra Stakes and Mary Strobridge continue through 2028. The college’s currently posted board page still lists the outgoing Area 3 trustee.",
+  "profileSources": [
+    {
+      "name": "Danna Stroud",
+      "url": "https://www.cuesta.edu/about/boardtrustees/index.html"
+    },
+    {
+      "name": "Dr. Debra Stakes",
+      "url": "https://www.cuesta.edu/about/boardtrustees/index.html"
+    },
+    {
+      "name": "Scott R. Lathrop",
+      "url": "https://ecologistics.org/ccb-conference-2022/scott-lathrop/"
+    },
+    {
+      "name": "Pete Sysak",
+      "url": "https://www.cuesta.edu/about/boardtrustees/index.html"
+    },
+    {
+      "name": "Mary Strobridge",
+      "url": "https://www.cuesta.edu/about/boardtrustees/index.html"
+    }
+  ],
+  "contactSource": "https://www.cuesta.edu/about/college-resources/directories/staff-directory/index.html",
+  "supplementalRosterSources": [
+    "https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/elections-and-voting/current-elections/2026-11-04/list-of-contests-with-and-without-sufficient-candidates-for-the-november-3,-2026,-general-election",
+    "https://www.cuesta.edu/about/college-resources/directories/staff-directory/index.html",
+    "https://www.cuesta.edu/academics/documents/do-not-use_old_welcome-letters/OCEN210_50200.pdf"
+  ],
+  "electionSource": "https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/elections-and-voting/current-elections/2026-11-03/reports-and-results/2026-general-results",
+  "selectedBoundarySource": "Cuesta College District/Cuesta CCD Final Plan Submission/Cuesta CCD  Final Plan Shapefile/Cuesta CCD Final Plan.shp",
+  "agencyComparisonSource": "https://www.cuesta.edu/about/images/board_of_trustees/2022-Final.png",
+  "boundaryPage": "https://www.cuesta.edu/about/boardtrustees/index.html",
+  "boundaryReview": "RP final-plan district field DISTRICT matches the college-published February 2, 2022 adopted map visually, including trustee numbering and the Monterey County extensions. The blank context polygon has zero overlap with the five selected districts and is excluded. All five districts are valid and non-overlapping. Full geometry is preserved and public address coverage includes San Luis Obispo and Monterey counties.",
+  "topology": {
+    "overlaps": [],
+    "valid": true,
+    "excludedBlankFeatures": 1,
+    "blankOverlapM2": 0.0,
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "slo": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0",
+      "monterey": "https://maps.co.monterey.ca.us/server/rest/services/Parcel_Report/Parcel_Report/MapServer/1"
+    },
+    "method": "Public address points strictly inside one agency election district. Grossmont additionally requires agreement with current SANDAG election precinct assignments. No owner or voter records.",
+    "acceptedCount": 141251,
+    "byDistrict": {
+      "4": 24718,
+      "3": 33246,
+      "5": 29056,
+      "1": 27250,
+      "2": 26981
+    },
+    "bySource": {
+      "slo": 140915,
+      "monterey": 336
+    },
+    "exclusions": {
+      "inactiveOrUnverified": 227,
+      "invalidLabel": 9,
+      "deduplicated": 613,
+      "conflictingDuplicate": 1047
+    },
+    "sha256": "1a5537ed0c770fd67f9fe8c0881e14cfec6109e9b1c66e778ac914ef0b9b3687",
+    "samples": [
+      {
+        "label": "1000 Garcia Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.7149218,
+        "lat": 35.5239788,
+        "district": "1",
+        "source": "slo",
+        "id": "5bf081a7c02dbceda3e2"
+      },
+      {
+        "label": "10515 Toro Creek Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.7501515,
+        "lat": 35.4582831,
+        "district": "2",
+        "source": "slo",
+        "id": "68782a890b19f12d81a1"
+      },
+      {
+        "label": "100 E Ormonde Rd",
+        "city": "Arroyo Grande",
+        "zip": "93420",
+        "lon": -120.5943626,
+        "lat": 35.1680396,
+        "district": "3",
+        "source": "slo",
+        "id": "a444cde2dbfef2c2665a"
+      },
+      {
+        "label": "100 Barnett St",
+        "city": "Arroyo Grande",
+        "zip": "93420",
+        "lon": -120.5859977,
+        "lat": 35.1208603,
+        "district": "4",
+        "source": "slo",
+        "id": "caa3b4139a7f68824f9d"
+      },
+      {
+        "label": "1 High School Hill Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.6711079,
+        "lat": 35.4840785,
+        "district": "5",
+        "source": "slo",
+        "id": "cfc12deab0a25b49231d"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "27 Pacific Valley Center",
+        "city": "Big Sur",
+        "zip": "93920",
+        "lon": -121.4723581,
+        "lat": 35.9431812,
+        "district": "2",
+        "source": "monterey",
+        "id": "607dcaf8199aa46361d4"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "adoptionDate": "2022-02-02",
+    "method": "Visual comparison with agency-published 2022 Final map: matching trustee numbers, internal geography and full exterior. Source RP final plan retained. Blank context polygon is disjoint and excluded.",
+    "crossCountyReview": [
+      {
+        "county": "Monterey County",
+        "areaKm2": 1098.9698620371842,
+        "bounds": [
+          -121.654685,
+          35.78897699973107,
+          -120.21397899988068,
+          36.141294
+        ]
+      },
+      {
+        "county": "San Luis Obispo County",
+        "areaKm2": 8433.110718429962,
+        "bounds": [
+          -121.34978000020897,
+          34.897576,
+          -119.47255200000046,
+          35.7951930001714
+        ]
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "san-luis-obispo-county-community-college-district-cuesta",
+      "id": "logo",
+      "path": "/branding/agencies/san-luis-obispo-county-community-college-district-cuesta.webp",
+      "source": "https://www.cuesta.edu/_resources/images/template-images/cuesta-banner-logo.png",
+      "sourceSize": [
+        247,
+        245
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-community-college-district-cuesta",
+      "id": "danna-stroud",
+      "path": "/portraits/san-luis-obispo-county-community-college-district-cuesta/danna-stroud.webp",
+      "source": "https://www.cuesta.edu/about/images/board_of_trustees/DStroudPhotoweb.jpg",
+      "sourceSize": [
+        274,
+        397
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-community-college-district-cuesta",
+      "id": "debra-stakes",
+      "path": "/portraits/san-luis-obispo-county-community-college-district-cuesta/debra-stakes.webp",
+      "source": "https://www.cuesta.edu/about/images/board_of_trustees/Stakes-Headshot-Color.png",
+      "sourceSize": [
+        392,
+        611
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-community-college-district-cuesta",
+      "id": "scott-lathrop",
+      "path": "/portraits/san-luis-obispo-county-community-college-district-cuesta/scott-lathrop.webp",
+      "source": "https://upliftcentralcoast.org/wp-content/uploads/elementor/thumbs/UPLIFT_TeamMember_Headshots_SCOTT-LATHROP_700x700_080323_WEB-qce90tqph6erdcxp46qzz8jbuj4bhevaakys8c60a4.png",
+      "sourceSize": [
+        190,
+        190
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-community-college-district-cuesta",
+      "id": "pete-sysak",
+      "path": "/portraits/san-luis-obispo-county-community-college-district-cuesta/pete-sysak.webp",
+      "source": "https://www.cuesta.edu/about/images/board_of_trustees/bot_sysack.jpg",
+      "sourceSize": [
+        150,
+        215
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-community-college-district-cuesta",
+      "id": "mary-strobridge",
+      "path": "/portraits/san-luis-obispo-county-community-college-district-cuesta/mary-strobridge.webp",
+      "source": "https://www.cuesta.edu/about/images/board_of_trustees/mary_strobridge_bot_web.jpg",
+      "sourceSize": [
+        150,
+        215
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming-board installation and the next organizational selections for board officers.",
+    "Approve content, branding and portraits before public launch.",
+    "Confirm Lathrop’s installation and official trustee email; shared board staff contact is provided.",
+    "Approve or expand the short trustee biographies and replace Lathrop’s interim portrait if desired."
+  ],
+  "portraitCredit": "Four continuing trustee portraits and the college logo come from cuesta.edu. Scott Lathrop’s interim portrait comes from his Uplift Central Coast profile; request an agency-approved replacement."
+}

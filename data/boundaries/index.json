@@ -1215,11 +1215,11 @@
       "id": "grossmont-cuyamaca-community-college-district",
       "name": "Grossmont-Cuyamaca Community College District",
       "category": "Community colleges",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Grossmont Cuyamaca CCD/Final/GCCCD_Adopted_Plan.shp",
       "shapefile": "GCCCD_Adopted_Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The agency confirms retaining existing trustee boundaries in its 2021 redistricting. RP GCCCD_Adopted_Plan field DATA gives five valid, non-overlapping trustee areas. Current August 2026 SANDAG election precincts confirm district numbering and largely matching boundaries (98.21–99.79% area overlap); 133 conflicting public address records are withheld. Full RP geometry retained; the thin Imperial border discrepancy is not filled or treated as a new service area.",
       "districts": [
         "1",
         "2",
@@ -1231,10 +1231,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Legacy export: DATA supplies the five area labels. Confirm all assignments against the adopted plan before public address lookup."
+        "Confirm incoming-board installation and the next organizational selections for board officers.",
+        "Approve content, branding and portraits before public launch.",
+        "Confirm 133 public address records where RP and current SANDAG election GIS disagree; those records are withheld from autocomplete.",
+        "Confirm Mary Gwin’s official trustee email; the board office contact is provided."
       ],
-      "localRosterCount": 4,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4019",
       "bounds": [
         -117.06695,
@@ -1243,11 +1246,11 @@
         32.963696
       ],
       "parts": {
-        "4": 1,
         "1": 1,
-        "5": 1,
+        "2": 1,
         "3": 1,
-        "2": 1
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "678a271d841b42d65c2346a3e3cb0d56386fabb8fb35f21625749e6410b50a5a",
@@ -1825,11 +1828,11 @@
       "id": "san-luis-obispo-county-community-college-district-cuesta",
       "name": "San Luis Obispo County Community College District (Cuesta)",
       "category": "Community colleges",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Cuesta College District/Cuesta CCD Final Plan Submission/Cuesta CCD  Final Plan Shapefile/Cuesta CCD Final Plan.shp",
       "shapefile": "Cuesta CCD Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final-plan district field DISTRICT matches the college-published February 2, 2022 adopted map visually, including trustee numbering and the Monterey County extensions. The blank context polygon has zero overlap with the five selected districts and is excluded. All five districts are valid and non-overlapping. Full geometry is preserved and public address coverage includes San Luis Obispo and Monterey counties.",
       "districts": [
         "1",
         "2",
@@ -1841,11 +1844,13 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup."
+        "Confirm incoming-board installation and the next organizational selections for board officers.",
+        "Approve content, branding and portraits before public launch.",
+        "Confirm Lathrop’s installation and official trustee email; shared board staff contact is provided.",
+        "Approve or expand the short trustee biographies and replace Lathrop’s interim portrait if desired."
       ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.654685,
@@ -1861,8 +1866,8 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "7aafc3e8b74d8543a5362909de0ed948dc4d371780518ebf8ca97c09f3ebf64a",
-      "compressedBytes": 236600
+      "mapSha256": "b708e62a4a80d471dbd59306db861a5d91db0b2caca09fa86b5ae5103c021dcc",
+      "compressedBytes": 236601
     },
     {
       "id": "shasta-tehama-trinity-joint-community-college-district",

@@ -1069,5 +1069,23 @@
     "status": "in-progress",
     "website": "https://www.cityoforange.org",
     "logo": "/branding/agencies/orange.webp"
+  },
+  {
+    "id": "grossmont-cuyamaca-community-college-district",
+    "name": "Grossmont–Cuyamaca Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.gcccd.edu",
+    "logo": "/branding/agencies/grossmont-cuyamaca-community-college-district.webp"
+  },
+  {
+    "id": "san-luis-obispo-county-community-college-district-cuesta",
+    "name": "Cuesta College / San Luis Obispo County Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cuesta.edu",
+    "logo": "/branding/agencies/san-luis-obispo-county-community-college-district-cuesta.webp"
   }
 ]

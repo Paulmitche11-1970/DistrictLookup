@@ -1792,5 +1792,51 @@
     "previewDirectory": "/design-previews/orange",
     "districtCount": 6,
     "officialCount": 7
+  },
+  {
+    "id": "grossmont-cuyamaca-community-college-district",
+    "name": "Grossmont–Cuyamaca Community College District",
+    "shortName": "Grossmont–Cuyamaca",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/grossmont-cuyamaca-community-college-district",
+    "bounds": [
+      -117.07695000000001,
+      32.550297,
+      -116.092558,
+      32.973696
+    ],
+    "logo": "/branding/agencies/grossmont-cuyamaca-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "10030 Marathon Parkway",
+    "addressNote": "Search addresses within Grossmont–Cuyamaca boundaries.",
+    "previewDirectory": "/design-previews/grossmont-cuyamaca-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "san-luis-obispo-county-community-college-district-cuesta",
+    "name": "Cuesta College / San Luis Obispo County Community College District",
+    "shortName": "Cuesta College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/san-luis-obispo-county-community-college-district-cuesta",
+    "bounds": [
+      -121.664685,
+      34.887576,
+      -119.46255199999999,
+      36.151294
+    ],
+    "logo": "/branding/agencies/san-luis-obispo-county-community-college-district-cuesta.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Garcia Rd",
+    "addressNote": "Search addresses within Cuesta College boundaries.",
+    "previewDirectory": "/design-previews/san-luis-obispo-county-community-college-district-cuesta",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "slug": "san-luis-obispo-county-community-college-district-cuesta",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified â€” incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 141251,
+  "pending": [
+    "Confirm incoming-board installation and the next organizational selections for board officers.",
+    "Approve content, branding and portraits before public launch.",
+    "Confirm Lathrop’s installation and official trustee email; shared board staff contact is provided.",
+    "Approve or expand the short trustee biographies and replace Lathrop’s interim portrait if desired."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -322,5 +322,13 @@
   "orange": {
     "ratio": 0.84647,
     "imageCount": 7
+  },
+  "grossmont-cuyamaca-community-college-district": {
+    "ratio": 0.7725,
+    "imageCount": 5
+  },
+  "san-luis-obispo-county-community-college-district-cuesta": {
+    "ratio": 0.69518,
+    "imageCount": 5
   }
 }

@@ -4332,6 +4332,78 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified â€” incoming board"
+    },
+    {
+      "id": "grossmont-cuyamaca-community-college-district",
+      "name": "Grossmont–Cuyamaca Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Grossmont Cuyamaca CCD/Final/GCCCD_Adopted_Plan.shp",
+      "sourceUrl": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4019",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/grossmont-cuyamaca-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Grossmont Cuyamaca CCD/Final/GCCCD_Adopted_Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Confirm incoming-board installation and the next organizational selections for board officers.",
+        "Approve content, branding and portraits before public launch.",
+        "Confirm 133 public address records where RP and current SANDAG election GIS disagree; those records are withheld from autocomplete.",
+        "Confirm Mary Gwin’s official trustee email; the board office contact is provided."
+      ],
+      "nextSteps": [
+        "Confirm incoming-board installation and the next organizational selections for board officers.",
+        "Approve content, branding and portraits before public launch.",
+        "Confirm 133 public address records where RP and current SANDAG election GIS disagree; those records are withheld from autocomplete.",
+        "Confirm Mary Gwin’s official trustee email; the board office contact is provided."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified â€” incoming board"
+    },
+    {
+      "id": "san-luis-obispo-county-community-college-district-cuesta",
+      "name": "Cuesta College / San Luis Obispo County Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Cuesta College District/Cuesta CCD Final Plan Submission/Cuesta CCD  Final Plan Shapefile/Cuesta CCD Final Plan.shp",
+      "sourceUrl": "https://www.cuesta.edu/about/images/board_of_trustees/2022-Final.png",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-luis-obispo-county-community-college-district-cuesta",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Cuesta College District/Cuesta CCD Final Plan Submission/Cuesta CCD  Final Plan Shapefile/Cuesta CCD Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Confirm incoming-board installation and the next organizational selections for board officers.",
+        "Approve content, branding and portraits before public launch.",
+        "Confirm Lathrop’s installation and official trustee email; shared board staff contact is provided.",
+        "Approve or expand the short trustee biographies and replace Lathrop’s interim portrait if desired."
+      ],
+      "nextSteps": [
+        "Confirm incoming-board installation and the next organizational selections for board officers.",
+        "Approve content, branding and portraits before public launch.",
+        "Confirm Lathrop’s installation and official trustee email; shared board staff contact is provided.",
+        "Approve or expand the short trustee biographies and replace Lathrop’s interim portrait if desired."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified â€” incoming board"
     }
   ]
 }
