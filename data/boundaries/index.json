@@ -3933,7 +3933,7 @@
       "mapAvailable": true,
       "source": "City of Los Altos/FINAL MATERIALS/Los Altos Final Materials/Los Altos Final Map Shapefile/Los Altos Final Map.shp",
       "shapefile": "Los Altos Final Map.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "RP Los Altos Final Map.shp exactly matches the five F2A districts in the adopted interactive map linked by the city. Council selected F2A October 22, 2024 and adopted Ordinance 2024-518 November 12, 2024. All five polygons valid and non-overlapping. 10,285 usable public county address points are inside exactly one district. Current city parcel GIS returns attributes but no geometry, so the city-linked adopted RP map is the direct geographic confirmation.",
       "districts": [
         "1",
         "2",
@@ -3944,9 +3944,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm the December 8 mayor/vice-mayor selection and approve the public launch date.",
+        "Follow the appointment or special-election process for the vacant at-large seat through 2028; four occupied seats and one vacancy are shown in the incoming preview.",
+        "Obtain Anky van Deursen’s official city email and preferred portrait; interim photo and biography are sourced from her public campaign website.",
+        "Approve official photos, brief biographies and address coverage; the three continuing city portraits are low-resolution originals."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.129654,
@@ -3955,11 +3960,11 @@
         37.406425
       ],
       "parts": {
-        "4": 1,
-        "5": 1,
-        "3": 1,
         "1": 1,
-        "2": 1
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "861fee011f48486980af0100fbcf2652c0ddceb3effaf71265da807ef244bcca",

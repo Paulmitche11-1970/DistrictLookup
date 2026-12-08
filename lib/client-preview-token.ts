@@ -121,6 +121,7 @@ const prefixes: Record<string, string> = {
   'goleta-water-district': 'GOLETAWATER',
   'humboldt-county': 'HUMBOLDT',
   'siskiyou-county': 'SISKIYOU',
+  'los-altos': 'LOSALTOS',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

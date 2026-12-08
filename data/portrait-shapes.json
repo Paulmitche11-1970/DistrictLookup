@@ -462,5 +462,9 @@
   "siskiyou-county": {
     "ratio": 0.82963,
     "imageCount": 3
+  },
+  "los-altos": {
+    "ratio": 0.8008,
+    "imageCount": 4
   }
 }

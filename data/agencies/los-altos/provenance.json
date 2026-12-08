@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.losaltosca.gov/289/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming board following the December 8, 2026 installation. Agenda item 6 identifies Anky van Deursen (District 2) and Larry Lang (District 4) as certified winners. Item 9 confirms continuing at-large members Sally Meadows and Jonathan Weinberg through 2028. Item 10 confirms that Lang’s former at-large seat becomes vacant upon his District 4 installation; do not show him twice or retain outgoing Pete Dailey. Districts 1, 3 and 5 first elect district representatives in 2028. Generic Councilmember titles pending the December 8 annual selection.",
+  "profileSources": [
+    {
+      "name": "Anky van Deursen",
+      "url": "https://ankyforlosaltos.org/"
+    },
+    {
+      "name": "Larry Lang",
+      "url": "https://www.losaltosca.gov/m/directory/employee?eid=12"
+    },
+    {
+      "name": "Sally Meadows",
+      "url": "https://www.losaltosca.gov/m/directory/employee?eid=13"
+    },
+    {
+      "name": "Jonathan D. Weinberg",
+      "url": "https://www.losaltosca.gov/m/directory/employee?eid=14"
+    },
+    {
+      "name": "Vacant at-large seat",
+      "url": "https://losaltosca.portal.civicclerk.com/event/3219"
+    }
+  ],
+  "contactSource": "https://www.losaltosca.gov/m/directory/department?did=7",
+  "supplementalRosterSources": [
+    "https://www.losaltosca.gov/ArchiveCenter/ViewFile/Item/431",
+    "https://www.losaltosca.gov/m/directory/employee?eid=13",
+    "https://www.losaltosca.gov/m/directory/employee?eid=12",
+    "https://www.losaltosca.gov/m/directory/employee?eid=14",
+    "https://ankyforlosaltos.org/"
+  ],
+  "electionSource": "https://losaltosca.portal.civicclerk.com/event/3219",
+  "selectedBoundarySource": "City of Los Altos/FINAL MATERIALS/Los Altos Final Materials/Los Altos Final Map Shapefile/Los Altos Final Map.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2024/10/Los-Altos-Final-Map-F2A.html",
+  "boundaryPage": "https://www.losaltosca.gov/758/Find-Your-District",
+  "boundaryReview": "RP Los Altos Final Map.shp exactly matches the five F2A districts in the adopted interactive map linked by the city. Council selected F2A October 22, 2024 and adopted Ordinance 2024-518 November 12, 2024. All five polygons valid and non-overlapping. 10,285 usable public county address points are inside exactly one district. Current city parcel GIS returns attributes but no geometry, so the city-linked adopted RP map is the direct geographic confirmation.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "checkedAt": "2026-12-08",
+    "method": "RP final polygons exactly match the adopted F2A map linked by the city."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Address_Points_Search_and_Labels_VIEW/FeatureServer/0",
+    "acceptedCount": 10285,
+    "byDistrict": {
+      "4": 2263,
+      "1": 2119,
+      "5": 1714,
+      "3": 2071,
+      "2": 2118
+    },
+    "byCity": {
+      "Los Altos": 10284,
+      "Los Altos Hills": 1
+    },
+    "exclusions": {
+      "invalidAddressOrRange": 6,
+      "unrecognizedCity": 239,
+      "deduplicated": 1356,
+      "conflictingDuplicate": 364
+    },
+    "sha256": "f90c9da6f8ed610c006102b19d9e5deedf24a32fc7af2778680d989c131575a7",
+    "samples": [
+      {
+        "id": "los-altos-564310",
+        "label": "1 Farm Rd",
+        "city": "Los Altos",
+        "zip": "",
+        "lon": -122.07490821294101,
+        "lat": 37.3409143851043,
+        "district": "1"
+      },
+      {
+        "id": "los-altos-566110",
+        "label": "1102 Lisa Ln",
+        "city": "Los Altos",
+        "zip": "",
+        "lon": -122.0828879116772,
+        "lat": 37.35437774694427,
+        "district": "2"
+      },
+      {
+        "id": "los-altos-563719",
+        "label": "100 Doud Dr",
+        "city": "Los Altos",
+        "zip": "",
+        "lon": -122.10306833007466,
+        "lat": 37.38334089631922,
+        "district": "3"
+      },
+      {
+        "id": "los-altos-561178",
+        "label": "1 1St St",
+        "city": "Los Altos",
+        "zip": "",
+        "lon": -122.12003741146859,
+        "lat": 37.38102815003203,
+        "district": "4"
+      },
+      {
+        "id": "los-altos-566249",
+        "label": "1 Los Altos Sq",
+        "city": "Los Altos",
+        "zip": "",
+        "lon": -122.1106307254288,
+        "lat": 37.39824105494508,
+        "district": "5"
+      }
+    ],
+    "method": "Public county address points inside exactly one adopted city district, with ambiguous duplicates excluded. No residents or property-owner records."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iouPercent": 99.9999999997908,
+      "differenceM2": 8.081795945053735e-06,
+      "hausdorffMeters": 8.506649368295307e-09
+    },
+    {
+      "district": "2",
+      "iouPercent": 99.99999999989238,
+      "differenceM2": 3.3127115815239564e-06,
+      "hausdorffMeters": 3.4688848073885944e-09
+    },
+    {
+      "district": "3",
+      "iouPercent": 99.99999999981854,
+      "differenceM2": 6.511311933382394e-06,
+      "hausdorffMeters": 8.506649368295307e-09
+    },
+    {
+      "district": "4",
+      "iouPercent": 99.999999999837,
+      "differenceM2": 6.042156336108344e-06,
+      "hausdorffMeters": 6.8384712485986165e-09
+    },
+    {
+      "district": "5",
+      "iouPercent": 99.99999999983787,
+      "differenceM2": 4.371510039480778e-06,
+      "hausdorffMeters": 8.311118445530718e-09
+    }
+  ],
+  "assets": [
+    {
+      "agency": "los-altos",
+      "id": "sally-meadows",
+      "path": "/portraits/los-altos/sally-meadows-20261208.webp",
+      "source": "https://www.losaltosca.gov/ImageRepository/Document?documentID=578",
+      "sourceSize": [
+        200,
+        250
+      ],
+      "crop": null
+    },
+    {
+      "agency": "los-altos",
+      "id": "larry-lang",
+      "path": "/portraits/los-altos/larry-lang-20261208.webp",
+      "source": "https://www.losaltosca.gov/ImageRepository/Document?documentID=577",
+      "sourceSize": [
+        200,
+        249
+      ],
+      "crop": null
+    },
+    {
+      "agency": "los-altos",
+      "id": "jonathan-weinberg",
+      "path": "/portraits/los-altos/jonathan-weinberg-20261208.webp",
+      "source": "https://www.losaltosca.gov/ImageRepository/Document?documentID=579",
+      "sourceSize": [
+        200,
+        250
+      ],
+      "crop": null
+    },
+    {
+      "agency": "los-altos",
+      "id": "anky-van-deursen",
+      "path": "/portraits/los-altos/anky-van-deursen-20261208.webp",
+      "source": "https://ankyforlosaltos.org/headshot.png",
+      "sourceSize": [
+        1122,
+        1402
+      ],
+      "crop": null
+    },
+    {
+      "agency": "los-altos",
+      "id": "logo",
+      "path": "/branding/agencies/los-altos-20261208.webp",
+      "source": "https://www.losaltosca.gov/ImageRepository/Document?documentId=96",
+      "sourceSize": [
+        147,
+        147
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the December 8 mayor/vice-mayor selection and approve the public launch date.",
+    "Follow the appointment or special-election process for the vacant at-large seat through 2028; four occupied seats and one vacancy are shown in the incoming preview.",
+    "Obtain Anky van Deursen’s official city email and preferred portrait; interim photo and biography are sourced from her public campaign website.",
+    "Approve official photos, brief biographies and address coverage; the three continuing city portraits are low-resolution originals."
+  ],
+  "portraitCredit": "City portraits for Meadows, Lang and Weinberg. Van Deursen’s interim portrait comes from her candidate website linked by the city election page. Common 4:5 display ratio preserves original proportions."
+}

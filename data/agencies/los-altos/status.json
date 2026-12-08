@@ -1,0 +1,29 @@
+{
+  "slug": "los-altos",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 1,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 4,
+  "portraitCount": 4,
+  "missingPortraits": [],
+  "addressCount": 10285,
+  "pending": [
+    "Confirm the December 8 mayor/vice-mayor selection and approve the public launch date.",
+    "Follow the appointment or special-election process for the vacant at-large seat through 2028; four occupied seats and one vacancy are shown in the incoming preview.",
+    "Obtain Anky van Deursen’s official city email and preferred portrait; interim photo and biography are sourced from her public campaign website.",
+    "Approve official photos, brief biographies and address coverage; the three continuing city portraits are low-resolution originals."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

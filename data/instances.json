@@ -2597,5 +2597,28 @@
     "previewDirectory": "/design-previews/siskiyou-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "los-altos",
+    "name": "City of Los Altos",
+    "shortName": "Los Altos",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/los-altos",
+    "bounds": [
+      -122.13965400000001,
+      37.319723,
+      -122.051746,
+      37.416425
+    ],
+    "logo": "/branding/agencies/los-altos-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Farm Rd",
+    "addressNote": "Search addresses within Los Altos boundaries.",
+    "previewDirectory": "/design-previews/los-altos",
+    "districtCount": 5,
+    "officialCount": 4
   }
 ]

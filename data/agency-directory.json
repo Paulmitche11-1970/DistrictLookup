@@ -1321,5 +1321,14 @@
     "status": "in-progress",
     "website": "https://www.goletawater.com/",
     "logo": "/branding/agencies/goleta-water-district-20261208.webp"
+  },
+  {
+    "id": "los-altos",
+    "name": "City of Los Altos",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.losaltosca.gov/",
+    "logo": "/branding/agencies/los-altos-20261208.webp"
   }
 ]

@@ -5174,6 +5174,42 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "los-altos",
+      "name": "City of Los Altos",
+      "category": "Cities",
+      "sourceFile": "City of Los Altos/FINAL MATERIALS/Los Altos Final Materials/Los Altos Final Map Shapefile/Los Altos Final Map.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2024/10/Los-Altos-Final-Map-F2A.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/los-altos",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Los Altos/FINAL MATERIALS/Los Altos Final Materials/Los Altos Final Map Shapefile/Los Altos Final Map.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm the December 8 mayor/vice-mayor selection and approve the public launch date.",
+        "Follow the appointment or special-election process for the vacant at-large seat through 2028; four occupied seats and one vacancy are shown in the incoming preview.",
+        "Obtain Anky van Deursen’s official city email and preferred portrait; interim photo and biography are sourced from her public campaign website.",
+        "Approve official photos, brief biographies and address coverage; the three continuing city portraits are low-resolution originals."
+      ],
+      "nextSteps": [
+        "Confirm the December 8 mayor/vice-mayor selection and approve the public launch date.",
+        "Follow the appointment or special-election process for the vacant at-large seat through 2028; four occupied seats and one vacancy are shown in the incoming preview.",
+        "Obtain Anky van Deursen’s official city email and preferred portrait; interim photo and biography are sourced from her public campaign website.",
+        "Approve official photos, brief biographies and address coverage; the three continuing city portraits are low-resolution originals."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }
