@@ -1,0 +1,28 @@
+{
+  "slug": "humboldt-county",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 60356,
+  "pending": [
+    "Confirm 2027 chair assignments and approve the incoming-board public launch date.",
+    "Obtain Mary C. Burke’s new county email address and a higher-resolution portrait; her interim image is from her official Cal Poly Humboldt alumni profile.",
+    "County GIS should review 4,596 square metres of thin source overlap strips withheld from both neighboring districts; none contains a county address point. Current county boundaries supersede the RP archive, including 170 changed address assignments."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -4830,11 +4830,11 @@
       "name": "Humboldt County",
       "category": "Counties",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Humboldt County/Final Plan for Submission/Humboldt County Final 2021 Lines.shp",
+      "source": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/17",
       "shapefile": "Humboldt County Final 2021 Lines.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use the county’s current public Dist_Sc2 supervisorial polygons, linked through its own live GIS lookup, in preference to the differing RP 2021 archive. Ten representative address corrections independently agree with the live county Supervisor_District_Map identify endpoint. County GIS source overlaps total 4,596 square metres, all within 10 metres of boundaries and containing zero county address points; these ambiguous slivers are withheld from both districts. The five final polygons are valid and non-overlapping. 60,356 usable county address points are retained. Current county data differs from RP at 170 source addresses; the prior map remains documented for comparison.",
       "districts": [
         "1",
         "2",
@@ -4842,20 +4842,22 @@
         "4",
         "5"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "Dist_Sc2",
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm 2027 chair assignments and approve the incoming-board public launch date.",
+        "Obtain Mary C. Burke’s new county email address and a higher-resolution portrait; her interim image is from her official Cal Poly Humboldt alumni profile.",
+        "County GIS should review 4,596 square metres of thin source overlap strips withheld from both neighboring districts; none contains a county address point. Current county boundaries supersede the RP archive, including 170 changed address assignments."
       ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -124.416907,
-        40.001248,
-        -123.40604,
-        41.465846
+        -124.4095030826069,
+        40.00130860336425,
+        -123.40639008232047,
+        41.46594378759588
       ],
       "parts": {
         "1": 1,
@@ -4865,8 +4867,9 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "e838a7c4aa3153b2d586ef6082d0a40b8b14fe217279e3fa8f3f5a19da161080",
-      "compressedBytes": 83296
+      "mapSha256": "5c0423b57ef61f437b08451b991624ee2a1301c45606274f62d96fe330e1a54d",
+      "compressedBytes": 97039,
+      "previousSource": "Humboldt County/Final Plan for Submission/Humboldt County Final 2021 Lines.shp"
     },
     {
       "id": "imperial-county",
@@ -5121,7 +5124,7 @@
       "mapAvailable": true,
       "source": "Siskiyou County Supervisors/Final Packet/Siskiyou County Final Plan Shape Files/Siskiyou County Final Plan from Plan 4.shp",
       "shapefile": "Siskiyou County Final Plan from Plan 4.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "RP Final Plan from Plan 4 agrees with all five districts in the county’s current linked supervisor lookup to within a maximum 1.3-metre coordinate transformation difference (minimum 99.933% district IoU). Retain the valid RP polygons adopted December 7, 2021. All 21,624 accepted county address points agree between the two sources; no cross-district address conflicts remain.",
       "districts": [
         "1",
         "2",
@@ -5132,9 +5135,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain official portraits and county emails for Mario C. Burch and Benjamin L. Bishop.",
+        "Confirm 2027 board chair assignments and approve the incoming-board public launch date.",
+        "Review sparse rural address labeling: source points without a municipality are described as Unincorporated Siskiyou County, not assigned an invented postal city."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -123.719174,

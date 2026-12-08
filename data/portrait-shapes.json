@@ -450,5 +450,17 @@
   "novato-fire-protection-district": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "goleta-water-district": {
+    "ratio": 1.00067,
+    "imageCount": 5
+  },
+  "humboldt-county": {
+    "ratio": 0.79844,
+    "imageCount": 5
+  },
+  "siskiyou-county": {
+    "ratio": 0.82963,
+    "imageCount": 3
   }
 }

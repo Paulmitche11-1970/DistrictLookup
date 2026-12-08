@@ -417,12 +417,12 @@
   },
   {
     "name": "Siskiyou County",
-    "type": "counties",
+    "type": "county",
     "website": "https://www.siskiyoucounty.gov/",
     "state": "CA",
     "id": "siskiyou-county",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/siskiyou-county-20261208.webp",
     "logoSource": "",
     "logoNote": "ConnectionError"
   },
@@ -482,12 +482,12 @@
   },
   {
     "name": "Humboldt County",
-    "type": "counties",
+    "type": "county",
     "website": "https://humboldtgov.org/",
     "state": "CA",
     "id": "humboldt-county",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/humboldt-county-20261208.webp",
     "logoSource": "",
     "logoNote": "HTTPError"
   },

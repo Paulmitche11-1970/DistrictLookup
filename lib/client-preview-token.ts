@@ -119,6 +119,8 @@ const prefixes: Record<string, string> = {
   'el-cerrito': 'ELCERRITO',
   'novato-fire-protection-district': 'NOVATOFIRE',
   'goleta-water-district': 'GOLETAWATER',
+  'humboldt-county': 'HUMBOLDT',
+  'siskiyou-county': 'SISKIYOU',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

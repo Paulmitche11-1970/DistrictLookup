@@ -1,0 +1,31 @@
+{
+  "slug": "siskiyou-county",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 3,
+  "missingPortraits": [
+    "Mario C. Burch",
+    "Benjamin L. Bishop"
+  ],
+  "addressCount": 21624,
+  "pending": [
+    "Obtain official portraits and county emails for Mario C. Burch and Benjamin L. Bishop.",
+    "Confirm 2027 board chair assignments and approve the incoming-board public launch date.",
+    "Review sparse rural address labeling: source points without a municipality are described as Unincorporated Siskiyou County, not assigned an invented postal city."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

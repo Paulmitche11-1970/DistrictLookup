@@ -2551,5 +2551,51 @@
     "previewDirectory": "/design-previews/goleta-water-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "humboldt-county",
+    "name": "Humboldt County",
+    "shortName": "Humboldt County",
+    "kind": "county",
+    "districtLabel": "Supervisorial District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/humboldt-county",
+    "bounds": [
+      -124.41950308260691,
+      39.99130860336425,
+      -123.39639008232047,
+      41.47594378759588
+    ],
+    "logo": "/branding/agencies/humboldt-county-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1076 St Hwy 36",
+    "addressNote": "Search addresses within Humboldt County boundaries.",
+    "previewDirectory": "/design-previews/humboldt-county",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "siskiyou-county",
+    "name": "Siskiyou County",
+    "shortName": "Siskiyou County",
+    "kind": "county",
+    "districtLabel": "Supervisorial District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/siskiyou-county",
+    "bounds": [
+      -123.729174,
+      40.982193,
+      -121.435994,
+      42.019503
+    ],
+    "logo": "/branding/agencies/siskiyou-county-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 North Oregon Street",
+    "addressNote": "Search addresses within Siskiyou County boundaries.",
+    "previewDirectory": "/design-previews/siskiyou-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

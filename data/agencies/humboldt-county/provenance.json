@@ -1,0 +1,2470 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://humboldtgov.org/167/Board-of-Supervisors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. July 1 official primary results, certified July 2, show Natalie Arroyo reelected in District 4 and Mary C. Burke elected in District 5. The county’s December 1 appreciation item identifies Burke as the incoming supervisor replacing Steve Madrone. Continuing supervisors Bohn, Bushnell and Wilson were elected in 2024. Generic Supervisor titles are used pending 2027 chair assignments.",
+  "profileSources": [
+    {
+      "name": "Rex Bohn",
+      "url": "https://humboldtgov.org/464/1st-District"
+    },
+    {
+      "name": "Michelle Bushnell",
+      "url": "https://humboldtgov.org/465/2nd-District"
+    },
+    {
+      "name": "Mike Wilson",
+      "url": "https://humboldtgov.org/466/3rd-District"
+    },
+    {
+      "name": "Natalie Arroyo",
+      "url": "https://humboldtgov.org/467/4th-District"
+    },
+    {
+      "name": "Mary C. Burke",
+      "url": "https://www.humboldt.edu/forever/alumni-profiles/mary-burke"
+    }
+  ],
+  "contactSource": "https://humboldtgov.org/455/Clerk-of-the-Board",
+  "supplementalRosterSources": [
+    "https://humboldtgov.org/DocumentCenter/View/153847",
+    "https://humboldt.legistar.com/LegislationDetail.aspx?GUID=8DD142C7-67A8-4AC5-8D84-334D7F388E27&ID=8330212",
+    "https://humboldtgov.org/3520/Presidential-Primary-Election-March-5-20"
+  ],
+  "electionSource": "https://humboldtgov.org/DocumentCenter/View/154046",
+  "selectedBoundarySource": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/17",
+  "agencyComparisonSource": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/17",
+  "boundaryPage": "https://cty-gis-web.co.humboldt.ca.us/Supervisor_District_Map/",
+  "boundaryReview": "Use the county’s current public Dist_Sc2 supervisorial polygons, linked through its own live GIS lookup, in preference to the differing RP 2021 archive. Ten representative address corrections independently agree with the live county Supervisor_District_Map identify endpoint. County GIS source overlaps total 4,596 square metres, all within 10 metres of boundaries and containing zero county address points; these ambiguous slivers are withheld from both districts. The five final polygons are valid and non-overlapping. 60,356 usable county address points are retained. Current county data differs from RP at 170 source addresses; the prior map remains documented for comparison.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceOverlaps": [
+      {
+        "a": "1",
+        "b": "2",
+        "m2": 386.5400696639028
+      },
+      {
+        "a": "1",
+        "b": "3",
+        "m2": 4187.4052585030595
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "m2": 22.321571736139195
+      }
+    ],
+    "ambiguousSourceAreaWithheldM2": 4596.2668999031,
+    "addressesInWithheldArea": 0,
+    "method": "For Humboldt only, withhold small overlapping source strips from both districts instead of inventing a district assignment. All strips are within 10 metres of a source boundary and contain no county address points. Siskiyou retains the valid RP final polygons.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Critical_Facilities/MapServer/20",
+      "method": "Public county address points inside exactly one current county-published supervisor district; ambiguous distant duplicates excluded; no voter or property-owner records."
+    },
+    "acceptedCount": 60356,
+    "byDistrict": {
+      "2": 16337,
+      "1": 11711,
+      "3": 10996,
+      "5": 11846,
+      "4": 9466
+    },
+    "exclusions": {
+      "nonAddressType": 25,
+      "invalidLabelOrCity": 340,
+      "deduplicated": 114,
+      "conflictingDuplicate": 139
+    },
+    "sourceTypes": {
+      "Public - Utility": 12,
+      "Temporary": 13,
+      "Primary": 53032,
+      "Additional": 7917
+    },
+    "priorMapDisagreementCount": 170,
+    "sha256": "df033fd10e0ae90a2ee149a1c2613d2e525517bd16d2d6c19de84b2d6eca7b63",
+    "samples": [
+      {
+        "label": "1076 St Hwy 36",
+        "city": "Alton",
+        "zip": "",
+        "lon": -124.1284,
+        "lat": 40.5472,
+        "district": "1",
+        "id": "3c4b2627e27ff2c5392d"
+      },
+      {
+        "label": "100 Sixth St",
+        "city": "Alderpoint",
+        "zip": "95511",
+        "lon": -123.6148,
+        "lat": 40.1743,
+        "district": "2",
+        "id": "332033867ea29a59894a"
+      },
+      {
+        "label": "100 Del Mar Vista Ln",
+        "city": "Arcata",
+        "zip": "95521",
+        "lon": -124.0582,
+        "lat": 40.8688,
+        "district": "3",
+        "id": "0346bfaa1fd8a7722e94"
+      },
+      {
+        "label": "2431 Mcmahan Rd",
+        "city": "Bayside",
+        "zip": "",
+        "lon": -124.1727,
+        "lat": 40.7853,
+        "district": "4",
+        "id": "7c9c749da174c3e1f9f0"
+      },
+      {
+        "label": "150 Mad River Rd",
+        "city": "Arcata",
+        "zip": "95521",
+        "lon": -124.1316,
+        "lat": 40.9315,
+        "district": "5",
+        "id": "763aee2cbaf4de995fcc"
+      }
+    ],
+    "priorMapDisagreementNote": "170 source address points differ from the superseded RP archive; those matching the current county map remain eligible. Ten representative corrections independently agree with the county’s live supervisor lookup.",
+    "liveCountyMapChecks": [
+      {
+        "address": {
+          "label": "2100 9Th St",
+          "city": "Fortuna",
+          "zip": "",
+          "lon": -124.1557,
+          "lat": 40.6078,
+          "district": "1",
+          "comparisonDistricts": [
+            "2"
+          ]
+        },
+        "countyMapDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": {
+          "label": "3685 Newburg Rd",
+          "city": "Fortuna",
+          "zip": "",
+          "lon": -124.1259,
+          "lat": 40.6006,
+          "district": "1",
+          "comparisonDistricts": [
+            "2"
+          ]
+        },
+        "countyMapDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": {
+          "label": "3685 Sunset View Dr",
+          "city": "Fortuna",
+          "zip": "",
+          "lon": -124.1236615,
+          "lat": 40.5595811,
+          "district": "2",
+          "comparisonDistricts": [
+            "1"
+          ]
+        },
+        "countyMapDistricts": [
+          "2"
+        ]
+      },
+      {
+        "address": {
+          "label": "172 Grayland Hts Rd",
+          "city": "Rio Dell",
+          "zip": "",
+          "lon": -124.1053,
+          "lat": 40.4896,
+          "district": "1",
+          "comparisonDistricts": [
+            "2"
+          ]
+        },
+        "countyMapDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": {
+          "label": "3204 Ingley St",
+          "city": "Eureka",
+          "zip": "",
+          "lon": -124.1708,
+          "lat": 40.7794,
+          "district": "1",
+          "comparisonDistricts": [
+            "4"
+          ]
+        },
+        "countyMapDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": {
+          "label": "2906 D St",
+          "city": "Eureka",
+          "zip": "",
+          "lon": -124.1661,
+          "lat": 40.7815,
+          "district": "1",
+          "comparisonDistricts": [
+            "4"
+          ]
+        },
+        "countyMapDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": {
+          "label": "3203 California St",
+          "city": "Eureka",
+          "zip": "",
+          "lon": -124.1713,
+          "lat": 40.7795,
+          "district": "1",
+          "comparisonDistricts": [
+            "4"
+          ]
+        },
+        "countyMapDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": {
+          "label": "1987 Rohnerville Rd",
+          "city": "Fortuna",
+          "zip": "",
+          "lon": -124.1263,
+          "lat": 40.5616,
+          "district": "2",
+          "comparisonDistricts": [
+            "1"
+          ]
+        },
+        "countyMapDistricts": [
+          "2"
+        ]
+      },
+      {
+        "address": {
+          "label": "2801 Harrison Av",
+          "city": "Eureka",
+          "zip": "95501",
+          "lon": -124.1391,
+          "lat": 40.782,
+          "district": "4",
+          "comparisonDistricts": [
+            "1"
+          ]
+        },
+        "countyMapDistricts": [
+          "4"
+        ]
+      },
+      {
+        "address": {
+          "label": "2809 Harrison Av",
+          "city": "Eureka",
+          "zip": "95501",
+          "lon": -124.1394016,
+          "lat": 40.78256,
+          "district": "4",
+          "comparisonDistricts": [
+            "1"
+          ]
+        },
+        "countyMapDistricts": [
+          "4"
+        ]
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "2100 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1557,
+      "lat": 40.6078,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1950 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1577,
+      "lat": 40.6071,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "2000 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1567,
+      "lat": 40.607,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1199 Mad River Rd",
+      "city": "Arcata",
+      "zip": "95521",
+      "lon": -124.1088,
+      "lat": 40.9164,
+      "district": "3",
+      "comparisonDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "2520 Harris St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1392,
+      "lat": 40.7799,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3259 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1394,
+      "lat": 40.7789,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3260 Montgomery St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.139,
+      "lat": 40.7789,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3275 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1394,
+      "lat": 40.7788,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3274 Montgomery St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.139,
+      "lat": 40.7788,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3311 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1395,
+      "lat": 40.7785,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3326 Montgomery St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1391,
+      "lat": 40.7785,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3333 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1395,
+      "lat": 40.7782,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3340 Montgomery St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1391,
+      "lat": 40.7782,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3371 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1392,
+      "lat": 40.778,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3413 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1394,
+      "lat": 40.7777,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3412 Montgomery St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.139,
+      "lat": 40.7777,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3699 Newburg Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1257,
+      "lat": 40.6011,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "3685 Newburg Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1259,
+      "lat": 40.6006,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "3655 Newburg Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.126,
+      "lat": 40.6003,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "2516 Wilson St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1393,
+      "lat": 40.7791,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2550 Wilson St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.139,
+      "lat": 40.7791,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "1398 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1577,
+      "lat": 40.6037,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1350 9Th St",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1577,
+      "lat": 40.6032,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1364 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1577,
+      "lat": 40.6035,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1528 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1584,
+      "lat": 40.6046,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1484 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1583,
+      "lat": 40.6044,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1432 9Th St",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1582,
+      "lat": 40.6041,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1590 Ninth St",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1589,
+      "lat": 40.6048,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "220 Wilson Ln",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1181,
+      "lat": 40.5489,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "200 Wilson Ln",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1182,
+      "lat": 40.55,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "5036 Hillras Wy",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1222,
+      "lat": 40.5626,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4953 Hillras Wy",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1233,
+      "lat": 40.562,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3613 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1254,
+      "lat": 40.5624,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3601 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.124,
+      "lat": 40.5624,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3685 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1236615,
+      "lat": 40.5595811,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3711 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1231887,
+      "lat": 40.5586973,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3612 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1247,
+      "lat": 40.5616,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3636 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1241,
+      "lat": 40.5613,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3648 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1238,
+      "lat": 40.5609,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3660 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1235,
+      "lat": 40.5605,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3684 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1231912,
+      "lat": 40.5597107,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3718 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1225,
+      "lat": 40.5585,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3696 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.122922,
+      "lat": 40.5592043,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "98 Pond St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.153,
+      "lat": 40.5865,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "100 Pond St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1535,
+      "lat": 40.5876,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "96 Pond St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1541,
+      "lat": 40.5876,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "94 Pond St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1541,
+      "lat": 40.5882,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "50 Main St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1682,
+      "lat": 40.6007,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "650 Chartin Rd",
+      "city": "Blue Lake",
+      "zip": "",
+      "lon": -123.9947,
+      "lat": 40.8867,
+      "district": "3",
+      "comparisonDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "176 Grayland Hts Rd",
+      "city": "Rio Dell",
+      "zip": "",
+      "lon": -124.1048,
+      "lat": 40.49,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "174 Grayland Hts Rd",
+      "city": "Rio Dell",
+      "zip": "",
+      "lon": -124.105,
+      "lat": 40.4898,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "172 Grayland Hts Rd",
+      "city": "Rio Dell",
+      "zip": "",
+      "lon": -124.1053,
+      "lat": 40.4896,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "170 Grayland Hts Rd",
+      "city": "Rio Dell",
+      "zip": "",
+      "lon": -124.1058,
+      "lat": 40.4894,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "4301 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1215,
+      "lat": 40.5571,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4361 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1215,
+      "lat": 40.5567,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4433 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1214,
+      "lat": 40.5561,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4398 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1218,
+      "lat": 40.556,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4354 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.122,
+      "lat": 40.5565,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4320 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1222,
+      "lat": 40.5569,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4286 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1223,
+      "lat": 40.5572,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4252 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1224,
+      "lat": 40.5575,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4224 Traci Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1224,
+      "lat": 40.5577,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "5107 Hillras Wy",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1217805,
+      "lat": 40.5582897,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "1951 Rohnerville Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1263,
+      "lat": 40.5628,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3217 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7793,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3206 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.7793,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2849 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.782,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3117 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7801,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3204 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.7794,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2832 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7822,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2841 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7821,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2836 D St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1661,
+      "lat": 40.7821,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2801 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7828,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2804 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7827,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2805 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7826,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2818 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7826,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2809 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7824,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2822 D St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1661,
+      "lat": 40.7824,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2828 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7823,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2833 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7823,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2850 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.782,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2853 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7819,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2868 D St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1661,
+      "lat": 40.7818,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2861 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7818,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2905 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7815,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2906 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7815,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2914 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7814,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2915 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7813,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2922 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7812,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2923 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7812,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3106 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1707,
+      "lat": 40.7802,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3101 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7803,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3115 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7802,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2933 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7811,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2940 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.781,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2941 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7809,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2946 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1661,
+      "lat": 40.7809,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2951 Williams St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1666,
+      "lat": 40.7807,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "275 Harris St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1662,
+      "lat": 40.7807,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2952 D St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.166,
+      "lat": 40.7807,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "255 Harris St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1667,
+      "lat": 40.7806,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "265 Harris St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1665,
+      "lat": 40.7806,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3203 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7795,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3124 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.78,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3123 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.78,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3128 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.7799,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3131 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7798,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3132 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.7797,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3134 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7797,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3147 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7796,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3202 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.7796,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3221 California St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1713,
+      "lat": 40.7792,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "3218 Ingley St",
+      "city": "Eureka",
+      "zip": "",
+      "lon": -124.1708,
+      "lat": 40.7792,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "1616 Ninth St",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1591231,
+      "lat": 40.6054099,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1963 Rohnerville Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1263,
+      "lat": 40.5625,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "1975 Rohnerville Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1264,
+      "lat": 40.5621,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3659 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1242,
+      "lat": 40.5603,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3641 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1246,
+      "lat": 40.5606,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3637 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1249,
+      "lat": 40.5609,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "1987 Rohnerville Rd",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1263,
+      "lat": 40.5616,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "534 12Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1225,
+      "lat": 40.5599,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4420 Grace Ct",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1218,
+      "lat": 40.56,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "4405 Grace Ct",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1221,
+      "lat": 40.5591,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "680 S 12Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1539,
+      "lat": 40.577,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "55 Triple K Place",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.118828,
+      "lat": 40.5513426,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "205 Triple K Ln",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.119,
+      "lat": 40.5496,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "220 Northwestern Av",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1367,
+      "lat": 40.5177,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "120 Northwestern Av",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1392,
+      "lat": 40.5185,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2770 Oneil",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1378,
+      "lat": 40.783,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2601 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1394663,
+      "lat": 40.784143,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2508 Erie St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1387,
+      "lat": 40.7841,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2610 Erie St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1382,
+      "lat": 40.7836,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2615 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1392,
+      "lat": 40.7836,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2701 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1392,
+      "lat": 40.7833,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2607 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1392,
+      "lat": 40.7839,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2502 Erie St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.139,
+      "lat": 40.7841,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2801 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1391,
+      "lat": 40.782,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2745 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1392,
+      "lat": 40.783,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2759 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1392,
+      "lat": 40.7828,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2510 Erie St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1385,
+      "lat": 40.7841,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "390 Chartin Rd",
+      "city": "Blue Lake",
+      "zip": "",
+      "lon": -123.9964,
+      "lat": 40.8826,
+      "district": "5",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "386 Chartin Rd",
+      "city": "Blue Lake",
+      "zip": "",
+      "lon": -123.9962,
+      "lat": 40.8822,
+      "district": "5",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "598 B L Rancheria Rd",
+      "city": "Blue Lake",
+      "zip": "",
+      "lon": -123.9974,
+      "lat": 40.8824,
+      "district": "5",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "380 Chartin Rd",
+      "city": "Blue Lake",
+      "zip": "",
+      "lon": -123.9955,
+      "lat": 40.8822,
+      "district": "5",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "750 Railroad Av",
+      "city": "Blue Lake",
+      "zip": "",
+      "lon": -123.9856,
+      "lat": 40.8793,
+      "district": "5",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "905 Holman Wa",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1581,
+      "lat": 40.6104,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1704 9Th St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1582,
+      "lat": 40.6086,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "779 St Hwy 101",
+      "city": "Piercy",
+      "zip": "95587",
+      "lon": -123.7818,
+      "lat": 40.0018,
+      "district": "2",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "29776 Maple Creek Rd",
+      "city": "Korbel",
+      "zip": "",
+      "lon": -123.7481,
+      "lat": 40.6515,
+      "district": "5",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1800 Barney St",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1548,
+      "lat": 40.6071,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1763 Barney St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1542,
+      "lat": 40.6067,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "2805 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1394064,
+      "lat": 40.7826465,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2807 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1394029,
+      "lat": 40.7826025,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2809 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1394016,
+      "lat": 40.78256,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "5005 Hillras Wy",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1228094,
+      "lat": 40.5605627,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2574 Rio Vista Ln",
+      "city": "Rio Dell",
+      "zip": "95562",
+      "lon": -124.1133956,
+      "lat": 40.497626,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3673 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1239039,
+      "lat": 40.5599345,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3672 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1233704,
+      "lat": 40.5600855,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3697 Sunset View Dr",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1235205,
+      "lat": 40.5591989,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3790 Hillras Wy",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1222921,
+      "lat": 40.5579526,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "3233 Harrison Av",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1395,
+      "lat": 40.7791,
+      "district": "3",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "5566 Rohnerville Rd",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.118344,
+      "lat": 40.5510709,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2944 D St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1661,
+      "lat": 40.7809,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "277 Harris St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.1662,
+      "lat": 40.7807,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2956 D St",
+      "city": "Eureka",
+      "zip": "95503",
+      "lon": -124.166,
+      "lat": 40.7807,
+      "district": "1",
+      "comparisonDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "77 Triple K",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1188631,
+      "lat": 40.5509361,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2504 Erie St",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.139,
+      "lat": 40.7841,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "2741 Harrison Av",
+      "city": "Eureka",
+      "zip": "95501",
+      "lon": -124.1392,
+      "lat": 40.783,
+      "district": "4",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "1700 9Th St",
+      "city": "Fortuna",
+      "zip": "95540",
+      "lon": -124.1582,
+      "lat": 40.6086,
+      "district": "1",
+      "comparisonDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "12 N Main St",
+      "city": "Fortuna",
+      "zip": "",
+      "lon": -124.1686,
+      "lat": 40.6009,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    }
+  ],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "valid": true,
+      "iouPercent": 96.89848890250352,
+      "differenceM2": 53473475.700827725,
+      "hausdorffMeters": 4751.614999464812
+    },
+    {
+      "district": "2",
+      "valid": true,
+      "iouPercent": 99.38984078430974,
+      "differenceM2": 18022236.95097352,
+      "hausdorffMeters": 4830.918079934483
+    },
+    {
+      "district": "3",
+      "valid": true,
+      "iouPercent": 99.34656043578242,
+      "differenceM2": 4252040.055700897,
+      "hausdorffMeters": 556.3551724390923
+    },
+    {
+      "district": "4",
+      "valid": true,
+      "iouPercent": 95.72189253120261,
+      "differenceM2": 2237415.934244101,
+      "hausdorffMeters": 484.1465678872117
+    },
+    {
+      "district": "5",
+      "valid": true,
+      "iouPercent": 99.11771573653193,
+      "differenceM2": 35747979.57848814,
+      "hausdorffMeters": 2045.54891782393
+    }
+  ],
+  "assets": [
+    {
+      "agency": "humboldt-county",
+      "id": "rex-bohn",
+      "path": "/portraits/humboldt-county/rex-bohn-20261208.webp",
+      "source": "https://humboldtgov.org/ImageRepository/Document?documentID=82842",
+      "sourcePage": "https://humboldtgov.org/464/",
+      "sourceSize": [
+        765,
+        960
+      ],
+      "crop": null
+    },
+    {
+      "agency": "humboldt-county",
+      "id": "michelle-bushnell",
+      "path": "/portraits/humboldt-county/michelle-bushnell-20261208.webp",
+      "source": "https://humboldtgov.org/ImageRepository/Document?documentID=91886",
+      "sourcePage": "https://humboldtgov.org/465/",
+      "sourceSize": [
+        428,
+        640
+      ],
+      "crop": null
+    },
+    {
+      "agency": "humboldt-county",
+      "id": "mike-wilson",
+      "path": "/portraits/humboldt-county/mike-wilson-20261208.webp",
+      "source": "https://humboldtgov.org/ImageRepository/Document?documentID=70807",
+      "sourcePage": "https://humboldtgov.org/466/",
+      "sourceSize": [
+        854,
+        1280
+      ],
+      "crop": null
+    },
+    {
+      "agency": "humboldt-county",
+      "id": "natalie-arroyo",
+      "path": "/portraits/humboldt-county/natalie-arroyo-20261208.webp",
+      "source": "https://humboldtgov.org/ImageRepository/Document?documentID=113867",
+      "sourcePage": "https://humboldtgov.org/467/",
+      "sourceSize": [
+        2600,
+        1727
+      ],
+      "crop": {
+        "left": 950,
+        "top": 0,
+        "width": 1380,
+        "height": 1725
+      }
+    },
+    {
+      "agency": "humboldt-county",
+      "id": "logo",
+      "path": "/branding/agencies/humboldt-county-20261208.webp",
+      "source": "https://humboldtgov.org/ImageRepository/Document?documentID=79688",
+      "sourcePage": "https://humboldtgov.org/167/Board-of-Supervisors",
+      "sourceSize": [
+        313,
+        109
+      ],
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 109,
+        "height": 109
+      }
+    },
+    {
+      "agency": "humboldt-county",
+      "id": "mary-burke",
+      "path": "/portraits/humboldt-county/mary-burke-20261208.webp",
+      "source": "https://www.humboldt.edu/sites/default/files/2023-06/mary_burke_photo.jpg",
+      "sourcePage": "https://www.humboldt.edu/forever/alumni-profiles/mary-burke",
+      "sourceSize": [
+        186,
+        190
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 chair assignments and approve the incoming-board public launch date.",
+    "Obtain Mary C. Burke’s new county email address and a higher-resolution portrait; her interim image is from her official Cal Poly Humboldt alumni profile.",
+    "County GIS should review 4,596 square metres of thin source overlap strips withheld from both neighboring districts; none contains a county address point. Current county boundaries supersede the RP archive, including 170 changed address assignments."
+  ],
+  "portraitCredit": "County portraits for Bohn, Bushnell, Wilson and Arroyo; Cal Poly Humboldt alumni portrait for Burke. Original proportions preserved with a common 4:5 display ratio; Arroyo’s horizontal source cropped to a portrait. County seal cropped from the official wordmark.",
+  "supersededSource": "Humboldt County/Final Plan for Submission/Humboldt County Final 2021 Lines.shp",
+  "liveCountyMapVerification": [
+    {
+      "address": {
+        "label": "2100 9Th St",
+        "city": "Fortuna",
+        "zip": "",
+        "lon": -124.1557,
+        "lat": 40.6078,
+        "district": "1",
+        "comparisonDistricts": [
+          "2"
+        ]
+      },
+      "countyMapDistricts": [
+        "1"
+      ]
+    },
+    {
+      "address": {
+        "label": "3685 Newburg Rd",
+        "city": "Fortuna",
+        "zip": "",
+        "lon": -124.1259,
+        "lat": 40.6006,
+        "district": "1",
+        "comparisonDistricts": [
+          "2"
+        ]
+      },
+      "countyMapDistricts": [
+        "1"
+      ]
+    },
+    {
+      "address": {
+        "label": "3685 Sunset View Dr",
+        "city": "Fortuna",
+        "zip": "",
+        "lon": -124.1236615,
+        "lat": 40.5595811,
+        "district": "2",
+        "comparisonDistricts": [
+          "1"
+        ]
+      },
+      "countyMapDistricts": [
+        "2"
+      ]
+    },
+    {
+      "address": {
+        "label": "172 Grayland Hts Rd",
+        "city": "Rio Dell",
+        "zip": "",
+        "lon": -124.1053,
+        "lat": 40.4896,
+        "district": "1",
+        "comparisonDistricts": [
+          "2"
+        ]
+      },
+      "countyMapDistricts": [
+        "1"
+      ]
+    },
+    {
+      "address": {
+        "label": "3204 Ingley St",
+        "city": "Eureka",
+        "zip": "",
+        "lon": -124.1708,
+        "lat": 40.7794,
+        "district": "1",
+        "comparisonDistricts": [
+          "4"
+        ]
+      },
+      "countyMapDistricts": [
+        "1"
+      ]
+    },
+    {
+      "address": {
+        "label": "2906 D St",
+        "city": "Eureka",
+        "zip": "",
+        "lon": -124.1661,
+        "lat": 40.7815,
+        "district": "1",
+        "comparisonDistricts": [
+          "4"
+        ]
+      },
+      "countyMapDistricts": [
+        "1"
+      ]
+    },
+    {
+      "address": {
+        "label": "3203 California St",
+        "city": "Eureka",
+        "zip": "",
+        "lon": -124.1713,
+        "lat": 40.7795,
+        "district": "1",
+        "comparisonDistricts": [
+          "4"
+        ]
+      },
+      "countyMapDistricts": [
+        "1"
+      ]
+    },
+    {
+      "address": {
+        "label": "1987 Rohnerville Rd",
+        "city": "Fortuna",
+        "zip": "",
+        "lon": -124.1263,
+        "lat": 40.5616,
+        "district": "2",
+        "comparisonDistricts": [
+          "1"
+        ]
+      },
+      "countyMapDistricts": [
+        "2"
+      ]
+    },
+    {
+      "address": {
+        "label": "2801 Harrison Av",
+        "city": "Eureka",
+        "zip": "95501",
+        "lon": -124.1391,
+        "lat": 40.782,
+        "district": "4",
+        "comparisonDistricts": [
+          "1"
+        ]
+      },
+      "countyMapDistricts": [
+        "4"
+      ]
+    },
+    {
+      "address": {
+        "label": "2809 Harrison Av",
+        "city": "Eureka",
+        "zip": "95501",
+        "lon": -124.1394016,
+        "lat": 40.78256,
+        "district": "4",
+        "comparisonDistricts": [
+          "1"
+        ]
+      },
+      "countyMapDistricts": [
+        "4"
+      ]
+    }
+  ]
+}

@@ -5106,6 +5106,74 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "humboldt-county",
+      "name": "Humboldt County",
+      "category": "Counties",
+      "sourceFile": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/17",
+      "sourceUrl": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/17",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/humboldt-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/17",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm 2027 chair assignments and approve the incoming-board public launch date.",
+        "Obtain Mary C. Burke’s new county email address and a higher-resolution portrait; her interim image is from her official Cal Poly Humboldt alumni profile.",
+        "County GIS should review 4,596 square metres of thin source overlap strips withheld from both neighboring districts; none contains a county address point. Current county boundaries supersede the RP archive, including 170 changed address assignments."
+      ],
+      "nextSteps": [
+        "Confirm 2027 chair assignments and approve the incoming-board public launch date.",
+        "Obtain Mary C. Burke’s new county email address and a higher-resolution portrait; her interim image is from her official Cal Poly Humboldt alumni profile.",
+        "County GIS should review 4,596 square metres of thin source overlap strips withheld from both neighboring districts; none contains a county address point. Current county boundaries supersede the RP archive, including 170 changed address assignments."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "siskiyou-county",
+      "name": "Siskiyou County",
+      "category": "Counties",
+      "sourceFile": "Siskiyou County Supervisors/Final Packet/Siskiyou County Final Plan Shape Files/Siskiyou County Final Plan from Plan 4.shp",
+      "sourceUrl": "https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Supervisor_Boundaries_2_Public/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/siskiyou-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Siskiyou County Supervisors/Final Packet/Siskiyou County Final Plan Shape Files/Siskiyou County Final Plan from Plan 4.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Obtain official portraits and county emails for Mario C. Burch and Benjamin L. Bishop.",
+        "Confirm 2027 board chair assignments and approve the incoming-board public launch date.",
+        "Review sparse rural address labeling: source points without a municipality are described as Unincorporated Siskiyou County, not assigned an invented postal city."
+      ],
+      "nextSteps": [
+        "Obtain official portraits and county emails for Mario C. Burch and Benjamin L. Bishop.",
+        "Confirm 2027 board chair assignments and approve the incoming-board public launch date.",
+        "Review sparse rural address labeling: source points without a municipality are described as Unincorporated Siskiyou County, not assigned an invented postal city."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }
