@@ -125,7 +125,7 @@
   "management": [],
   "mapName": "Napa County — adopted election districts",
   "mapEffectiveDate": "2021-12-13",
-  "sourceUrl": "https://www.napacounty.gov/1326/Board-of-Supervisors",
+  "sourceUrl": "https://www.napacounty.gov/m/directory/department?did=107",
   "dataReviewedAt": "2026-12-08",
   "map": {
     "type": "FeatureCollection",
