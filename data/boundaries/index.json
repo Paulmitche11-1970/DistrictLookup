@@ -6287,11 +6287,11 @@
       "name": "Anaheim Elementary School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Elementary_School_Subdistrict.zip",
       "shapefile": "OC Elementary_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the district-linked adopted plan PDF; area labels and layout agree. No numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -6303,10 +6303,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of layout, information and images before public launch.",
+        "Confirm new annual board officer titles after the organizational meeting.",
+        "Add Alva Álvarez’s district email when published; a verified district office contact is available.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -6479,11 +6482,11 @@
       "name": "Cypress School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Elementary_School_Subdistrict.zip",
       "shapefile": "OC Elementary_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The district explicitly directs residents to the Orange County Registrar for its current trustee-area maps; the selected GIS is that Registrar source. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "A",
         "B",
@@ -6495,11 +6498,15 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "CDE service-area screening found 0.058 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of layout, information and images before public launch.",
+        "Obtain Jeanette James’s approved portrait and longer biography.",
+        "Replace Jon Peat’s clearly attributed 2022 courtesy portrait with an approved current district headshot.",
+        "Add government email addresses for Jon Peat and Jeanette James when published; district office contact is available.",
+        "Confirm December 17 installation and annual board officer assignments.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "A": 1,

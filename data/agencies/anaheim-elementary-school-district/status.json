@@ -1,0 +1,29 @@
+{
+  "slug": "anaheim-elementary-school-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming school board for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 35213,
+  "pending": [
+    "Obtain agency approval of layout, information and images before public launch.",
+    "Confirm new annual board officer titles after the organizational meeting.",
+    "Add Alva Álvarez’s district email when published; a verified district office contact is available.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

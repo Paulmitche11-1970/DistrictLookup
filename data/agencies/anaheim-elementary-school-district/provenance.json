@@ -1,0 +1,248 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://anaheimelementary.org/board-of-education/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Prepared for January 2027. Certified county results confirm Juan Gabriel Álvarez (Area 2) and Alva Álvarez (Area 4). Ryan Ruelas’s unopposed return is reported by Ballotpedia; the county on-ballot list omits canceled races. Areas 1 and 3 continue through 2028. Annual board officer titles are left unassigned pending reorganization.",
+  "profileSources": [
+    {
+      "name": "Jackie Filbeck",
+      "url": "https://anaheimelementary.org/board-of-education/jackie-filbeck/"
+    },
+    {
+      "name": "Juan Gabriel Álvarez",
+      "url": "https://anaheimelementary.org/board-of-education/juan-gabriel-alvarez/"
+    },
+    {
+      "name": "Julie Diep",
+      "url": "https://anaheimelementary.org/board-of-education/julie-diep/"
+    },
+    {
+      "name": "Alva Álvarez",
+      "url": "https://anaheimelementary.org/board-of-education/alva-alvarez/"
+    },
+    {
+      "name": "Ryan A. Ruelas",
+      "url": "https://anaheimelementary.org/board-of-education/ryan-a-ruelas/"
+    }
+  ],
+  "contactSource": "https://anaheimelementary.org/staff-and-media-contacts/",
+  "supplementalRosterSources": [
+    "https://ballotpedia.org/Anaheim_Elementary_School_District,_California,_elections_(2026)"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://anaheimelementary.org/wp-content/uploads/2022/10/AnaheimESD_ApprovedTAs_REV_10-17-2022.pdf",
+  "boundaryPage": "https://anaheimelementary.org/board-of-education/",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the district-linked adopted plan PDF; area labels and layout agree. No numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://anaheimelementary.org/wp-content/uploads/2022/10/AnaheimESD_ApprovedTAs_REV_10-17-2022.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the district-linked adopted plan PDF; area labels and layout agree. No numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0602610",
+      "CDCode": "3066423",
+      "CDSCode": "30664230000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Anaheim Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "PK",
+      "GradeHigh": "06",
+      "GradeLowCe": "KG",
+      "GradeHighC": "06",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 13754,
+      "EnrollChar": 609,
+      "EnrollNonC": 13145,
+      "AAcount": 172,
+      "AApct": 1.3,
+      "AIcount": 17,
+      "AIpct": 0.1,
+      "AScount": 663,
+      "ASpct": 4.8,
+      "FIcount": 234,
+      "FIpct": 1.7,
+      "HIcount": 11511,
+      "HIpct": 83.7,
+      "PIcount": 39,
+      "PIpct": 0.3,
+      "WHcount": 560,
+      "WHpct": 4.1,
+      "MRcount": 216,
+      "MRpct": 1.6,
+      "NRcount": 342,
+      "NRpct": 2.5,
+      "ELcount": 4988,
+      "ELpct": 36.3,
+      "FOScount": 101,
+      "FOSpct": 0.7,
+      "HOMcount": 1358,
+      "HOMpct": 9.9,
+      "MIGcount": 14,
+      "MIGpct": 0.1,
+      "SWDcount": 2309,
+      "SWDpct": 16.8,
+      "SEDcount": 9966,
+      "SEDpct": 72.5,
+      "DistrctAre": 21.1000235521,
+      "LocaleCode": "11",
+      "LocaleDesc": "11 - City, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "291 N State College Blvd",
+      "city": "Orange",
+      "lon": -117.887828,
+      "lat": 33.7933412,
+      "district": "4"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 35213,
+    "byDistrict": {
+      "1": 6876,
+      "2": 6896,
+      "5": 7965,
+      "4": 5718,
+      "3": 7758
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 1,
+      "deduplicated": 0
+    },
+    "sha256": "dd8f6309307d931799e4aaf49e16da8545a1de9ca03f9fe779508cca34f50c86",
+    "samples": [
+      {
+        "label": "1 Walnut Via",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9143074,
+        "lat": 33.859774,
+        "district": "1",
+        "id": "4f4039f23626b607af98"
+      },
+      {
+        "label": "100 N Aladdin Dr",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9547431,
+        "lat": 33.8330598,
+        "district": "2",
+        "id": "53b5809ef507f70e652d"
+      },
+      {
+        "label": "1100 W Katella Ave",
+        "city": "Anaheim",
+        "zip": "92802",
+        "lon": -117.9242849,
+        "lat": 33.8031185,
+        "district": "3",
+        "id": "06f86f4aef63741d4ef3"
+      },
+      {
+        "label": "100 W Cerritos Ave",
+        "city": "Anaheim",
+        "zip": "92805",
+        "lon": -117.9066727,
+        "lat": 33.810394,
+        "district": "4",
+        "id": "749ff7e9442a3bf5619c"
+      },
+      {
+        "label": "100 N State College Blvd",
+        "city": "Anaheim",
+        "zip": "92806",
+        "lon": -117.8889993,
+        "lat": 33.8417064,
+        "district": "5",
+        "id": "c5cbe18b77998c2ed211"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "anaheim-elementary-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/anaheim-elementary-school-district.webp",
+      "source": "https://anaheimelementary.org/wp-content/uploads/2016/06/AESD_logoHeader.png",
+      "sourceSize": [
+        159,
+        71
+      ]
+    },
+    {
+      "agency": "anaheim-elementary-school-district",
+      "id": "jackie-filbeck",
+      "path": "/portraits/anaheim-elementary-school-district/jackie-filbeck.webp",
+      "source": "https://anaheimelementary.org/wp-content/uploads/2024/08/jackie_2024.webp",
+      "sourceSize": [
+        323,
+        430
+      ]
+    },
+    {
+      "agency": "anaheim-elementary-school-district",
+      "id": "juan-gabriel-alvarez",
+      "path": "/portraits/anaheim-elementary-school-district/juan-gabriel-alvarez.webp",
+      "source": "https://anaheimelementary.org/wp-content/uploads/2021/09/alvarez_2021.webp",
+      "sourceSize": [
+        323,
+        430
+      ]
+    },
+    {
+      "agency": "anaheim-elementary-school-district",
+      "id": "julie-diep",
+      "path": "/portraits/anaheim-elementary-school-district/julie-diep.webp",
+      "source": "https://anaheimelementary.org/wp-content/uploads/2024/12/julie_diep.webp",
+      "sourceSize": [
+        323,
+        430
+      ]
+    },
+    {
+      "agency": "anaheim-elementary-school-district",
+      "id": "alva-alvarez",
+      "path": "/portraits/anaheim-elementary-school-district/alva-alvarez.webp",
+      "source": "https://anaheimelementary.org/wp-content/uploads/2025/04/Alva_Alvarez.webp",
+      "sourceSize": [
+        323,
+        430
+      ]
+    },
+    {
+      "agency": "anaheim-elementary-school-district",
+      "id": "ryan-a-ruelas",
+      "path": "/portraits/anaheim-elementary-school-district/ryan-a-ruelas.webp",
+      "source": "https://anaheimelementary.org/wp-content/uploads/2021/09/ruelas_2021.webp",
+      "sourceSize": [
+        323,
+        430
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of layout, information and images before public launch.",
+    "Confirm new annual board officer titles after the organizational meeting.",
+    "Add Alva Álvarez’s district email when published; a verified district office contact is available.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
+  ],
+  "portraitCredit": "All five portraits are from the district’s individual trustee profiles."
+}

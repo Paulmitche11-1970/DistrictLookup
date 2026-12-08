@@ -51,6 +51,8 @@ const prefixes: Record<string, string> = {
   'laguna-hills': 'LAGUNAHILLS',
   'san-juan-capistrano': 'SJC',
   tustin: 'TUSTIN',
+  'anaheim-elementary-school-district': 'AESD',
+  'cypress-school-district': 'CYPSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

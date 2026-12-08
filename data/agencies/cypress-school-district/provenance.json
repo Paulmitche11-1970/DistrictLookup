@@ -1,0 +1,257 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cypsd.org/board-of-trustees/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming board for January 2027. County certified results confirm Jon Peat (Area B) and Meghna Parikh (Area C). Reporting of the November 12 board meeting identifies Jeanette James as the incoming Area D representative and schedules installation for December 17. Carrie Hayashida and Jaime Needham continue through 2028. Outgoing Troy Tanaka and Lydia Sondhi are excluded.",
+  "profileSources": [
+    {
+      "name": "Carrie Hayashida",
+      "url": "https://www.cypsd.org/board-of-trustees/board-members"
+    },
+    {
+      "name": "Jon Peat",
+      "url": "https://www.spotlightschools.com/cypress-school-district-bids-farewell-to-retiring-trustees/"
+    },
+    {
+      "name": "Meghna Parikh",
+      "url": "https://www.cypsd.org/board-of-trustees/board-members"
+    },
+    {
+      "name": "Jeanette James",
+      "url": "https://www.spotlightschools.com/cypress-school-district-bids-farewell-to-retiring-trustees/"
+    },
+    {
+      "name": "Jaime Needham",
+      "url": "https://www.cypsd.org/board-of-trustees/board-members"
+    }
+  ],
+  "contactSource": "https://www.cypsd.org/departments/superintendent",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/cypress-school-district-bids-farewell-to-retiring-trustees/",
+    "https://myemail.constantcontact.com/Board-Highlights--November-12--2026.html?soid=1122296356515&aid=VVvbiBbcm8k"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://ocvote.gov/maps-and-gis",
+  "boundaryPage": "https://www.cypsd.org/board-of-trustees/trustee-areas",
+  "boundaryReview": "The district explicitly directs residents to the Orange County Registrar for its current trustee-area maps; the selected GIS is that Registrar source. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://ocvote.gov/maps-and-gis",
+    "method": "The district explicitly directs residents to the Orange County Registrar for its current trustee-area maps; the selected GIS is that Registrar source.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0610440",
+      "CDCode": "3066480",
+      "CDSCode": "30664800000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Cypress Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "PK",
+      "GradeHigh": "06",
+      "GradeLowCe": "KG",
+      "GradeHighC": "06",
+      "AssistStat": "General",
+      "UpdateNote": "",
+      "EnrollTota": 3167,
+      "EnrollChar": 0,
+      "EnrollNonC": 3167,
+      "AAcount": 80,
+      "AApct": 2.5,
+      "AIcount": 10,
+      "AIpct": 0.3,
+      "AScount": 1139,
+      "ASpct": 36.0,
+      "FIcount": 164,
+      "FIpct": 5.2,
+      "HIcount": 991,
+      "HIpct": 31.3,
+      "PIcount": 15,
+      "PIpct": 0.5,
+      "WHcount": 503,
+      "WHpct": 15.9,
+      "MRcount": 265,
+      "MRpct": 8.4,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 363,
+      "ELpct": 11.5,
+      "FOScount": 13,
+      "FOSpct": 0.4,
+      "HOMcount": 173,
+      "HOMpct": 5.5,
+      "MIGcount": 2,
+      "MIGpct": 0.1,
+      "SWDcount": 511,
+      "SWDpct": 16.1,
+      "SEDcount": 1466,
+      "SEDpct": 46.3,
+      "DistrctAre": 6.27359382239,
+      "LocaleCode": "13",
+      "LocaleDesc": "13 - City, Small"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "4244 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0586846,
+      "lat": 33.8163816,
+      "district": "D"
+    },
+    {
+      "label": "4240 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0587109,
+      "lat": 33.8162607,
+      "district": "D"
+    },
+    {
+      "label": "4242 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.058696,
+      "lat": 33.8163189,
+      "district": "D"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 17341,
+    "byDistrict": {
+      "E": 3601,
+      "B": 3316,
+      "D": 3925,
+      "C": 3321,
+      "A": 3178
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 3,
+      "deduplicated": 0
+    },
+    "sha256": "3d008ab43130c8084e25e9e97611b677778125b14a93934b932ac06e6982e95e",
+    "samples": [
+      {
+        "label": "4251 Emerald Cir",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0589135,
+        "lat": 33.8428894,
+        "district": "A",
+        "id": "d1c8f6703e23be4ec76b"
+      },
+      {
+        "label": "5600 Crescent Ave",
+        "city": "Buena Park",
+        "zip": "90620",
+        "lon": -118.033639,
+        "lat": 33.8386307,
+        "district": "B",
+        "id": "82f854910d3edbf31d7d"
+      },
+      {
+        "label": "10001 Saint Francis Cir",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0471605,
+        "lat": 33.8166762,
+        "district": "C",
+        "id": "028354db8b687dc6a0a8"
+      },
+      {
+        "label": "10001 Delano Ln",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0583286,
+        "lat": 33.8173644,
+        "district": "D",
+        "id": "17dd905b78d9b246219f"
+      },
+      {
+        "label": "10000 Brenda Ave",
+        "city": "Buena Park",
+        "zip": "90620",
+        "lon": -118.0245362,
+        "lat": 33.8168993,
+        "district": "E",
+        "id": "9210f9fec6ad909b96bd"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "cypress-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/cypress-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1743761833/cypsdk12caus/f4kxg54029vtlerp4kbe/CypressSchoolDistrictPrimaryLogoImage.png",
+      "sourceSize": [
+        300,
+        154
+      ]
+    },
+    {
+      "agency": "cypress-school-district",
+      "id": "carrie-hayashida",
+      "path": "/portraits/cypress-school-district/carrie-hayashida.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1745784370/cypsdk12caus/zl10xlknibhzskrhsr5v/Hayashida.jpg",
+      "sourceSize": [
+        1800,
+        2250
+      ]
+    },
+    {
+      "agency": "cypress-school-district",
+      "id": "jon-peat",
+      "path": "/portraits/cypress-school-district/jon-peat.webp",
+      "source": "https://storage.ghost.io/c/81/9b/819b6626-b97b-46f2-b5bc-cd5a606d7cbe/content/images/994261ad-eff3-4209-8faf-1d5313ee4be3.png",
+      "sourceSize": [
+        766,
+        924
+      ]
+    },
+    {
+      "agency": "cypress-school-district",
+      "id": "meghna-parikh",
+      "path": "/portraits/cypress-school-district/meghna-parikh.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1745784370/cypsdk12caus/kget28d5hd9eyu4zacqn/Parikh.jpg",
+      "sourceSize": [
+        1800,
+        2250
+      ]
+    },
+    {
+      "agency": "cypress-school-district",
+      "id": "jaime-needham",
+      "path": "/portraits/cypress-school-district/jaime-needham.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1745784370/cypsdk12caus/dqnggnqsbmtx1zqogslq/Needham.jpg",
+      "sourceSize": [
+        1800,
+        2250
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of layout, information and images before public launch.",
+    "Obtain Jeanette James’s approved portrait and longer biography.",
+    "Replace Jon Peat’s clearly attributed 2022 courtesy portrait with an approved current district headshot.",
+    "Add government email addresses for Jon Peat and Jeanette James when published; district office contact is available.",
+    "Confirm December 17 installation and annual board officer assignments.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
+  ],
+  "portraitCredit": "Existing district portraits, except Jon Peat: courtesy photo published by Spotlight Schools on October 11, 2022. Replace with a current approved district portrait.",
+  "portraitPage": "https://www.spotlightschools.com/-hear-from-school-board-candidates-man-accused-of-threatening-kids-during-campus-movie-night-taste-for-los-al-boosts-student-clubs/",
+  "contactEmailSource": "https://simbli.eboardsolutions.com/meetings/TempFolder/Meetings/Ex1%20RFP-Executive%20Search%20Firm_1469809ob25ce30rgeziw30ku4oh0sq.pdf#page=3"
+}

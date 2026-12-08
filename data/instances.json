@@ -1033,5 +1033,51 @@
     "previewDirectory": "/design-previews/tustin",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "anaheim-elementary-school-district",
+    "name": "Anaheim Elementary School District",
+    "shortName": "Anaheim Elementary",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/anaheim-elementary-school-district",
+    "bounds": [
+      -117.99494960231723,
+      33.7801445891634,
+      -117.85422992147575,
+      33.87318563256488
+    ],
+    "logo": "/branding/agencies/anaheim-elementary-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Walnut Via",
+    "addressNote": "Search addresses within Anaheim Elementary boundaries.",
+    "previewDirectory": "/design-previews/anaheim-elementary-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "cypress-school-district",
+    "name": "Cypress School District",
+    "shortName": "Cypress School",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/cypress-school-district",
+    "bounds": [
+      -118.07333071184104,
+      33.78565951506298,
+      -118.00941658983808,
+      33.859918578499574
+    ],
+    "logo": "/branding/agencies/cypress-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "4251 Emerald Cir",
+    "addressNote": "Search addresses within Cypress School boundaries.",
+    "previewDirectory": "/design-previews/cypress-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

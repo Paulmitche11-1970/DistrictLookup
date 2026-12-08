@@ -190,5 +190,13 @@
   "tustin": {
     "ratio": 0.66667,
     "imageCount": 5
+  },
+  "anaheim-elementary-school-district": {
+    "ratio": 0.75116,
+    "imageCount": 5
+  },
+  "cypress-school-district": {
+    "ratio": 0.8,
+    "imageCount": 4
   }
 }

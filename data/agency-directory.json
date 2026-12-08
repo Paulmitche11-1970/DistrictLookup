@@ -790,5 +790,23 @@
     "status": "in-progress",
     "website": "https://www.tustinca.org",
     "logo": "/branding/agencies/tustin.webp"
+  },
+  {
+    "id": "anaheim-elementary-school-district",
+    "name": "Anaheim Elementary School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://anaheimelementary.org/",
+    "logo": "/branding/agencies/anaheim-elementary-school-district.webp"
+  },
+  {
+    "id": "cypress-school-district",
+    "name": "Cypress School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cypsd.org",
+    "logo": "/branding/agencies/cypress-school-district.webp"
   }
 ]

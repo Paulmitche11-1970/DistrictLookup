@@ -1,0 +1,33 @@
+{
+  "slug": "cypress-school-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; one portrait pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming school board for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Jeanette James"
+  ],
+  "addressCount": 17341,
+  "pending": [
+    "Obtain agency approval of layout, information and images before public launch.",
+    "Obtain Jeanette James’s approved portrait and longer biography.",
+    "Replace Jon Peat’s clearly attributed 2022 courtesy portrait with an approved current district headshot.",
+    "Add government email addresses for Jon Peat and Jeanette James when published; district office contact is available.",
+    "Confirm December 17 installation and annual board officer assignments.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

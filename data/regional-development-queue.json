@@ -1197,18 +1197,20 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of layout, information and images before public launch.",
+        "Confirm new annual board officer titles after the organizational meeting.",
+        "Add Alva Álvarez’s district email when published; a verified district office contact is available.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of layout, information and images before public launch.",
+        "Confirm new annual board officer titles after the organizational meeting.",
+        "Add Alva Álvarez’s district email when published; a verified district office contact is available.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
       ],
       "schoolExteriorReview": {
         "id": "anaheim-elementary-school-district",
@@ -1230,7 +1232,12 @@
         "currentMapSha256": "67d0cc344b4216acf12e122eb67ade5a4ce7ded824bd707651d13af65cb66e49",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/anaheim-elementary-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "buena-park-school-district",
@@ -1274,11 +1281,8 @@
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Confirm 2026 unopposed nominees/appointments in Areas 1, 2 and 5 from the district or county before building the January 2027 roster.",
+        "Complete address lookup, images, bios and layout/editor verification after the incoming roster is confirmed."
       ],
       "schoolExteriorReview": {
         "id": "buena-park-school-district",
@@ -1300,6 +1304,14 @@
         "currentMapSha256": "56f4b0216c3703933d58034924e61127666760dc35e2c54bcd73b76d14da4b4f",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      },
+      "rosterReview": {
+        "checkedAt": "2026-12-07",
+        "source": "https://www.bpsd.us/governing-board/governing-board-profiles",
+        "finding": "Current profiles show Rhodia Shead (1), Jason Chong (2) and Jerry Frutos (5) with terms ending in 2026. No school board contest appears in the county on-ballot list. That absence does not identify the uncontested nominees. Confirm the new appointments or renewals before extending terms. Michael Jensen (3) and Brenda Estrada (4) continue through 2028.",
+        "adoptedMap": "https://resources.finalsite.net/images/v1649359260/bpsdk12caus/pomrq5yd2rmt4xwdwabw/TrusteeAreaMapadopted1-24-22.pdf",
+        "staffContact": "Erin McPhillips, Executive Assistant, (714) 736-4241",
+        "staffSource": "https://directory.ocde.us/buena-park-school-district/"
       }
     },
     {
@@ -1407,19 +1419,24 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.058 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of layout, information and images before public launch.",
+        "Obtain Jeanette James’s approved portrait and longer biography.",
+        "Replace Jon Peat’s clearly attributed 2022 courtesy portrait with an approved current district headshot.",
+        "Add government email addresses for Jon Peat and Jeanette James when published; district office contact is available.",
+        "Confirm December 17 installation and annual board officer assignments.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of layout, information and images before public launch.",
+        "Obtain Jeanette James’s approved portrait and longer biography.",
+        "Replace Jon Peat’s clearly attributed 2022 courtesy portrait with an approved current district headshot.",
+        "Add government email addresses for Jon Peat and Jeanette James when published; district office contact is available.",
+        "Confirm December 17 installation and annual board officer assignments.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file; no CA Official badge is applied. Address points in the disputed exterior are excluded pending district GIS review."
       ],
       "schoolExteriorReview": {
         "id": "cypress-school-district",
@@ -1441,7 +1458,12 @@
         "currentMapSha256": "3d4589dfe943342ee4ff07b25ae2531eb52d9f46d51aa2900907c0a041855743",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/cypress-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; one portrait pending"
     },
     {
       "id": "fullerton-school-district",
