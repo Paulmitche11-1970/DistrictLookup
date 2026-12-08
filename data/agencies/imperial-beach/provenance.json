@@ -223,11 +223,19 @@
     }
   ],
   "publicLaunchChecks": [
+    "Mitch McKay uses an interim copy of his labeled official-style portrait republished on John Duncan’s endorsement page. Display cropping isolates only McKay; obtain the city’s original portrait or approval before public launch.",
     "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
     "Approve biographies, interim portraits, portrait crops and branding before public launch.",
-    "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
     "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
     "Approve higher-resolution council portraits where the source images are small."
   ],
-  "portraitCredit": "Public source credits and original dimensions are recorded for every image. Campaign, professional and community-organization portraits are interim images for agency review. Missing photographs remain visibly unfilled."
+  "portraitCredit": "Public source credits and original dimensions are recorded for every image. Campaign, professional and community-organization portraits are interim images for agency review. Missing photographs remain visibly unfilled.",
+  "portraitFollowup20261208": {
+    "name": "Mitch McKay",
+    "page": "https://www.johnduncanformayor.com/",
+    "image": "https://www.johnduncanformayor.com/ws/media-library/62e96a8ecdba40798bb3c5e0ea554405/ib-councilmembers.png",
+    "local": "/portraits/imperial-beach/mitch-mckay-source.png",
+    "checkedAt": "2026-12-08",
+    "note": "Labeled Mitch McKay portrait matches the official city directory image description/documentId1276. Original city endpoint returned 404. Full original source copied without editing; CSS crop selects only the named McKay portrait from the labeled composite. Interim copy pending city approval or original."
+  }
 }

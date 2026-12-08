@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,15 +12,13 @@
   "geometryValid": true,
   "districtCount": 4,
   "officialCount": 5,
-  "portraitCount": 4,
-  "missingPortraits": [
-    "Mitch McKay"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 6152,
   "pending": [
+    "Mitch McKay uses an interim copy of his labeled official-style portrait republished on John Duncan’s endorsement page. Display cropping isolates only McKay; obtain the city’s original portrait or approval before public launch.",
     "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
     "Approve biographies, interim portraits, portrait crops and branding before public launch.",
-    "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
     "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
     "Approve higher-resolution council portraits where the source images are small."
   ],

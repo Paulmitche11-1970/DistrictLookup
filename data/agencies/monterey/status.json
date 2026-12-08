@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,13 +12,11 @@
   "geometryValid": true,
   "districtCount": 4,
   "officialCount": 5,
-  "portraitCount": 4,
-  "missingPortraits": [
-    "Alec Manas"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 11659,
   "pending": [
-    "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+    "Alec Manas uses the portrait displayed on his own 2026 campaign website as an interim image. Obtain city approval or replace with an official council portrait before public launch.",
     "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
   ],
   "currentOfficialBoundaryVerified": true,

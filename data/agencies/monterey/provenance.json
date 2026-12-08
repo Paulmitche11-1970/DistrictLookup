@@ -188,8 +188,16 @@
     }
   ],
   "publicLaunchChecks": [
-    "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+    "Alec Manas uses the portrait displayed on his own 2026 campaign website as an interim image. Obtain city approval or replace with an official council portrait before public launch.",
     "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
   ],
-  "portraitCredit": "Four current portraits and city logo from the official roster page. Alec Manas portrait pending. Original proportions retained with a common 2:3 display ratio."
+  "portraitCredit": "Four current portraits and city logo from the official roster page. Alec Manas portrait pending. Original proportions retained with a common 2:3 display ratio.",
+  "portraitFollowup20261208": {
+    "name": "Alec Manas",
+    "page": "https://www.manasformonterey.org/",
+    "image": "https://www.manasformonterey.org/assets/ChatGPT_Image_Aug_23__2026__06_19_29_PM_1787535178719-BrKg_ttH.png",
+    "local": "/portraits/monterey/alec-manas-campaign.png",
+    "checkedAt": "2026-12-08",
+    "note": "Image displayed as the candidate portrait on his own campaign homepage. Source filename indicates an AI processing/export history; no claim of an unaltered official photograph. Copied without edits. Temporary agency-review image pending city approval or replacement."
+  }
 }

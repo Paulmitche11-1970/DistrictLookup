@@ -385,7 +385,7 @@
   },
   "imperial-beach": {
     "ratio": 0.72151,
-    "imageCount": 4
+    "imageCount": 5
   },
   "national-city": {
     "ratio": 1,
@@ -477,7 +477,7 @@
   },
   "monterey": {
     "ratio": 0.66727,
-    "imageCount": 4
+    "imageCount": 5
   },
   "ojai": {
     "ratio": 0.78364,
@@ -506,5 +506,9 @@
   "hayward-area-recreation-and-park-district": {
     "ratio": 0.80023,
     "imageCount": 5
+  },
+  "alameda-county-board-of-education": {
+    "ratio": 0.8,
+    "imageCount": 7
   }
 }

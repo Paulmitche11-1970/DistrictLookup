@@ -39,11 +39,16 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/imperial-beach/mitch-mckay-source.png",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s office",
       "staffEmail": "cityclerk@imperialbeachca.gov",
-      "staffPhone": "(619) 423-8300"
+      "staffPhone": "(619) 423-8300",
+      "photoCrop": {
+        "x": 0.11,
+        "y": 0.025,
+        "zoom": 2.5
+      }
     },
     {
       "id": "jose-lopez-eguino",

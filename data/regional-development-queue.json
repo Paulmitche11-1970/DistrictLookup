@@ -3434,9 +3434,9 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
+        "Mitch McKay uses an interim copy of his labeled official-style portrait republished on John Duncan’s endorsement page. Display cropping isolates only McKay; obtain the city’s original portrait or approval before public launch.",
         "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
         "Approve biographies, interim portraits, portrait crops and branding before public launch.",
-        "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
         "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
         "Approve higher-resolution council portraits where the source images are small."
       ],
@@ -3445,9 +3445,9 @@
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-08",
       "nextSteps": [
+        "Mitch McKay uses an interim copy of his labeled official-style portrait republished on John Duncan’s endorsement page. Display cropping isolates only McKay; obtain the city’s original portrait or approval before public launch.",
         "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
         "Approve biographies, interim portraits, portrait crops and branding before public launch.",
-        "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
         "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
         "Approve higher-resolution council portraits where the source images are small."
       ],
@@ -3455,7 +3455,7 @@
       "currentAdoptionVerified": true,
       "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
       "rosterTargetDate": "2027-01-01",
-      "completion": "Preview verified — incoming board; portraits pending"
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "san-marcos",
@@ -5306,15 +5306,15 @@
       "rosterTargetDate": "2027-01-01",
       "checkedAt": "2026-12-08",
       "warnings": [
-        "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+        "Alec Manas uses the portrait displayed on his own 2026 campaign website as an interim image. Obtain city approval or replace with an official council portrait before public launch.",
         "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
       ],
       "nextSteps": [
-        "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+        "Alec Manas uses the portrait displayed on his own 2026 campaign website as an interim image. Obtain city approval or replace with an official council portrait before public launch.",
         "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
       ],
       "publicLaunchApproved": false,
-      "completion": "Preview verified — incoming board; portraits pending"
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "ojai",
