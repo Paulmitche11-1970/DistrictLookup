@@ -23,5 +23,10 @@
     "previousHash": "432c88d13987c359770d122e271e4518e6198072cf8180cdea8d30ac2ae2018c",
     "replacementHash": "fd3664e6a5d2c3479b2614915038c2f7fa081d44f7e1c40a79f29da881c77fc4",
     "replacementCount": 20720
+  },
+  "san-bernardino-community-college-district": {
+    "previousHash": "8f3be19143529f0059f7fb9652d5b70f63e07889a40ac6afbd78417c964ed4f8",
+    "replacementHash": "2bd5c43d5609856a398eacb587e45c90944b8e6f5e9f47a8e43467a8006f2e59",
+    "replacementCount": 298501
   }
 }
