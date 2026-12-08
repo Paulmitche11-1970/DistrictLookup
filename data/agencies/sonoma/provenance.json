@@ -1,0 +1,243 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://sonomacity.civicweb.net/portal/members.aspx?id=10",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The December 7, 2026 city staff report and attached county certified results identify Julian Mackie as the District 1 winner. John Gurney (District 3) and Ron Wellander (District 5) were elected by appointment August 19, 2026 for 2026–2030 terms. Sandra Lowe and Jack Ding retain their 2024 at-large seats through 2028. Current city GIS agrees on district numbering; all accepted address points agree with the RP adopted final map. Annual 2027 leadership titles await confirmation.",
+  "profileSources": [
+    {
+      "name": "Julian Mackie",
+      "url": "https://votemackie.com/"
+    },
+    {
+      "name": "John Gurney",
+      "url": "https://sonomacity.civicweb.net/portal/members.aspx?id=10"
+    },
+    {
+      "name": "Ron Wellander",
+      "url": "https://sonomacity.civicweb.net/portal/members.aspx?id=10"
+    },
+    {
+      "name": "Sandra Lowe",
+      "url": "https://sonomacity.civicweb.net/portal/members.aspx?id=10"
+    },
+    {
+      "name": "Jack Ding",
+      "url": "https://sonomacity.civicweb.net/portal/members.aspx?id=10"
+    }
+  ],
+  "contactSource": "https://www.sonomacity.org/city-clerks-bio/",
+  "supplementalRosterSources": [
+    "https://sonomacity.civicweb.net/document/305952/",
+    "https://www.sonomacity.org/gurney-and-wellander-appointed-to-city-council-district-1-election-to-proceed/",
+    "https://www.sonomacity.org/city-council-districts/"
+  ],
+  "electionSource": "https://sonomacity.civicweb.net/document/305952/",
+  "selectedBoundarySource": "City of Sonoma/Final Submission Folder/City of Sonoma Districted Map 2025/Shapefile/City of Sonoma Adopted Map.shp",
+  "agencyComparisonSource": "https://services3.arcgis.com/pGLuwDBPURVLgIKO/arcgis/rest/services/City_District/FeatureServer/0",
+  "boundaryPage": "https://www.sonomacity.org/city-council-districts/",
+  "boundaryReview": "Retain the valid RP City of Sonoma Adopted Map.shp from the final submission. City page confirms final-map selection April 2, 2025 and election sequencing. Current city GIS preserves district numbering with small street/parcel-edge differences and some invalid rings; it is repaired only for comparison, not substituted for the adopted RP geometry. All 6,481 accepted county addresses agree uniquely in both sources. Five districts remain valid and nonoverlapping; detached municipal pieces preserved.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08",
+    "method": "Retained validated adopted RP final polygons, without stitching detached pieces or filling holes."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0",
+    "sourceFetchedAt": "2026-12-08",
+    "sourceFields": "ObjectID,Num,NumExt,PreDir,Name,Type,SufDir,Unit,City,ZipCode",
+    "sourceCount": 8214,
+    "acceptedCount": 6481,
+    "byDistrict": {
+      "4": 1438,
+      "1": 1637,
+      "3": 998,
+      "5": 1189,
+      "2": 1219
+    },
+    "byCity": {
+      "Sonoma": 6481
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "samples": [
+      {
+        "id": "sonoma-9856",
+        "label": "1 The Plaza",
+        "city": "Sonoma",
+        "zip": "95476",
+        "lon": -122.45771095768977,
+        "lat": 38.292812250374986,
+        "district": "1"
+      },
+      {
+        "id": "sonoma-12534",
+        "label": "110 W Spain St",
+        "city": "Sonoma",
+        "zip": "95476",
+        "lon": -122.45887620850276,
+        "lat": 38.29398751253776,
+        "district": "2"
+      },
+      {
+        "id": "sonoma-11452",
+        "label": "100 E Macarthur St",
+        "city": "Sonoma",
+        "zip": "95476",
+        "lon": -122.45780057590446,
+        "lat": 38.284836825596734,
+        "district": "3"
+      },
+      {
+        "id": "sonoma-198908",
+        "label": "1 Chico Dr",
+        "city": "Sonoma",
+        "zip": "95476",
+        "lon": -122.46944592026072,
+        "lat": 38.285973597579506,
+        "district": "4"
+      },
+      {
+        "id": "sonoma-13612",
+        "label": "1001 Broadway",
+        "city": "Sonoma",
+        "zip": "95476",
+        "lon": -122.45967199597357,
+        "lat": 38.282802997556374,
+        "district": "5"
+      }
+    ],
+    "sha256": "cebbbc14bf366a756cd098d788ce4b060d69cfb31cebd5c0899946d9970a7fc6",
+    "method": "Public county address points within exactly one adopted final-map district; accepted addresses must agree uniquely with current agency-owned GIS. Exclude distant or cross-district duplicates. Preserve official street components and unit numbers. County source queried across the entire map bounding box."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "RP adopted final submission",
+    "comparisonSource": "Agency-linked adopted interactive map",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.61009701545456,
+        "differenceM2": 8791.134819477928,
+        "hausdorffMeters": 12.089330358820515
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.49171666543876,
+        "differenceM2": 6966.01304130479,
+        "hausdorffMeters": 14.165353041030317
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.78972100261785,
+        "differenceM2": 3219.998693555454,
+        "hausdorffMeters": 5.649401732207664
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.66893258994743,
+        "differenceM2": 3512.434152055545,
+        "hausdorffMeters": 61.761197526191935
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.60388629074598,
+        "differenceM2": 3489.1860559298975,
+        "hausdorffMeters": 5.750695546528966
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Sonoma County",
+        "areaKm2": 7.081752270277748
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "sonoma",
+      "id": "ron-wellander",
+      "path": "/portraits/sonoma/ron-wellander-20261208.webp",
+      "source": "https://sonomacity.civicweb.net/FileStorage/content/UserImages/user-75.jpg",
+      "sourceSize": [
+        165,
+        215
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sonoma",
+      "id": "john-gurney",
+      "path": "/portraits/sonoma/john-gurney-20261208.webp",
+      "source": "https://sonomacity.civicweb.net/FileStorage/content/UserImages/user-142.jpg",
+      "sourceSize": [
+        165,
+        215
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sonoma",
+      "id": "sandra-lowe",
+      "path": "/portraits/sonoma/sandra-lowe-20261208.webp",
+      "source": "https://sonomacity.civicweb.net/FileStorage/content/UserImages/user-128.jpg",
+      "sourceSize": [
+        165,
+        215
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sonoma",
+      "id": "jack-ding",
+      "path": "/portraits/sonoma/jack-ding-20261208.webp",
+      "source": "https://sonomacity.civicweb.net/FileStorage/content/UserImages/user-115.jpg",
+      "sourceSize": [
+        165,
+        215
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sonoma",
+      "id": "julian-mackie",
+      "path": "/portraits/sonoma/julian-mackie-20261208.webp",
+      "source": "https://media.base44.com/images/public/6a3d26a06689e0601b8e3b96/01b822bc1_JMackie_CCHeadshot.jpg",
+      "sourceSize": [
+        818,
+        1024
+      ],
+      "crop": null
+    },
+    {
+      "agency": "sonoma",
+      "id": "logo",
+      "path": "/branding/agencies/sonoma-20261208.webp",
+      "source": "https://storage.googleapis.com/proudcity/sonomaca/2026/01/063db664-cropped-99641e23-city-of-sonoma-seal-scaled-1-270x270.png",
+      "sourceSize": [
+        270,
+        270
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+    "Approve portraits, biographies and branding before public launch.",
+    "Keep Sandra Lowe and Jack Ding in every district result until the 2028 transition.",
+    "Confirm Julian Mackie’s official email and preferred portrait; interim contact is the City Clerk.",
+    "City GIS contains invalid rings and small edge differences; the valid RP adopted final polygons are retained, and all accepted addresses agree in both maps.",
+    "Higher-resolution portraits for continuing councilmembers would improve the Presentation layout."
+  ],
+  "portraitCredit": "Agency portraits and seals, with incoming members’ portraits supplied by their public campaign websites. Source URLs and image crops are preserved. Agency approval pending."
+}

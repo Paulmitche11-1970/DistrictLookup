@@ -1,0 +1,30 @@
+{
+  "slug": "healdsburg",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 6895,
+  "pending": [
+    "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+    "Approve portraits, biographies and branding before public launch.",
+    "Keep Ron Edwards, David Hagele and Ariel Kelley in every district result through the 2028 transition.",
+    "Confirm Mathew Lopez’s official email and preferred portrait; interim contact is the City Clerk.",
+    "Retain FINAL MAP D numbering, which matches current city GIS. Do not use the earlier Draft D webmap’s swapped 2/3 labels."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

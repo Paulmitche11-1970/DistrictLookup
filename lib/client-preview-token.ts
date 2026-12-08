@@ -114,6 +114,8 @@ const prefixes: Record<string, string> = {
   'foster-city': 'FOSTERCITY',
   'redwood-city': 'REDWOODCITY',
   'davis': 'DAVIS',
+  'healdsburg': 'HEALDSBURG',
+  'sonoma': 'SONOMA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

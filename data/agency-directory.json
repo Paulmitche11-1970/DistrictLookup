@@ -1276,5 +1276,23 @@
     "status": "in-progress",
     "website": "https://www.fostercity.org/",
     "logo": "/branding/agencies/foster-city-20261208.webp"
+  },
+  {
+    "id": "healdsburg",
+    "name": "City of Healdsburg",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.healdsburg.gov/",
+    "logo": "/branding/agencies/healdsburg-20261208.webp"
+  },
+  {
+    "id": "sonoma",
+    "name": "City of Sonoma",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.sonomacity.org/",
+    "logo": "/branding/agencies/sonoma-20261208.webp"
   }
 ]

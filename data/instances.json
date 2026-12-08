@@ -2436,5 +2436,51 @@
     "previewDirectory": "/design-previews/davis",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "healdsburg",
+    "name": "City of Healdsburg",
+    "shortName": "Healdsburg",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/healdsburg",
+    "bounds": [
+      -122.91283200000001,
+      38.571216,
+      -122.832706,
+      38.666896
+    ],
+    "logo": "/branding/agencies/healdsburg-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Adeline Way",
+    "addressNote": "Search addresses within Healdsburg boundaries.",
+    "previewDirectory": "/design-previews/healdsburg",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "sonoma",
+    "name": "City of Sonoma",
+    "shortName": "Sonoma",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/sonoma",
+    "bounds": [
+      -122.49164,
+      38.264478000000004,
+      -122.423706,
+      38.317502
+    ],
+    "logo": "/branding/agencies/sonoma-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 The Plaza",
+    "addressNote": "Search addresses within Sonoma boundaries.",
+    "previewDirectory": "/design-previews/sonoma",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

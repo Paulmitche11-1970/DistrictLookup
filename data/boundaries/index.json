@@ -3768,11 +3768,11 @@
       "name": "City of Healdsburg",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "City of Healdsburg/Draft Maps/Shapefiles/FINAL MAP D.shp",
       "shapefile": "FINAL MAP D.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "RP FINAL MAP D.shp matches current agency GIS district numbering. The earlier February Draft D interactive map swaps Districts 2 and 3; it is superseded. Current GIS differs from the RP map by approximately 1.29 metres (datum-related uniform shift). All 6,895 accepted county address points have the same unique district in both sources. Five valid, nonoverlapping districts preserve detached municipal pieces. Adopted April 21, 2025; districts 2 and 4 first elect in 2026, the others in 2028.",
       "districts": [
         "1",
         "2",
@@ -3784,10 +3784,14 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+        "Approve portraits, biographies and branding before public launch.",
+        "Keep Ron Edwards, David Hagele and Ariel Kelley in every district result through the 2028 transition.",
+        "Confirm Mathew Lopez’s official email and preferred portrait; interim contact is the City Clerk.",
+        "Retain FINAL MAP D numbering, which matches current city GIS. Do not use the earlier Draft D webmap’s swapped 2/3 labels."
       ],
-      "localRosterCount": 4,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.902832,
@@ -3797,8 +3801,8 @@
       ],
       "parts": {
         "1": 5,
-        "3": 1,
         "2": 1,
+        "3": 1,
         "4": 1,
         "5": 3
       },
@@ -4636,11 +4640,11 @@
       "name": "City of Sonoma",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "City of Sonoma/Final Submission Folder/City of Sonoma Districted Map 2025/Shapefile/City of Sonoma Adopted Map.shp",
       "shapefile": "City of Sonoma Adopted Map.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Retain the valid RP City of Sonoma Adopted Map.shp from the final submission. City page confirms final-map selection April 2, 2025 and election sequencing. Current city GIS preserves district numbering with small street/parcel-edge differences and some invalid rings; it is repaired only for comparison, not substituted for the adopted RP geometry. All 6,481 accepted county addresses agree uniquely in both sources. Five districts remain valid and nonoverlapping; detached municipal pieces preserved.",
       "districts": [
         "1",
         "2",
@@ -4652,10 +4656,15 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+        "Approve portraits, biographies and branding before public launch.",
+        "Keep Sandra Lowe and Jack Ding in every district result until the 2028 transition.",
+        "Confirm Julian Mackie’s official email and preferred portrait; interim contact is the City Clerk.",
+        "City GIS contains invalid rings and small edge differences; the valid RP adopted final polygons are retained, and all accepted addresses agree in both maps.",
+        "Higher-resolution portraits for continuing councilmembers would improve the Presentation layout."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.48164,
@@ -4664,11 +4673,11 @@
         38.307502
       ],
       "parts": {
-        "4": 1,
-        "5": 1,
-        "3": 3,
         "1": 1,
-        "2": 1
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "bd21844d1b1f6e16c2c0cc813298e0c0e3ec229c9554bdf63a264fbd9a1fb22e",

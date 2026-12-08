@@ -1,0 +1,31 @@
+{
+  "slug": "sonoma",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 6481,
+  "pending": [
+    "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+    "Approve portraits, biographies and branding before public launch.",
+    "Keep Sandra Lowe and Jack Ding in every district result until the 2028 transition.",
+    "Confirm Julian Mackie’s official email and preferred portrait; interim contact is the City Clerk.",
+    "City GIS contains invalid rings and small edge differences; the valid RP adopted final polygons are retained, and all accepted addresses agree in both maps.",
+    "Higher-resolution portraits for continuing councilmembers would improve the Presentation layout."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

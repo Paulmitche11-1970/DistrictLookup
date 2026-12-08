@@ -4920,6 +4920,84 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "healdsburg",
+      "name": "City of Healdsburg",
+      "category": "Cities",
+      "sourceFile": "City of Healdsburg/Draft Maps/Shapefiles/FINAL MAP D.shp",
+      "sourceUrl": "https://services1.arcgis.com/lqkn2SfJx7ADliPD/arcgis/rest/services/City_Council_Adopted_District_Map/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/healdsburg",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Healdsburg/Draft Maps/Shapefiles/FINAL MAP D.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+        "Approve portraits, biographies and branding before public launch.",
+        "Keep Ron Edwards, David Hagele and Ariel Kelley in every district result through the 2028 transition.",
+        "Confirm Mathew Lopez’s official email and preferred portrait; interim contact is the City Clerk.",
+        "Retain FINAL MAP D numbering, which matches current city GIS. Do not use the earlier Draft D webmap’s swapped 2/3 labels."
+      ],
+      "nextSteps": [
+        "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+        "Approve portraits, biographies and branding before public launch.",
+        "Keep Ron Edwards, David Hagele and Ariel Kelley in every district result through the 2028 transition.",
+        "Confirm Mathew Lopez’s official email and preferred portrait; interim contact is the City Clerk.",
+        "Retain FINAL MAP D numbering, which matches current city GIS. Do not use the earlier Draft D webmap’s swapped 2/3 labels."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "sonoma",
+      "name": "City of Sonoma",
+      "category": "Cities",
+      "sourceFile": "City of Sonoma/Final Submission Folder/City of Sonoma Districted Map 2025/Shapefile/City of Sonoma Adopted Map.shp",
+      "sourceUrl": "https://services3.arcgis.com/pGLuwDBPURVLgIKO/arcgis/rest/services/City_District/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/sonoma",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Sonoma/Final Submission Folder/City of Sonoma Districted Map 2025/Shapefile/City of Sonoma Adopted Map.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+        "Approve portraits, biographies and branding before public launch.",
+        "Keep Sandra Lowe and Jack Ding in every district result until the 2028 transition.",
+        "Confirm Julian Mackie’s official email and preferred portrait; interim contact is the City Clerk.",
+        "City GIS contains invalid rings and small edge differences; the valid RP adopted final polygons are retained, and all accepted addresses agree in both maps.",
+        "Higher-resolution portraits for continuing councilmembers would improve the Presentation layout."
+      ],
+      "nextSteps": [
+        "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+        "Approve portraits, biographies and branding before public launch.",
+        "Keep Sandra Lowe and Jack Ding in every district result until the 2028 transition.",
+        "Confirm Julian Mackie’s official email and preferred portrait; interim contact is the City Clerk.",
+        "City GIS contains invalid rings and small edge differences; the valid RP adopted final polygons are retained, and all accepted addresses agree in both maps.",
+        "Higher-resolution portraits for continuing councilmembers would improve the Presentation layout."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

@@ -1,0 +1,254 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.healdsburg.gov/179/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Sonoma County’s certified November 30, 2026 results, attached to the December 7 City of Sonoma agenda, show Mathew Lopez elected District 2 with 652 votes and Chris Herrod District 4 with 855. Ron Edwards, David Hagele and Ariel Kelley retain their 2024 at-large terms through 2028. The current city GIS numbering agrees with the RP FINAL MAP D file; the older February Draft D webmap swaps Districts 2 and 3 and is not used. Annual 2027 mayor/vice-mayor roles are not assumed from 2026 titles.",
+  "profileSources": [
+    {
+      "name": "Mathew Lopez",
+      "url": "https://mathewlopez.org/"
+    },
+    {
+      "name": "Chris Herrod",
+      "url": "https://www.healdsburg.gov/1070/13774/Chris-Herrod-Mayor?activeLiveTab=widgets"
+    },
+    {
+      "name": "Ron Edwards",
+      "url": "https://www.healdsburg.gov/1069/Ron-Edwards-Vice-Mayor"
+    },
+    {
+      "name": "David Hagele",
+      "url": "https://www.healdsburg.gov/792/David-Hagele-Council-Member"
+    },
+    {
+      "name": "Ariel Kelley",
+      "url": "https://www.healdsburg.gov/1002/Ariel-Kelley-Council-Member"
+    }
+  ],
+  "contactSource": "https://www.healdsburg.gov/1152/Transition-to-District-Elections",
+  "supplementalRosterSources": [
+    "https://sonomacity.civicweb.net/document/305952/",
+    "https://electionstats.sonomacounty.ca.gov/contest/1706",
+    "https://www.healdsburg.gov/AgendaCenter/ViewFile/Agenda/_08042025-1620",
+    "https://healdsburg.gov/m/directory/department?did=15",
+    "https://www.healdsburg.gov/1056/Candidates-for-City-Council---November-3"
+  ],
+  "electionSource": "https://sonomacity.civicweb.net/document/305952/",
+  "selectedBoundarySource": "City of Healdsburg/Draft Maps/Shapefiles/FINAL MAP D.shp",
+  "agencyComparisonSource": "https://services1.arcgis.com/lqkn2SfJx7ADliPD/arcgis/rest/services/City_Council_Adopted_District_Map/FeatureServer/0",
+  "boundaryPage": "https://www.healdsburg.gov/399/Election-Information",
+  "boundaryReview": "RP FINAL MAP D.shp matches current agency GIS district numbering. The earlier February Draft D interactive map swaps Districts 2 and 3; it is superseded. Current GIS differs from the RP map by approximately 1.29 metres (datum-related uniform shift). All 6,895 accepted county address points have the same unique district in both sources. Five valid, nonoverlapping districts preserve detached municipal pieces. Adopted April 21, 2025; districts 2 and 4 first elect in 2026, the others in 2028.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 5,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 3
+    },
+    "checkedAt": "2026-12-08",
+    "method": "Retained validated adopted RP final polygons, without stitching detached pieces or filling holes."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0",
+    "sourceFetchedAt": "2026-12-08",
+    "sourceFields": "ObjectID,Num,NumExt,PreDir,Name,Type,SufDir,Unit,City,ZipCode",
+    "sourceCount": 7819,
+    "acceptedCount": 6895,
+    "byDistrict": {
+      "1": 1697,
+      "3": 1383,
+      "4": 958,
+      "5": 1646,
+      "2": 1211
+    },
+    "byCity": {
+      "Healdsburg": 6895
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "samples": [
+      {
+        "id": "healdsburg-151677",
+        "label": "1 Adeline Way",
+        "city": "Healdsburg",
+        "zip": "95448",
+        "lon": -122.86580256507506,
+        "lat": 38.60412586480258,
+        "district": "1"
+      },
+      {
+        "id": "healdsburg-170497",
+        "label": "1003 Sunset Dr",
+        "city": "Healdsburg",
+        "zip": "95448",
+        "lon": -122.85040111160075,
+        "lat": 38.62011630935057,
+        "district": "2"
+      },
+      {
+        "id": "healdsburg-222426",
+        "label": "1 Healdsburg Ave",
+        "city": "Healdsburg",
+        "zip": "95448",
+        "lon": -122.85960778414659,
+        "lat": 38.604533810864815,
+        "district": "3"
+      },
+      {
+        "id": "healdsburg-119688",
+        "label": "10 Oak Knoll Dr",
+        "city": "Healdsburg",
+        "zip": "95448",
+        "lon": -122.85769396492775,
+        "lat": 38.62663540083702,
+        "district": "4"
+      },
+      {
+        "id": "healdsburg-227154",
+        "label": "100 Juniper Ct",
+        "city": "Healdsburg",
+        "zip": "95448",
+        "lon": -122.86415698039184,
+        "lat": 38.64897575798523,
+        "district": "5"
+      }
+    ],
+    "sha256": "9ea60ca734737c5eae058868b4d9ef39a761743ac9c76f7e941df11ef12eaa6b",
+    "method": "Public county address points within exactly one adopted final-map district; accepted addresses must agree uniquely with current agency-owned GIS. Exclude distant or cross-district duplicates. Preserve official street components and unit numbers. County source queried across the entire map bounding box."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "RP adopted final submission",
+    "comparisonSource": "Agency-linked adopted interactive map",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.45339674498899,
+        "differenceM2": 13588.907784413068,
+        "hausdorffMeters": 1.288962956196958
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.68139137822973,
+        "differenceM2": 6219.617452433551,
+        "hausdorffMeters": 1.2888122638280886
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.55274715425598,
+        "differenceM2": 9001.746459002241,
+        "hausdorffMeters": 1.2888555819889853
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.67212518494557,
+        "differenceM2": 4308.943365336244,
+        "hausdorffMeters": 1.288831781134737
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.66197676936741,
+        "differenceM2": 12134.094597103494,
+        "hausdorffMeters": 1.2890845769676633
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Sonoma County",
+        "areaKm2": 11.332156002486682
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "healdsburg",
+      "id": "chris-herrod",
+      "path": "/portraits/healdsburg/chris-herrod-20261208.webp",
+      "source": "https://www.healdsburg.gov/ImageRepository/Document?documentID=15744",
+      "sourceSize": [
+        1734,
+        2600
+      ],
+      "crop": {
+        "left": 400,
+        "top": 400,
+        "width": 950,
+        "height": 1267
+      }
+    },
+    {
+      "agency": "healdsburg",
+      "id": "ron-edwards",
+      "path": "/portraits/healdsburg/ron-edwards-20261208.webp",
+      "source": "https://www.healdsburg.gov/ImageRepository/Document?documentID=15747",
+      "sourceSize": [
+        771,
+        900
+      ],
+      "crop": null
+    },
+    {
+      "agency": "healdsburg",
+      "id": "david-hagele",
+      "path": "/portraits/healdsburg/david-hagele-20261208.webp",
+      "source": "https://www.healdsburg.gov/ImageRepository/Document?documentID=19213",
+      "sourceSize": [
+        2080,
+        2600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "healdsburg",
+      "id": "ariel-kelley",
+      "path": "/portraits/healdsburg/ariel-kelley-20261208.webp",
+      "source": "https://www.healdsburg.gov/ImageRepository/Document?documentID=15743",
+      "sourceSize": [
+        2451,
+        2600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "healdsburg",
+      "id": "logo",
+      "path": "/branding/agencies/healdsburg-20261208.webp",
+      "source": "https://www.healdsburg.gov/ImageRepository/Document?documentID=9970",
+      "sourceSize": [
+        269,
+        153
+      ],
+      "crop": null
+    },
+    {
+      "agency": "healdsburg",
+      "id": "mathew-lopez",
+      "path": "/portraits/healdsburg/mathew-lopez-20261208.webp",
+      "source": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1484,fit=crop/xDbRLxvSCrtx30kz/website-photo-5LORmNMLIfBXOiqS.png",
+      "sourceSize": [
+        1440,
+        1484
+      ],
+      "crop": {
+        "left": 350,
+        "top": 270,
+        "width": 650,
+        "height": 867
+      }
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the 2027 mayor and vice-mayor selection and preferred public launch date.",
+    "Approve portraits, biographies and branding before public launch.",
+    "Keep Ron Edwards, David Hagele and Ariel Kelley in every district result through the 2028 transition.",
+    "Confirm Mathew Lopez’s official email and preferred portrait; interim contact is the City Clerk.",
+    "Retain FINAL MAP D numbering, which matches current city GIS. Do not use the earlier Draft D webmap’s swapped 2/3 labels."
+  ],
+  "portraitCredit": "Agency portraits and seals, with incoming members’ portraits supplied by their public campaign websites. Source URLs and image crops are preserved. Agency approval pending."
+}

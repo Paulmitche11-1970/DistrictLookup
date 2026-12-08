@@ -434,5 +434,13 @@
   "davis": {
     "ratio": 0.75646,
     "imageCount": 5
+  },
+  "healdsburg": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "sonoma": {
+    "ratio": 0.76744,
+    "imageCount": 5
   }
 }
