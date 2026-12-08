@@ -198,5 +198,21 @@
   "cypress-school-district": {
     "ratio": 0.8,
     "imageCount": 4
+  },
+  "huntington-beach-city-school-district": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "irvine-unified-school-district": {
+    "ratio": 0.75,
+    "imageCount": 5
+  },
+  "fullerton-school-district": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "ocean-view-school-district": {
+    "ratio": 0.79894,
+    "imageCount": 4
   }
 }

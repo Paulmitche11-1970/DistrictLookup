@@ -1,0 +1,975 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://iusd.org/about/board-education/meet-board-education-1",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Certified county results confirm Katie McEwen (2) and Jeff Kim (4) reelected through 2030. Lauren Brooks (1), Cyril Yu (3) and Connie Stone (5) continue through 2028. Annual board officer titles are left unassigned until the district publishes its 2027 organization.",
+  "profileSources": [
+    {
+      "name": "Lauren Brooks",
+      "url": "https://iusd.org/about/board-education/meet-board-education-1"
+    },
+    {
+      "name": "Katie McEwen",
+      "url": "https://iusd.org/about/board-education/meet-board-education-1"
+    },
+    {
+      "name": "Cyril Yu",
+      "url": "https://iusd.org/about/board-education/meet-board-education-1"
+    },
+    {
+      "name": "Jeff Kim, Ed.D.",
+      "url": "https://iusd.org/about/board-education/meet-board-education-1"
+    },
+    {
+      "name": "Connie Stone",
+      "url": "https://iusd.org/about/board-education/meet-board-education-1"
+    }
+  ],
+  "contactSource": "https://iusd.org/about/departments/superintendents-office/communications",
+  "supplementalRosterSources": [],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://iusd.org/sites/default/files/files/District/BOE/Images/iusd_approvedtrusteeareas_with_border_streets.pdf",
+  "boundaryPage": "https://iusd.org/trustee-area-map",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://iusd.org/sites/default/files/files/District/BOE/Images/iusd_approvedtrusteeareas_with_border_streets.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0684500",
+      "CDCode": "3073650",
+      "CDSCode": "30736500000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Irvine Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
+      "EnrollTota": 38407,
+      "EnrollChar": 652,
+      "EnrollNonC": 37755,
+      "AAcount": 698,
+      "AApct": 1.8,
+      "AIcount": 48,
+      "AIpct": 0.1,
+      "AScount": 19751,
+      "ASpct": 51.4,
+      "FIcount": 944,
+      "FIpct": 2.5,
+      "HIcount": 4597,
+      "HIpct": 12.0,
+      "PIcount": 115,
+      "PIpct": 0.3,
+      "WHcount": 8612,
+      "WHpct": 22.4,
+      "MRcount": 3545,
+      "MRpct": 9.2,
+      "NRcount": 97,
+      "NRpct": 0.3,
+      "ELcount": 5255,
+      "ELpct": 13.7,
+      "FOScount": 69,
+      "FOSpct": 0.2,
+      "HOMcount": 64,
+      "HOMpct": 0.2,
+      "MIGcount": 2,
+      "MIGpct": 0.0,
+      "SWDcount": 3851,
+      "SWDpct": 10.0,
+      "SEDcount": 8155,
+      "SEDpct": 21.2,
+      "DistrctAre": 60.7429833977,
+      "LocaleCode": "11",
+      "LocaleDesc": "11 - City, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "3002 Dow Ave Ste 416",
+      "city": "Tustin",
+      "lon": -117.805312,
+      "lat": 33.7082119,
+      "district": "5"
+    },
+    {
+      "label": "3065 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8057043,
+      "lat": 33.7063968,
+      "district": "5"
+    },
+    {
+      "label": "3047 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.806035,
+      "lat": 33.7069991,
+      "district": "5"
+    },
+    {
+      "label": "3097 Edinger Ave Ste C",
+      "city": "Tustin",
+      "lon": -117.8054397,
+      "lat": 33.7056847,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 202",
+      "city": "Tustin",
+      "lon": -117.8051083,
+      "lat": 33.7088566,
+      "district": "5"
+    },
+    {
+      "label": "3091 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8061191,
+      "lat": 33.705239,
+      "district": "5"
+    },
+    {
+      "label": "14831 Myford Rd Ste A",
+      "city": "Tustin",
+      "lon": -117.8038308,
+      "lat": 33.7099936,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 312",
+      "city": "Tustin",
+      "lon": -117.8055159,
+      "lat": 33.7091248,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 524",
+      "city": "Tustin",
+      "lon": -117.8044611,
+      "lat": 33.7074752,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 132",
+      "city": "Tustin",
+      "lon": -117.8040484,
+      "lat": 33.7084059,
+      "district": "5"
+    },
+    {
+      "label": "3085 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8050847,
+      "lat": 33.706213,
+      "district": "5"
+    },
+    {
+      "label": "3045 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8064472,
+      "lat": 33.7067239,
+      "district": "5"
+    },
+    {
+      "label": "3017 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8071196,
+      "lat": 33.7072422,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 318",
+      "city": "Tustin",
+      "lon": -117.805539,
+      "lat": 33.7088994,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 404",
+      "city": "Tustin",
+      "lon": -117.8055355,
+      "lat": 33.7086253,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 410",
+      "city": "Tustin",
+      "lon": -117.8054733,
+      "lat": 33.7083796,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 502",
+      "city": "Tustin",
+      "lon": -117.805146,
+      "lat": 33.7079643,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 518",
+      "city": "Tustin",
+      "lon": -117.8046422,
+      "lat": 33.7076222,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 530",
+      "city": "Tustin",
+      "lon": -117.8042006,
+      "lat": 33.7073676,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 110",
+      "city": "Tustin",
+      "lon": -117.804431,
+      "lat": 33.7091974,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 126",
+      "city": "Tustin",
+      "lon": -117.8040211,
+      "lat": 33.7087185,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 138",
+      "city": "Tustin",
+      "lon": -117.8040871,
+      "lat": 33.708087,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 214",
+      "city": "Tustin",
+      "lon": -117.804524,
+      "lat": 33.7086565,
+      "district": "5"
+    },
+    {
+      "label": "14831 Myford Rd Ste B",
+      "city": "Tustin",
+      "lon": -117.8038275,
+      "lat": 33.7099703,
+      "district": "5"
+    },
+    {
+      "label": "3057 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8063,
+      "lat": 33.7064502,
+      "district": "5"
+    },
+    {
+      "label": "3029 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8065472,
+      "lat": 33.7072134,
+      "district": "5"
+    },
+    {
+      "label": "3025 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8065096,
+      "lat": 33.7073165,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 308",
+      "city": "Tustin",
+      "lon": -117.8054696,
+      "lat": 33.7092471,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 320",
+      "city": "Tustin",
+      "lon": -117.8055752,
+      "lat": 33.7088204,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 406",
+      "city": "Tustin",
+      "lon": -117.8055013,
+      "lat": 33.7085511,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 412",
+      "city": "Tustin",
+      "lon": -117.8054487,
+      "lat": 33.7083132,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 508",
+      "city": "Tustin",
+      "lon": -117.8049262,
+      "lat": 33.707883,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 526",
+      "city": "Tustin",
+      "lon": -117.8043433,
+      "lat": 33.7074679,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 532",
+      "city": "Tustin",
+      "lon": -117.8041421,
+      "lat": 33.7073111,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 104",
+      "city": "Tustin",
+      "lon": -117.8048264,
+      "lat": 33.7092396,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 116",
+      "city": "Tustin",
+      "lon": -117.804101,
+      "lat": 33.7091269,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 118",
+      "city": "Tustin",
+      "lon": -117.8039864,
+      "lat": 33.7091469,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 134",
+      "city": "Tustin",
+      "lon": -117.804062,
+      "lat": 33.7083061,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 140",
+      "city": "Tustin",
+      "lon": -117.8040932,
+      "lat": 33.7079748,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 204",
+      "city": "Tustin",
+      "lon": -117.805005,
+      "lat": 33.7088579,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 208",
+      "city": "Tustin",
+      "lon": -117.8047978,
+      "lat": 33.708833,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 220",
+      "city": "Tustin",
+      "lon": -117.8045338,
+      "lat": 33.7084209,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 226",
+      "city": "Tustin",
+      "lon": -117.8045809,
+      "lat": 33.7081612,
+      "district": "5"
+    },
+    {
+      "label": "3053 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8058824,
+      "lat": 33.7068411,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 302",
+      "city": "Tustin",
+      "lon": -117.8053342,
+      "lat": 33.709482,
+      "district": "5"
+    },
+    {
+      "label": "3087 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8060066,
+      "lat": 33.7059077,
+      "district": "5"
+    },
+    {
+      "label": "2965 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8066584,
+      "lat": 33.7079228,
+      "district": "5"
+    },
+    {
+      "label": "3037 Edinger Ave B",
+      "city": "Tustin",
+      "lon": -117.8065805,
+      "lat": 33.7070522,
+      "district": "5"
+    },
+    {
+      "label": "3041 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8064717,
+      "lat": 33.7067802,
+      "district": "5"
+    },
+    {
+      "label": "3061 Edinger Ave A",
+      "city": "Tustin",
+      "lon": -117.8061756,
+      "lat": 33.7063322,
+      "district": "5"
+    },
+    {
+      "label": "2975 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8061624,
+      "lat": 33.7077516,
+      "district": "5"
+    },
+    {
+      "label": "3089 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.806318,
+      "lat": 33.7056665,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 304",
+      "city": "Tustin",
+      "lon": -117.8053449,
+      "lat": 33.7094008,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 310",
+      "city": "Tustin",
+      "lon": -117.8054988,
+      "lat": 33.7091859,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 314",
+      "city": "Tustin",
+      "lon": -117.8055383,
+      "lat": 33.7090656,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 316",
+      "city": "Tustin",
+      "lon": -117.8055075,
+      "lat": 33.7089783,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 418",
+      "city": "Tustin",
+      "lon": -117.8052593,
+      "lat": 33.7081498,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 504",
+      "city": "Tustin",
+      "lon": -117.8050794,
+      "lat": 33.7079181,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 510",
+      "city": "Tustin",
+      "lon": -117.8048599,
+      "lat": 33.7078485,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 514",
+      "city": "Tustin",
+      "lon": -117.8047661,
+      "lat": 33.7077188,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 516",
+      "city": "Tustin",
+      "lon": -117.8046948,
+      "lat": 33.7076765,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 520",
+      "city": "Tustin",
+      "lon": -117.8045709,
+      "lat": 33.707572,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 522",
+      "city": "Tustin",
+      "lon": -117.804523,
+      "lat": 33.7075216,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 106",
+      "city": "Tustin",
+      "lon": -117.8046757,
+      "lat": 33.7092218,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 112",
+      "city": "Tustin",
+      "lon": -117.8043179,
+      "lat": 33.7091753,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 122",
+      "city": "Tustin",
+      "lon": -117.8040152,
+      "lat": 33.7089149,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 124",
+      "city": "Tustin",
+      "lon": -117.804004,
+      "lat": 33.7088129,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 128",
+      "city": "Tustin",
+      "lon": -117.8040381,
+      "lat": 33.7086202,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 130",
+      "city": "Tustin",
+      "lon": -117.8040502,
+      "lat": 33.7085101,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 136",
+      "city": "Tustin",
+      "lon": -117.8040728,
+      "lat": 33.7081935,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 210",
+      "city": "Tustin",
+      "lon": -117.8046984,
+      "lat": 33.708791,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 216",
+      "city": "Tustin",
+      "lon": -117.8045226,
+      "lat": 33.708578,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 218",
+      "city": "Tustin",
+      "lon": -117.8045211,
+      "lat": 33.7084956,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 222",
+      "city": "Tustin",
+      "lon": -117.8045371,
+      "lat": 33.7083384,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 228",
+      "city": "Tustin",
+      "lon": -117.804598,
+      "lat": 33.7080667,
+      "district": "5"
+    },
+    {
+      "label": "3097 Edinger Ave Ste D",
+      "city": "Tustin",
+      "lon": -117.8052801,
+      "lat": 33.705828,
+      "district": "5"
+    },
+    {
+      "label": "3037 Edinger Ave A",
+      "city": "Tustin",
+      "lon": -117.8065453,
+      "lat": 33.7069187,
+      "district": "5"
+    },
+    {
+      "label": "3059 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8065396,
+      "lat": 33.7061992,
+      "district": "5"
+    },
+    {
+      "label": "3075 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8052643,
+      "lat": 33.7063287,
+      "district": "5"
+    },
+    {
+      "label": "3097 Edinger Ave Ste A",
+      "city": "Tustin",
+      "lon": -117.8056387,
+      "lat": 33.7055917,
+      "district": "5"
+    },
+    {
+      "label": "3021 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.806887,
+      "lat": 33.7068431,
+      "district": "5"
+    },
+    {
+      "label": "3069 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8055377,
+      "lat": 33.7065311,
+      "district": "5"
+    },
+    {
+      "label": "3051 Edinger Ave",
+      "city": "Tustin",
+      "lon": -117.8063375,
+      "lat": 33.7065138,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 306",
+      "city": "Tustin",
+      "lon": -117.8053979,
+      "lat": 33.7093139,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 402",
+      "city": "Tustin",
+      "lon": -117.8055603,
+      "lat": 33.7086995,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 408",
+      "city": "Tustin",
+      "lon": -117.8055073,
+      "lat": 33.708442,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 414",
+      "city": "Tustin",
+      "lon": -117.8054194,
+      "lat": 33.7082547,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 420",
+      "city": "Tustin",
+      "lon": -117.8052298,
+      "lat": 33.7080795,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 506",
+      "city": "Tustin",
+      "lon": -117.8049926,
+      "lat": 33.7079175,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 512",
+      "city": "Tustin",
+      "lon": -117.8047933,
+      "lat": 33.7078022,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 528",
+      "city": "Tustin",
+      "lon": -117.8042765,
+      "lat": 33.7074138,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 102",
+      "city": "Tustin",
+      "lon": -117.8049653,
+      "lat": 33.7092471,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 108",
+      "city": "Tustin",
+      "lon": -117.8045532,
+      "lat": 33.7091959,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 114",
+      "city": "Tustin",
+      "lon": -117.804214,
+      "lat": 33.7091412,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 120",
+      "city": "Tustin",
+      "lon": -117.8040027,
+      "lat": 33.7090053,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 142",
+      "city": "Tustin",
+      "lon": -117.804111,
+      "lat": 33.7078472,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 206",
+      "city": "Tustin",
+      "lon": -117.8049014,
+      "lat": 33.7088435,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 212",
+      "city": "Tustin",
+      "lon": -117.8045901,
+      "lat": 33.7087767,
+      "district": "5"
+    },
+    {
+      "label": "3002 Dow Ave Ste 224",
+      "city": "Tustin",
+      "lon": -117.8045636,
+      "lat": 33.7082478,
+      "district": "5"
+    },
+    {
+      "label": "3097 Edinger Ave Ste B",
+      "city": "Tustin",
+      "lon": -117.8055274,
+      "lat": 33.7056073,
+      "district": "5"
+    },
+    {
+      "label": "3097 Edinger Ave Ste E",
+      "city": "Tustin",
+      "lon": -117.8051332,
+      "lat": 33.7059138,
+      "district": "5"
+    },
+    {
+      "label": "19800 Macarthur Blvd 820",
+      "city": "Irvine",
+      "lon": -117.8596982,
+      "lat": 33.655197,
+      "district": "3"
+    },
+    {
+      "label": "14951 Sand Canyon Ave",
+      "city": "Irvine",
+      "lon": -117.7595686,
+      "lat": 33.6764628,
+      "district": "1"
+    },
+    {
+      "label": "19800 Macarthur Blvd 800",
+      "city": "Irvine",
+      "lon": -117.8596765,
+      "lat": 33.6552189,
+      "district": "3"
+    },
+    {
+      "label": "208 Lexford",
+      "city": "Irvine",
+      "lon": -117.7167961,
+      "lat": 33.6648356,
+      "district": "4"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0.021659020945662633,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 122656,
+    "byDistrict": {
+      "5": 20551,
+      "2": 23795,
+      "1": 31314,
+      "3": 21564,
+      "4": 25432
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 105,
+      "invalidLabel": 3,
+      "deduplicated": 0
+    },
+    "sha256": "8c84a7049d3799c6be51e907d215b84690cdf881344d35413e4f2f41b143fd18",
+    "samples": [
+      {
+        "label": "1 Alderberry",
+        "city": "Irvine",
+        "zip": "92604",
+        "lon": -117.7948275,
+        "lat": 33.6785621,
+        "district": "1",
+        "id": "1dcf6b776087ecfbc082"
+      },
+      {
+        "label": "1 Acacia Tree Ln",
+        "city": "Irvine",
+        "zip": "92612",
+        "lon": -117.8149888,
+        "lat": 33.6604049,
+        "district": "2",
+        "id": "81caaa63d01e25b91699"
+      },
+      {
+        "label": "1 Alcott Ct",
+        "city": "Irvine",
+        "zip": "92617",
+        "lon": -117.8416657,
+        "lat": 33.6399698,
+        "district": "3",
+        "id": "66105f20fba5d98497a0"
+      },
+      {
+        "label": "1 Arboretum",
+        "city": "Irvine",
+        "zip": "92620",
+        "lon": -117.7475074,
+        "lat": 33.69847,
+        "district": "4",
+        "id": "15489409fec00958399d"
+      },
+      {
+        "label": "1 Aberdeen St",
+        "city": "Irvine",
+        "zip": "92620",
+        "lon": -117.7631374,
+        "lat": 33.7035035,
+        "district": "5",
+        "id": "e5b032c6695eb91988ac"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "irvine-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/irvine-unified-school-district.webp",
+      "source": "https://iusd.org/themes/custom/iusd/assets/logo-header-print/iusd.svg",
+      "sourceSize": [
+        288,
+        65
+      ]
+    },
+    {
+      "agency": "irvine-unified-school-district",
+      "id": "lauren-brooks",
+      "path": "/portraits/irvine-unified-school-district/lauren-brooks.webp",
+      "source": "https://iusd.org/sites/default/files/styles/scale_width_300/public/media-image/2024-12/24_BoardMember_Lauren.jpg?itok=q1DSiTKQ",
+      "sourceSize": [
+        450,
+        600
+      ]
+    },
+    {
+      "agency": "irvine-unified-school-district",
+      "id": "katie-mcewen",
+      "path": "/portraits/irvine-unified-school-district/katie-mcewen.webp",
+      "source": "https://iusd.org/sites/default/files/styles/scale_width_300/public/media-image/2022-12/22%20IUSD%20Board%20Member%20-%20Katie%20McEwen.png?itok=XJS0PIe6",
+      "sourceSize": [
+        450,
+        600
+      ]
+    },
+    {
+      "agency": "irvine-unified-school-district",
+      "id": "cyril-yu",
+      "path": "/portraits/irvine-unified-school-district/cyril-yu.webp",
+      "source": "https://iusd.org/sites/default/files/styles/scale_width_300/public/media-image/2024-12/24_BoardMember_Cyril.jpg?itok=dTL84hJM",
+      "sourceSize": [
+        450,
+        600
+      ]
+    },
+    {
+      "agency": "irvine-unified-school-district",
+      "id": "jeff-kim",
+      "path": "/portraits/irvine-unified-school-district/jeff-kim.webp",
+      "source": "https://iusd.org/sites/default/files/styles/scale_width_300/public/media-image/2022-12/22%20IUSD%20Board%20Member%20-%20Jeff%20Kim.png?itok=opcEiBJ2",
+      "sourceSize": [
+        450,
+        600
+      ]
+    },
+    {
+      "agency": "irvine-unified-school-district",
+      "id": "connie-stone",
+      "path": "/portraits/irvine-unified-school-district/connie-stone.webp",
+      "source": "https://iusd.org/sites/default/files/styles/scale_width_300/public/media-image/2024-12/24_BoardMember_Connie.jpg?itok=3qA7aeu3",
+      "sourceSize": [
+        450,
+        600
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+    "105 public county address points fall outside the CDE service-area footprint; they are excluded until the exterior discrepancy is reconciled."
+  ],
+  "portraitCredit": "All five portraits are from the district board member page."
+}

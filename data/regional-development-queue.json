@@ -1500,18 +1500,24 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Add individual district email addresses and expanded biographies when supplied; the verified superintendent’s office contact is available.",
+        "Replace Amy Choi-Won’s Fullerton Collaborative portrait with an approved current district headshot.",
+        "155 public county address points disagree with the district-linked Google Map. These are excluded until the district confirms the current boundary assignment."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Add individual district email addresses and expanded biographies when supplied; the verified superintendent’s office contact is available.",
+        "Replace Amy Choi-Won’s Fullerton Collaborative portrait with an approved current district headshot.",
+        "155 public county address points disagree with the district-linked Google Map. These are excluded until the district confirms the current boundary assignment."
       ],
       "schoolExteriorReview": {
         "id": "fullerton-school-district",
@@ -1533,7 +1539,12 @@
         "currentMapSha256": "db81a42f3c532b867a759eaa00cc03853f491a276b8fbc5a04889bb60640f7d9",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/fullerton-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "huntington-beach-city-school-district",
@@ -1570,18 +1581,18 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review."
       ],
       "schoolExteriorReview": {
         "id": "huntington-beach-city-school-district",
@@ -1603,7 +1614,12 @@
         "currentMapSha256": "bf1dea93199368e7d302ab4e19e34624747549697a0470b8240329e58452e024",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/huntington-beach-city-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "la-habra-city-school-district",
@@ -1853,18 +1869,24 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Obtain Jackie Kimble’s approved portrait, biography and district email address.",
+        "Confirm installation of the incoming board; retain Gina Clayton-Tarvin and Keri Gorsage as at-large representatives through 2028.",
+        "Three public county address points fall outside the CDE service-area footprint and are excluded pending exterior review."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Obtain Jackie Kimble’s approved portrait, biography and district email address.",
+        "Confirm installation of the incoming board; retain Gina Clayton-Tarvin and Keri Gorsage as at-large representatives through 2028.",
+        "Three public county address points fall outside the CDE service-area footprint and are excluded pending exterior review."
       ],
       "schoolExteriorReview": {
         "id": "ocean-view-school-district",
@@ -1886,7 +1908,12 @@
         "currentMapSha256": "b2435c9bbaa1deaeb73956e68f45d96d14acd4b69a178041d0dfab59d94f33f1",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/ocean-view-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; one portrait pending"
     },
     {
       "id": "savanna-school-district",
@@ -2573,19 +2600,20 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.062 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "105 public county address points fall outside the CDE service-area footprint; they are excluded until the exterior discrepancy is reconciled."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "105 public county address points fall outside the CDE service-area footprint; they are excluded until the exterior discrepancy is reconciled."
       ],
       "schoolExteriorReview": {
         "id": "irvine-unified-school-district",
@@ -2607,7 +2635,12 @@
         "currentMapSha256": "6e7443f56ea7882c731090143c827d5148890155f3fea92942c1d86c1fc79282",
         "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/irvine-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "los-alamitos-unified-school-district",

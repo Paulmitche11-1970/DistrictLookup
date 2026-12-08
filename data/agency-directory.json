@@ -808,5 +808,41 @@
     "status": "in-progress",
     "website": "https://www.cypsd.org",
     "logo": "/branding/agencies/cypress-school-district.webp"
+  },
+  {
+    "id": "huntington-beach-city-school-district",
+    "name": "Huntington Beach City School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.hbcsd.us",
+    "logo": "/branding/agencies/huntington-beach-city-school-district.webp"
+  },
+  {
+    "id": "irvine-unified-school-district",
+    "name": "Irvine Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://iusd.org",
+    "logo": "/branding/agencies/irvine-unified-school-district.webp"
+  },
+  {
+    "id": "fullerton-school-district",
+    "name": "Fullerton School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fullertonsd.org",
+    "logo": "/branding/agencies/fullerton-school-district.webp"
+  },
+  {
+    "id": "ocean-view-school-district",
+    "name": "Ocean View School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ovsd.org",
+    "logo": "/branding/agencies/ocean-view-school-district.webp"
   }
 ]

@@ -1,0 +1,238 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.hbcsd.us/14533_2",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Diana Marks won Area 4 in the county results. Meghan Willis (2) and Paul Morrow (5) returned unopposed, as reported by Spotlight Schools. Brian Burley (1) and Ann Sullivan (3) continue through 2028. The website’s 2026 reorganization notice refers to the December 2025 meeting; do not treat those annual officer titles as 2027 appointments.",
+  "profileSources": [
+    {
+      "name": "Brian Burley",
+      "url": "https://www.hbcsd.us/14533_2"
+    },
+    {
+      "name": "Meghan Willis",
+      "url": "https://www.hbcsd.us/14533_2"
+    },
+    {
+      "name": "Ann Sullivan",
+      "url": "https://www.hbcsd.us/14533_2"
+    },
+    {
+      "name": "Diana Marks",
+      "url": "https://www.hbcsd.us/14533_2"
+    },
+    {
+      "name": "Paul Morrow, Ed.D.",
+      "url": "https://www.hbcsd.us/14533_2"
+    }
+  ],
+  "contactSource": "https://hbcsd.us/14525_2",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://files.smartsites.parentsquare.com/3146/trustee_area_map-2025.pdf",
+  "boundaryPage": "https://www.hbcsd.us/14533_2",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://files.smartsites.parentsquare.com/3146/trustee_area_map-2025.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0618030",
+      "CDCode": "3066530",
+      "CDSCode": "30665300000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Huntington Beach City Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "PK",
+      "GradeHigh": "08",
+      "GradeLowCe": "KG",
+      "GradeHighC": "08",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 4849,
+      "EnrollChar": 359,
+      "EnrollNonC": 4490,
+      "AAcount": 33,
+      "AApct": 0.7,
+      "AIcount": 8,
+      "AIpct": 0.2,
+      "AScount": 526,
+      "ASpct": 10.8,
+      "FIcount": 41,
+      "FIpct": 0.8,
+      "HIcount": 1087,
+      "HIpct": 22.4,
+      "PIcount": 8,
+      "PIpct": 0.2,
+      "WHcount": 2387,
+      "WHpct": 49.2,
+      "MRcount": 599,
+      "MRpct": 12.4,
+      "NRcount": 160,
+      "NRpct": 3.3,
+      "ELcount": 195,
+      "ELpct": 4.0,
+      "FOScount": 9,
+      "FOSpct": 0.2,
+      "HOMcount": 66,
+      "HOMpct": 1.4,
+      "MIGcount": 1,
+      "MIGpct": 0.0,
+      "SWDcount": 664,
+      "SWDpct": 13.7,
+      "SEDcount": 1616,
+      "SEDpct": 33.3,
+      "DistrctAre": 13.7393482625,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 31724,
+    "byDistrict": {
+      "1": 7015,
+      "3": 7176,
+      "5": 5398,
+      "4": 6321,
+      "2": 5814
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "797f782fb1155e459b4e65b83dcf838e82d1417a9a9b00000408d4fe6cc65775",
+    "samples": [
+      {
+        "label": "18000 Pacific Coast Hwy",
+        "city": "Bolsa Chica",
+        "zip": "92648",
+        "lon": -118.046535,
+        "lat": 33.6954655,
+        "district": "1",
+        "id": "73ef80235fef210b6e70"
+      },
+      {
+        "label": "18501 Beach Blvd",
+        "city": "Huntington Beach",
+        "zip": "92648",
+        "lon": -117.9890944,
+        "lat": 33.6934354,
+        "district": "2",
+        "id": "547b1a8e1c6d9758941a"
+      },
+      {
+        "label": "1000 Pacific Coast Hwy",
+        "city": "Huntington Beach",
+        "zip": "92648",
+        "lon": -118.0067332,
+        "lat": 33.6611598,
+        "district": "3",
+        "id": "b4157a01077287fa2b1d"
+      },
+      {
+        "label": "1001 Delaware St",
+        "city": "Huntington Beach",
+        "zip": "92648",
+        "lon": -117.9930435,
+        "lat": 33.6659962,
+        "district": "4",
+        "id": "b3c363603c86dbcf474f"
+      },
+      {
+        "label": "10001 Cliff Dr",
+        "city": "Huntington Beach",
+        "zip": "92646",
+        "lon": -117.9534245,
+        "lat": 33.661642,
+        "district": "5",
+        "id": "dc7f5dfa63e100cb7bf2"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "huntington-beach-city-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/huntington-beach-city-school-district.webp",
+      "source": "https://files.smartsites.parentsquare.com/3146/_variants/contain-1440w/header_logo_img_ccdeof.png",
+      "sourceSize": [
+        162,
+        77
+      ]
+    },
+    {
+      "agency": "huntington-beach-city-school-district",
+      "id": "brian-burley",
+      "path": "/portraits/huntington-beach-city-school-district/brian-burley.webp",
+      "source": "https://files.smartsites.parentsquare.com/3146/_variants/contain-2048w/img_pd_145030_zw33py.jpg",
+      "sourceSize": [
+        1024,
+        1280
+      ]
+    },
+    {
+      "agency": "huntington-beach-city-school-district",
+      "id": "meghan-willis",
+      "path": "/portraits/huntington-beach-city-school-district/meghan-willis.webp",
+      "source": "https://files.smartsites.parentsquare.com/3146/_variants/contain-2048w/img_pd_143042_aa6b6y.jpg",
+      "sourceSize": [
+        1000,
+        1250
+      ]
+    },
+    {
+      "agency": "huntington-beach-city-school-district",
+      "id": "ann-sullivan",
+      "path": "/portraits/huntington-beach-city-school-district/ann-sullivan.webp",
+      "source": "https://files.smartsites.parentsquare.com/3146/_variants/contain-2048w/img_pd_143042_32bqej.jpg",
+      "sourceSize": [
+        1000,
+        1250
+      ]
+    },
+    {
+      "agency": "huntington-beach-city-school-district",
+      "id": "diana-marks",
+      "path": "/portraits/huntington-beach-city-school-district/diana-marks.webp",
+      "source": "https://files.smartsites.parentsquare.com/3146/_variants/contain-2048w/img_pd_143042_hen6jb.jpg",
+      "sourceSize": [
+        1000,
+        1250
+      ]
+    },
+    {
+      "agency": "huntington-beach-city-school-district",
+      "id": "paul-morrow",
+      "path": "/portraits/huntington-beach-city-school-district/paul-morrow.webp",
+      "source": "https://files.smartsites.parentsquare.com/3146/_variants/contain-2048w/img_pd_143042_ddjzck.jpg",
+      "sourceSize": [
+        1000,
+        1250
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review."
+  ],
+  "portraitCredit": "All five portraits are from the district board member page."
+}

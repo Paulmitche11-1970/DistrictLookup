@@ -1,0 +1,1517 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.fullertonsd.org/boardoftrustees/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Amy Choi-Won won Area 3 and is named as the successor in the district’s November 18 release. Spotlight Schools identifies Miguel Alvarez (1) and Ruthi Hanchett (4) as unopposed returning members. James Cho (2) and Vanesa Estrella (5) continue from the 2024 election through 2028. The district-linked map retains old election dates; only its geometry is used for comparison.",
+  "profileSources": [
+    {
+      "name": "Miguel Alvarez",
+      "url": "https://www.fullertonsd.org/boardoftrustees/board-members"
+    },
+    {
+      "name": "James Cho",
+      "url": "https://www.fullertonsd.org/boardoftrustees/board-members"
+    },
+    {
+      "name": "Amy Choi-Won",
+      "url": "https://www.fullertonsd.org/all-news/news-details/~board/district-news-board/post/fsd-honors-beverly-berryman-for-20-years-of-board-service"
+    },
+    {
+      "name": "Ruthi Hanchett",
+      "url": "https://www.fullertonsd.org/boardoftrustees/board-members"
+    },
+    {
+      "name": "Vanesa Estrella",
+      "url": "https://www.fullertonsd.org/boardoftrustees/board-members"
+    },
+    {
+      "name": "Amy Choi-Won — community service",
+      "url": "https://www.fullertoncollaborative.org/board"
+    }
+  ],
+  "contactSource": "https://www.fullertonsd.org/directory/?const_page=86",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/",
+    "https://www.fullertonsd.org/all-news/news-details/~board/district-news-board/post/fsd-honors-beverly-berryman-for-20-years-of-board-service",
+    "https://www.ocvote.com/fileadmin/live/GEN2024/Run_30/cumulative.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://www.google.com/maps/d/embed?mid=1ya-IQ_945dNdQ5AzwCvRdrrHLg1HT3w&ehbc=2E312F",
+  "boundaryPage": "https://www.fullertonsd.org/boardoftrustees/by-trustee-area/by-trustee-area",
+  "boundaryReview": "Numeric comparison of Registrar trustee areas with the current district-linked Google Map export. See fullerton-map-comparison.json; all indexed addresses must have matching assignments in both sources. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://www.google.com/maps/d/embed?mid=1ya-IQ_945dNdQ5AzwCvRdrrHLg1HT3w&ehbc=2E312F",
+    "method": "Numeric comparison of Registrar trustee areas with the current district-linked Google Map export. See fullerton-map-comparison.json; all indexed addresses must have matching assignments in both sources.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0614730",
+      "CDCode": "3066506",
+      "CDSCode": "30665060000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Fullerton Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "PK",
+      "GradeHigh": "08",
+      "GradeLowCe": "KG",
+      "GradeHighC": "08",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 10864,
+      "EnrollChar": 0,
+      "EnrollNonC": 10864,
+      "AAcount": 118,
+      "AApct": 1.1,
+      "AIcount": 34,
+      "AIpct": 0.3,
+      "AScount": 2663,
+      "ASpct": 24.5,
+      "FIcount": 271,
+      "FIpct": 2.5,
+      "HIcount": 5563,
+      "HIpct": 51.2,
+      "PIcount": 18,
+      "PIpct": 0.2,
+      "WHcount": 1615,
+      "WHpct": 14.9,
+      "MRcount": 582,
+      "MRpct": 5.4,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 1712,
+      "ELpct": 15.8,
+      "FOScount": 47,
+      "FOSpct": 0.4,
+      "HOMcount": 165,
+      "HOMpct": 1.5,
+      "MIGcount": 2,
+      "MIGpct": 0.0,
+      "SWDcount": 1537,
+      "SWDpct": 14.1,
+      "SEDcount": 6095,
+      "SEDpct": 56.1,
+      "DistrctAre": 19.926457529,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false,
+    "districtComparison": [
+      {
+        "district": "1",
+        "overlapPercent": 98.47481826946887,
+        "symmetricDifferenceM2": 113281.253496077
+      },
+      {
+        "district": "2",
+        "overlapPercent": 99.58614253131113,
+        "symmetricDifferenceM2": 55332.459165777786
+      },
+      {
+        "district": "3",
+        "overlapPercent": 99.56127606375375,
+        "symmetricDifferenceM2": 58974.65911468823
+      },
+      {
+        "district": "4",
+        "overlapPercent": 99.09305975905136,
+        "symmetricDifferenceM2": 80347.6256255073
+      },
+      {
+        "district": "5",
+        "overlapPercent": 99.05099417352706,
+        "symmetricDifferenceM2": 82764.45665557434
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "2701 E Chapman Ave Ste 206",
+      "city": "Fullerton",
+      "lon": -117.8820254,
+      "lat": 33.8744451,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1239 Evergreen Ave",
+      "city": "Fullerton",
+      "lon": -117.904392,
+      "lat": 33.9068205,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit H",
+      "city": "Fullerton",
+      "lon": -117.9807392,
+      "lat": 33.8686022,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit I",
+      "city": "Fullerton",
+      "lon": -117.9809509,
+      "lat": 33.8685423,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 202E",
+      "city": "Fullerton",
+      "lon": -117.881946,
+      "lat": 33.8745409,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4119 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815105,
+      "lat": 33.8688279,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1001 W Orangethorpe Ave",
+      "city": "Fullerton",
+      "lon": -117.9422038,
+      "lat": 33.859509,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4121 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815675,
+      "lat": 33.8686187,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4110 Carol Dr Apt A3",
+      "city": "Fullerton",
+      "lon": -117.9809013,
+      "lat": 33.8682865,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4125 Carol Dr Apt 1",
+      "city": "Fullerton",
+      "lon": -117.9808375,
+      "lat": 33.8686796,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4125 Carol Dr Apt 4",
+      "city": "Fullerton",
+      "lon": -117.980866,
+      "lat": 33.8687213,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 109",
+      "city": "Fullerton",
+      "lon": -117.8824171,
+      "lat": 33.8745355,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 207",
+      "city": "Fullerton",
+      "lon": -117.8813139,
+      "lat": 33.8745165,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 212",
+      "city": "Fullerton",
+      "lon": -117.8813486,
+      "lat": 33.8745821,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 110",
+      "city": "Fullerton",
+      "lon": -117.8813449,
+      "lat": 33.8744532,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 214",
+      "city": "Fullerton",
+      "lon": -117.8820346,
+      "lat": 33.8745632,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 109",
+      "city": "Fullerton",
+      "lon": -117.8814298,
+      "lat": 33.8744514,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4100 W Commonwealth Ave Apt 100",
+      "city": "Fullerton",
+      "lon": -117.9808728,
+      "lat": 33.8697145,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4133 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9817175,
+      "lat": 33.8688089,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4140 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9818561,
+      "lat": 33.8678727,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1462 Manhattan Ave",
+      "city": "Fullerton",
+      "lon": -117.9014559,
+      "lat": 33.8552845,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit B",
+      "city": "Fullerton",
+      "lon": -117.9810043,
+      "lat": 33.8686006,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3018 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9050398,
+      "lat": 33.9068293,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4119 W Valencia Dr",
+      "city": "Fullerton",
+      "lon": -117.9811241,
+      "lat": 33.8666359,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 203",
+      "city": "Fullerton",
+      "lon": -117.8829427,
+      "lat": 33.8745161,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 209",
+      "city": "Fullerton",
+      "lon": -117.8815081,
+      "lat": 33.8745823,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 203",
+      "city": "Fullerton",
+      "lon": -117.8824718,
+      "lat": 33.8745393,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 104",
+      "city": "Fullerton",
+      "lon": -117.8825211,
+      "lat": 33.874459,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 106",
+      "city": "Fullerton",
+      "lon": -117.8827884,
+      "lat": 33.8744764,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 201B",
+      "city": "Fullerton",
+      "lon": -117.8819845,
+      "lat": 33.8745539,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4116 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9810385,
+      "lat": 33.8680613,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4130 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9817551,
+      "lat": 33.8682115,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4134 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9817263,
+      "lat": 33.8680476,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4114 Carol Dr Apt A6",
+      "city": "Fullerton",
+      "lon": -117.9810508,
+      "lat": 33.8679245,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit E",
+      "city": "Fullerton",
+      "lon": -117.9808604,
+      "lat": 33.8686004,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit A",
+      "city": "Fullerton",
+      "lon": -117.9811749,
+      "lat": 33.8685436,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit F",
+      "city": "Fullerton",
+      "lon": -117.9810285,
+      "lat": 33.8685427,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1047 W Orangethorpe Ave",
+      "city": "Fullerton",
+      "lon": -117.9430045,
+      "lat": 33.8595025,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 110",
+      "city": "Fullerton",
+      "lon": -117.8829867,
+      "lat": 33.8744568,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 102",
+      "city": "Fullerton",
+      "lon": -117.8823294,
+      "lat": 33.8744458,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 110",
+      "city": "Fullerton",
+      "lon": -117.8823123,
+      "lat": 33.8745243,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 201A",
+      "city": "Fullerton",
+      "lon": -117.8820447,
+      "lat": 33.8745396,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 102C",
+      "city": "Fullerton",
+      "lon": -117.8815131,
+      "lat": 33.8745146,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 204",
+      "city": "Fullerton",
+      "lon": -117.8813803,
+      "lat": 33.8745158,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 210",
+      "city": "Fullerton",
+      "lon": -117.88143,
+      "lat": 33.874592,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 214",
+      "city": "Fullerton",
+      "lon": -117.8817948,
+      "lat": 33.8745722,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4108 W Commonwealth Ave Ste C",
+      "city": "Fullerton",
+      "lon": -117.9810911,
+      "lat": 33.869791,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 108",
+      "city": "Fullerton",
+      "lon": -117.9815393,
+      "lat": 33.869787,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 211",
+      "city": "Fullerton",
+      "lon": -117.9814996,
+      "lat": 33.8697878,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4116 Carol Dr Apt 1",
+      "city": "Fullerton",
+      "lon": -117.9810659,
+      "lat": 33.8682845,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3030 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9049971,
+      "lat": 33.9070041,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3016 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.905093,
+      "lat": 33.9068144,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3091 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9061906,
+      "lat": 33.9067811,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9808305,
+      "lat": 33.8691542,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4135 W Valencia Dr",
+      "city": "Fullerton",
+      "lon": -117.9811471,
+      "lat": 33.867379,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4127 W Valencia Dr",
+      "city": "Fullerton",
+      "lon": -117.9810329,
+      "lat": 33.8669949,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4116 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.981107,
+      "lat": 33.8682844,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 102A",
+      "city": "Fullerton",
+      "lon": -117.8817787,
+      "lat": 33.874512,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 107",
+      "city": "Fullerton",
+      "lon": -117.8816865,
+      "lat": 33.8744459,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 112",
+      "city": "Fullerton",
+      "lon": -117.8821822,
+      "lat": 33.8745186,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 111",
+      "city": "Fullerton",
+      "lon": -117.8816459,
+      "lat": 33.8745133,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 201",
+      "city": "Fullerton",
+      "lon": -117.8815795,
+      "lat": 33.8745139,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 108",
+      "city": "Fullerton",
+      "lon": -117.8824737,
+      "lat": 33.8745091,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 204",
+      "city": "Fullerton",
+      "lon": -117.8828349,
+      "lat": 33.8745166,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 107",
+      "city": "Fullerton",
+      "lon": -117.8819919,
+      "lat": 33.874445,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 106",
+      "city": "Fullerton",
+      "lon": -117.8821002,
+      "lat": 33.8745076,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 212",
+      "city": "Fullerton",
+      "lon": -117.9813298,
+      "lat": 33.86959,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4100 W Commonwealth Ave Apt 111",
+      "city": "Fullerton",
+      "lon": -117.9807869,
+      "lat": 33.8697169,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4129 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815626,
+      "lat": 33.8689528,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4126 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815331,
+      "lat": 33.8687439,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4124 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815116,
+      "lat": 33.8682221,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1458 Manhattan Ave",
+      "city": "Fullerton",
+      "lon": -117.9011252,
+      "lat": 33.8554004,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4114 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9810212,
+      "lat": 33.8676869,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4148 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9817463,
+      "lat": 33.8677361,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4108 Carol Dr Apt A2",
+      "city": "Fullerton",
+      "lon": -117.9807991,
+      "lat": 33.8682922,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4110 Carol Dr Apt A5",
+      "city": "Fullerton",
+      "lon": -117.9809366,
+      "lat": 33.8682869,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4116 Carol Dr Apt A9",
+      "city": "Fullerton",
+      "lon": -117.9810156,
+      "lat": 33.8682853,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4125 Carol Dr Apt 2",
+      "city": "Fullerton",
+      "lon": -117.9808151,
+      "lat": 33.8686791,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4125 Carol Dr Apt 5",
+      "city": "Fullerton",
+      "lon": -117.9808675,
+      "lat": 33.8686812,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit C",
+      "city": "Fullerton",
+      "lon": -117.9809677,
+      "lat": 33.8686004,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit J",
+      "city": "Fullerton",
+      "lon": -117.9811824,
+      "lat": 33.8685991,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit C",
+      "city": "Fullerton",
+      "lon": -117.9811183,
+      "lat": 33.8685429,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit D",
+      "city": "Fullerton",
+      "lon": -117.9810895,
+      "lat": 33.8685433,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit G",
+      "city": "Fullerton",
+      "lon": -117.9810015,
+      "lat": 33.8685431,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit J",
+      "city": "Fullerton",
+      "lon": -117.9809213,
+      "lat": 33.8685413,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4100 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9807624,
+      "lat": 33.8695662,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4135 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.982035,
+      "lat": 33.868532,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 100",
+      "city": "Fullerton",
+      "lon": -117.8831915,
+      "lat": 33.8744434,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 202",
+      "city": "Fullerton",
+      "lon": -117.8814467,
+      "lat": 33.8745152,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 100",
+      "city": "Fullerton",
+      "lon": -117.9816299,
+      "lat": 33.8697861,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 104",
+      "city": "Fullerton",
+      "lon": -117.9815872,
+      "lat": 33.8697876,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 208",
+      "city": "Fullerton",
+      "lon": -117.9814046,
+      "lat": 33.8695878,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3087 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9062969,
+      "lat": 33.9068231,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4110 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9808533,
+      "lat": 33.8679199,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4114 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9811445,
+      "lat": 33.8679242,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4151 W Valencia Dr",
+      "city": "Fullerton",
+      "lon": -117.9818065,
+      "lat": 33.8673874,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 202",
+      "city": "Fullerton",
+      "lon": -117.8823717,
+      "lat": 33.8745739,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 100A",
+      "city": "Fullerton",
+      "lon": -117.882634,
+      "lat": 33.8744509,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 107",
+      "city": "Fullerton",
+      "lon": -117.8826686,
+      "lat": 33.8744838,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 104",
+      "city": "Fullerton",
+      "lon": -117.8822567,
+      "lat": 33.8744412,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 201",
+      "city": "Fullerton",
+      "lon": -117.8822498,
+      "lat": 33.8745639,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 102B",
+      "city": "Fullerton",
+      "lon": -117.8817123,
+      "lat": 33.8745127,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 101",
+      "city": "Fullerton",
+      "lon": -117.8830527,
+      "lat": 33.8744729,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 106",
+      "city": "Fullerton",
+      "lon": -117.8817282,
+      "lat": 33.8744466,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave",
+      "city": "Fullerton",
+      "lon": -117.8832008,
+      "lat": 33.8744769,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 106",
+      "city": "Fullerton",
+      "lon": -117.9812965,
+      "lat": 33.8695902,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4100 W Commonwealth Ave Apt 200",
+      "city": "Fullerton",
+      "lon": -117.980831,
+      "lat": 33.8697164,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4123 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9814937,
+      "lat": 33.8686877,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4160 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9820684,
+      "lat": 33.8680092,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4110 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9807982,
+      "lat": 33.867768,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4110 Carol Dr Apt A4",
+      "city": "Fullerton",
+      "lon": -117.9809671,
+      "lat": 33.8682841,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4114 Carol Dr Apt A7",
+      "city": "Fullerton",
+      "lon": -117.9810152,
+      "lat": 33.867925,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4114 Carol Dr Apt 8",
+      "city": "Fullerton",
+      "lon": -117.9810855,
+      "lat": 33.8679246,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit A",
+      "city": "Fullerton",
+      "lon": -117.9810371,
+      "lat": 33.8686002,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit D",
+      "city": "Fullerton",
+      "lon": -117.9809304,
+      "lat": 33.8685997,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit G",
+      "city": "Fullerton",
+      "lon": -117.9807781,
+      "lat": 33.8686011,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit I",
+      "city": "Fullerton",
+      "lon": -117.9811519,
+      "lat": 33.8686009,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit B",
+      "city": "Fullerton",
+      "lon": -117.9811488,
+      "lat": 33.868544,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4131 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9818056,
+      "lat": 33.8685923,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4130 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9819263,
+      "lat": 33.8697802,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4108 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9810426,
+      "lat": 33.8695687,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9814567,
+      "lat": 33.8697867,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3020 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.905289,
+      "lat": 33.9068596,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4128 W Commonwealth Ave Ste 207",
+      "city": "Fullerton",
+      "lon": -117.9813682,
+      "lat": 33.8695895,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1460 Manhattan Ave",
+      "city": "Fullerton",
+      "lon": -117.9020543,
+      "lat": 33.8553153,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 209",
+      "city": "Fullerton",
+      "lon": -117.88274,
+      "lat": 33.8744629,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 105",
+      "city": "Fullerton",
+      "lon": -117.8821643,
+      "lat": 33.8744421,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 108",
+      "city": "Fullerton",
+      "lon": -117.8815207,
+      "lat": 33.8744471,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 206",
+      "city": "Fullerton",
+      "lon": -117.8817306,
+      "lat": 33.874563,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 211",
+      "city": "Fullerton",
+      "lon": -117.8814125,
+      "lat": 33.8745701,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3022 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9050501,
+      "lat": 33.9069337,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1468 Manhattan Ave",
+      "city": "Fullerton",
+      "lon": -117.9021726,
+      "lat": 33.8547635,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3085 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9065429,
+      "lat": 33.90691,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 W Commonwealth Ave",
+      "city": "Fullerton",
+      "lon": -117.9810728,
+      "lat": 33.8691537,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4143 W Valencia Dr",
+      "city": "Fullerton",
+      "lon": -117.9818087,
+      "lat": 33.8666296,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 111",
+      "city": "Fullerton",
+      "lon": -117.8830504,
+      "lat": 33.8745156,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 216",
+      "city": "Fullerton",
+      "lon": -117.8827272,
+      "lat": 33.8745172,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave Ste 101",
+      "city": "Fullerton",
+      "lon": -117.8824143,
+      "lat": 33.8744431,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave",
+      "city": "Fullerton",
+      "lon": -117.8817522,
+      "lat": 33.8744475,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2751 E Chapman Ave Ste 205",
+      "city": "Fullerton",
+      "lon": -117.8817973,
+      "lat": 33.8745384,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2651 E Chapman Ave Ste 105",
+      "city": "Fullerton",
+      "lon": -117.8829189,
+      "lat": 33.8744835,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "2701 E Chapman Ave",
+      "city": "Fullerton",
+      "lon": -117.8824406,
+      "lat": 33.874491,
+      "district": "4",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4108 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9808522,
+      "lat": 33.8682915,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "3026 Brea Blvd",
+      "city": "Fullerton",
+      "lon": -117.9049923,
+      "lat": 33.9068753,
+      "district": "3",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4127 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815674,
+      "lat": 33.8688277,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4144 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9815342,
+      "lat": 33.8679292,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4108 Carol Dr Apt A1",
+      "city": "Fullerton",
+      "lon": -117.9808292,
+      "lat": 33.8682918,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4116 Carol Dr Apt 10",
+      "city": "Fullerton",
+      "lon": -117.9810412,
+      "lat": 33.8682854,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4125 Carol Dr Apt 3",
+      "city": "Fullerton",
+      "lon": -117.9807827,
+      "lat": 33.8686779,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4109 Carol Dr Unit F",
+      "city": "Fullerton",
+      "lon": -117.9808219,
+      "lat": 33.8685992,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit E",
+      "city": "Fullerton",
+      "lon": -117.9810555,
+      "lat": 33.8685424,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4111 Carol Dr Unit H",
+      "city": "Fullerton",
+      "lon": -117.9809762,
+      "lat": 33.8685427,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4117 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9813005,
+      "lat": 33.8686015,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "4118 Carol Dr",
+      "city": "Fullerton",
+      "lon": -117.9813191,
+      "lat": 33.8683165,
+      "district": "1",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    },
+    {
+      "label": "1464 Manhattan Ave",
+      "city": "Fullerton",
+      "lon": -117.9020523,
+      "lat": 33.855211,
+      "district": "5",
+      "reason": "Different assignment or missing from district-linked Google Map"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 40077,
+    "byDistrict": {
+      "1": 6994,
+      "5": 7977,
+      "3": 9206,
+      "2": 8397,
+      "4": 7503
+    },
+    "exclusions": {
+      "agencyMapDisagreement": 155,
+      "deduplicated": 0
+    },
+    "sha256": "0d4e028fed95ea1de42862587b19bacb0016c70bf6a16af3cd2d2abb860d8ff4",
+    "samples": [
+      {
+        "label": "1403 N Buckingham St",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.9743468,
+        "lat": 33.8546346,
+        "district": "1",
+        "id": "3c2157c4506e682c776c"
+      },
+      {
+        "label": "100 Buena Vista Dr",
+        "city": "Fullerton",
+        "zip": "92833",
+        "lon": -117.9429199,
+        "lat": 33.8754443,
+        "district": "2",
+        "id": "cc358d8dbdf8598b7924"
+      },
+      {
+        "label": "100 Avalon Dr",
+        "city": "Fullerton",
+        "zip": "92835",
+        "lon": -117.9209392,
+        "lat": 33.8893709,
+        "district": "3",
+        "id": "fd15dc026a1e735628e2"
+      },
+      {
+        "label": "100 E Commonwealth Ave",
+        "city": "Fullerton",
+        "zip": "92832",
+        "lon": -117.9231149,
+        "lat": 33.8705181,
+        "district": "4",
+        "id": "34f18b764d32004296a4"
+      },
+      {
+        "label": "1 Magnolia Via",
+        "city": "Fullerton",
+        "zip": "92801",
+        "lon": -117.9127866,
+        "lat": 33.8637985,
+        "district": "5",
+        "id": "98932517bbefd29665cb"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "fullerton-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/fullerton-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1745836284/fullertonsdorg/l6qyzmlb2qtc5lqfyjsq/header-district-logo.png",
+      "sourceSize": [
+        902,
+        777
+      ]
+    },
+    {
+      "agency": "fullerton-school-district",
+      "id": "miguel-alvarez",
+      "path": "/portraits/fullerton-school-district/miguel-alvarez.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1761842913/fullertonsdorg/nj29iqgvxua2odaocndt/MiguelAlvarez180x225TrusteeArea1.png",
+      "sourceSize": [
+        180,
+        225
+      ]
+    },
+    {
+      "agency": "fullerton-school-district",
+      "id": "james-cho",
+      "path": "/portraits/fullerton-school-district/james-cho.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1750103301/fullertonsdorg/xfmgfni3fgkrdli0lq4m/JamesCho180x225.jpg",
+      "sourceSize": [
+        180,
+        225
+      ]
+    },
+    {
+      "agency": "fullerton-school-district",
+      "id": "amy-choi-won",
+      "path": "/portraits/fullerton-school-district/amy-choi-won.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/5c54abddc46f6d6412c6732c/840a7d33-b7e0-48c9-b0f6-44581b0ed110/Amy.jpg",
+      "sourceSize": [
+        2500,
+        3333
+      ]
+    },
+    {
+      "agency": "fullerton-school-district",
+      "id": "ruthi-hanchett",
+      "path": "/portraits/fullerton-school-district/ruthi-hanchett.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1750102910/fullertonsdorg/qv3od0frbfe5fay92vfr/RuthiHanchett180X225.jpg",
+      "sourceSize": [
+        180,
+        225
+      ]
+    },
+    {
+      "agency": "fullerton-school-district",
+      "id": "vanesa-estrella",
+      "path": "/portraits/fullerton-school-district/vanesa-estrella.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1750103437/fullertonsdorg/yomn4nhepa3jpid9hj5r/VanesaEstrella180x225.jpg",
+      "sourceSize": [
+        180,
+        225
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+    "Add individual district email addresses and expanded biographies when supplied; the verified superintendent’s office contact is available.",
+    "Replace Amy Choi-Won’s Fullerton Collaborative portrait with an approved current district headshot.",
+    "155 public county address points disagree with the district-linked Google Map. These are excluded until the district confirms the current boundary assignment."
+  ],
+  "incomingPortraitSource": "https://www.fullertoncollaborative.org/board",
+  "portraitCredit": "District-published portraits; incoming Amy Choi-Won has a temporary portrait from the Fullerton Collaborative board page."
+}

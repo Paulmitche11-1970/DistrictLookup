@@ -1079,5 +1079,97 @@
     "previewDirectory": "/design-previews/cypress-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "huntington-beach-city-school-district",
+    "name": "Huntington Beach City School District",
+    "shortName": "Huntington Beach City Schools",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/huntington-beach-city-school-district",
+    "bounds": [
+      -118.08996370563936,
+      33.61929178061733,
+      -117.93616014982126,
+      33.7363826699107
+    ],
+    "logo": "/branding/agencies/huntington-beach-city-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "18000 Pacific Coast Hwy",
+    "addressNote": "Search addresses within Huntington Beach City Schools boundaries.",
+    "previewDirectory": "/design-previews/huntington-beach-city-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "irvine-unified-school-district",
+    "name": "Irvine Unified School District",
+    "shortName": "Irvine Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/irvine-unified-school-district",
+    "bounds": [
+      -117.871504734,
+      33.59166345200003,
+      -117.65071885299999,
+      33.764895029000066
+    ],
+    "logo": "/branding/agencies/irvine-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Alderberry",
+    "addressNote": "Search addresses within Irvine Unified boundaries.",
+    "previewDirectory": "/design-previews/irvine-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "fullerton-school-district",
+    "name": "Fullerton School District",
+    "shortName": "Fullerton School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/fullerton-school-district",
+    "bounds": [
+      -117.99222464015796,
+      33.84413027896674,
+      -117.87017438355826,
+      33.927398611025794
+    ],
+    "logo": "/branding/agencies/fullerton-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1403 N Buckingham St",
+    "addressNote": "Search addresses within Fullerton School District boundaries.",
+    "previewDirectory": "/design-previews/fullerton-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "ocean-view-school-district",
+    "name": "Ocean View School District",
+    "shortName": "Ocean View School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/ocean-view-school-district",
+    "bounds": [
+      -118.08531978392973,
+      33.6835666674989,
+      -117.95711828377765,
+      33.749849614671284
+    ],
+    "logo": "/branding/agencies/ocean-view-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "16851 Nichols St",
+    "addressNote": "Search addresses within Ocean View School District boundaries.",
+    "previewDirectory": "/design-previews/ocean-view-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

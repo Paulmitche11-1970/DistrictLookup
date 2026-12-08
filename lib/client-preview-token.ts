@@ -53,6 +53,10 @@ const prefixes: Record<string, string> = {
   tustin: 'TUSTIN',
   'anaheim-elementary-school-district': 'AESD',
   'cypress-school-district': 'CYPSD',
+  'huntington-beach-city-school-district': 'HBCSD',
+  'irvine-unified-school-district': 'IUSD',
+  'fullerton-school-district': 'FSD',
+  'ocean-view-school-district': 'OVSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

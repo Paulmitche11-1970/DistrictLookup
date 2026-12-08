@@ -6551,11 +6551,11 @@
       "name": "Fullerton School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Elementary_School_Subdistrict.zip",
       "shapefile": "OC Elementary_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Numeric comparison of Registrar trustee areas with the current district-linked Google Map export. See fullerton-map-comparison.json; all indexed addresses must have matching assignments in both sources. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -6567,10 +6567,15 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Add individual district email addresses and expanded biographies when supplied; the verified superintendent’s office contact is available.",
+        "Replace Amy Choi-Won’s Fullerton Collaborative portrait with an approved current district headshot.",
+        "155 public county address points disagree with the district-linked Google Map. These are excluded until the district confirms the current boundary assignment."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -6615,11 +6620,11 @@
       "name": "Huntington Beach City School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Elementary_School_Subdistrict.zip",
       "shapefile": "OC Elementary_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -6631,10 +6636,12 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -6859,11 +6866,11 @@
       "name": "Ocean View School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Elementary_School_Subdistrict.zip",
       "shapefile": "OC Elementary_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -6875,10 +6882,15 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Obtain Jackie Kimble’s approved portrait, biography and district email address.",
+        "Confirm installation of the incoming board; retain Gina Clayton-Tarvin and Keri Gorsage as at-large representatives through 2028.",
+        "Three public county address points fall outside the CDE service-area footprint and are excluded pending exterior review."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -7485,11 +7497,11 @@
       "name": "Irvine Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Unified_School_Subdistrict.zip",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -7501,11 +7513,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "CDE service-area screening found 0.062 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "105 public county address points fall outside the CDE service-area footprint; they are excluded until the exterior discrepancy is reconciled."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7515,8 +7529,8 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "6e7443f56ea7882c731090143c827d5148890155f3fea92942c1d86c1fc79282",
-      "compressedBytes": 51784,
+      "mapSha256": "72e98919a197ad219c4503b4063889ac381aee25ec85c49472cbab0f7c5fcfb0",
+      "compressedBytes": 51789,
       "bounds": [
         -117.861504734,
         33.601663452000025,

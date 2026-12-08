@@ -1,0 +1,255 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.ovsd.org/boardoftrustees/meet-your-board-of-trustees",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. The district confirms areas 2, 4 and 5 first elect in 2026; areas 1 and 3 start in 2028. Jennifer Rank won area 5. Spotlight Schools identifies Jackie Kimble (2) and Patricia Singer (4) as unopposed. Continuing trustees Gina Clayton-Tarvin and Keri Gorsage retain at-large representation through 2028 and must not be assigned to a geographic trustee area.",
+  "profileSources": [
+    {
+      "name": "Jackie Kimble",
+      "url": "https://www.spotlightschools.com/election2026/"
+    },
+    {
+      "name": "Patricia Singer",
+      "url": "https://www.ovsd.org/boardoftrustees/meet-your-board-of-trustees/about-patricia-singer"
+    },
+    {
+      "name": "Jennifer Rank",
+      "url": "https://www.ovsd.org/boardoftrustees/meet-your-board-of-trustees/jennifer-rank"
+    },
+    {
+      "name": "Gina Clayton-Tarvin",
+      "url": "https://www.ovsd.org/boardoftrustees/meet-your-board-of-trustees/about-gina-clayton-tarvin"
+    },
+    {
+      "name": "Keri Gorsage",
+      "url": "https://www.ovsd.org/boardoftrustees/meet-your-board-of-trustees/about-norm-westwell"
+    }
+  ],
+  "contactSource": "https://www.ovsd.org/ourdistrict/superintendent-executive-cabinet",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1783027928/ovsdorg/gdj7xmxkscu3tbkgzqxc/Screenshot2026-07-02at23139PM.png",
+  "boundaryPage": "https://www.ovsd.org/boardoftrustees/board-member-election",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1783027928/ovsdorg/gdj7xmxkscu3tbkgzqxc/Screenshot2026-07-02at23139PM.png",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0628140",
+      "CDCode": "3066613",
+      "CDSCode": "30666130000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Ocean View",
+      "DistrictTy": "Elementary",
+      "GradeLow": "PK",
+      "GradeHigh": "08",
+      "GradeLowCe": "KG",
+      "GradeHighC": "08",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 6522,
+      "EnrollChar": 0,
+      "EnrollNonC": 6522,
+      "AAcount": 77,
+      "AApct": 1.2,
+      "AIcount": 12,
+      "AIpct": 0.2,
+      "AScount": 904,
+      "ASpct": 13.9,
+      "FIcount": 60,
+      "FIpct": 0.9,
+      "HIcount": 2773,
+      "HIpct": 42.5,
+      "PIcount": 26,
+      "PIpct": 0.4,
+      "WHcount": 2069,
+      "WHpct": 31.7,
+      "MRcount": 507,
+      "MRpct": 7.8,
+      "NRcount": 94,
+      "NRpct": 1.4,
+      "ELcount": 1057,
+      "ELpct": 16.2,
+      "FOScount": 19,
+      "FOSpct": 0.3,
+      "HOMcount": 442,
+      "HOMpct": 6.8,
+      "MIGcount": 1,
+      "MIGpct": 0.0,
+      "SWDcount": 970,
+      "SWDpct": 14.9,
+      "SEDcount": 3699,
+      "SEDpct": 56.7,
+      "DistrctAre": 13.4921552124,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "7522 Appleby Dr",
+      "city": "Huntington Beach",
+      "lon": -117.9970422,
+      "lat": 33.6939506,
+      "district": "1"
+    },
+    {
+      "label": "7512 Appleby Dr",
+      "city": "Huntington Beach",
+      "lon": -117.9971994,
+      "lat": 33.6940112,
+      "district": "1"
+    },
+    {
+      "label": "7532 Appleby Dr",
+      "city": "Huntington Beach",
+      "lon": -117.9968477,
+      "lat": 33.6939969,
+      "district": "1"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 29807,
+    "byDistrict": {
+      "3": 6505,
+      "2": 5023,
+      "4": 5488,
+      "5": 6695,
+      "1": 6096
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 3,
+      "invalidLabel": 2,
+      "deduplicated": 0
+    },
+    "sha256": "4821115b90373f286d1ec710210554e75d09bdcbe918a362a358580bcbad5e50",
+    "samples": [
+      {
+        "label": "16851 Nichols St",
+        "city": "Huntington Beach",
+        "zip": "92647",
+        "lon": -117.9961258,
+        "lat": 33.7172949,
+        "district": "1",
+        "id": "d0420514fa5b4b5d21be"
+      },
+      {
+        "label": "16042 Magnolia St",
+        "city": "Fountain Valley",
+        "zip": "92708",
+        "lon": -117.9718453,
+        "lat": 33.7296075,
+        "district": "2",
+        "id": "bcf96be0003accc158af"
+      },
+      {
+        "label": "17783 Graham St",
+        "city": "Bolsa Chica",
+        "zip": "92649",
+        "lon": -118.0348127,
+        "lat": 33.7035598,
+        "district": "3",
+        "id": "3448f94831901ee9f6ff"
+      },
+      {
+        "label": "15302 Cambay Ln",
+        "city": "Huntington Beach",
+        "zip": "92649",
+        "lon": -118.0377242,
+        "lat": 33.7397473,
+        "district": "4",
+        "id": "ea3bca052b0ae0968e61"
+      },
+      {
+        "label": "16001 Aria Cir",
+        "city": "Huntington Beach",
+        "zip": "92649",
+        "lon": -118.0491726,
+        "lat": 33.7296282,
+        "district": "5",
+        "id": "35eaa607bcefc7f7a68b"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "ocean-view-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/ocean-view-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1711402603/ovsdorg/xcpkrbjj0oyqkwuefion/OVSD_district-logo_final.png",
+      "sourceSize": [
+        219,
+        294
+      ]
+    },
+    {
+      "agency": "ocean-view-school-district",
+      "id": "patricia-singer",
+      "path": "/portraits/ocean-view-school-district/patricia-singer.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1713871420/ovsdorg/d5qfpl1mighyzmfelnh5/patriciasinger-headshot2018.jpg",
+      "sourceSize": [
+        150,
+        210
+      ]
+    },
+    {
+      "agency": "ocean-view-school-district",
+      "id": "jennifer-rank",
+      "path": "/portraits/ocean-view-school-district/jennifer-rank.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1788382005/ovsdorg/bowetkqc61d3somzfwbd/Rank-Jennifer.jpg",
+      "sourceSize": [
+        1735,
+        2168
+      ]
+    },
+    {
+      "agency": "ocean-view-school-district",
+      "id": "gina-clayton-tarvin",
+      "path": "/portraits/ocean-view-school-district/gina-clayton-tarvin.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1713871414/ovsdorg/ksxffvdqylpdqfwk7lns/ovsd_ginaclayton_2017-18.jpg",
+      "sourceSize": [
+        150,
+        188
+      ]
+    },
+    {
+      "agency": "ocean-view-school-district",
+      "id": "keri-gorsage",
+      "path": "/portraits/ocean-view-school-district/keri-gorsage.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1737505185/ovsdorg/zchynwerxadgg6z0euw3/Gorsagephoto.jpg",
+      "sourceSize": [
+        1920,
+        2670
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+    "Obtain Jackie Kimble’s approved portrait, biography and district email address.",
+    "Confirm installation of the incoming board; retain Gina Clayton-Tarvin and Keri Gorsage as at-large representatives through 2028.",
+    "Three public county address points fall outside the CDE service-area footprint and are excluded pending exterior review."
+  ],
+  "portraitCredit": "District-published board member portraits. Jackie Kimble portrait pending."
+}
