@@ -93,6 +93,10 @@ const prefixes: Record<string, string> = {
   'san-marcos': 'SANMARCOS',
   'encinitas': 'ENCINITAS',
   'santee': 'SANTEE',
+  'carlsbad': 'CARLSBAD',
+  'escondido': 'ESCONDIDO',
+  'oceanside': 'OCEANSIDE',
+  'el-cajon': 'ELCAJON',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

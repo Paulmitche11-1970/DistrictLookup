@@ -1,0 +1,263 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.carlsbadca.gov/city-hall/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results reelect Mayor Keith Blackburn and Councilmembers Melanie Burkholder and Priya Bhat-Patel through 2030. Kevin Shin and Teresa Acosta continue through 2028. All five direct city emails are published in city records.",
+  "profileSources": [
+    {
+      "name": "Keith Blackburn",
+      "url": "https://www.carlsbadca.gov/city-hall/city-council/mayor-keith-blackburn"
+    },
+    {
+      "name": "Melanie Burkholder",
+      "url": "https://www.carlsbadca.gov/city-hall/city-council/council-member-melanie-burkholder"
+    },
+    {
+      "name": "Kevin Shin",
+      "url": "https://www.kevinshinforcarlsbad.com/about"
+    },
+    {
+      "name": "Dr. Priya Bhat-Patel",
+      "url": "https://www.carlsbadca.gov/city-hall/city-council/mayor-pro-tem-priya-bhat-patel"
+    },
+    {
+      "name": "Teresa Acosta",
+      "url": "https://www.carlsbadca.gov/city-hall/city-council/council-member-teresa-acosta"
+    }
+  ],
+  "contactSource": "https://www.carlsbadca.gov/departments",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.carlsbadca.gov/city-hall/city-council/city-council-districts/redistricting",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current regional council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The selected map visually matches Figure A of the city’s March 22, 2022 ordinance packet, which applies to all districts from 2024 onward. The older transitional Figure B is not used. 2 addresses conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Full NG911 street components, including premodifiers, pretypes and separators, are retained.",
+    "acceptedCount": 40509,
+    "byDistrict": {
+      "3": 11062,
+      "2": 9508,
+      "1": 9360,
+      "4": 10579
+    },
+    "bySource": {
+      "sandag-ng911": 40509
+    },
+    "exclusions": {
+      "invalidLabel": 8364,
+      "boundarySourceDisagreement": 2,
+      "deduplicated": 4180,
+      "conflictingDuplicate": 30245
+    },
+    "sha256": "1909cda305fd85ae2b9d77f6b7f7c7b597a5933107cce97363fa86f5b32ef09b",
+    "samples": [
+      {
+        "label": "1000 Chinquapin Avenue",
+        "city": "Carlsbad",
+        "zip": "92008",
+        "lon": -117.3348357,
+        "lat": 33.1511,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "6b4396cfde11bcb3cc21"
+      },
+      {
+        "label": "1 Legoland Drive",
+        "city": "Carlsbad",
+        "zip": "92008",
+        "lon": -117.3110966,
+        "lat": 33.1262199,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "4a4a0ae8682389327272"
+      },
+      {
+        "label": "1 Greenview Drive",
+        "city": "Carlsbad",
+        "zip": "92009",
+        "lon": -117.2605183,
+        "lat": 33.0932418,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "67f90c22950ca193ed78"
+      },
+      {
+        "label": "1000 Merganser Lane",
+        "city": "Carlsbad",
+        "zip": "92011",
+        "lon": -117.2974321,
+        "lat": 33.097404,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "2ba90e7d708b771d6e74"
+      }
+    ],
+    "crossCountySamples": [],
+    "duplicateReview": "The large conflictingDuplicate record count is concentrated in repeated timeshare/resort records, not that many unique residential addresses. Ambiguous groups remain excluded; no arbitrary point is selected."
+  },
+  "addressDisagreements": [
+    {
+      "label": "467 La Costa Avenue",
+      "city": "Carlsbad",
+      "zip": "92011",
+      "lon": -117.3089788,
+      "lat": 33.0835095,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    },
+    {
+      "label": "1878 Haymarket Road",
+      "city": "Encinitas",
+      "zip": "92024",
+      "lon": -117.3100807,
+      "lat": 33.081868,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9991987218736914,
+        "hausdorffM": 1.237598267311179,
+        "differenceM2": 12344.802958253244
+      },
+      {
+        "district": "2",
+        "iou": 0.9992651792492852,
+        "hausdorffM": 1.2374228012154256,
+        "differenceM2": 31282.26098976321
+      },
+      {
+        "district": "3",
+        "iou": 0.9987298787829063,
+        "hausdorffM": 1.2372765236662222,
+        "differenceM2": 25865.757307874122
+      },
+      {
+        "district": "4",
+        "iou": 0.9987782648360347,
+        "hausdorffM": 1.2371471689927929,
+        "differenceM2": 27998.662776650257
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9862566826379794,
+        "differenceM2": 212260.68685068956
+      },
+      {
+        "district": "2",
+        "iou": 0.9908914052732363,
+        "differenceM2": 390017.6372948129
+      },
+      {
+        "district": "3",
+        "iou": 0.9945746006787145,
+        "differenceM2": 110816.89516006975
+      },
+      {
+        "district": "4",
+        "iou": 0.9879838202532492,
+        "differenceM2": 276789.55920948146
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "carlsbad",
+      "id": "keith-blackburn",
+      "path": "/portraits/carlsbad/keith-blackburn.webp",
+      "source": "https://carlsbad.org/wp-content/uploads/2026/04/blackburn-240x300.jpg",
+      "sourcePage": "https://carlsbad.org/committees-programs/committees/government-affairs-committee-gac/our-legislators/",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "carlsbad",
+      "id": "melanie-burkholder",
+      "path": "/portraits/carlsbad/melanie-burkholder.webp",
+      "source": "https://carlsbad.org/wp-content/uploads/2026/04/melanie-burkholder.jpg",
+      "sourcePage": "https://carlsbad.org/committees-programs/committees/government-affairs-committee-gac/our-legislators/",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "carlsbad",
+      "id": "kevin-shin",
+      "path": "/portraits/carlsbad/kevin-shin.webp",
+      "source": "https://carlsbad.org/wp-content/uploads/2026/04/kevin-shin.png",
+      "sourcePage": "https://carlsbad.org/committees-programs/committees/government-affairs-committee-gac/our-legislators/",
+      "sourceSize": [
+        200,
+        253
+      ]
+    },
+    {
+      "agency": "carlsbad",
+      "id": "priya-bhat-patel",
+      "path": "/portraits/carlsbad/priya-bhat-patel.webp",
+      "source": "https://carlsbad.org/wp-content/uploads/2026/04/bhat_patel-240x300.jpg",
+      "sourcePage": "https://carlsbad.org/committees-programs/committees/government-affairs-committee-gac/our-legislators/",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "agency": "carlsbad",
+      "id": "teresa-acosta",
+      "path": "/portraits/carlsbad/teresa-acosta.webp",
+      "source": "https://carlsbad.org/wp-content/uploads/2026/04/teresa-acosta-sm.jpg",
+      "sourcePage": "https://carlsbad.org/committees-programs/committees/government-affairs-committee-gac/our-legislators/",
+      "sourceSize": [
+        150,
+        150
+      ]
+    },
+    {
+      "agency": "carlsbad",
+      "id": "logo",
+      "path": "/branding/agencies/carlsbad.webp",
+      "source": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/157105/03222022AgendaPacket.pdf#page=1",
+      "sourcePage": "",
+      "sourceSize": [
+        225,
+        225
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next deputy-mayor selection.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch."
+  ],
+  "portraitCredit": "Public source credits are recorded for every image. Campaign, professional-association and older public-service portraits are interim images for agency review."
+}

@@ -1132,5 +1132,41 @@
     "status": "in-progress",
     "website": "https://www.cityofsanteeca.gov",
     "logo": "/branding/agencies/santee.webp"
+  },
+  {
+    "id": "carlsbad",
+    "name": "City of Carlsbad",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.carlsbadca.gov",
+    "logo": "/branding/agencies/carlsbad.webp"
+  },
+  {
+    "id": "escondido",
+    "name": "City of Escondido",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.escondido.gov",
+    "logo": "/branding/agencies/escondido.webp"
+  },
+  {
+    "id": "oceanside",
+    "name": "City of Oceanside",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ci.oceanside.ca.us",
+    "logo": "/branding/agencies/oceanside.webp"
+  },
+  {
+    "id": "el-cajon",
+    "name": "City of El Cajon",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.elcajon.gov",
+    "logo": "/branding/agencies/el-cajon.webp"
   }
 ]

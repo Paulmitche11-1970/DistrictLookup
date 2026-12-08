@@ -52,24 +52,24 @@
     "sources": {
       "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
     },
-    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map.",
-    "acceptedCount": 16325,
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map. Full NG911 street components include premodifiers, pretypes, separators and postmodifiers.",
+    "acceptedCount": 16291,
     "byDistrict": {
-      "2": 4294,
+      "2": 4260,
       "4": 4125,
       "1": 3811,
       "3": 4095
     },
     "bySource": {
-      "sandag-ng911": 16325
+      "sandag-ng911": 16291
     },
     "exclusions": {
       "invalidLabel": 856,
-      "deduplicated": 173,
-      "conflictingDuplicate": 180,
+      "deduplicated": 189,
+      "conflictingDuplicate": 198,
       "agencyGISDisagreement": 0
     },
-    "sha256": "c673bac40b1afc0e331fc02f1aae27cf16b46f4ad688a6a02f715e3ca2023b62",
+    "sha256": "90ebcb124dffd3ca81bcb83efab6ce54564a0f790b390ee4fdbfd9d4be317493",
     "samples": [
       {
         "label": "11801 Allbrook Drive",
@@ -113,7 +113,51 @@
       }
     ],
     "crossCountySamples": [],
-    "agencyGISSource": "https://powaygis.poway.org/powaygis/rest/services/Public/PowHUB_Boundary_Layers/MapServer/1"
+    "agencyGISSource": "https://powaygis.poway.org/powaygis/rest/services/Public/PowHUB_Boundary_Layers/MapServer/1",
+    "streetComponentsReviewedAt": "2026-12-07",
+    "streetComponentSource": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0",
+    "streetComponentCorrectionExamples": [
+      {
+        "before": "11706 Bluff Drive",
+        "after": "11706 Creek Bluff Drive"
+      },
+      {
+        "before": "11709 Bluff Drive",
+        "after": "11709 Creek Bluff Drive"
+      },
+      {
+        "before": "11712 Bluff Drive",
+        "after": "11712 Creek Bluff Drive"
+      },
+      {
+        "before": "11715 Bluff Drive",
+        "after": "11715 Creek Bluff Drive"
+      },
+      {
+        "before": "11718 Bluff Drive",
+        "after": "11718 Creek Bluff Drive"
+      },
+      {
+        "before": "11721 Bluff Drive",
+        "after": "11721 Creek Bluff Drive"
+      },
+      {
+        "before": "11724 Bluff Drive",
+        "after": "11724 Creek Bluff Drive"
+      },
+      {
+        "before": "11727 Bluff Drive",
+        "after": "11727 Creek Bluff Drive"
+      },
+      {
+        "before": "11730 Bluff Drive",
+        "after": "11730 Creek Bluff Drive"
+      },
+      {
+        "before": "11736 Bluff Drive",
+        "after": "11736 Creek Bluff Drive"
+      }
+    ]
   },
   "addressDisagreements": [],
   "boundaryComparison": {

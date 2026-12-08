@@ -3366,19 +3366,26 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm Chuck Kaye’s official city email address; the City Clerk contact is available.",
+        "Provide a higher-resolution city logo and approve interim council portraits."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm Chuck Kaye’s official city email address; the City Clerk contact is available.",
+        "Provide a higher-resolution city logo and approve interim council portraits."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/el-cajon",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "imperial-beach",
@@ -3529,19 +3536,22 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/oceanside",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "santee",
@@ -3622,19 +3632,22 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/carlsbad",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "vista",
@@ -3713,19 +3726,26 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm official city email addresses for the incoming mayor and District 1 and 2 councilmembers; the City Clerk contact is available.",
+        "Confirm the direct contact information and interim portrait for Christian Garcia."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next deputy-mayor selection.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm official city email addresses for the incoming mayor and District 1 and 2 councilmembers; the City Clerk contact is available.",
+        "Confirm the direct contact information and interim portrait for Christian Garcia."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/escondido",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "san-diego",

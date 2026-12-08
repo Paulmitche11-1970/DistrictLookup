@@ -1,0 +1,29 @@
+{
+  "slug": "el-cajon",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 22695,
+  "pending": [
+    "Confirm installation of the incoming council and the next deputy-mayor selection.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Confirm Chuck Kaye’s official city email address; the City Clerk contact is available.",
+    "Provide a higher-resolution city logo and approve interim council portraits."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

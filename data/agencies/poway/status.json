@@ -14,7 +14,7 @@
   "officialCount": 5,
   "portraitCount": 5,
   "missingPortraits": [],
-  "addressCount": 16325,
+  "addressCount": 16291,
   "pending": [
     "Confirm installation of incoming officials and the next deputy-mayor selection.",
     "Approve biographies, portrait crops and branding before public launch."
@@ -23,5 +23,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "streetComponentsVerified": true
 }

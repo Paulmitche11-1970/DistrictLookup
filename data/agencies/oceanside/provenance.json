@@ -1,0 +1,266 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.ci.oceanside.ca.us/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results reelect Eric Joyce in District 1 and Rick Robinson in District 2 through 2030. Mayor Esther Sanchez, Jimmy Figueroa and Peter Weiss continue through 2028. Annual deputy-mayor assignments are left for city confirmation.",
+  "profileSources": [
+    {
+      "name": "Esther C. Sanchez",
+      "url": "https://www.ci.oceanside.ca.us/government/city-council"
+    },
+    {
+      "name": "Eric Joyce",
+      "url": "https://www.ci.oceanside.ca.us/government/city-council/councilmember-eric-joyce"
+    },
+    {
+      "name": "Rick Robinson",
+      "url": "https://www.osided2.com/"
+    },
+    {
+      "name": "Jimmy Figueroa",
+      "url": "https://www.ci.oceanside.ca.us/government/councilmember-jimmy-figueroa"
+    },
+    {
+      "name": "Peter Weiss",
+      "url": "https://www.ci.oceanside.ca.us/government/city-council/councilmember-peter-weiss"
+    }
+  ],
+  "contactSource": "https://www.ci.oceanside.ca.us/government/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.ci.oceanside.ca.us/home/showpublisheddocument/7948/637971347994100000",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current regional council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. 2 addresses conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Full NG911 street components, including premodifiers, pretypes and separators, are retained.",
+    "acceptedCount": 57965,
+    "byDistrict": {
+      "2": 13516,
+      "3": 16276,
+      "4": 14496,
+      "1": 13677
+    },
+    "bySource": {
+      "sandag-ng911": 57965
+    },
+    "exclusions": {
+      "boundarySourceDisagreement": 2,
+      "invalidLabel": 3712,
+      "deduplicated": 3190,
+      "conflictingDuplicate": 308
+    },
+    "sha256": "18fd19daf0db50fcedcd3a2a467bdcaca82cacfee54b0ca858b18dd125504f5d",
+    "samples": [
+      {
+        "label": "10 The Strand North",
+        "city": "Oceanside",
+        "zip": "92054",
+        "lon": -117.3893061,
+        "lat": 33.1998961,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "9c0958c95d024ba8563b"
+      },
+      {
+        "label": "31030 Via Puerta Del Sol",
+        "city": "Bonsall",
+        "zip": "92003",
+        "lon": -117.2469475,
+        "lat": 33.2777599,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "2cdac0d5e4d3efb2041f"
+      },
+      {
+        "label": "2505 Vista Way",
+        "city": "Carlsbad",
+        "zip": "92008",
+        "lon": -117.3303769,
+        "lat": 33.1807509,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "f702ff7fcffa4819c81c"
+      },
+      {
+        "label": "7730 Palacio Drive",
+        "city": "Carlsbad",
+        "zip": "92009",
+        "lon": -117.2930558,
+        "lat": 33.2166465,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "16c32e2ce7530f7a32b3"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [
+    {
+      "label": "3460 Mission Avenue",
+      "city": "Oceanside",
+      "zip": "92058",
+      "lon": -117.3377199,
+      "lat": 33.2207555,
+      "district": "1",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "1603 Oceanside Boulevard",
+      "city": "Oceanside",
+      "zip": "92054",
+      "lon": -117.3635519,
+      "lat": 33.1892343,
+      "district": "1",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "3"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9984900787255439,
+        "hausdorffM": 1.2380584870082314,
+        "differenceM2": 38406.59787274695
+      },
+      {
+        "district": "2",
+        "iou": 0.9990130766179949,
+        "hausdorffM": 1.2373783017238706,
+        "differenceM2": 34225.68950413648
+      },
+      {
+        "district": "3",
+        "iou": 0.9988189428084653,
+        "hausdorffM": 1.237708483949049,
+        "differenceM2": 29785.33000576708
+      },
+      {
+        "district": "4",
+        "iou": 0.9991204253555397,
+        "hausdorffM": 1.2372663230793188,
+        "differenceM2": 21033.372086743835
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9797183917616212,
+        "differenceM2": 524089.1304250248
+      },
+      {
+        "district": "2",
+        "iou": 0.985062064958055,
+        "differenceM2": 519413.00369453273
+      },
+      {
+        "district": "3",
+        "iou": 0.9960589980881202,
+        "differenceM2": 99534.98975477474
+      },
+      {
+        "district": "4",
+        "iou": 0.9976482461650362,
+        "differenceM2": 56303.824206090285
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "oceanside",
+      "id": "esther-sanchez",
+      "path": "/portraits/oceanside/esther-sanchez.webp",
+      "source": "https://www.oceansidechamber.com/uploads/4/4/5/3/44535401/published/esther-sanchez-2020-500.jpeg?1620878993",
+      "sourcePage": "https://www.oceansidechamber.com/local-government-and-services.html",
+      "sourceSize": [
+        322,
+        417
+      ]
+    },
+    {
+      "agency": "oceanside",
+      "id": "peter-weiss",
+      "path": "/portraits/oceanside/peter-weiss.webp",
+      "source": "https://www.oceansidechamber.com/uploads/4/4/5/3/44535401/peter-weiss_orig.jpeg",
+      "sourcePage": "https://www.oceansidechamber.com/local-government-and-services.html",
+      "sourceSize": [
+        378,
+        512
+      ]
+    },
+    {
+      "agency": "oceanside",
+      "id": "eric-joyce",
+      "path": "/portraits/oceanside/eric-joyce.webp",
+      "source": "https://d4lp5oxce4dvw.cloudfront.net/wp-content/uploads/014C-FY2026-Proposed-Budget-Document.pdf#page=6",
+      "sourcePage": "https://gonctd.com/about-nctd/board-information/",
+      "sourceSize": [
+        216,
+        202
+      ]
+    },
+    {
+      "agency": "oceanside",
+      "id": "rick-robinson",
+      "path": "/portraits/oceanside/rick-robinson.webp",
+      "source": "https://static.wixstatic.com/media/2e776b_b4748619e9d44445a0092d00596ccb02~mv2.jpeg/v1/crop/x_141,y_0,w_886,h_731/fill/w_440,h_363,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e776b_b4748619e9d44445a0092d00596ccb02~mv2.jpeg",
+      "sourcePage": "https://www.osided2.com/",
+      "sourceSize": [
+        440,
+        363
+      ]
+    },
+    {
+      "agency": "oceanside",
+      "id": "jimmy-figueroa",
+      "path": "/portraits/oceanside/jimmy-figueroa.webp",
+      "source": "https://static.wixstatic.com/media/1b06af_339d05ba9c7b495cb3c8af207e0b87f8~mv2.jpg/v1/fill/w_305,h_308,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image-empty-state.jpg",
+      "sourcePage": "https://www.ncresourcecenter.org/team/jimmy-figueroa",
+      "sourceSize": [
+        305,
+        308
+      ]
+    },
+    {
+      "agency": "oceanside",
+      "id": "logo",
+      "path": "/branding/agencies/oceanside.webp",
+      "source": "https://www.governmentjobs.com/images/AgencyImages/NeoGovCitySeal.jpg",
+      "sourcePage": "https://www.governmentjobs.com/careers/oceansideca/jobs/newprint/5535269",
+      "sourceSize": [
+        109,
+        108
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next deputy-mayor selection.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch."
+  ],
+  "portraitCredit": "Public source credits are recorded for every image. Campaign, professional-association and older public-service portraits are interim images for agency review."
+}

@@ -14,7 +14,7 @@
   "officialCount": 5,
   "portraitCount": 5,
   "missingPortraits": [],
-  "addressCount": 148172,
+  "addressCount": 148145,
   "pending": [
     "Confirm incoming-board installation and the next organizational selections for board officers.",
     "Approve content, branding and portraits before public launch.",
@@ -25,5 +25,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "streetComponentsVerified": true
 }

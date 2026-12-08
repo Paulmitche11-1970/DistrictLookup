@@ -53,25 +53,25 @@
     "sources": {
       "sd": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
     },
-    "method": "Public address points strictly inside one agency election district. Grossmont additionally requires agreement with current SANDAG election precinct assignments. No owner or voter records.",
-    "acceptedCount": 148172,
+    "method": "Public address points strictly inside one agency election district. Grossmont additionally requires agreement with current SANDAG election precinct assignments. No owner or voter records. Full NG911 street components include premodifiers, pretypes, separators and postmodifiers.",
+    "acceptedCount": 148145,
     "byDistrict": {
-      "4": 35785,
-      "5": 28769,
-      "1": 34237,
-      "2": 29233,
+      "4": 35783,
+      "5": 28768,
+      "1": 34215,
+      "2": 29231,
       "3": 20148
     },
     "bySource": {
-      "sd": 148172
+      "sd": 148145
     },
     "exclusions": {
       "boundarySourceDisagreement": 133,
       "invalidLabel": 8771,
-      "deduplicated": 2030,
-      "conflictingDuplicate": 1245
+      "deduplicated": 2051,
+      "conflictingDuplicate": 1251
     },
-    "sha256": "18a30252bcc334988738723a87a102395e7350689f28bb25b5120b1dfbb3c891",
+    "sha256": "8400a463950e3808464f35aec23127be6c9eb217b8b1fbe03035dbff6f480a6e",
     "samples": [
       {
         "label": "10030 Marathon Parkway",
@@ -124,7 +124,51 @@
         "id": "e3318af73251fae0cd07"
       }
     ],
-    "crossCountySamples": []
+    "crossCountySamples": [],
+    "streetComponentsReviewedAt": "2026-12-07",
+    "streetComponentSource": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0",
+    "streetComponentCorrectionExamples": [
+      {
+        "before": "2309 Denova Drive",
+        "after": "1007 Alpine Heights Road"
+      },
+      {
+        "before": "1271 South Grade Road",
+        "after": "1245 South Grade Road"
+      },
+      {
+        "before": "1251 Sequan",
+        "after": "1251 Camino Del Sequan"
+      },
+      {
+        "before": "1253 Sequan Unit 2ND D.U.",
+        "after": "1253 Camino Del Sequan Unit 2ND D.U."
+      },
+      {
+        "before": "1271 South Grade Road",
+        "after": "1263 South Grade Road"
+      },
+      {
+        "before": "1271 South Grade Road",
+        "after": "1265 South Grade Road"
+      },
+      {
+        "before": "1291 Sequan",
+        "after": "1291 Camino Del Sequan"
+      },
+      {
+        "before": "1320 Sequan",
+        "after": "1320 Camino Del Sequan"
+      },
+      {
+        "before": "1379 Tavern Road",
+        "after": "1325 Tavern Road"
+      },
+      {
+        "before": "1329 Marshall Road Unit 9",
+        "after": "1329 Marshall Road Unit 5"
+      }
+    ]
   },
   "addressDisagreements": [
     {

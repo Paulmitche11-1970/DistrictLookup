@@ -50,25 +50,25 @@
     "sources": {
       "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
     },
-    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map.",
-    "acceptedCount": 22766,
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map. Full NG911 street components include premodifiers, pretypes, separators and postmodifiers.",
+    "acceptedCount": 22704,
     "byDistrict": {
-      "3": 5665,
-      "1": 6282,
-      "2": 5414,
-      "4": 5405
+      "3": 5602,
+      "1": 6319,
+      "2": 5401,
+      "4": 5382
     },
     "bySource": {
-      "sandag-ng911": 22766
+      "sandag-ng911": 22704
     },
     "exclusions": {
       "invalidLabel": 906,
       "boundarySourceDisagreement": 1,
-      "deduplicated": 956,
-      "conflictingDuplicate": 1011,
+      "deduplicated": 984,
+      "conflictingDuplicate": 1045,
       "agencyGISDisagreement": 0
     },
-    "sha256": "f6a97c7a1f1c625e5829e0ae470195d91bac37095d7abb4f084272e1ece1aa98",
+    "sha256": "c950481cf6435966c62f61d022d6932193c8dbc63e6a87d272f29be4e6c15471",
     "samples": [
       {
         "label": "124 La Costa Avenue",
@@ -112,7 +112,51 @@
       }
     ],
     "crossCountySamples": [],
-    "agencyGISSource": "https://coemapservices.encinitasca.gov/hypegis/rest/services/PublicServices/Voting_Districts/FeatureServer/0"
+    "agencyGISSource": "https://coemapservices.encinitasca.gov/hypegis/rest/services/PublicServices/Voting_Districts/FeatureServer/0",
+    "streetComponentsReviewedAt": "2026-12-07",
+    "streetComponentSource": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0",
+    "streetComponentCorrectionExamples": [
+      {
+        "before": "125 Mozart Avenue",
+        "after": "109 Mozart Avenue"
+      },
+      {
+        "before": "1283 Septimo",
+        "after": "1283 Caminito Septimo"
+      },
+      {
+        "before": "1338 Summit Avenue",
+        "after": "1336 Summit Avenue"
+      },
+      {
+        "before": "1353 San Elijo Avenue",
+        "after": "1349 San Elijo Avenue"
+      },
+      {
+        "before": "1353 San Elijo Avenue",
+        "after": "1351 San Elijo Avenue"
+      },
+      {
+        "before": "1417 San Elijo Avenue",
+        "after": "1419 San Elijo Avenue"
+      },
+      {
+        "before": "1425 San Elijo Avenue Unit A",
+        "after": "1425 San Elijo Avenue Unit B"
+      },
+      {
+        "before": "167 Mozart Avenue",
+        "after": "143 Mozart Avenue"
+      },
+      {
+        "before": "1431 Septimo",
+        "after": "1431 Caminito Septimo"
+      },
+      {
+        "before": "1432 Septimo",
+        "after": "1432 Caminito Septimo"
+      }
+    ]
   },
   "addressDisagreements": [
     {

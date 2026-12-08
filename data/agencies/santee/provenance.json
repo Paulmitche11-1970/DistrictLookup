@@ -50,24 +50,24 @@
     "sources": {
       "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
     },
-    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map.",
-    "acceptedCount": 20743,
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map. Full NG911 street components include premodifiers, pretypes, separators and postmodifiers.",
+    "acceptedCount": 20720,
     "byDistrict": {
-      "2": 4618,
-      "3": 6234,
+      "2": 4611,
+      "3": 6218,
       "4": 4674,
       "1": 5217
     },
     "bySource": {
-      "sandag-ng911": 20743
+      "sandag-ng911": 20720
     },
     "exclusions": {
       "invalidLabel": 501,
-      "deduplicated": 388,
-      "conflictingDuplicate": 149,
+      "deduplicated": 403,
+      "conflictingDuplicate": 157,
       "agencyGISDisagreement": 0
     },
-    "sha256": "e62857ea82eb94f4f1d317b47bf3e9853b1a4b1c1912450d147c5d097c9ff787",
+    "sha256": "2a959035e4ae5c7b825eb19fca3714b1ea4c1064fb7213366f4877566e3c70e2",
     "samples": [
       {
         "label": "10000 Waynecrest Lane",
@@ -90,28 +90,72 @@
         "id": "8a316f4eb5c57d1fff22"
       },
       {
-        "label": "10 Town Center Parkway",
+        "label": "1 Via Montisi",
         "city": "Santee",
         "zip": "92071",
-        "lon": -116.9889364,
-        "lat": 32.8391283,
+        "lon": -117.0247912,
+        "lat": 32.8376398,
         "district": "3",
         "source": "sandag-ng911",
-        "id": "bb9bb9782a2fa4ebde87"
+        "id": "05eb7bf503696166cb20"
       },
       {
-        "label": "100 Rock Court",
+        "label": "100 River Rock Court",
         "city": "Santee",
         "zip": "92071",
         "lon": -116.9889906,
         "lat": 32.8457312,
         "district": "4",
         "source": "sandag-ng911",
-        "id": "7632c3a37d92945bf6ee"
+        "id": "950774ba396cdc6fdd37"
       }
     ],
     "crossCountySamples": [],
-    "agencyGISSource": "https://services8.arcgis.com/J9lw6cHYdxcsRYgI/arcgis/rest/services/Council_Districts/FeatureServer/0"
+    "agencyGISSource": "https://services8.arcgis.com/J9lw6cHYdxcsRYgI/arcgis/rest/services/Council_Districts/FeatureServer/0",
+    "streetComponentsReviewedAt": "2026-12-07",
+    "streetComponentSource": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0",
+    "streetComponentCorrectionExamples": [
+      {
+        "before": "99 Sovana",
+        "after": "1 Via Montisi"
+      },
+      {
+        "before": "99 Sovana",
+        "after": "10 Via Montisi"
+      },
+      {
+        "before": "208 Rock Court",
+        "after": "100 River Rock Court"
+      },
+      {
+        "before": "99 Sovana",
+        "after": "100 Via Sovana"
+      },
+      {
+        "before": "10000 Buena Vista Avenue Unit 99",
+        "after": "10000 Buena Vista Avenue Unit 01"
+      },
+      {
+        "before": "10000 Buena Vista Avenue Unit 99",
+        "after": "10000 Buena Vista Avenue Unit 02"
+      },
+      {
+        "before": "10000 Buena Vista Avenue Unit 99",
+        "after": "10000 Buena Vista Avenue Unit 03"
+      },
+      {
+        "before": "10000 Buena Vista Avenue Unit 99",
+        "after": "10000 Buena Vista Avenue Unit 04"
+      },
+      {
+        "before": "10000 Buena Vista Avenue Unit 99",
+        "after": "10000 Buena Vista Avenue Unit 05"
+      },
+      {
+        "before": "10000 Buena Vista Avenue Unit 99",
+        "after": "10000 Buena Vista Avenue Unit 06"
+      }
+    ]
   },
   "addressDisagreements": [],
   "boundaryComparison": {

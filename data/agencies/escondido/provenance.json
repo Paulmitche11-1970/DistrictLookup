@@ -1,0 +1,594 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.escondido.gov/776/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Elias Velazquez mayor, Vanessa Valenzuela in District 1 and Anthony DiMartino in District 2. Christian Garcia and Judy Fitzgerald continue through 2028. Dane White, Consuelo Martinez and Joe Garcia are excluded from the incoming roster.",
+  "profileSources": [
+    {
+      "name": "Elias Velazquez",
+      "url": "https://eli4mayor.com/"
+    },
+    {
+      "name": "Vanessa Valenzuela",
+      "url": "https://vanessaforescondido.com/"
+    },
+    {
+      "name": "Anthony DiMartino",
+      "url": "https://justsafe.org/profiles/anthony-dimartino/"
+    },
+    {
+      "name": "Christian Garcia",
+      "url": "https://www.escondido.gov/m/directory/employee?eid=115"
+    },
+    {
+      "name": "Judy Fitzgerald",
+      "url": "https://escondido.gov/m/directory/employee?eid=140"
+    }
+  ],
+  "contactSource": "https://escondido.gov/formcenter",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://services2.arcgis.com/eJcVbjTyyZIzZ5Ye/arcgis/rest/services/CouncilDistricts/FeatureServer/0"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://cityofescondido.maps.arcgis.com/apps/webappviewer/index.html?id=0c7cb2fe4d5f4852b8988454aa040e2f",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current regional council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own public GIS layer independently confirms district numbering. All accepted addresses agree with that map as well as election precincts. 28 addresses at discrepant city-map edges (up to 141.7 meters) are withheld. 1 addresses conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map. Full NG911 street components, including premodifiers, pretypes and separators, are retained.",
+    "acceptedCount": 37966,
+    "byDistrict": {
+      "4": 11330,
+      "3": 7921,
+      "1": 6326,
+      "2": 12389
+    },
+    "bySource": {
+      "sandag-ng911": 37966
+    },
+    "exclusions": {
+      "invalidLabel": 1361,
+      "boundarySourceDisagreement": 1,
+      "conflictingDuplicate": 98,
+      "deduplicated": 315,
+      "agencyGISDisagreement": 28
+    },
+    "sha256": "7dded4860f684b5b8eb2823c2bcc10e7cd08e230ce1f4fa5219dc795786803ea",
+    "samples": [
+      {
+        "label": "100 Espanas Glen",
+        "city": "Escondido",
+        "zip": "92026",
+        "lon": -117.0888333,
+        "lat": 33.1374693,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "d78475dc79b35badcc85"
+      },
+      {
+        "label": "1000 El Norte Parkway",
+        "city": "Escondido",
+        "zip": "92026",
+        "lon": -117.1065294,
+        "lat": 33.1482569,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "55d5b4923c8b7c552b73"
+      },
+      {
+        "label": "1 Angelus Avenue",
+        "city": "Escondido",
+        "zip": "",
+        "lon": -117.0557072,
+        "lat": 33.1342851,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "16414fd914911f3ac5dc"
+      },
+      {
+        "label": "1 Acacia Lane",
+        "city": "Escondido",
+        "zip": "",
+        "lon": -117.0691162,
+        "lat": 33.0964785,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "0c2c262f15c9547c8cfe"
+      }
+    ],
+    "crossCountySamples": [],
+    "agencyGISSource": "https://services2.arcgis.com/eJcVbjTyyZIzZ5Ye/arcgis/rest/services/CouncilDistricts/FeatureServer/0"
+  },
+  "addressDisagreements": [
+    {
+      "label": "421 Waverly Place",
+      "city": "Escondido",
+      "zip": "92025",
+      "lon": -117.0824673,
+      "lat": 33.1260522,
+      "district": "1",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "2005 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0856958,
+      "lat": 33.1562626,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "0f0f1b21adbd1fa4620e",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2006 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0852212,
+      "lat": 33.1563952,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "b507a1d688335523c99d",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2015 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0857617,
+      "lat": 33.1564217,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "989671d037243547324c",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2016 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0852942,
+      "lat": 33.1565452,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "89741d66df396966e26a",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2025 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0858562,
+      "lat": 33.1565775,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "99f862211a3b1f67ff59",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2026 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0854208,
+      "lat": 33.1566918,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "b0dcb7bb34b9c7e1952e",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2035 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0859717,
+      "lat": 33.1566881,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "9bc7c52055218fba9f65",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2036 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0855044,
+      "lat": 33.1568327,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "c051af403abe3cac8578",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2039 North Iris Lane",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0958059,
+      "lat": 33.1556995,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "f80e86c537dfc02723c0",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2045 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0860558,
+      "lat": 33.1568681,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "c4fc7352eaaa2fcf3e9c",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2046 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0855919,
+      "lat": 33.1570036,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "94758a2bd30f61d14d0e",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2049 North Iris Lane",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0948114,
+      "lat": 33.1555737,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "f508663e7754b3e54fcd",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2055 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0861752,
+      "lat": 33.1570147,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "abf903aede5d4e219bf0",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2056 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0857004,
+      "lat": 33.1571263,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "21a472efe0978d224a56",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2065 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0862662,
+      "lat": 33.1571766,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "551547eb68ec1c1f5903",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2066 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0858093,
+      "lat": 33.1572881,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "d6783fd9e6b384e9bce6",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2075 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0864321,
+      "lat": 33.1573109,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "701d04b8fa3d6418e77b",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2076 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0859254,
+      "lat": 33.1574528,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "780da3a1a622d6ea8351",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2085 North Iris Lane",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0947686,
+      "lat": 33.15595,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "702287b3b6dee24ad85f",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2085 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0866076,
+      "lat": 33.15771,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "1c176290071be80a9903",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2086 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0860234,
+      "lat": 33.1575996,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "b3ee1fa21fbe6c33b618",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2089 North Iris Lane",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0956016,
+      "lat": 33.1562627,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "8aefe03926c34a9515c5",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2096 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.086132,
+      "lat": 33.1577403,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "9e83b9166f6c7489dd31",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2098 Woolem Place",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0862861,
+      "lat": 33.1578789,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "2747fc6830c6a4ee2c5d",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "2314 Felicita Road",
+      "city": "Escondido",
+      "zip": "92029",
+      "lon": -117.0845758,
+      "lat": 33.090689,
+      "district": "4",
+      "source": "sandag-ng911",
+      "id": "cdba86bcb7c3eb044109",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "508 Stanley Avenue",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0877615,
+      "lat": 33.1575121,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "c23a1e73d33029fe4903",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "916 Stanley Avenue",
+      "city": "Escondido",
+      "zip": "92026",
+      "lon": -117.0826174,
+      "lat": 33.1606705,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "2a8038a04f323249776a",
+      "agencyGISDistricts": []
+    },
+    {
+      "label": "918 Stanley Avenue",
+      "city": "Escondido",
+      "zip": "",
+      "lon": -117.0821758,
+      "lat": 33.1608379,
+      "district": "2",
+      "source": "sandag-ng911",
+      "id": "18224d3cf4dedd14e370",
+      "agencyGISDistricts": []
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9984742558500014,
+        "hausdorffM": 1.2344155953043021,
+        "differenceM2": 11250.280068832724
+      },
+      {
+        "district": "2",
+        "iou": 0.9984401821902863,
+        "hausdorffM": 1.235527256276234,
+        "differenceM2": 73907.66080023849
+      },
+      {
+        "district": "3",
+        "iou": 0.9983180168184874,
+        "hausdorffM": 1.2343975298271508,
+        "differenceM2": 16788.071095012674
+      },
+      {
+        "district": "4",
+        "iou": 0.9978754717594185,
+        "hausdorffM": 1.2349938674989391,
+        "differenceM2": 68748.50751529139
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9958487212241086,
+        "differenceM2": 30683.26117812051
+      },
+      {
+        "district": "2",
+        "iou": 0.992857579146771,
+        "differenceM2": 339521.09221395804
+      },
+      {
+        "district": "3",
+        "iou": 0.9955139934777532,
+        "differenceM2": 44818.57289128086
+      },
+      {
+        "district": "4",
+        "iou": 0.9902292671992673,
+        "differenceM2": 317635.4207657663
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "agencyGISSource": "https://services2.arcgis.com/eJcVbjTyyZIzZ5Ye/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
+    "agencyGISComparison": [
+      {
+        "district": "1",
+        "iou": 0.9984742558642801,
+        "differenceM2": 11250.279963462677,
+        "hausdorffM": 1.234415543651243
+      },
+      {
+        "district": "2",
+        "iou": 0.9972062133993604,
+        "differenceM2": 132374.3764357271,
+        "hausdorffM": 141.6168050509705
+      },
+      {
+        "district": "3",
+        "iou": 0.9983180168359506,
+        "differenceM2": 16788.070920541217,
+        "hausdorffM": 1.2343974953816819
+      },
+      {
+        "district": "4",
+        "iou": 0.9978245213898864,
+        "differenceM2": 70397.23206239151,
+        "hausdorffM": 29.5501776237089
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "escondido",
+      "id": "elias-velazquez",
+      "path": "/portraits/escondido/elias-velazquez.webp",
+      "source": "https://img1.wsimg.com/isteam/ip/4e7640a3-cef7-4976-a093-c0aebd1d3941/55517955262_f8dfaa8685_o.jpg",
+      "sourcePage": "https://eli4mayor.com/",
+      "sourceSize": [
+        2560,
+        1708
+      ]
+    },
+    {
+      "agency": "escondido",
+      "id": "vanessa-valenzuela",
+      "path": "/portraits/escondido/vanessa-valenzuela.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/69b4efd19cd43e3d368eef6f/2e37180c-0be1-44f5-a763-b27ff35d2ad2/IMG_6152.png",
+      "sourcePage": "https://vanessaforescondido.com/",
+      "sourceSize": [
+        2106,
+        1667
+      ]
+    },
+    {
+      "agency": "escondido",
+      "id": "anthony-dimartino",
+      "path": "/portraits/escondido/anthony-dimartino.webp",
+      "source": "https://justsafe.org/_next/image/?url=https%3A%2F%2Fbuild.allianceforsafetyandjustice.org%2Fsites%2Fdefault%2Ffiles%2F2025-09%2FANTHONY-DIMARTINO.jpg&w=640&q=75",
+      "sourcePage": "https://justsafe.org/profiles/anthony-dimartino/",
+      "sourceSize": [
+        640,
+        960
+      ]
+    },
+    {
+      "agency": "escondido",
+      "id": "judy-fitzgerald",
+      "path": "/portraits/escondido/judy-fitzgerald.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/50f20d2ce4b02b3b221a1834/bc746d3d-1e67-442f-a1d4-223a690ab0c0/image002.jpg",
+      "sourcePage": "https://rswa.squarespace.com/members",
+      "sourceSize": [
+        804,
+        1073
+      ]
+    },
+    {
+      "agency": "escondido",
+      "id": "logo",
+      "path": "/branding/agencies/escondido.webp",
+      "source": "https://cityofescondido.maps.arcgis.com/sharing/rest/portals/eJcVbjTyyZIzZ5Ye/resources/thumbnail1767741120439.png",
+      "sourcePage": "https://cityofescondido.maps.arcgis.com/",
+      "sourceSize": [
+        3575,
+        3575
+      ]
+    },
+    {
+      "agency": "escondido",
+      "id": "christian-garcia",
+      "path": "/portraits/escondido/christian-garcia.webp",
+      "source": "https://escondidorepublicanclub.com/wp-content/uploads/2025/02/Christian-Garcia.png",
+      "sourcePage": "https://escondidorepublicanclub.com/2025/02/february-17-2025-christian-garcia-escondido-city-councilman/",
+      "sourceSize": [
+        404,
+        404
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next deputy-mayor selection.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Confirm official city email addresses for the incoming mayor and District 1 and 2 councilmembers; the City Clerk contact is available.",
+    "Confirm the direct contact information and interim portrait for Christian Garcia."
+  ],
+  "portraitCredit": "Public source credits are recorded for every image. Campaign, professional-association and older public-service portraits are interim images for agency review."
+}

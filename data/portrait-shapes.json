@@ -350,5 +350,21 @@
   "santee": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "carlsbad": {
+    "ratio": 0.79763,
+    "imageCount": 5
+  },
+  "escondido": {
+    "ratio": 1,
+    "imageCount": 5
+  },
+  "oceanside": {
+    "ratio": 0.99026,
+    "imageCount": 5
+  },
+  "el-cajon": {
+    "ratio": 0.75,
+    "imageCount": 5
   }
 }
