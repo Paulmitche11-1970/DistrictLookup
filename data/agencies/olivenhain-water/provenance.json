@@ -522,5 +522,17 @@
       "Confirm January 2027 officer selections and appointment-in-lieu installation; all five are shown as Director.",
       "Agency review of layout and address coverage."
     ]
+  },
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "source": "https://www.olivenhain.com/about-us/governing-board/",
+    "officials": [
+      "Ebin Lanfried",
+      "Scott Maloni",
+      "Christy Guerin",
+      "Matthew R. Hahn",
+      "Neal Meyers"
+    ],
+    "note": "Concise paraphrases of the agency-published biographies. Existing incoming rosters, terms and officer titles retained; this change only fills previously empty RP biography defaults. Agency edits preserved."
   }
 }

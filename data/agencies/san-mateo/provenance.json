@@ -158,5 +158,31 @@
       "Add Patel’s official city email and direct phone when published; the agency contact remains available.",
       "Replace the campaign-source portrait if the city supplies an official portrait."
     ]
+  },
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "sources": [
+      {
+        "name": "Lisa Diaz Nash",
+        "source": "https://www.cityofsanmateo.org/2940/Council-Member-Lisa-Diaz-Nash",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Nicole Fernandez",
+        "source": "https://www.cityofsanmateo.org/4160/Deputy-Mayor-Nicole-Fernandez",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Danielle Cwirko-Godycki",
+        "source": "https://www.cityofsanmateo.org/3762/Council-Member-Danielle-Cwirko-Godycki",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Adam Loraine",
+        "source": "https://www.cityofsanmateo.org/3121/Mayor-Adam-Loraine",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "note": "Concise summaries of agency-published biographies; incoming roster and terms retained. Only empty RP biography defaults updated; client edits preserved."
   }
 }

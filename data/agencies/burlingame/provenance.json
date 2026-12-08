@@ -136,5 +136,31 @@
       "Confirm the new mayor/vice mayor and Wettan’s city email.",
       "Replace the temporary campaign-source portrait with the city portrait when available."
     ]
+  },
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "sources": [
+      {
+        "name": "Andrea Pappajohn",
+        "source": "https://www.burlingame.org/directory.aspx?EID=226",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Desiree Thayer",
+        "source": "https://www.burlingame.org/directory.aspx?EID=229",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Donna Colson",
+        "source": "https://www.burlingame.org/directory.aspx?EID=224",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Peter Stevenson",
+        "source": "https://www.burlingame.org/directory.aspx?EID=225",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "note": "Concise summaries of agency-published biographies; incoming roster and terms retained. Only empty RP biography defaults updated; client edits preserved."
   }
 }

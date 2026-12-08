@@ -205,5 +205,31 @@
       "checkedAt": "2026-12-07",
       "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
     }
-  ]
+  ],
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "sources": [
+      {
+        "name": "Cassandra James",
+        "source": "https://www.solanocounty.gov/government/board-supervisors/board-members/cassandra-james-district-1",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Monica Brown",
+        "source": "https://www.solanocounty.gov/government/board-supervisors/board-members/monica-brown-district-2",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Wanda Williams",
+        "source": "https://www.solanocounty.gov/government/board-supervisors/board-members/wanda-williams-district-3",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Mitch Mashburn",
+        "source": "https://www.solanocounty.gov/government/board-supervisors/board-members/mitch-mashburn-district-5",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "note": "Concise summaries of agency-published biographies; incoming roster and terms retained. Only empty RP biography defaults updated; client edits preserved."
+  }
 }

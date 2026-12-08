@@ -158,5 +158,17 @@
       "Confirm the December organizational meeting’s officer titles and installation of unopposed candidates.",
       "Agency review of address coverage and preferred layout."
     ]
+  },
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "source": "https://www.midpeninsulawater.org/board",
+    "officials": [
+      "Louis J. Vella",
+      "Matthew P. Zucca",
+      "Neela Patel",
+      "JoAnn Covington",
+      "Charles \"Chuck\" Cotten"
+    ],
+    "note": "Concise paraphrases of the agency-published biographies. Existing incoming rosters, terms and officer titles retained; this change only fills previously empty RP biography defaults. Agency edits preserved."
   }
 }

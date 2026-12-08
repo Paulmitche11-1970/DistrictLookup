@@ -153,5 +153,26 @@
     "Add official city email addresses for Gámez and Yam after publication.",
     "Confirm the annual mayor/vice mayor selection.",
     "Replace the temporary sourced incoming portrait with an agency-approved headshot when supplied."
-  ]
+  ],
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "sources": [
+      {
+        "name": "Stephen Rainaldi",
+        "source": "https://www.ci.millbrae.ca.us/610/Mayor-Stephen-Rainaldi",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Sissy Riley",
+        "source": "https://www.ci.millbrae.ca.us/604/Councilmember-Sissy-Riley",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "name": "Anders Fung",
+        "source": "https://www.ci.millbrae.ca.us/450/Vice-Mayor-Anders-Fung",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "note": "Concise summaries of official city biographies. Only empty RP biography defaults filled; incoming roster, terms and client edits preserved."
+  }
 }
