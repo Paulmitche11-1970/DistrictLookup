@@ -1294,5 +1294,23 @@
     "status": "in-progress",
     "website": "https://www.sonomacity.org/",
     "logo": "/branding/agencies/sonoma-20261208.webp"
+  },
+  {
+    "id": "el-cerrito",
+    "name": "City of El Cerrito",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.elcerrito.gov/",
+    "logo": "/branding/agencies/el-cerrito-20261208.webp"
+  },
+  {
+    "id": "novato-fire-protection-district",
+    "name": "Novato Fire Protection District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.novatofire.org/",
+    "logo": ""
   }
 ]

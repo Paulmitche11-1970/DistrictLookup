@@ -442,5 +442,13 @@
   "sonoma": {
     "ratio": 0.76744,
     "imageCount": 5
+  },
+  "el-cerrito": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "novato-fire-protection-district": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

@@ -1,0 +1,273 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Marin Board of Supervisors Resolution 2026-095, approved September 8, 2026, formally appoints unopposed Bruce F. Goines (District 4) and Bill Davis (District 5) to full four-year terms. The other three directors retain their 2024–2028 terms. Bill Davis is displayed as William Davis, the name used on the district website. Annual 2027 board leadership roles are not inferred from the current website.",
+  "profileSources": [
+    {
+      "name": "Lj Silverman",
+      "url": "https://www.novatofire.org/our-district/board-of-directors/board-members"
+    },
+    {
+      "name": "Michael Hadfield",
+      "url": "https://www.novatofire.org/our-district/board-of-directors/board-members"
+    },
+    {
+      "name": "Shane Francisco",
+      "url": "https://www.novatofire.org/our-district/board-of-directors/board-members"
+    },
+    {
+      "name": "Bruce Goines",
+      "url": "https://www.novatofire.org/our-district/board-of-directors/board-members"
+    },
+    {
+      "name": "William Davis",
+      "url": "https://www.novatofire.org/our-district/board-of-directors/board-members"
+    }
+  ],
+  "contactSource": "https://www.marinlafco.org/novato-fire-protection-district",
+  "supplementalRosterSources": [
+    "https://marin.granicus.com/MetaViewer.php?clip_id=13300&meta_id=1475829&view_id=33",
+    "https://marin.granicus.com/MetaViewer.php?clip_id=13300&meta_id=1476893&view_id=33",
+    "https://www.novatofire.org/our-district/board-of-directors/board-members"
+  ],
+  "electionSource": "https://marin.granicus.com/MetaViewer.php?clip_id=13300&meta_id=1475830&view_id=33",
+  "selectedBoundarySource": "https://gis.marinpublic.com/arcgis/rest/services/Elections/Elections_AGOL/MapServer/32",
+  "agencyComparisonSource": "https://gis.marinpublic.com/arcgis/rest/services/Elections/Elections_AGOL/MapServer/32",
+  "boundaryPage": "https://www.novatofire.org/our-district/board-of-directors/district-based-board-of-directors-elections",
+  "boundaryReview": "Current Marin County Elections polygons explicitly record RP Novato Final District Lines topo-corrected to FIRE boundary FPD40. Full county geometry retained without county clipping; sub-0.1 m² numerical overlaps removed with an audit. 25,798 accepted Marin/Sonoma address points agree with the older RP final map. Seven RP-only exterior addresses and one internal disagreement are withheld. The district reports retaining its 2019 districts following its 2021 census review. County current exterior alignment takes priority; agency approval of the eight discrepancies remains pending.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionCleanup": [
+      {
+        "district": "3",
+        "removedOverlapM2": 0.03968301549018682
+      },
+      {
+        "district": "4",
+        "removedOverlapM2": 0.0008472345440147246
+      },
+      {
+        "district": "5",
+        "removedOverlapM2": 0.027321444333199045
+      }
+    ],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": [
+      "https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Situs_Address_Points/FeatureServer/0",
+      "https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0"
+    ],
+    "sourceCount": 80574,
+    "acceptedCount": 25798,
+    "byDistrict": {
+      "2": 4586,
+      "4": 5133,
+      "1": 4844,
+      "3": 5583,
+      "5": 5652
+    },
+    "byCity": {
+      "Novato": 25787,
+      "Petaluma": 11
+    },
+    "exclusions": {
+      "mapDisagreement": 1,
+      "deduplicated": 14,
+      "distantOrCrossDistrictDuplicate": 8
+    },
+    "samples": [
+      {
+        "id": "marin-65220455",
+        "label": "1 Adobe Ct",
+        "city": "Novato",
+        "zip": "94945",
+        "lon": -122.58334520911254,
+        "lat": 38.12409692930574,
+        "district": "1"
+      },
+      {
+        "id": "marin-65264172",
+        "label": "1 A Sharilyn Ln",
+        "city": "Novato",
+        "zip": "94947",
+        "lon": -122.60245060175367,
+        "lat": 38.11239350656354,
+        "district": "2"
+      },
+      {
+        "id": "marin-65212054",
+        "label": "1 Almond Ct",
+        "city": "Novato",
+        "zip": "94947",
+        "lon": -122.55070899272201,
+        "lat": 38.078192069840604,
+        "district": "3"
+      },
+      {
+        "id": "marin-65218909",
+        "label": "1 Adams Ct",
+        "city": "Novato",
+        "zip": "94947",
+        "lon": -122.57093460790495,
+        "lat": 38.093888984403165,
+        "district": "4"
+      },
+      {
+        "id": "marin-65158539",
+        "label": "1 Alta Vista Ct",
+        "city": "Novato",
+        "zip": "94949",
+        "lon": -122.51855693999859,
+        "lat": 38.05475199395299,
+        "district": "5"
+      }
+    ],
+    "sha256": "50b51c09bd34e55bb1b01b884fed7f9d1cb6b144b1ec6b943e1fe3fa8d53f5e6",
+    "method": "County address points within exactly one district; accepted addresses must agree in both independently published final map sources. Distant or cross-district duplicates excluded. Novato checks Marin and adjacent Sonoma sources without clipping its boundary to a county. El Cerrito retains full RP final submission geometry and compares against the July adopted webmap."
+  },
+  "addressDisagreements": [
+    {
+      "id": "marin-65155383",
+      "label": "5049 Novato Blvd",
+      "city": "Novato",
+      "zip": "94947",
+      "lon": -122.67583632350875,
+      "lat": 38.14069344759417,
+      "sourceCounty": "marin",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    },
+    {
+      "id": "marin-65159678",
+      "label": "5024 Novato Blvd Unit A",
+      "city": "Novato",
+      "zip": "94947",
+      "lon": -122.68468488285552,
+      "lat": 38.134793140688025,
+      "sourceCounty": "marin",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    },
+    {
+      "id": "marin-65159679",
+      "label": "5024 Novato Blvd Unit B",
+      "city": "Novato",
+      "zip": "94947",
+      "lon": -122.68421961787845,
+      "lat": 38.134637289028674,
+      "sourceCounty": "marin",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    },
+    {
+      "id": "marin-65222233",
+      "label": "40 Alameda De La Loma",
+      "city": "Novato",
+      "zip": "94949",
+      "lon": -122.54062388144315,
+      "lat": 38.064541587817544,
+      "sourceCounty": "marin",
+      "selectedDistrict": "4",
+      "comparisonDistrict": "5"
+    },
+    {
+      "id": "marin-65251621",
+      "label": "7649 Pt Reyes Rd",
+      "city": "Petaluma",
+      "zip": "94952",
+      "lon": -122.70134390042318,
+      "lat": 38.114181328310174,
+      "sourceCounty": "marin",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    },
+    {
+      "id": "marin-65267112",
+      "label": "5024 Novato Blvd",
+      "city": "Novato",
+      "zip": "94947",
+      "lon": -122.6844522501218,
+      "lat": 38.13471521508757,
+      "sourceCounty": "marin",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    },
+    {
+      "id": "sonoma-6096",
+      "label": "455 San Antonio Rd",
+      "city": "Petaluma",
+      "zip": "94952",
+      "lon": -122.60993731557195,
+      "lat": 38.18176224051887,
+      "sourceCounty": "sonoma",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    },
+    {
+      "id": "sonoma-6097",
+      "label": "777 San Antonio Rd",
+      "city": "Petaluma",
+      "zip": "94952",
+      "lon": -122.62133589832344,
+      "lat": 38.18235338397118,
+      "sourceCounty": "sonoma",
+      "selectedDistrict": "",
+      "comparisonDistrict": "1"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "Marin County Elections current district polygons, explicitly topo corrected to FIRE boundary FPD40; RP source retained for comparison. Sub-0.1-square-metre overlay slivers removed deterministically.",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 0.0
+      },
+      {
+        "district": "2",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 0.0
+      },
+      {
+        "district": "3",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 0.0
+      },
+      {
+        "district": "4",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 0.0
+      },
+      {
+        "district": "5",
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 0.0
+      }
+    ]
+  },
+  "assets": [],
+  "publicLaunchChecks": [
+    "Obtain the five directors’ current portraits and district logo; official website blocks downloads in this environment. Initials are used rather than unrelated images.",
+    "Confirm 2027 board officer titles and public launch date.",
+    "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
+    "Approve bios, current county boundary alignment and branding before public launch."
+  ],
+  "portraitCredit": "Director portraits unavailable from the official source at this review; no substituted or generated portraits used."
+}

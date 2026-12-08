@@ -1,0 +1,30 @@
+{
+  "slug": "el-cerrito",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 9339,
+  "pending": [
+    "Confirm 2027 mayor and mayor-pro-tem assignments and public launch date.",
+    "Confirm Kimberly White’s official city email and preferred portrait; City Clerk contact is supplied meanwhile.",
+    "Archive the complete certified county election report or city swearing-in record; incoming winners currently corroborated by final-result reporting.",
+    "All five councilmembers represent every resident at large until district elections begin in 2028.",
+    "Approve portraits and bios; continuing city portraits are low-resolution, credited to Barry Evans."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -1,0 +1,241 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.elcerrito.gov/CityCouncil",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming 2027 roster: Kimberly White and Carolyn Wysinger won the final at-large election in November 2026, with final reported totals 5,299 and 4,967. KQED and Contra Costa News final-result reports agree. County December 8 certification agenda located, but its complete certified attachment was not downloadable; that limitation is recorded rather than treating election-night totals as final. All five councilmembers remain at large in 2027. Districts 1/3/5 first elect in 2028 and 2/4 in 2030. Annual mayor and mayor-pro-tem designations remain unassigned pending confirmation.",
+  "profileSources": [
+    {
+      "name": "Kimberly White",
+      "url": "https://www.2votes4changeec.com/kimberly_white"
+    },
+    {
+      "name": "Carolyn Wysinger",
+      "url": "https://www.elcerrito.gov/691/Councilmember-Wysinger-bio"
+    },
+    {
+      "name": "William Ktsanes",
+      "url": "https://www.elcerrito.gov/1702/36779/Ktsanes-Bio"
+    },
+    {
+      "name": "Lisa Motoyama",
+      "url": "https://www.elcerrito.gov/1549/Lisa-Motoyama-Bio"
+    },
+    {
+      "name": "Rebecca Saltzman",
+      "url": "https://www.elcerrito.gov/1703/36783/Councilmember-Saltzman-Bio"
+    }
+  ],
+  "contactSource": "https://www.elcerrito.gov/112/City-Clerk",
+  "supplementalRosterSources": [
+    "https://contracosta.news/2026/11/30/contra-costa-county-announces-final-results-for-the-november-3-general-election/",
+    "https://www.contracosta.ca.gov/DocumentCenter/View/93461/12-8-26-BOS-agenda",
+    "https://www.elcerrito.gov/1782/November-2026-Candidates"
+  ],
+  "electionSource": "https://www.kqed.org/elections/results/contracosta",
+  "selectedBoundarySource": "City of El Cerrito/Final Submission Folder/Plan A2 Adopted.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2026/07/El-Cerrito-Adopted-Plan-2026-Colors.html",
+  "boundaryPage": "https://www.elcerrito.gov/1773/2028-District-Based-Elections",
+  "boundaryReview": "The final submission Plan A2 Adopted.shp uses the final July 2026 numbering, confirmed by the adopted PDF and final interactive webmap. The June draft uses different labels and is superseded. The full final shapefile is retained, including small detached municipal pieces; the published webmap omits/slightly generalizes some small edge pieces. All 9,339 accepted county addresses agree uniquely in both final sources. Ordinance 2026-02 adopted July 21, 2026; first elections in 2028 (1/3/5) and 2030 (2/4).",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionCleanup": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 3,
+      "5": 3
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_DOIT_AddressData.zip",
+    "sourceCount": 386084,
+    "acceptedCount": 9339,
+    "byDistrict": {
+      "2": 1295,
+      "4": 1597,
+      "5": 2186,
+      "3": 2123,
+      "1": 2138
+    },
+    "byCity": {
+      "El Cerrito": 9324,
+      "Kensington": 2,
+      "Richmond": 13
+    },
+    "exclusions": {
+      "deduplicated": 34,
+      "distantOrCrossDistrictDuplicate": 3
+    },
+    "samples": [
+      {
+        "id": "el-cerrito-144606",
+        "label": "1000 Cresent Way",
+        "city": "El Cerrito",
+        "zip": "94530",
+        "lon": -122.31347016712019,
+        "lat": 37.93098332461572,
+        "district": "1"
+      },
+      {
+        "id": "el-cerrito-104898",
+        "label": "0 @0030012A - El Cerrto 30012",
+        "city": "El Cerrito",
+        "zip": "94530",
+        "lon": -122.3084049998309,
+        "lat": 37.91151999992974,
+        "district": "2"
+      },
+      {
+        "id": "el-cerrito-119870",
+        "label": "1 Ridgeway Ln",
+        "city": "El Cerrito",
+        "zip": "94530",
+        "lon": -122.28334397074171,
+        "lat": 37.919426391710516,
+        "district": "3"
+      },
+      {
+        "id": "el-cerrito-88927",
+        "label": "0 Fairmount Sta",
+        "city": "El Cerrito",
+        "zip": "94530",
+        "lon": -122.30010419996776,
+        "lat": 37.90139371996245,
+        "district": "4"
+      },
+      {
+        "id": "el-cerrito-84777",
+        "label": "1 Carmel Ave",
+        "city": "El Cerrito",
+        "zip": "94530",
+        "lon": -122.2901052089363,
+        "lat": 37.89770644600879,
+        "district": "5"
+      }
+    ],
+    "sha256": "6ba8e4404d672782fceec3975435848c66f41c6f8671f87c48a0c22c935dae08",
+    "method": "County address points within exactly one district; accepted addresses must agree in both independently published final map sources. Distant or cross-district duplicates excluded. Novato checks Marin and adjacent Sonoma sources without clipping its boundary to a county. El Cerrito retains full RP final submission geometry and compares against the July adopted webmap."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "RP final adopted Plan A2, checked against final adopted July 2026 interactive map, not the renumbered June draft.",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.99574135117017,
+        "differenceM2": 67.31744822093813,
+        "hausdorffMeters": 126.72149273774602
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.93705805442366,
+        "differenceM2": 790.3681158643552,
+        "hausdorffMeters": 10.227476593464296
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.99999999984063,
+        "differenceM2": 5.824289383179279e-06,
+        "hausdorffMeters": 6.987101755946371e-09
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.75605924423068,
+        "differenceM2": 2874.8805488444414,
+        "hausdorffMeters": 171.87990100753757
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.89637630686235,
+        "differenceM2": 1948.6389808254623,
+        "hausdorffMeters": 310.8088661334247
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "el-cerrito",
+      "id": "william-ktsanes",
+      "path": "/portraits/el-cerrito/william-ktsanes-20261208.webp",
+      "source": "https://www.elcerrito.gov/ImageRepository/Document?documentId=21421",
+      "sourceSize": [
+        140,
+        175
+      ],
+      "crop": null
+    },
+    {
+      "agency": "el-cerrito",
+      "id": "lisa-motoyama",
+      "path": "/portraits/el-cerrito/lisa-motoyama-20261208.webp",
+      "source": "https://www.elcerrito.gov/ImageRepository/Document?documentId=15077",
+      "sourceSize": [
+        140,
+        175
+      ],
+      "crop": null
+    },
+    {
+      "agency": "el-cerrito",
+      "id": "rebecca-saltzman",
+      "path": "/portraits/el-cerrito/rebecca-saltzman-20261208.webp",
+      "source": "https://www.elcerrito.gov/ImageRepository/Document?documentId=21422",
+      "sourceSize": [
+        140,
+        175
+      ],
+      "crop": null
+    },
+    {
+      "agency": "el-cerrito",
+      "id": "carolyn-wysinger",
+      "path": "/portraits/el-cerrito/carolyn-wysinger-20261208.webp",
+      "source": "https://www.elcerrito.gov/ImageRepository/Document?documentId=18191",
+      "sourceSize": [
+        140,
+        175
+      ],
+      "crop": null
+    },
+    {
+      "agency": "el-cerrito",
+      "id": "logo",
+      "path": "/branding/agencies/el-cerrito-20261208.webp",
+      "source": "https://www.elcerrito.gov/ImageRepository/Document?documentId=7797",
+      "sourceSize": [
+        324,
+        150
+      ],
+      "crop": null
+    },
+    {
+      "agency": "el-cerrito",
+      "id": "kimberly-white",
+      "path": "/portraits/el-cerrito/kimberly-white-20261208.webp",
+      "source": "https://assets.nationbuilder.com/2votes4changeec/pages/68/attachments/original/1785478563/kimberly-white.jpg?1785478563=",
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "crop": {
+        "left": 260,
+        "top": 0,
+        "width": 640,
+        "height": 800
+      }
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 mayor and mayor-pro-tem assignments and public launch date.",
+    "Confirm Kimberly White’s official city email and preferred portrait; City Clerk contact is supplied meanwhile.",
+    "Archive the complete certified county election report or city swearing-in record; incoming winners currently corroborated by final-result reporting.",
+    "All five councilmembers represent every resident at large until district elections begin in 2028.",
+    "Approve portraits and bios; continuing city portraits are low-resolution, credited to Barry Evans."
+  ],
+  "portraitCredit": "Continuing council portraits: City of El Cerrito / Barry Evans. Kimberly White portrait: her public campaign website. Agency approval and higher-resolution originals pending."
+}

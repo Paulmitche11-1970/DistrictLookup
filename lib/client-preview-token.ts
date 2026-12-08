@@ -116,6 +116,8 @@ const prefixes: Record<string, string> = {
   'davis': 'DAVIS',
   'healdsburg': 'HEALDSBURG',
   'sonoma': 'SONOMA',
+  'el-cerrito': 'ELCERRITO',
+  'novato-fire-protection-district': 'NOVATOFIRE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

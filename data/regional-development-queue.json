@@ -4998,6 +4998,80 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "el-cerrito",
+      "name": "City of El Cerrito",
+      "category": "Cities",
+      "sourceFile": "City of El Cerrito/Final Submission Folder/Plan A2 Adopted.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2026/07/El-Cerrito-Adopted-Plan-2026-Colors.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/el-cerrito",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of El Cerrito/Final Submission Folder/Plan A2 Adopted.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm 2027 mayor and mayor-pro-tem assignments and public launch date.",
+        "Confirm Kimberly White’s official city email and preferred portrait; City Clerk contact is supplied meanwhile.",
+        "Archive the complete certified county election report or city swearing-in record; incoming winners currently corroborated by final-result reporting.",
+        "All five councilmembers represent every resident at large until district elections begin in 2028.",
+        "Approve portraits and bios; continuing city portraits are low-resolution, credited to Barry Evans."
+      ],
+      "nextSteps": [
+        "Confirm 2027 mayor and mayor-pro-tem assignments and public launch date.",
+        "Confirm Kimberly White’s official city email and preferred portrait; City Clerk contact is supplied meanwhile.",
+        "Archive the complete certified county election report or city swearing-in record; incoming winners currently corroborated by final-result reporting.",
+        "All five councilmembers represent every resident at large until district elections begin in 2028.",
+        "Approve portraits and bios; continuing city portraits are low-resolution, credited to Barry Evans."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "novato-fire-protection-district",
+      "name": "Novato Fire Protection District",
+      "category": "Special districts",
+      "sourceFile": "https://gis.marinpublic.com/arcgis/rest/services/Elections/Elections_AGOL/MapServer/32",
+      "sourceUrl": "https://gis.marinpublic.com/arcgis/rest/services/Elections/Elections_AGOL/MapServer/32",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/novato-fire-protection-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gis.marinpublic.com/arcgis/rest/services/Elections/Elections_AGOL/MapServer/32",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Obtain the five directors’ current portraits and district logo; official website blocks downloads in this environment. Initials are used rather than unrelated images.",
+        "Confirm 2027 board officer titles and public launch date.",
+        "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
+        "Approve bios, current county boundary alignment and branding before public launch."
+      ],
+      "nextSteps": [
+        "Obtain the five directors’ current portraits and district logo; official website blocks downloads in this environment. Initials are used rather than unrelated images.",
+        "Confirm 2027 board officer titles and public launch date.",
+        "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
+        "Approve bios, current county boundary alignment and branding before public launch."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

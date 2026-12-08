@@ -1,0 +1,35 @@
+{
+  "slug": "novato-fire-protection-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Lj Silverman",
+    "Michael Hadfield",
+    "Shane Francisco",
+    "Bruce Goines",
+    "William Davis"
+  ],
+  "addressCount": 25798,
+  "pending": [
+    "Obtain the five directors’ current portraits and district logo; official website blocks downloads in this environment. Initials are used rather than unrelated images.",
+    "Confirm 2027 board officer titles and public launch date.",
+    "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
+    "Approve bios, current county boundary alignment and branding before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

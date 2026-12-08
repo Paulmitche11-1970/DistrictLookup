@@ -2482,5 +2482,51 @@
     "previewDirectory": "/design-previews/sonoma",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "el-cerrito",
+    "name": "City of El Cerrito",
+    "shortName": "El Cerrito",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/el-cerrito",
+    "bounds": [
+      -122.33331875155622,
+      37.88749300784193,
+      -122.27111814596178,
+      37.948342
+    ],
+    "logo": "/branding/agencies/el-cerrito-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Cresent Way",
+    "addressNote": "Search addresses within El Cerrito boundaries.",
+    "previewDirectory": "/design-previews/el-cerrito",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "novato-fire-protection-district",
+    "name": "Novato Fire Protection District",
+    "shortName": "Novato Fire",
+    "kind": "special",
+    "districtLabel": "District",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/novato-fire-protection-district",
+    "bounds": [
+      -122.71521003528937,
+      38.02948711821261,
+      -122.47470006865082,
+      38.19881770055496
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "1 Adobe Ct",
+    "addressNote": "Search addresses within Novato Fire boundaries.",
+    "previewDirectory": "/design-previews/novato-fire-protection-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]
