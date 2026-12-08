@@ -1349,11 +1349,11 @@
       "id": "los-rios-community-college-district",
       "name": "Los Rios Community College District",
       "category": "Community colleges",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Los Rios CCD/Final Packet materials/Los Rios CCD Final 2022 Redistricted Map/Los Rios CCD 2022 Final Map Shapefile/Los Rios Final 2022 Map from A2.shp",
       "shapefile": "Los Rios Final 2022 Map from A2.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final 2022 A2 district geometry and numbering visually match the college-published Plan A2 map. The complete RP extent is retained across Sacramento, Yolo, El Dorado, Placer and Solano counties. Resolution 2022-04 adopted Plan A2 on February 16, 2022 by 7–0 vote. The blank California context polygon has zero overlap with the seven selected trustee areas and is excluded.",
       "districts": [
         "1",
         "2",
@@ -1367,11 +1367,13 @@
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup."
+        "Confirm incoming trustees’ installation and the next board-officer selections.",
+        "Confirm official trustee email addresses for Devon Graves and Oranit Limmaneeprasert; board staff contact is available.",
+        "Approve biographies, branding and interim portraits before public launch.",
+        "Review El Dorado address postal labels, which supplement the county’s street-only parcel records using the CDT-linked postal-area dataset."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.877265,

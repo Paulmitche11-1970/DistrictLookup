@@ -1,0 +1,408 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://losrios.edu/about-los-rios/board-of-trustees/our-trustees",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster: Devon Graves replaces Dustin Johnson in Area 1; Oranit Limmaneeprasert replaces Robert Jones in Area 2; Deborah Ortiz is reelected in Area 6. Sacramento final results and Placer November 30 results support these selections. Continuing trustees in Areas 3, 4, 5 and 7 have terms through 2028. Officer titles await the organizational meeting.",
+  "profileSources": [
+    {
+      "name": "Dr. Devon Graves",
+      "url": "https://www.devon4losrios.com/"
+    },
+    {
+      "name": "Dr. Oranit Limmaneeprasert",
+      "url": "https://www.vote4oranit.com/"
+    },
+    {
+      "name": "John Knight",
+      "url": "https://losrios.edu/about-los-rios/board-of-trustees/our-trustees"
+    },
+    {
+      "name": "Kelly Wilkerson",
+      "url": "https://losrios.edu/about-los-rios/board-of-trustees/our-trustees"
+    },
+    {
+      "name": "Dr. Colette Harris-Mathews",
+      "url": "https://losrios.edu/about-los-rios/board-of-trustees/our-trustees"
+    },
+    {
+      "name": "Deborah Ortiz",
+      "url": "https://losrios.edu/about-los-rios/board-of-trustees/our-trustees"
+    },
+    {
+      "name": "Tami Nelson",
+      "url": "https://losrios.edu/about-los-rios/board-of-trustees/our-trustees"
+    }
+  ],
+  "contactSource": "https://employees.losrios.edu/our-organization/departments-and-offices/chancellors-office",
+  "supplementalRosterSources": [
+    "https://www.placercountyelections.gov/Uploads/documents/11032026/11032026_Results12.pdf",
+    "https://www.devon4losrios.com/",
+    "https://www.vote4oranit.com/"
+  ],
+  "electionSource": "https://eresults.saccounty.gov/",
+  "selectedBoundarySource": "Los Rios CCD/Final Packet materials/Los Rios CCD Final 2022 Redistricted Map/Los Rios CCD 2022 Final Map Shapefile/Los Rios Final 2022 Map from A2.shp",
+  "agencyComparisonSource": "https://losrios.edu/lrccd/main/doc/board/redistricting/draft-plan-a2.pdf",
+  "boundaryPage": "https://losrios.edu/about-los-rios/board-of-trustees/board-of-trustee-service-area-maps/board-of-trustee-service-area-redistricting-2021-2022",
+  "boundaryReview": "RP final 2022 A2 district geometry and numbering visually match the college-published Plan A2 map. The complete RP extent is retained across Sacramento, Yolo, El Dorado, Placer and Solano counties. Resolution 2022-04 adopted Plan A2 on February 16, 2022 by 7–0 vote. The blank California context polygon has zero overlap with the seven selected trustee areas and is excluded.",
+  "topology": {
+    "overlaps": [],
+    "valid": true,
+    "excludedBlankFeatures": 1,
+    "blankOverlapM2": 0.0,
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sac": {
+        "url": "https://services1.arcgis.com/5NARefyPVtAeuJPU/arcgis/rest/services/Parcels/FeatureServer/0",
+        "fields": "OBJECTID,STREET_NBR,STREET_NAM,CITY,ZIP,PRCL_TYPE",
+        "records": 501371,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      },
+      "yolo": {
+        "url": "https://gis.yolocounty.gov/ext/rest/services/Public/Addresses/MapServer/0",
+        "fields": "OBJECTID,FULLADDRESS,UNIT,UNITTYPE,ADDRESSTYPE,PRIMARYAD,Post_Comm,Post_Code,Inc_Muni",
+        "records": 94979,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      },
+      "placer": {
+        "url": "https://services9.arcgis.com/NENkjkswKTzMfG3A/ArcGIS/rest/services/County_Parcels_-_Public_View/FeatureServer/0",
+        "fields": "ObjectID,FormattedSitus1,FormattedSitus2,SitusZip,Community,AsmtStatus",
+        "records": 171816,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      },
+      "solano": {
+        "url": "https://services2.arcgis.com/SCn6czzcqKAFwdGU/ArcGIS/rest/services/Address_Points/FeatureServer/0",
+        "fields": "objectid,fulladdress,add_number,st_predir,st_name,st_postyp,st_posdir,post_comm,post_code,inc_muni,uninc_comm,unit,expire",
+        "records": 10079,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      },
+      "ed": {
+        "url": "https://services.arcgis.com/UHg8l1wC48WQyDSO/ArcGIS/rest/services/Parcels/FeatureServer/1",
+        "fields": "OBJECTID,PRCL_ADDR,ADDR_STR_NBR,ADDR_HOUSE_SFX,ADDR_STR_DIR,ADDR_STR_PRFX,ADDR_STR_NAME,ADDR_STR_TYPE,ADDR_STR_POST_DIR,ADDR_UNIT_TYPE,ADDR_UNIT_NBR,JURS_LIT,AsmtStatus",
+        "records": 95875,
+        "checkedAt": "2026-12-07",
+        "method": "Public situs address fields only; no owner fields"
+      }
+    },
+    "method": "Current public county situs addresses. Address points must fall strictly inside one trustee area. Parcel addresses require the whole valid parcel inside one adopted trustee area; its interior point is the map marker. Distant/conflicting duplicate street addresses are withheld. No owner or voter records.",
+    "postalLabels": {
+      "source": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/USA_ZIP_Code_Areas_anaylsis/FeatureServer/0",
+      "note": "El Dorado parcel source lacks postal city/ZIP. Labels are assigned only when the whole parcel falls within one postal area from the CDT-linked Esri/TomTom dataset. These labels are for address search, not district assignment or postal delivery validation. Unmatched parcels retain the county label."
+    },
+    "acceptedCount": 586963,
+    "byDistrict": {
+      "1": 71470,
+      "2": 75853,
+      "3": 111225,
+      "6": 68876,
+      "4": 104034,
+      "7": 83146,
+      "5": 72359
+    },
+    "bySource": {
+      "sac": 449856,
+      "ed": 70438,
+      "yolo": 66188,
+      "solano": 301,
+      "placer": 180
+    },
+    "exclusions": {
+      "sac:outsideOrAmbiguous": 28896,
+      "sac:parcelCrossesBoundary": 437,
+      "sac:invalidLabel": 19179,
+      "sac:invalidGeometry": 32,
+      "yolo:outsideOrAmbiguous": 28716,
+      "yolo:invalidLabel": 5,
+      "placer:outsideOrAmbiguous": 171514,
+      "placer:invalidLabel": 98,
+      "placer:parcelCrossesBoundary": 22,
+      "solano:outsideOrAmbiguous": 9778,
+      "ed:outsideOrAmbiguous": 6375,
+      "ed:postalAreaLabel": 83727,
+      "ed:invalidLabel": 13423,
+      "ed:countyLabelNoPostalAssignment": 2561,
+      "ed:parcelCrossesBoundary": 286,
+      "ed:inactive": 2908,
+      "ed:invalidGeometry": 18,
+      "deduplicated": 3280,
+      "conflictingDuplicate": 2190
+    },
+    "sha256": "6a168bf0abe789abea352950d70f21370e55fd86e3f2cd159a04c03f6870d2de",
+    "samples": [
+      {
+        "label": "4000 Crumley Way",
+        "city": "Antelope",
+        "zip": "95843",
+        "lon": -121.3719825,
+        "lat": 38.7036039,
+        "district": "1",
+        "source": "sac",
+        "id": "086cc78f8582ff87ad06"
+      },
+      {
+        "label": "4300 Antelope Rd",
+        "city": "Antelope",
+        "zip": "95843",
+        "lon": -121.3618161,
+        "lat": 38.7028914,
+        "district": "2",
+        "source": "sac",
+        "id": "a1fe8d072eb62b637f33"
+      },
+      {
+        "label": "1000 Larsen Ct",
+        "city": "Camino",
+        "zip": "95709",
+        "lon": -120.6773579,
+        "lat": 38.748288,
+        "district": "3",
+        "source": "ed",
+        "id": "7ddf15286964dc7771bd"
+      },
+      {
+        "label": "30030 S River Rd",
+        "city": "Clarksburg",
+        "zip": "95612",
+        "lon": -121.5675205,
+        "lat": 38.5007183,
+        "district": "4",
+        "source": "yolo",
+        "id": "8c5323ec3b47d0d25b8e"
+      },
+      {
+        "label": "1 Alcala Ct",
+        "city": "Sacramento",
+        "zip": "95823",
+        "lon": -121.4489179,
+        "lat": 38.4679381,
+        "district": "5",
+        "source": "sac",
+        "id": "73d96ba295430484e8ce"
+      },
+      {
+        "label": "10 Quail Point Pl",
+        "city": "Carmichael",
+        "zip": "95608",
+        "lon": -121.3245262,
+        "lat": 38.6041956,
+        "district": "6",
+        "source": "sac",
+        "id": "3165225a898a9c6d4b95"
+      },
+      {
+        "label": "10000 Avocado Way",
+        "city": "Elk Grove",
+        "zip": "95757",
+        "lon": -121.3930075,
+        "lat": 38.3941413,
+        "district": "7",
+        "source": "sac",
+        "id": "4dd931fe870c09104e24"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "30030 S River Rd",
+        "city": "Clarksburg",
+        "zip": "95612",
+        "lon": -121.5675205,
+        "lat": 38.5007183,
+        "district": "4",
+        "source": "yolo",
+        "id": "8c5323ec3b47d0d25b8e"
+      },
+      {
+        "label": "10000 Newton St",
+        "city": "Elverta",
+        "zip": "95626",
+        "lon": -121.4674077,
+        "lat": 38.7487367,
+        "district": "1",
+        "source": "placer",
+        "id": "c13fd5e695d462100038"
+      },
+      {
+        "label": "1000 Old Davis Road, Davis, Ca, 95618",
+        "city": "Davis",
+        "zip": "95618",
+        "lon": -121.7564973,
+        "lat": 38.523975,
+        "district": "4",
+        "source": "solano",
+        "id": "860d42174e9ac5e8f963"
+      },
+      {
+        "label": "1000 Larsen Ct",
+        "city": "Camino",
+        "zip": "95709",
+        "lon": -120.6773579,
+        "lat": 38.748288,
+        "district": "3",
+        "source": "ed",
+        "id": "7ddf15286964dc7771bd"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "adoption": "Resolution 2022-04 adopted Plan A2 on February 16, 2022 by 7–0 vote.",
+    "adoptionSource": "https://losrios.edu/lrccd/main/doc/board/2022/20220216-bot-minutes.pdf",
+    "comparison": "RP final 2022 A2 district geometry and numbering visually match the college-published Plan A2 map. The complete RP extent is retained across Sacramento, Yolo, El Dorado, Placer and Solano counties.",
+    "crossCounty": [
+      {
+        "county": "Yolo County",
+        "areaKm2": 550.7362350015848,
+        "bounds": [
+          -121.877265,
+          38.31304800006918,
+          -121.5010169999562,
+          38.73483261789769
+        ]
+      },
+      {
+        "county": "El Dorado County",
+        "areaKm2": 4080.9641359093594,
+        "bounds": [
+          -121.14159499998138,
+          38.50234900021845,
+          -120.042125,
+          39.067478
+        ]
+      },
+      {
+        "county": "Solano County",
+        "areaKm2": 13.969176099319617,
+        "bounds": [
+          -121.8626730001729,
+          38.23021899998911,
+          -121.5932729995733,
+          38.53851200007353
+        ]
+      },
+      {
+        "county": "Sacramento County",
+        "areaKm2": 1884.5499227379396,
+        "bounds": [
+          -121.63415799974324,
+          38.21494,
+          -121.027199,
+          38.736405
+        ]
+      },
+      {
+        "county": "Placer County",
+        "areaKm2": 24.544970872597506,
+        "bounds": [
+          -121.48444199959597,
+          38.71139499972504,
+          -120.04710109146896,
+          39.06747709948884
+        ]
+      }
+    ],
+    "blankFeature": "The blank California context polygon has zero overlap with the seven selected trustee areas and is excluded."
+  },
+  "assets": [
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/los-rios-community-college-district.webp",
+      "source": "https://losrios.edu/lrccd/main/img/logo/los-rios-logo.svg",
+      "sourceSize": [
+        900,
+        96
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "devon-graves",
+      "path": "/portraits/los-rios-community-college-district/devon-graves.webp",
+      "source": "https://regents.universityofcalifornia.edu/_documents/_images/Graves.JPG",
+      "sourceSize": [
+        2640,
+        3960
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "oranit-limmaneeprasert",
+      "path": "/portraits/los-rios-community-college-district/oranit-limmaneeprasert.webp",
+      "source": "https://static.wixstatic.com/media/fe9321_1cece93c1aca4ffeafb1679137dd75f6~mv2.png/v1/crop/x_467,y_141,w_381,h_509/fill/w_333,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fe9321_1cece93c1aca4ffeafb1679137dd75f6~mv2.png",
+      "sourceSize": [
+        333,
+        445
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "john-knight",
+      "path": "/portraits/los-rios-community-college-district/john-knight.webp",
+      "source": "https://losrios.edu/lrccd/main/img/profile-400-400/john-knight.jpg",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "kelly-wilkerson",
+      "path": "/portraits/los-rios-community-college-district/kelly-wilkerson.webp",
+      "source": "https://losrios.edu/lrccd/main/img/profile-400-400/kelly-wilkerson.jpg",
+      "sourceSize": [
+        600,
+        600
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "colette-harris-mathews",
+      "path": "/portraits/los-rios-community-college-district/colette-harris-mathews.webp",
+      "source": "https://losrios.edu/lrccd/main/img/profile-400-400/colette-harris-mathews.jpg",
+      "sourceSize": [
+        700,
+        700
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "deborah-ortiz",
+      "path": "/portraits/los-rios-community-college-district/deborah-ortiz.webp",
+      "source": "https://losrios.edu/lrccd/main/img/profile-400-400/deborah-ortiz.jpg",
+      "sourceSize": [
+        180,
+        180
+      ]
+    },
+    {
+      "agency": "los-rios-community-college-district",
+      "id": "tami-nelson",
+      "path": "/portraits/los-rios-community-college-district/tami-nelson.webp",
+      "source": "https://losrios.edu/lrccd/main/img/profile-400-400/tami-nelson.jpg",
+      "sourceSize": [
+        180,
+        180
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming trustees’ installation and the next board-officer selections.",
+    "Confirm official trustee email addresses for Devon Graves and Oranit Limmaneeprasert; board staff contact is available.",
+    "Approve biographies, branding and interim portraits before public launch.",
+    "Review El Dorado address postal labels, which supplement the county’s street-only parcel records using the CDT-linked postal-area dataset."
+  ],
+  "portraitCredit": "Five continuing trustee portraits are from Los Rios. Graves’s interim portrait is from the UC Regents official biography; Limmaneeprasert’s interim portrait uses her campaign image with a consistent square display crop. Agency replacement portraits are welcome."
+}

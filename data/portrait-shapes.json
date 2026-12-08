@@ -330,5 +330,9 @@
   "san-luis-obispo-county-community-college-district-cuesta": {
     "ratio": 0.69518,
     "imageCount": 5
+  },
+  "los-rios-community-college-district": {
+    "ratio": 1,
+    "imageCount": 7
   }
 }

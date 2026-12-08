@@ -88,6 +88,7 @@ const prefixes: Record<string, string> = {
   'orange': 'ORANGE',
   'grossmont-cuyamaca-community-college-district': 'GCCCD',
   'san-luis-obispo-county-community-college-district-cuesta': 'CUESTA',
+  'los-rios-community-college-district': 'LRCCD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

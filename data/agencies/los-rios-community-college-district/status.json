@@ -1,0 +1,29 @@
+{
+  "slug": "los-rios-community-college-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 586963,
+  "pending": [
+    "Confirm incoming trustees’ installation and the next board-officer selections.",
+    "Confirm official trustee email addresses for Devon Graves and Oranit Limmaneeprasert; board staff contact is available.",
+    "Approve biographies, branding and interim portraits before public launch.",
+    "Review El Dorado address postal labels, which supplement the county’s street-only parcel records using the CDT-linked postal-area dataset."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

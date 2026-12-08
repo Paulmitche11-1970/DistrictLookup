@@ -4404,6 +4404,44 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified â€” incoming board"
+    },
+    {
+      "id": "los-rios-community-college-district",
+      "name": "Los Rios Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Los Rios CCD/Final Packet materials/Los Rios CCD Final 2022 Redistricted Map/Los Rios CCD 2022 Final Map Shapefile/Los Rios Final 2022 Map from A2.shp",
+      "sourceUrl": "https://losrios.edu/lrccd/main/doc/board/redistricting/draft-plan-a2.pdf",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/los-rios-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Los Rios CCD/Final Packet materials/Los Rios CCD Final 2022 Redistricted Map/Los Rios CCD 2022 Final Map Shapefile/Los Rios Final 2022 Map from A2.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Confirm incoming trustees’ installation and the next board-officer selections.",
+        "Confirm official trustee email addresses for Devon Graves and Oranit Limmaneeprasert; board staff contact is available.",
+        "Approve biographies, branding and interim portraits before public launch.",
+        "Review El Dorado address postal labels, which supplement the county’s street-only parcel records using the CDT-linked postal-area dataset."
+      ],
+      "nextSteps": [
+        "Confirm incoming trustees’ installation and the next board-officer selections.",
+        "Confirm official trustee email addresses for Devon Graves and Oranit Limmaneeprasert; board staff contact is available.",
+        "Approve biographies, branding and interim portraits before public launch.",
+        "Review El Dorado address postal labels, which supplement the county’s street-only parcel records using the CDT-linked postal-area dataset."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

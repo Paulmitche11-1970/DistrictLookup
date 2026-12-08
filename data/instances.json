@@ -1838,5 +1838,28 @@
     "previewDirectory": "/design-previews/san-luis-obispo-county-community-college-district-cuesta",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "los-rios-community-college-district",
+    "name": "Los Rios Community College District",
+    "shortName": "Los Rios",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/los-rios-community-college-district",
+    "bounds": [
+      -121.887265,
+      38.20494,
+      -120.032125,
+      39.077478
+    ],
+    "logo": "/branding/agencies/los-rios-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "4000 Crumley Way",
+    "addressNote": "Search addresses within Los Rios boundaries.",
+    "previewDirectory": "/design-previews/los-rios-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

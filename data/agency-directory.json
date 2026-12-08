@@ -1087,5 +1087,14 @@
     "status": "in-progress",
     "website": "https://www.cuesta.edu",
     "logo": "/branding/agencies/san-luis-obispo-county-community-college-district-cuesta.webp"
+  },
+  {
+    "id": "los-rios-community-college-district",
+    "name": "Los Rios Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://losrios.edu",
+    "logo": "/branding/agencies/los-rios-community-college-district.webp"
   }
 ]
