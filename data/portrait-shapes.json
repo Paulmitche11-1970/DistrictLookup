@@ -466,5 +466,9 @@
   "los-altos": {
     "ratio": 0.8008,
     "imageCount": 4
+  },
+  "cosumnes-community-services-district": {
+    "ratio": 0.91667,
+    "imageCount": 5
   }
 }

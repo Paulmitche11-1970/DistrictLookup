@@ -1330,5 +1330,14 @@
     "status": "in-progress",
     "website": "https://www.losaltosca.gov/",
     "logo": "/branding/agencies/los-altos-20261208.webp"
+  },
+  {
+    "id": "cosumnes-community-services-district",
+    "name": "Cosumnes Community Services District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cosumnescsd.gov/",
+    "logo": "/branding/agencies/cosumnes-community-services-district-20261208.webp"
   }
 ]

@@ -2620,5 +2620,28 @@
     "previewDirectory": "/design-previews/los-altos",
     "districtCount": 5,
     "officialCount": 4
+  },
+  {
+    "id": "cosumnes-community-services-district",
+    "name": "Cosumnes Community Services District",
+    "shortName": "Cosumnes CSD",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/cosumnes-community-services-district",
+    "bounds": [
+      -121.512692,
+      38.217243,
+      -121.23147,
+      38.463209
+    ],
+    "logo": "/branding/agencies/cosumnes-community-services-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "10000 Carignan Pl",
+    "addressNote": "Search addresses within Cosumnes CSD boundaries.",
+    "previewDirectory": "/design-previews/cosumnes-community-services-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -2328,7 +2328,7 @@
       "mapAvailable": true,
       "source": "Cosumnes CSD/Final Plan Folder for Submission/Cosumnes CSD Final Plan.shp",
       "shapefile": "Cosumnes CSD Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP adopted Final Plan matches all five divisions in the current agency-linked ArcGIS map to within 1.3 meters. Agency adoption page confirms Draft Map A adopted March 16, 2022 by Resolution 2022-18. All selected polygons valid and non-overlapping. Address points must agree in both boundary sources; valid parcels crossing a selected division edge are excluded. Complete agency lies within Sacramento County.",
       "districts": [
         "1",
         "2",
@@ -2339,9 +2339,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Confirm Reina Tarango’s term-end date: the county identifies a 2026 short-term Division 3 election ending in 2028, while the current agency profile says 2030. The preview intentionally omits this conflicting date.",
+        "Confirm preferred director email/contact-form links and the public launch date; direct emails are not published on the individual profile pages.",
+        "Review excluded parcel-edge addresses and approve portraits/brief biographies before public launch."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.502692,
