@@ -1,0 +1,239 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www4.ggusd.us/board/members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Certified 2026 county results confirm Lan Quoc Nguyen (2) reelected and Quan Vuong (4) succeeding Bob Harden through 2030. Teri Rocco (1), Walter Muñeton (3) and Dina Nguyen (5) have 2028 term ends on the district board page.",
+  "profileSources": [
+    {
+      "name": "Teri Rocco",
+      "url": "https://www4.ggusd.us/board/members"
+    },
+    {
+      "name": "Lan Quoc Nguyen, Esq.",
+      "url": "https://www4.ggusd.us/board/members"
+    },
+    {
+      "name": "Walter Muñeton, LCSW",
+      "url": "https://www4.ggusd.us/board/members"
+    },
+    {
+      "name": "Quan Vuong",
+      "url": "https://vote4quan.com/"
+    },
+    {
+      "name": "Dina L. Nguyen, Esq.",
+      "url": "https://www4.ggusd.us/board/members"
+    }
+  ],
+  "contactSource": "https://www4.ggusd.us/board/members",
+  "supplementalRosterSources": [],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://www4.ggusd.us/assets/files/board/TrusteeAreas.pdf",
+  "boundaryPage": "https://www4.ggusd.us/board/trustee-area-map",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://www4.ggusd.us/assets/files/board/TrusteeAreas.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0614880",
+      "CDCode": "3066522",
+      "CDSCode": "30665220000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Garden Grove Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "General",
+      "UpdateNote": "",
+      "EnrollTota": 35946,
+      "EnrollChar": 0,
+      "EnrollNonC": 35946,
+      "AAcount": 208,
+      "AApct": 0.6,
+      "AIcount": 16,
+      "AIpct": 0.0,
+      "AScount": 12767,
+      "ASpct": 35.5,
+      "FIcount": 479,
+      "FIpct": 1.3,
+      "HIcount": 19048,
+      "HIpct": 53.0,
+      "PIcount": 158,
+      "PIpct": 0.4,
+      "WHcount": 2107,
+      "WHpct": 5.9,
+      "MRcount": 851,
+      "MRpct": 2.4,
+      "NRcount": 312,
+      "NRpct": 0.9,
+      "ELcount": 9743,
+      "ELpct": 27.1,
+      "FOScount": 150,
+      "FOSpct": 0.4,
+      "HOMcount": 1897,
+      "HOMpct": 5.3,
+      "MIGcount": 42,
+      "MIGpct": 0.1,
+      "SWDcount": 5059,
+      "SWDpct": 14.1,
+      "SEDcount": 28124,
+      "SEDpct": 78.2,
+      "DistrctAre": 28.8784,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 91758,
+    "byDistrict": {
+      "3": 14952,
+      "1": 21752,
+      "4": 17194,
+      "5": 19458,
+      "2": 18402
+    },
+    "exclusions": {
+      "invalidLabel": 1,
+      "deduplicated": 0
+    },
+    "sha256": "630647085a2ecef01a5ac38f7bd452296fc6680dac446417f83067b34210d77d",
+    "samples": [
+      {
+        "label": "11520 Nearing Dr, Anaheim 92804",
+        "city": "Anaheim",
+        "zip": "92804",
+        "lon": -117.9877185,
+        "lat": 33.7952885,
+        "district": "1",
+        "id": "826b78effb09667d2290"
+      },
+      {
+        "label": "10008 Flanner Ave",
+        "city": "Garden Grove",
+        "zip": "92840",
+        "lon": -117.9584947,
+        "lat": 33.8014905,
+        "district": "2",
+        "id": "b106ecc46e2ee2aad8ae"
+      },
+      {
+        "label": "104 W Tiller Ave",
+        "city": "Anaheim",
+        "zip": "92802",
+        "lon": -117.9065729,
+        "lat": 33.7918723,
+        "district": "3",
+        "id": "e0c9b363c77340644182"
+      },
+      {
+        "label": "10001 Warner Ave",
+        "city": "Fountain Valley",
+        "zip": "92708",
+        "lon": -117.9486123,
+        "lat": 33.7179772,
+        "district": "4",
+        "id": "fcd89f4a27145fa83f2c"
+      },
+      {
+        "label": "15845 Butterfield St",
+        "city": "Fountain Valley",
+        "zip": "92708",
+        "lon": -117.9578533,
+        "lat": 33.7326075,
+        "district": "5",
+        "id": "f624477c51388c0d2c2e"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "garden-grove-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/garden-grove-unified-school-district.webp",
+      "source": "https://www4.ggusd.us/assets/images/logo.jpg",
+      "sourceSize": [
+        289,
+        80
+      ]
+    },
+    {
+      "agency": "garden-grove-unified-school-district",
+      "id": "teri-rocco",
+      "path": "/portraits/garden-grove-unified-school-district/teri-rocco.webp",
+      "source": "https://www4.ggusd.us/media/1242/teri-rocco-c19v2b.jpg?center=0.40333333333333332,0.53&mode=crop",
+      "sourceSize": [
+        2100,
+        3150
+      ]
+    },
+    {
+      "agency": "garden-grove-unified-school-district",
+      "id": "lan-quoc-nguyen",
+      "path": "/portraits/garden-grove-unified-school-district/lan-quoc-nguyen.webp",
+      "source": "https://www4.ggusd.us/media/1239/lan-nguyen-c18v2b.jpg?center=0.38222222222222224,0.47333333333333333&mode=crop",
+      "sourceSize": [
+        2100,
+        3150
+      ]
+    },
+    {
+      "agency": "garden-grove-unified-school-district",
+      "id": "walter-muneton",
+      "path": "/portraits/garden-grove-unified-school-district/walter-muneton.webp",
+      "source": "https://www4.ggusd.us/media/1240/walter-muneton-c01v2b.jpg?center=0.36555555555555558,0.5083333333333333&mode=crop",
+      "sourceSize": [
+        2100,
+        3150
+      ]
+    },
+    {
+      "agency": "garden-grove-unified-school-district",
+      "id": "quan-vuong",
+      "path": "/portraits/garden-grove-unified-school-district/quan-vuong.webp",
+      "source": "https://vote4quan.com/wp-content/uploads/2026/08/download-2026-08-18T145529.198-813x1024.webp",
+      "sourceSize": [
+        813,
+        1024
+      ]
+    },
+    {
+      "agency": "garden-grove-unified-school-district",
+      "id": "dina-nguyen",
+      "path": "/portraits/garden-grove-unified-school-district/dina-nguyen.webp",
+      "source": "https://www4.ggusd.us/media/1241/img-6048.jpg?anchor=center&mode=crop",
+      "sourceSize": [
+        440,
+        440
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Obtain Quan Vuong’s district email and an approved district portrait; preview uses his campaign portrait.",
+    "The district currently links a 2014 map whose area layout matches the Registrar GIS. Confirm whether there is a later adoption document before public launch."
+  ],
+  "portraitCredit": "Four district-published board portraits and Quan Vuong’s campaign portrait."
+}

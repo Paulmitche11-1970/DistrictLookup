@@ -62,6 +62,11 @@ const prefixes: Record<string, string> = {
   'tustin-unified-school-district': 'TUSD',
   'anaheim-union-high-school-district': 'AUHSD',
   'saddleback-valley-unified-school-district': 'SVUSD',
+  'garden-grove-unified-school-district': 'GGUSD',
+  'newport-mesa-unified-school-district': 'NMUSD',
+  'la-habra-city-school-district': 'LHCSD',
+  'brea-olinda-unified-school-district': 'BOUSD',
+
 
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;

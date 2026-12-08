@@ -889,5 +889,41 @@
     "status": "in-progress",
     "website": "https://www.svusd.org",
     "logo": "/branding/agencies/saddleback-valley-unified-school-district.webp"
+  },
+  {
+    "id": "garden-grove-unified-school-district",
+    "name": "Garden Grove Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ggusd.us",
+    "logo": "/branding/agencies/garden-grove-unified-school-district.webp"
+  },
+  {
+    "id": "newport-mesa-unified-school-district",
+    "name": "Newport-Mesa Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://web.nmusd.us",
+    "logo": "/branding/agencies/newport-mesa-unified-school-district.webp"
+  },
+  {
+    "id": "la-habra-city-school-district",
+    "name": "La Habra City School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lahabraschools.org",
+    "logo": "/branding/agencies/la-habra-city-school-district.webp"
+  },
+  {
+    "id": "brea-olinda-unified-school-district",
+    "name": "Brea Olinda Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.bousd.us",
+    "logo": "/branding/agencies/brea-olinda-unified-school-district.webp"
   }
 ]

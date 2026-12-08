@@ -1656,18 +1656,24 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain approved portraits and biographies for Monique Heredia and Gabby Garcia; no unrelated person’s photo is substituted.",
+        "Confirm incoming unopposed appointments and individual official emails with the board office. Continuing at-large members must remain at large through 2028.",
+        "Provide higher-resolution official portraits when available; the current district profile images are the source."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain approved portraits and biographies for Monique Heredia and Gabby Garcia; no unrelated person’s photo is substituted.",
+        "Confirm incoming unopposed appointments and individual official emails with the board office. Continuing at-large members must remain at large through 2028.",
+        "Provide higher-resolution official portraits when available; the current district profile images are the source."
       ],
       "schoolExteriorReview": {
         "id": "la-habra-city-school-district",
@@ -1689,7 +1695,12 @@
         "currentMapSha256": "6d58207ba989b2e0d9bd0ed5f730b01bec8495d7c859cdef95e6c29fbfe45cfe",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/la-habra-city-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "lowell-joint-school-district",
@@ -2403,19 +2414,22 @@
         }
       },
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: San Bernardino County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Wendy Criner’s approved district portrait and official email; preview portrait is from the Anaheim Secondary Teachers Association executive board page.",
+        "Reconcile narrow CDE/Registrar/county-line differences before public launch. The district’s official description and complete adopted map place its northern/eastern limits at the county lines; no additional out-of-county trustee territory is indicated. Full Registrar geometry is retained."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Wendy Criner’s approved district portrait and official email; preview portrait is from the Anaheim Secondary Teachers Association executive board page.",
+        "Reconcile narrow CDE/Registrar/county-line differences before public launch. The district’s official description and complete adopted map place its northern/eastern limits at the county lines; no additional out-of-county trustee territory is indicated. Full Registrar geometry is retained."
       ],
       "schoolExteriorReview": {
         "id": "brea-olinda-unified-school-district",
@@ -2437,7 +2451,12 @@
         "currentMapSha256": "01c22982c607fe7a8ed9ed53a66ee3a33054866ab74072192342e6d6f64e19e0",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/brea-olinda-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "capistrano-unified-school-district",
@@ -2552,18 +2571,22 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Quan Vuong’s district email and an approved district portrait; preview uses his campaign portrait.",
+        "The district currently links a 2014 map whose area layout matches the Registrar GIS. Confirm whether there is a later adoption document before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Quan Vuong’s district email and an approved district portrait; preview uses his campaign portrait.",
+        "The district currently links a 2014 map whose area layout matches the Registrar GIS. Confirm whether there is a later adoption document before public launch."
       ],
       "schoolExteriorReview": {
         "id": "garden-grove-unified-school-district",
@@ -2585,7 +2608,12 @@
         "currentMapSha256": "bdc07c3d702d3fe1bf15dd48334cdf59717f38d13540f321f9e72d7560c70df2",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/garden-grove-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "irvine-unified-school-district",
@@ -2776,18 +2804,22 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Andy Godinez’s district email and approved district portrait; preview uses his campaign portrait.",
+        "Confirm the unopposed Area 4 and 5 appointments with the board clerk and add expanded district biographies."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Andy Godinez’s district email and approved district portrait; preview uses his campaign portrait.",
+        "Confirm the unopposed Area 4 and 5 appointments with the board clerk and add expanded district biographies."
       ],
       "schoolExteriorReview": {
         "id": "newport-mesa-unified-school-district",
@@ -2809,7 +2841,12 @@
         "currentMapSha256": "ab9bd57c988b6cae7ee0d2e9df0778ba41ba793fe0477eb7ddcd52b2dce187d8",
         "stateBoundaryUpdateNote": "SY 2017-18 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/newport-mesa-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "orange-unified-school-district",

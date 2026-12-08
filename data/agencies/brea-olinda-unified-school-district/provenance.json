@@ -1,0 +1,278 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.bousd.us/page/board-members/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Certified results confirm Wendy Criner (4) succeeds Natalie Johnson. The 2026 election guide identifies Carrie Flanders (1) as returning unopposed. Deana Miller (2), Paul Ruiz (3) and Joseph Covey (5) continue through 2028, confirmed by their district profiles. The district adopted its updated map November 18, 2021, effective for the 2022 election.",
+  "profileSources": [
+    {
+      "name": "Carrie Flanders",
+      "url": "https://www.bousd.us/page/mrs-carrie-flanders-board-president"
+    },
+    {
+      "name": "Deana Miller",
+      "url": "https://www.bousd.us/page/mrs-deana-miller-board-vice-president-clerk"
+    },
+    {
+      "name": "Paul Ruiz",
+      "url": "https://www.bousd.us/page/mr-paul-ruiz-board-trustee"
+    },
+    {
+      "name": "Wendy Criner",
+      "url": "https://sites.google.com/auhsd.us/westernhighschoolenglishdept/teachers"
+    },
+    {
+      "name": "Joseph Covey",
+      "url": "https://www.bousd.us/page/mr-joseph-covey-board-trustee"
+    }
+  ],
+  "contactSource": "https://cdeunifiedstoragewest.blob.core.windows.net/lcaps/2982aeef-b020-40aa-be5e-0b24659bf8e0.pdf",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/",
+    "https://www.cityofbrea.gov/484/Brea-Schools",
+    "https://cdeunifiedstoragewest.blob.core.windows.net/lcaps/2982aeef-b020-40aa-be5e-0b24659bf8e0.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://aptg.co/M3YtBp",
+  "boundaryPage": "https://www.bousd.us/page/trustee-area-map",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://aptg.co/M3YtBp",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0605880",
+      "CDCode": "3066449",
+      "CDSCode": "30664490000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Brea-Olinda Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 5667,
+      "EnrollChar": 0,
+      "EnrollNonC": 5667,
+      "AAcount": 52,
+      "AApct": 0.9,
+      "AIcount": 3,
+      "AIpct": 0.1,
+      "AScount": 1569,
+      "ASpct": 27.7,
+      "FIcount": 214,
+      "FIpct": 3.8,
+      "HIcount": 2286,
+      "HIpct": 40.3,
+      "PIcount": 21,
+      "PIpct": 0.4,
+      "WHcount": 1120,
+      "WHpct": 19.8,
+      "MRcount": 330,
+      "MRpct": 5.8,
+      "NRcount": 72,
+      "NRpct": 1.3,
+      "ELcount": 413,
+      "ELpct": 7.3,
+      "FOScount": 10,
+      "FOSpct": 0.2,
+      "HOMcount": 143,
+      "HOMpct": 2.5,
+      "MIGcount": 0,
+      "MIGpct": 0.0,
+      "SWDcount": 753,
+      "SWDpct": 13.3,
+      "SEDcount": 2258,
+      "SEDpct": 39.8,
+      "DistrctAre": 20.2029285714,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false,
+    "countyEdgeReview": {
+      "sources": [
+        "https://aptg.co/M3YtBp",
+        "https://cdeunifiedstoragewest.blob.core.windows.net/lcaps/2982aeef-b020-40aa-be5e-0b24659bf8e0.pdf"
+      ],
+      "finding": "The full district-adopted map and 2026-27 district LCAP describe the district as bounded by Los Angeles and San Bernardino county lines. Numerical intersections with adjacent county GIS are narrow edge differences, not evidence of a separate omitted trustee region. Registrar geometry retained in full; precise edge alignment remains for agency GIS review.",
+      "numericReview": {
+        "id": "brea-olinda-unified-school-district",
+        "stateName": "Brea-Olinda Unified",
+        "adjacentCounties": [
+          {
+            "county": "San Bernardino County",
+            "stateAreaM2": 23217.618893424053,
+            "registrarAreaM2": 5304.80534283129,
+            "bounds": [
+              -117.77468209876263,
+              33.93361531702658,
+              -117.76557909728254,
+              33.94033686955501
+            ]
+          },
+          {
+            "county": "Los Angeles County",
+            "stateAreaM2": 6452.454704665384,
+            "registrarAreaM2": 5882.8953116980465,
+            "bounds": [
+              -117.91189299972189,
+              33.94573099992304,
+              -117.78308028316249,
+              33.946937866095475
+            ]
+          }
+        ],
+        "cdeDifferenceM2": 113018.58487100004
+      }
+    }
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 14634,
+    "byDistrict": {
+      "4": 3213,
+      "3": 2857,
+      "1": 2824,
+      "2": 2557,
+      "5": 3183
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "79dee107f5e84e9636f67377d1e224ae6a1e33a568649ae1a1079326a3887869",
+    "samples": [
+      {
+        "label": "1 Pointe Dr",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.8780994,
+        "lat": 33.9266514,
+        "district": "1",
+        "id": "e6ba4bdc6b866d539b81"
+      },
+      {
+        "label": "100 Acorn Cir",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.8783754,
+        "lat": 33.9209729,
+        "district": "2",
+        "id": "caf5d483c787736d63f3"
+      },
+      {
+        "label": "1 Civic Center Cir",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.8888661,
+        "lat": 33.9170839,
+        "district": "3",
+        "id": "bddc07e5214a1f7db231"
+      },
+      {
+        "label": "1 Bandera Way",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.8950976,
+        "lat": 33.9192208,
+        "district": "4",
+        "id": "8e93d2de7d0b44afa878"
+      },
+      {
+        "label": "1000 Birchcrest Ave",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.9136589,
+        "lat": 33.9445712,
+        "district": "5",
+        "id": "d1016e16ac2091a9fe9b"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "brea-olinda-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/brea-olinda-unified-school-district.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/31633/logo/34756/brea_olinda_white_logo.png",
+      "sourceSize": [
+        995,
+        1320
+      ]
+    },
+    {
+      "agency": "brea-olinda-unified-school-district",
+      "id": "carrie-flanders",
+      "path": "/portraits/brea-olinda-unified-school-district/carrie-flanders.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/31633/file/5795340/CarrieFlanders-1-01.18.24.jpeg",
+      "sourceSize": [
+        1536,
+        1920
+      ]
+    },
+    {
+      "agency": "brea-olinda-unified-school-district",
+      "id": "deana-miller",
+      "path": "/portraits/brea-olinda-unified-school-district/deana-miller.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/31633/file/5795352/BOUSD_HEADSHOTS-17.jpeg",
+      "sourceSize": [
+        1536,
+        1920
+      ]
+    },
+    {
+      "agency": "brea-olinda-unified-school-district",
+      "id": "paul-ruiz",
+      "path": "/portraits/brea-olinda-unified-school-district/paul-ruiz.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/31633/file/5795414/PaulRuiz.jpeg",
+      "sourceSize": [
+        1536,
+        1920
+      ]
+    },
+    {
+      "agency": "brea-olinda-unified-school-district",
+      "id": "wendy-criner",
+      "path": "/portraits/brea-olinda-unified-school-district/wendy-criner.webp",
+      "source": "https://www.astaanaheim.org/uploads/1/2/1/6/121624215/published/untitled-design-13.png?1757477996",
+      "sourceSize": [
+        161,
+        213
+      ]
+    },
+    {
+      "agency": "brea-olinda-unified-school-district",
+      "id": "joseph-covey",
+      "path": "/portraits/brea-olinda-unified-school-district/joseph-covey.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/31633/file/5795397/BOUSD_HEADSHOTS-16.jpeg",
+      "sourceSize": [
+        1536,
+        1920
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Obtain Wendy Criner’s approved district portrait and official email; preview portrait is from the Anaheim Secondary Teachers Association executive board page.",
+    "Reconcile narrow CDE/Registrar/county-line differences before public launch. The district’s official description and complete adopted map place its northern/eastern limits at the county lines; no additional out-of-county trustee territory is indicated. Full Registrar geometry is retained."
+  ],
+  "portraitCredit": "Four district-published portraits and Wendy Criner’s portrait from the Anaheim Secondary Teachers Association executive board page."
+}

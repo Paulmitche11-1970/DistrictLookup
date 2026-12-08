@@ -1,0 +1,452 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://web.nmusd.us/board",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Certified results confirm Michelle Murphy (2) reelected and Andy Godinez (7) succeeding Ashley Anderson. The 2026 election guide explicitly identifies Lisa Pearson (4) and Andrea McElroy (5) as the only qualified candidates, retaining their seats unopposed through 2030. Leah Ersoylu (1), Carol Crane (3) and Krista Weigand (6) continue through 2028.",
+  "profileSources": [
+    {
+      "name": "Leah Ersoylu",
+      "url": "https://web.nmusd.us/board"
+    },
+    {
+      "name": "Michelle Murphy",
+      "url": "https://web.nmusd.us/board"
+    },
+    {
+      "name": "Carol Crane",
+      "url": "https://web.nmusd.us/board"
+    },
+    {
+      "name": "Lisa Pearson",
+      "url": "https://web.nmusd.us/board"
+    },
+    {
+      "name": "Andrea McElroy",
+      "url": "https://web.nmusd.us/board"
+    },
+    {
+      "name": "Krista Weigand",
+      "url": "https://web.nmusd.us/board"
+    },
+    {
+      "name": "Andy Godinez",
+      "url": "https://www.andygodinez4nmusd.com/"
+    }
+  ],
+  "contactSource": "https://web.nmusd.us/board",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/v1717105166/nmusdus/j6hrbyv9xkyyzedkdhsv/TrusteeAreaMap_2022.pdf",
+  "boundaryPage": "https://web.nmusd.us/board",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://resources.finalsite.net/images/v1717105166/nmusdus/j6hrbyv9xkyyzedkdhsv/TrusteeAreaMap_2022.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0627240",
+      "CDCode": "3066597",
+      "CDSCode": "30665970000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Newport-Mesa Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "SY 2017-18 Boundary Adjustment/Correction",
+      "EnrollTota": 17408,
+      "EnrollChar": 0,
+      "EnrollNonC": 17408,
+      "AAcount": 111,
+      "AApct": 0.6,
+      "AIcount": 23,
+      "AIpct": 0.1,
+      "AScount": 959,
+      "ASpct": 5.5,
+      "FIcount": 119,
+      "FIpct": 0.7,
+      "HIcount": 7777,
+      "HIpct": 44.7,
+      "PIcount": 56,
+      "PIpct": 0.3,
+      "WHcount": 6940,
+      "WHpct": 39.9,
+      "MRcount": 1164,
+      "MRpct": 6.7,
+      "NRcount": 259,
+      "NRpct": 1.5,
+      "ELcount": 2304,
+      "ELpct": 13.2,
+      "FOScount": 69,
+      "FOSpct": 0.4,
+      "HOMcount": 1025,
+      "HOMpct": 5.9,
+      "MIGcount": 17,
+      "MIGpct": 0.1,
+      "SWDcount": 2554,
+      "SWDpct": 14.7,
+      "SEDcount": 8522,
+      "SEDpct": 49.0,
+      "DistrctAre": 37.2211667954,
+      "LocaleCode": "12",
+      "LocaleDesc": "12 - City, Midsize"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [
+    {
+      "label": "7406 W Oceanfront B",
+      "city": "Newport Beach",
+      "lon": -117.9566874,
+      "lat": 33.6298376,
+      "district": "5"
+    },
+    {
+      "label": "25 Avalon Vista",
+      "city": "Newport Beach",
+      "lon": -117.8372771,
+      "lat": 33.5868392,
+      "district": "4"
+    },
+    {
+      "label": "7409 Seashore Dr",
+      "city": "Newport Beach",
+      "lon": -117.9564542,
+      "lat": 33.6300799,
+      "district": "5"
+    },
+    {
+      "label": "3729 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8702619,
+      "lat": 33.5906252,
+      "district": "4"
+    },
+    {
+      "label": "3611 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8710777,
+      "lat": 33.5917665,
+      "district": "4"
+    },
+    {
+      "label": "3728 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8699919,
+      "lat": 33.5909344,
+      "district": "4"
+    },
+    {
+      "label": "4615 Brighton Rd",
+      "city": "Newport Beach",
+      "lon": -117.8635637,
+      "lat": 33.5852974,
+      "district": "4"
+    },
+    {
+      "label": "3619 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8709538,
+      "lat": 33.591639,
+      "district": "4"
+    },
+    {
+      "label": "3713 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8704751,
+      "lat": 33.5910482,
+      "district": "4"
+    },
+    {
+      "label": "3720 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8700364,
+      "lat": 33.5910532,
+      "district": "4"
+    },
+    {
+      "label": "3712 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8701372,
+      "lat": 33.5912485,
+      "district": "4"
+    },
+    {
+      "label": "2 Waves End",
+      "city": "Newport Beach",
+      "lon": -117.8249487,
+      "lat": 33.5798102,
+      "district": "4"
+    },
+    {
+      "label": "3625 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8708195,
+      "lat": 33.5915006,
+      "district": "4"
+    },
+    {
+      "label": "3601 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8711874,
+      "lat": 33.5918794,
+      "district": "4"
+    },
+    {
+      "label": "3719 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8704112,
+      "lat": 33.5909215,
+      "district": "4"
+    },
+    {
+      "label": "3708 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8702078,
+      "lat": 33.5913807,
+      "district": "4"
+    },
+    {
+      "label": "3716 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8700915,
+      "lat": 33.5911504,
+      "district": "4"
+    },
+    {
+      "label": "165 Shorecliff Rd",
+      "city": "Newport Beach",
+      "lon": -117.8667038,
+      "lat": 33.5884654,
+      "district": "4"
+    },
+    {
+      "label": "4507 Brighton Rd",
+      "city": "Newport Beach",
+      "lon": -117.864977,
+      "lat": 33.5868073,
+      "district": "4"
+    },
+    {
+      "label": "4501 Brighton Rd",
+      "city": "Newport Beach",
+      "lon": -117.8651004,
+      "lat": 33.5870061,
+      "district": "4"
+    },
+    {
+      "label": "7406 W Oceanfront A",
+      "city": "Newport Beach",
+      "lon": -117.956669,
+      "lat": 33.6298531,
+      "district": "5"
+    },
+    {
+      "label": "3709 Ocean Blvd",
+      "city": "Newport Beach",
+      "lon": -117.8705432,
+      "lat": 33.5911832,
+      "district": "4"
+    },
+    {
+      "label": "4515 Brighton Rd",
+      "city": "Newport Beach",
+      "lon": -117.8647516,
+      "lat": 33.5866892,
+      "district": "4"
+    }
+  ],
+  "topology": {
+    "overlapRemovedM2": 0.008413046466279819,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 75749,
+    "byDistrict": {
+      "3": 13018,
+      "2": 9812,
+      "7": 6219,
+      "1": 7707,
+      "6": 9622,
+      "5": 17408,
+      "4": 11963
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 23,
+      "invalidLabel": 3,
+      "deduplicated": 0
+    },
+    "sha256": "5b1b9fffc834f253b33d39f578f1b742193d69aa72ca49db80221b51d5a63b07",
+    "samples": [
+      {
+        "label": "1000 Nancy Ln",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.9418406,
+        "lat": 33.6572919,
+        "district": "1",
+        "id": "20c95b1dee91a659c507"
+      },
+      {
+        "label": "100 Clearbrook Ln",
+        "city": "Costa Mesa",
+        "zip": "92626",
+        "lon": -117.9049712,
+        "lat": 33.6628823,
+        "district": "2",
+        "id": "2a798391744717918006"
+      },
+      {
+        "label": "100 Aspen Ln",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.8987264,
+        "lat": 33.6609471,
+        "district": "3",
+        "id": "1df10db8741af4783222"
+      },
+      {
+        "label": "1 Alessandria",
+        "city": "Newport Beach",
+        "zip": "92657",
+        "lon": -117.8127525,
+        "lat": 33.604948,
+        "district": "4",
+        "id": "c9b4856a5dec4cccd77f"
+      },
+      {
+        "label": "5800 Industrial Park Way",
+        "city": "Newport Banning Ranch",
+        "zip": "92663",
+        "lon": -117.9441603,
+        "lat": 33.6336976,
+        "district": "5",
+        "id": "f2ced76352d326aad68d"
+      },
+      {
+        "label": "103 Santa Isabel Ave",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.9025332,
+        "lat": 33.657064,
+        "district": "6",
+        "id": "434fa38b9df7cee6dbc2"
+      },
+      {
+        "label": "1000 Arbor St",
+        "city": "Costa Mesa",
+        "zip": "92627",
+        "lon": -117.940814,
+        "lat": 33.6441499,
+        "district": "7",
+        "id": "a91c7d2c2c933b7dd48f"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/newport-mesa-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1731456496/nmusdus/mlsaypbpgtqru8kybhge/NMUSD-HorizontalColor.png",
+      "sourceSize": [
+        2200,
+        644
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "leah-ersoylu",
+      "path": "/portraits/newport-mesa-unified-school-district/leah-ersoylu.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1719528794/nmusdus/dw1i2yns15jcfoztpprc/LeahErsoylu.png",
+      "sourceSize": [
+        2200,
+        2200
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "michelle-murphy",
+      "path": "/portraits/newport-mesa-unified-school-district/michelle-murphy.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1719528785/nmusdus/bjaidrq0gvifsyyuy252/MichelleMurphy.png",
+      "sourceSize": [
+        2200,
+        2200
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "carol-crane",
+      "path": "/portraits/newport-mesa-unified-school-district/carol-crane.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1719528812/nmusdus/hux5fzsapic9bofzln0r/CarolCrane.png",
+      "sourceSize": [
+        2200,
+        2200
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "lisa-pearson",
+      "path": "/portraits/newport-mesa-unified-school-district/lisa-pearson.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1719528767/nmusdus/faqjqwllpdco0egio9ef/LisaPearson.png",
+      "sourceSize": [
+        2200,
+        2200
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "andrea-mcelroy",
+      "path": "/portraits/newport-mesa-unified-school-district/andrea-mcelroy.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1755557403/nmusdus/wd5xgldcrcx3jg1u0k8v/51fd19f6-8ced-47e2-b8a7-74b08b291cb9.jpg",
+      "sourceSize": [
+        2200,
+        2200
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "krista-weigand",
+      "path": "/portraits/newport-mesa-unified-school-district/krista-weigand.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1719528822/nmusdus/c7zrj2fdincuazdeaqjw/KristaWeigand.png",
+      "sourceSize": [
+        2200,
+        2200
+      ]
+    },
+    {
+      "agency": "newport-mesa-unified-school-district",
+      "id": "andy-godinez",
+      "path": "/portraits/newport-mesa-unified-school-district/andy-godinez.webp",
+      "source": "https://static.wixstatic.com/media/1b4c71_e2a180ac40c942e19140a9c387adc0c0~mv2.png",
+      "sourceSize": [
+        832,
+        1248
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Obtain Andy Godinez’s district email and approved district portrait; preview uses his campaign portrait.",
+    "Confirm the unopposed Area 4 and 5 appointments with the board clerk and add expanded district biographies."
+  ],
+  "portraitCredit": "Six district-published board portraits and Andy Godinez’s campaign portrait."
+}

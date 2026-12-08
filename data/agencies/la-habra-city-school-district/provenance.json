@@ -1,0 +1,224 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.lahabraschools.org/boe/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board uses the first trustee-area election. Adam Rogers won Area 4. The 2026 election guide identifies Monique Heredia (2) and Gabby Garcia (3) as unopposed incoming members, replacing the outgoing 2026 seats. Justin Rodgers and Ofelia Hanson were elected to full at-large terms in 2024 and continue to represent everyone through 2028. Areas 1 and 5 first elect by area in 2028, per Resolution 14-2025 and county committee approval of Map Option 2.",
+  "profileSources": [
+    {
+      "name": "Monique Heredia",
+      "url": "https://www.spotlightschools.com/election2026/"
+    },
+    {
+      "name": "Gabby Garcia",
+      "url": "https://www.spotlightschools.com/election2026/"
+    },
+    {
+      "name": "Adam Rogers",
+      "url": "https://www.lahabraschools.org/boe/people/2117553/adam-rogers"
+    },
+    {
+      "name": "Justin Rodgers",
+      "url": "https://www.lahabraschools.org/boe/people/2340859/justin-rodgers"
+    },
+    {
+      "name": "Ofelia Hanson",
+      "url": "https://www.lahabraschools.org/boe/people/2117552/ofelia-hanson"
+    }
+  ],
+  "contactSource": "https://sd.cde.ca.gov/schooldirectory/details?cdscode=30665630000000",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/",
+    "https://www.lahabraschools.org/boe/files/2025%20Board%20Resolutions/Resolution%2014-2025%20Trustee%20Area%20Maps.pdf",
+    "https://elections.cdn.sos.ca.gov/county-city-school-district-election-results/2024/school-district.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://www.lahabraschools.org/boe/files/Trustee%20Area%20Map%20Files/La%20Habra%20Trustee%20Option%202.pdf",
+  "boundaryPage": "https://www.lahabraschools.org/boe/trustee-area-districting",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://www.lahabraschools.org/boe/files/Trustee%20Area%20Map%20Files/La%20Habra%20Trustee%20Option%202.pdf",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0620190",
+      "CDCode": "3066563",
+      "CDSCode": "30665630000000",
+      "CountyName": "Orange",
+      "DistrictNa": "La Habra City Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "KG",
+      "GradeHigh": "08",
+      "GradeLowCe": "KG",
+      "GradeHighC": "08",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 4132,
+      "EnrollChar": 0,
+      "EnrollNonC": 4132,
+      "AAcount": 30,
+      "AApct": 0.7,
+      "AIcount": 6,
+      "AIpct": 0.1,
+      "AScount": 99,
+      "ASpct": 2.4,
+      "FIcount": 58,
+      "FIpct": 1.4,
+      "HIcount": 3544,
+      "HIpct": 85.8,
+      "PIcount": 6,
+      "PIpct": 0.1,
+      "WHcount": 263,
+      "WHpct": 6.4,
+      "MRcount": 84,
+      "MRpct": 2.0,
+      "NRcount": 42,
+      "NRpct": 1.0,
+      "ELcount": 629,
+      "ELpct": 15.2,
+      "FOScount": 22,
+      "FOSpct": 0.5,
+      "HOMcount": 42,
+      "HOMpct": 1.0,
+      "MIGcount": 0,
+      "MIGpct": 0.0,
+      "SWDcount": 761,
+      "SWDpct": 18.4,
+      "SEDcount": 3357,
+      "SEDpct": 81.2,
+      "DistrctAre": 6.69891081081,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 12695,
+    "byDistrict": {
+      "5": 2908,
+      "4": 2864,
+      "1": 3072,
+      "3": 2145,
+      "2": 1706
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "bbec367f43428124808c74a6450a1cf6e69591e907c2920cf814b58bc4d5f54d",
+    "samples": [
+      {
+        "label": "100 E Montwood Ave",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9462423,
+        "lat": 33.9139994,
+        "district": "1",
+        "id": "e7ce6742be5f3fa2c652"
+      },
+      {
+        "label": "100 N Idaho St",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9590552,
+        "lat": 33.9320528,
+        "district": "2",
+        "id": "269c8d572c65205d221d"
+      },
+      {
+        "label": "100 E Pinehurst Ave",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9459431,
+        "lat": 33.9375566,
+        "district": "3",
+        "id": "b90869d72ea97faf6fbe"
+      },
+      {
+        "label": "105 Gemini Ave",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.9216074,
+        "lat": 33.9204288,
+        "district": "4",
+        "id": "7a992815188c1e908d4e"
+      },
+      {
+        "label": "1001 N Puente St",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.9157742,
+        "lat": 33.9343895,
+        "district": "5",
+        "id": "b19c16e45cf0a8d1a4d7"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "la-habra-city-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/la-habra-city-school-district.webp",
+      "source": "https://campussuite-storage.s3.amazonaws.com/prod/1031925/41eae2d6-29fe-11e7-b792-22000bd8490f/2979549/b018a372-5c28-11f0-a934-0a58a9feac02/file/2025-26%20Budget.pdf",
+      "sourceSize": [
+        633,
+        633
+      ],
+      "note": "Original district logo extracted from the district-published 2025-26 budget cover."
+    },
+    {
+      "agency": "la-habra-city-school-district",
+      "id": "adam-rogers",
+      "path": "/portraits/la-habra-city-school-district/adam-rogers.webp",
+      "source": "https://campussuite-storage.s3.amazonaws.com/prod/1031925/41eae2d6-29fe-11e7-b792-22000bd8490f/2209214/c1185552-4ec0-11eb-a3e5-0e1960c7bfaf/optimizations/32768",
+      "sourceSize": [
+        420,
+        420
+      ]
+    },
+    {
+      "agency": "la-habra-city-school-district",
+      "id": "justin-rodgers",
+      "path": "/portraits/la-habra-city-school-district/justin-rodgers.webp",
+      "source": "https://campussuite-storage.s3.amazonaws.com/prod/1031925/41eae2d6-29fe-11e7-b792-22000bd8490f/3143579/1fb3eca6-b118-11f1-9ce0-0a58a9feac02/optimizations/32768",
+      "sourceSize": [
+        420,
+        420
+      ]
+    },
+    {
+      "agency": "la-habra-city-school-district",
+      "id": "ofelia-hanson",
+      "path": "/portraits/la-habra-city-school-district/ofelia-hanson.webp",
+      "source": "https://campussuite-storage.s3.amazonaws.com/prod/1031925/41eae2d6-29fe-11e7-b792-22000bd8490f/1081066/6c8dcfec-394d-11e7-8116-124f7febbf4a/optimizations/32768",
+      "sourceSize": [
+        420,
+        420
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Obtain approved portraits and biographies for Monique Heredia and Gabby Garcia; no unrelated person’s photo is substituted.",
+    "Confirm incoming unopposed appointments and individual official emails with the board office. Continuing at-large members must remain at large through 2028.",
+    "Provide higher-resolution official portraits when available; the current district profile images are the source."
+  ],
+  "portraitCredit": "Three district-published portraits. Monique Heredia and Gabby Garcia portraits are pending."
+}

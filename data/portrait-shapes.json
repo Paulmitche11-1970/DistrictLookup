@@ -234,5 +234,21 @@
   "saddleback-valley-unified-school-district": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "garden-grove-unified-school-district": {
+    "ratio": 0.66667,
+    "imageCount": 5
+  },
+  "newport-mesa-unified-school-district": {
+    "ratio": 1,
+    "imageCount": 7
+  },
+  "la-habra-city-school-district": {
+    "ratio": 1,
+    "imageCount": 3
+  },
+  "brea-olinda-unified-school-district": {
+    "ratio": 0.8,
+    "imageCount": 5
   }
 }

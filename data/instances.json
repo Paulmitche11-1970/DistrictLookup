@@ -1286,5 +1286,97 @@
     "previewDirectory": "/design-previews/saddleback-valley-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "garden-grove-unified-school-district",
+    "name": "Garden Grove Unified School District",
+    "shortName": "Garden Grove Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/garden-grove-unified-school-district",
+    "bounds": [
+      -118.05278943699996,
+      33.69185790900007,
+      -117.87959416599993,
+      33.816405683000035
+    ],
+    "logo": "/branding/agencies/garden-grove-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "11520 Nearing Dr, Anaheim 92804",
+    "addressNote": "Search addresses within Garden Grove Unified boundaries.",
+    "previewDirectory": "/design-previews/garden-grove-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "newport-mesa-unified-school-district",
+    "name": "Newport-Mesa Unified School District",
+    "shortName": "Newport-Mesa Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/newport-mesa-unified-school-district",
+    "bounds": [
+      -117.96983641099997,
+      33.56722920600003,
+      -117.78603646999998,
+      33.71208793300003
+    ],
+    "logo": "/branding/agencies/newport-mesa-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Nancy Ln",
+    "addressNote": "Search addresses within Newport-Mesa Unified boundaries.",
+    "previewDirectory": "/design-previews/newport-mesa-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "la-habra-city-school-district",
+    "name": "La Habra City School District",
+    "shortName": "La Habra City Schools",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/la-habra-city-school-district",
+    "bounds": [
+      -117.98660269564905,
+      33.89640458782995,
+      -117.90563659212454,
+      33.95608960440516
+    ],
+    "logo": "/branding/agencies/la-habra-city-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 E Montwood Ave",
+    "addressNote": "Search addresses within La Habra City Schools boundaries.",
+    "previewDirectory": "/design-previews/la-habra-city-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "brea-olinda-unified-school-district",
+    "name": "Brea Olinda Unified School District",
+    "shortName": "Brea Olinda Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/brea-olinda-unified-school-district",
+    "bounds": [
+      -117.925634448,
+      33.89602479100005,
+      -117.75607103299994,
+      33.95687275900003
+    ],
+    "logo": "/branding/agencies/brea-olinda-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Pointe Dr",
+    "addressNote": "Search addresses within Brea Olinda Unified boundaries.",
+    "previewDirectory": "/design-previews/brea-olinda-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

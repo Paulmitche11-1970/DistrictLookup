@@ -1,0 +1,34 @@
+{
+  "slug": "la-habra-city-school-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming school board for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 3,
+  "missingPortraits": [
+    "Monique Heredia",
+    "Gabby Garcia"
+  ],
+  "addressCount": 12695,
+  "pending": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+    "Obtain approved portraits and biographies for Monique Heredia and Gabby Garcia; no unrelated person’s photo is substituted.",
+    "Confirm incoming unopposed appointments and individual official emails with the board office. Continuing at-large members must remain at large through 2028.",
+    "Provide higher-resolution official portraits when available; the current district profile images are the source."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

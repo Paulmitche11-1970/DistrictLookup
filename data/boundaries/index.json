@@ -6686,11 +6686,11 @@
       "name": "La Habra City School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Elementary_School_Subdistrict.zip",
       "shapefile": "OC Elementary_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -6702,10 +6702,15 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain approved portraits and biographies for Monique Heredia and Gabby Garcia; no unrelated person’s photo is substituted.",
+        "Confirm incoming unopposed appointments and individual official emails with the board office. Continuing at-large members must remain at large through 2028.",
+        "Provide higher-resolution official portraits when available; the current district profile images are the source."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -7305,11 +7310,11 @@
       "name": "Brea Olinda Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Unified_School_Subdistrict.zip",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -7321,11 +7326,14 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: San Bernardino County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Wendy Criner’s approved district portrait and official email; preview portrait is from the Anaheim Secondary Teachers Association executive board page.",
+        "Reconcile narrow CDE/Registrar/county-line differences before public launch. The district’s official description and complete adopted map place its northern/eastern limits at the county lines; no additional out-of-county trustee territory is indicated. Full Registrar geometry is retained."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7440,11 +7448,11 @@
       "name": "Garden Grove Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Unified_School_Subdistrict.zip",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -7456,10 +7464,14 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Quan Vuong’s district email and an approved district portrait; preview uses his campaign portrait.",
+        "The district currently links a 2014 map whose area layout matches the Registrar GIS. Confirm whether there is a later adoption document before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7636,11 +7648,11 @@
       "name": "Newport-Mesa Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "OC Unified_School_Subdistrict.zip",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
       "districts": [
         "1",
         "2",
@@ -7654,10 +7666,14 @@
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Registrar trustee-map and CDE service-area exteriors differ. No CA Official badge is applied; addresses outside either footprint are excluded pending agency GIS review.",
+        "Obtain Andy Godinez’s district email and approved district portrait; preview uses his campaign portrait.",
+        "Confirm the unopposed Area 4 and 5 appointments with the board clerk and add expanded district biographies."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7669,8 +7685,8 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "ab9bd57c988b6cae7ee0d2e9df0778ba41ba793fe0477eb7ddcd52b2dce187d8",
-      "compressedBytes": 43683,
+      "mapSha256": "fbacbf6a8321afcc63cba8c8de057c763ec9bda85e858bb084eab44571ff87d7",
+      "compressedBytes": 43681,
       "bounds": [
         -117.95983641099997,
         33.57722920600003,
