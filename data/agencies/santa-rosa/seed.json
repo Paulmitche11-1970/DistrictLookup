@@ -34,12 +34,13 @@
       "website": "https://srcity.org/Directory.aspx?EID=577",
       "termEnd": "2028-12",
       "photo": "/portraits/santa-rosa/1.webp",
-      "bio": "",
+      "bio": "Eddie Alvarez represents the South Park and Roseland neighborhoods. His public service has emphasized neighborhood investment, including parks, creek improvements, public safety facilities, a cultural center and library services.",
       "staffName": "",
       "staffEmail": "",
       "staffPhone": "",
       "vacant": false,
-      "selectionMethod": "elected"
+      "selectionMethod": "elected",
+      "bioFormat": "text"
     },
     {
       "id": "district-2",
@@ -52,12 +53,13 @@
       "website": "https://www.srcity.org/Directory.aspx?EID=740",
       "termEnd": "2030-12",
       "photo": "/portraits/santa-rosa/2.webp",
-      "bio": "",
+      "bio": "Mark Stapp has worked in university fundraising, nonprofit development and health care operations. His community involvement includes youth services, agriculture and athletic outreach. He earned a bachelor’s degree from Williams College and a doctorate from the University of Chicago.",
       "staffName": "",
       "staffEmail": "",
       "staffPhone": "",
       "vacant": false,
-      "selectionMethod": "elected"
+      "selectionMethod": "elected",
+      "bioFormat": "text"
     },
     {
       "id": "district-3",
@@ -70,12 +72,13 @@
       "website": "https://srcity.org/Directory.aspx?EID=693",
       "termEnd": "2028-12",
       "photo": "/portraits/santa-rosa/3.webp",
-      "bio": "",
+      "bio": "Dianna MacDonald is a Santa Rosa native and former small-business owner. She served on the Cloverdale Unified School District board and as president of the California State PTA. Her civic work has included education advocacy, literacy, violence prevention and the Sonoma County Commission on the Status of Women.",
       "staffName": "",
       "staffEmail": "",
       "staffPhone": "",
       "vacant": false,
-      "selectionMethod": "elected"
+      "selectionMethod": "elected",
+      "bioFormat": "text"
     },
     {
       "id": "district-4",
@@ -108,12 +111,13 @@
       "website": "https://www.srcity.org/Directory.aspx?EID=378",
       "termEnd": "2028-12",
       "photo": "/portraits/santa-rosa/5.webp",
-      "bio": "",
+      "bio": "Caroline Bañuelos works in community engagement at Sonoma State University, connecting the university with local organizations and supporting service-learning projects. She helped establish Roseland’s Cinco de Mayo festival and previously served on the Santa Rosa Planning Commission and Santa Rosa Junior College board.",
       "staffName": "",
       "staffEmail": "",
       "staffPhone": "",
       "vacant": false,
-      "selectionMethod": "elected"
+      "selectionMethod": "elected",
+      "bioFormat": "text"
     },
     {
       "id": "district-6",
@@ -126,12 +130,13 @@
       "website": "https://www.srcity.org/Directory.aspx?EID=739",
       "termEnd": "2030-12",
       "photo": "/portraits/santa-rosa/6.webp",
-      "bio": "",
+      "bio": "Jeff Okrepkie grew up in Santa Rosa and attended Arizona State University. After losing his Coffey Park home in the 2017 Tubbs Fire, he founded Coffey Strong to help neighbors rebuild. He works in commercial insurance and has served community organizations focused on fire recovery, transportation and public safety.",
       "staffName": "",
       "staffEmail": "",
       "staffPhone": "",
       "vacant": false,
-      "selectionMethod": "elected"
+      "selectionMethod": "elected",
+      "bioFormat": "text"
     },
     {
       "id": "district-7",
@@ -144,12 +149,13 @@
       "website": "https://srcity.org/Directory.aspx?EID=576",
       "termEnd": "2028-12",
       "photo": "/portraits/santa-rosa/7.webp",
-      "bio": "",
+      "bio": "Natalie Rogers is a licensed marriage and family therapist and Sonoma State University graduate. She was first elected to the City Council in 2020 and became Santa Rosa’s first Black woman to serve as vice mayor and mayor. Her community work includes schools, labor organizations and counseling services.",
       "staffName": "",
       "staffEmail": "",
       "staffPhone": "",
       "vacant": false,
-      "selectionMethod": "elected"
+      "selectionMethod": "elected",
+      "bioFormat": "text"
     }
   ],
   "map": {

@@ -212,5 +212,31 @@
   "publicLaunchChecks": [
     "Confirm the annual officer selections when published; the preview uses the underlying elected office until then.",
     "Add incoming members’ agency email addresses and approved portraits when published. The agency office is the interim contact."
-  ]
+  ],
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "sources": [
+      {
+        "id": "district-1",
+        "name": "Oscar Villegas",
+        "source": "https://www.yolocounty.gov/government/board-of-supervisors/district-1-oscar-villegas"
+      },
+      {
+        "id": "district-2",
+        "name": "Lucas Frerichs",
+        "source": "https://www.yolocounty.gov/government/board-of-supervisors/district-2-lucas-frerichs"
+      },
+      {
+        "id": "district-4",
+        "name": "Sheila Allen",
+        "source": "https://www.yolocounty.gov/government/board-of-supervisors/district-4-sheila-allen"
+      },
+      {
+        "id": "district-5",
+        "name": "Angel Barajas",
+        "source": "https://www.yolocounty.gov/government/board-of-supervisors/district-5-angel-barajas"
+      }
+    ],
+    "note": "Concise paraphrases of agency-published profiles and community-service accounts. Fills empty RP defaults only; incoming roster and term dates are unchanged. Existing agency edits are preserved."
+  }
 }

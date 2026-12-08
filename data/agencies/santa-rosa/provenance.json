@@ -321,5 +321,41 @@
       "checkedAt": "2026-12-07",
       "note": "Cropped from the named public source; agency-approved incoming portrait may replace it."
     }
-  ]
+  ],
+  "biographyFollowup20261208": {
+    "checkedAt": "2026-12-08",
+    "sources": [
+      {
+        "id": "district-1",
+        "name": "Eddie Alvarez",
+        "source": "https://www.srcity.org/4104/Eddie-Alvarez---District-1"
+      },
+      {
+        "id": "district-2",
+        "name": "Mark Stapp",
+        "source": "https://www.srcity.org/Directory.aspx?EID=740"
+      },
+      {
+        "id": "district-3",
+        "name": "Dianna MacDonald",
+        "source": "https://srcity.org/Directory.aspx?EID=693"
+      },
+      {
+        "id": "district-5",
+        "name": "Caroline Bañuelos",
+        "source": "https://www.srcity.org/Blog.aspx?IID=26"
+      },
+      {
+        "id": "district-6",
+        "name": "Jeff Okrepkie",
+        "source": "https://www.srcity.org/Directory.aspx?EID=739"
+      },
+      {
+        "id": "district-7",
+        "name": "Natalie Rogers",
+        "source": "https://srcity.org/Directory.aspx?EID=576"
+      }
+    ],
+    "note": "Concise paraphrases of agency-published profiles and community-service accounts. Fills empty RP defaults only; incoming roster and term dates are unchanged. Existing agency edits are preserved."
+  }
 }
