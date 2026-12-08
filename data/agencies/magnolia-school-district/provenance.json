@@ -1,0 +1,241 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.magnoliasd.org/apps/pages/board",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Annie Warne won Area 5 in the certified 2026 county results (1,446 to 863). Spotlight Schools identifies Patricia Soave (1) and Connie Martin (2) as unopposed returning members. Barbara Clendineng (3) and Nathan Zug (4) continue through 2028 following the uncontested 2024 elections. The current district map explicitly names each trustee area. Annual board officers remain unassigned pending the December organizational meeting.",
+  "profileSources": [
+    {
+      "name": "Patricia Soave",
+      "url": "https://www.magnoliasd.org/apps/pages/board"
+    },
+    {
+      "name": "Connie Martin",
+      "url": "https://www.magnoliasd.org/apps/pages/board"
+    },
+    {
+      "name": "Barbara Clendineng",
+      "url": "https://www.magnoliasd.org/apps/pages/board"
+    },
+    {
+      "name": "Nathan Zug",
+      "url": "https://www.magnoliasd.org/apps/pages/board"
+    },
+    {
+      "name": "Annie Warne",
+      "url": "https://www.magnoliasd.org/apps/pages/board"
+    }
+  ],
+  "contactSource": "https://www.magnoliasd.org/apps/pages/Superintendentcontacts",
+  "supplementalRosterSources": [
+    "https://www.spotlightschools.com/election2026/",
+    "https://ballotpedia.org/Magnolia_School_District,_California,_elections_(2024)"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "certifiedResults": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "selectedDistrictField": "District",
+  "agencyComparisonSource": "https://3.files.edl.io/d04e/24/10/07/231907-14abb2db-6f25-44c8-b1da-b9f119d42fd7.png",
+  "boundaryPage": "https://www.magnoliasd.org/apps/pages/trustee-areas",
+  "boundaryReview": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim. The selected Registrar map remains authoritative for trustee assignments. The CDE exterior differs; no CA Official badge is applied. Public address points outside either footprint are omitted pending agency GIS review.",
+  "agencyComparison": {
+    "checkedAt": "2026-12-07",
+    "source": "https://3.files.edl.io/d04e/24/10/07/231907-14abb2db-6f25-44c8-b1da-b9f119d42fd7.png",
+    "method": "Visual comparison of Registrar trustee areas with the current district-linked adopted map. Area numbers and layout agree; no numeric equivalence claim.",
+    "stateExteriorSource": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "stateExteriorSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0623430",
+      "CDCode": "3066589",
+      "CDSCode": "30665890000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Magnolia Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "PK",
+      "GradeHigh": "06",
+      "GradeLowCe": "KG",
+      "GradeHighC": "06",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 4645,
+      "EnrollChar": 0,
+      "EnrollNonC": 4645,
+      "AAcount": 157,
+      "AApct": 3.4,
+      "AIcount": 14,
+      "AIpct": 0.3,
+      "AScount": 536,
+      "ASpct": 11.5,
+      "FIcount": 135,
+      "FIpct": 2.9,
+      "HIcount": 3268,
+      "HIpct": 70.4,
+      "PIcount": 41,
+      "PIpct": 0.9,
+      "WHcount": 354,
+      "WHpct": 7.6,
+      "MRcount": 91,
+      "MRpct": 2.0,
+      "NRcount": 49,
+      "NRpct": 1.1,
+      "ELcount": 1502,
+      "ELpct": 32.3,
+      "FOScount": 24,
+      "FOSpct": 0.5,
+      "HOMcount": 1194,
+      "HOMpct": 25.7,
+      "MIGcount": 6,
+      "MIGpct": 0.1,
+      "SWDcount": 749,
+      "SWDpct": 16.1,
+      "SEDcount": 3956,
+      "SEDpct": 85.2,
+      "DistrctAre": 5.22874015444,
+      "LocaleCode": "11",
+      "LocaleDesc": "11 - City, Large"
+    },
+    "caOfficialBadge": false
+  },
+  "addressDisagreements": [],
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 12236,
+    "byDistrict": {
+      "3": 1942,
+      "4": 2007,
+      "5": 3005,
+      "1": 3118,
+      "2": 2164
+    },
+    "exclusions": {
+      "invalidLabel": 1,
+      "deduplicated": 0
+    },
+    "sha256": "7becbe4213ad7f32399bbfadc0ec3a6e0393d1611fb8fe2c2fb85243ca1d15e7",
+    "samples": [
+      {
+        "label": "1200 S Beach Blvd",
+        "city": "Anaheim",
+        "zip": "92804",
+        "lon": -117.9930127,
+        "lat": 33.8171092,
+        "district": "1",
+        "id": "3776807de7bfaf65ce12"
+      },
+      {
+        "label": "2201 Ball Rd",
+        "city": "Anaheim",
+        "zip": "92804",
+        "lon": -117.9594297,
+        "lat": 33.8179405,
+        "district": "2",
+        "id": "a76f42a39c21bb7cf591"
+      },
+      {
+        "label": "100 N La Reina Cir",
+        "city": "Anaheim",
+        "zip": "92801",
+        "lon": -117.979454,
+        "lat": 33.832602,
+        "district": "3",
+        "id": "5c4d83dc815ce6921c3d"
+      },
+      {
+        "label": "100 S Magnolia Ave",
+        "city": "Anaheim",
+        "zip": "92804",
+        "lon": -117.9757808,
+        "lat": 33.8318133,
+        "district": "4",
+        "id": "ac05a6daf341d2c99ae8"
+      },
+      {
+        "label": "10006 Perdido St, Anaheim 92804",
+        "city": "Anaheim",
+        "zip": "92804",
+        "lon": -117.9624243,
+        "lat": 33.8174855,
+        "district": "5",
+        "id": "a1b66b9dae31c5535240"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "magnolia-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/magnolia-school-district.webp",
+      "source": "https://www.magnoliasd.org/pics/school_logo.png",
+      "sourceSize": [
+        204,
+        204
+      ]
+    },
+    {
+      "agency": "magnolia-school-district",
+      "id": "patricia-soave",
+      "path": "/portraits/magnolia-school-district/patricia-soave.webp",
+      "source": "https://3.files.edl.io/47ed/23/07/24/230340-50a36dd7-3b05-4fce-b61e-10e4aef4811b.jpg",
+      "sourceSize": [
+        125,
+        175
+      ]
+    },
+    {
+      "agency": "magnolia-school-district",
+      "id": "connie-martin",
+      "path": "/portraits/magnolia-school-district/connie-martin.webp",
+      "source": "https://3.files.edl.io/60ed/23/07/24/230350-360c3f87-0918-4a0d-a324-7c015fe95e1a.jpg",
+      "sourceSize": [
+        125,
+        175
+      ]
+    },
+    {
+      "agency": "magnolia-school-district",
+      "id": "barbara-clendineng",
+      "path": "/portraits/magnolia-school-district/barbara-clendineng.webp",
+      "source": "https://1.cdn.edl.io/gp3D6253ujHe7vTtcpoZRIY0c4OO2wnZOBKYc8YrSabL0L5f.jpg",
+      "sourceSize": [
+        150,
+        210
+      ]
+    },
+    {
+      "agency": "magnolia-school-district",
+      "id": "nathan-zug",
+      "path": "/portraits/magnolia-school-district/nathan-zug.webp",
+      "source": "https://1.cdn.edl.io/jz6Adz7x3nibMXv8TyPDRcBf5qsFvjVPG88w0cmHJOZB7X3C.jpg",
+      "sourceSize": [
+        150,
+        210
+      ]
+    },
+    {
+      "agency": "magnolia-school-district",
+      "id": "annie-warne",
+      "path": "/portraits/magnolia-school-district/annie-warne.webp",
+      "source": "https://3.files.edl.io/3f2f/23/01/24/190003-30bd3d98-2dbe-47e3-98c6-460d4931e041.jpg",
+      "sourceSize": [
+        143,
+        200
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+    "Add expanded biographies and individual trustee email addresses when provided; the verified board office contact is available."
+  ],
+  "portraitCredit": "All five portraits are from the district board member page."
+}

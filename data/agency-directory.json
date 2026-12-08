@@ -844,5 +844,14 @@
     "status": "in-progress",
     "website": "https://www.ovsd.org",
     "logo": "/branding/agencies/ocean-view-school-district.webp"
+  },
+  {
+    "id": "magnolia-school-district",
+    "name": "Magnolia School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.magnoliasd.org",
+    "logo": "/branding/agencies/magnolia-school-district.webp"
   }
 ]

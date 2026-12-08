@@ -1171,5 +1171,28 @@
     "previewDirectory": "/design-previews/ocean-view-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "magnolia-school-district",
+    "name": "Magnolia School District",
+    "shortName": "Magnolia School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/magnolia-school-district",
+    "bounds": [
+      -118.00344155546277,
+      33.79291958436559,
+      -117.94887744209336,
+      33.85690158626682
+    ],
+    "logo": "/branding/agencies/magnolia-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1200 S Beach Blvd",
+    "addressNote": "Search addresses within Magnolia School District boundaries.",
+    "previewDirectory": "/design-previews/magnolia-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

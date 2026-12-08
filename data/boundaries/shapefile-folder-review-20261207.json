@@ -17,9 +17,8 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 28,
-      "Prepared geometry — adoption review": 117,
-      "Working preview — recheck December roster": 25,
+      "Preview verified — incoming roster": 54,
+      "Prepared geometry — adoption review": 116,
       "Hold — incomplete/source review": 9,
       "Candidate files — source review": 8,
       "Hold — boundary reconciliation": 1
@@ -104,7 +103,7 @@
       "instanceId": "belmont",
       "name": "City of Belmont",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 4,
       "districtLabels": "1, 2, 3, 4",
       "rpProjectFiles": "Yes — agency folder",
@@ -119,7 +118,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. Historical approximate parcel address coverage.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Belmont",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Belmont/Final Plan Folder for Submission/Belmont Final Plan By Parcels.shp\nCandidate_Final_Plan_Packages/City of Belmont/Final Plan Folder for Submission/Belmont Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of Belmont/Final Plan Folder for Submission/Belmont Final Plan from Plan 2.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Belmont/Final Plan Folder for Submission/Belmont Final Plan By Parcels.shp\nCandidate_Final_Plan_Packages/City of Belmont/Final Plan Folder for Submission/Belmont Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of Belmont/Final Plan Folder for Submission/Belmont Final Plan from Plan 2.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "buena-park",
@@ -148,7 +148,7 @@
       "instanceId": "burlingame",
       "name": "City of Burlingame",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -163,14 +163,15 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. At least one candidate has geometry defects; repair and compare before import. Historical parcel address coverage is approximate, not a complete current rooftop-address dataset; new construction, address ranges and unit-specific addresses may be absent.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Burlingame",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Burlingame/Burlingame Final 2022 Submission Folder/Burlingame Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of Burlingame/Burlingame Final 2022 Submission Folder/Burlingame Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/City of Burlingame/Burlingame Final 2022 Submission Folder/City of Burlingame Final Plan.shp\nCandidate_Final_Plan_Packages/City of Burlingame/Burlingame Final Plan Documents/Burlingame Draft Plan D.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Burlingame/Burlingame Final 2022 Submission Folder/Burlingame Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of Burlingame/Burlingame Final 2022 Submission Folder/Burlingame Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/City of Burlingame/Burlingame Final 2022 Submission Folder/City of Burlingame Final Plan.shp\nCandidate_Final_Plan_Packages/City of Burlingame/Burlingame Final Plan Documents/Burlingame Draft Plan D.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "california-city",
       "instanceId": "california-city",
       "name": "City of California City",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 4,
       "districtLabels": "1, 2, 3, 4",
       "rpProjectFiles": "Yes — agency folder",
@@ -185,7 +186,8 @@
       "issues": "Agency review of the map, current officials, and public address coverage before launch. The March 2026 county-compliant boundary variant differs from the adopted 2025 map currently linked by the city; confirm whether that later variant was adopted before changing this preview.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of California City",
-      "filePaths": "Candidate_Final_Plan_Packages/City of California City/Final Materials/CA City Adopted Map for Kern County/Shapefile/CA City Adopted Map 2025.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of California City/Final Materials/CA City Adopted Map for Kern County/Shapefile/CA City Adopted Map 2025.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "carlsbad",
@@ -214,7 +216,7 @@
       "instanceId": "carpinteria",
       "name": "City of Carpinteria",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -229,7 +231,8 @@
       "issues": "Current adoption, roster and address coverage still need checking.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Carpinteria",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Carpinteria/Carpinteria Final Plan Submission Folder/City of Carpinteria Final Plan from A2.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Carpinteria/Carpinteria Final Plan Submission Folder/City of Carpinteria Final Plan from A2.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "chula-vista",
@@ -368,7 +371,7 @@
       "instanceId": "diamond-bar",
       "name": "City of Diamond Bar",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -383,7 +386,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Diamond Bar",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Diamond Bar/Final Districting Materials/City of Diamond Bar 2022 Districting/Diamond Bar Final Districted Map.shp\nCandidate_Final_Plan_Packages/City of Diamond Bar/Final Districting Materials/County Precincts Shapefile/Registrar_Recorder_Precincts.shp\nCandidate_Final_Plan_Packages/City of Diamond Bar/Final Districting Materials/FROM LA COUNTY/Diamond_Bar.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Diamond Bar/Final Districting Materials/City of Diamond Bar 2022 Districting/Diamond Bar Final Districted Map.shp\nCandidate_Final_Plan_Packages/City of Diamond Bar/Final Districting Materials/County Precincts Shapefile/Registrar_Recorder_Precincts.shp\nCandidate_Final_Plan_Packages/City of Diamond Bar/Final Districting Materials/FROM LA COUNTY/Diamond_Bar.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "el-cajon",
@@ -522,7 +526,7 @@
       "instanceId": "galt",
       "name": "City of Galt",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -537,7 +541,8 @@
       "issues": "Agency review of the map, current officials, and public address coverage before launch.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Galt",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Galt/FINAL MATERIALS/City of Galt Final Map/City of Galt Final Map 2025.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Galt/FINAL MATERIALS/City of Galt Final Map/City of Galt Final Map 2025.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "garden-grove",
@@ -698,7 +703,7 @@
       "instanceId": "laguna-niguel",
       "name": "City of Laguna Niguel",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -713,7 +718,8 @@
       "issues": "Selected the current OC Registrar export after the city GIS failed the application overlap check (1.18 square meters between Districts 1 and 3). The county map passes strict topology validation, differs from city GIS by at most 0.79 m, and gives the same district for all 26,928 prepared addresses. Agency review remains required before public launch. Agency review of contact details and final layout before public launch.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Laguna Niguel",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Laguna Niguel/Final Submission Folder/Laguna Niguel Districting 2023/FINAL Shapefile/LN Final Map E.shp\nOrange County City_Subdistrict.zip :: City_Subdistrict.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Laguna Niguel/Final Submission Folder/Laguna Niguel Districting 2023/FINAL Shapefile/LN Final Map E.shp\nOrange County City_Subdistrict.zip :: City_Subdistrict.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "lake-forest",
@@ -830,7 +836,7 @@
       "instanceId": "martinez",
       "name": "City of Martinez",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 4,
       "districtLabels": "1, 2, 3, 4",
       "rpProjectFiles": "Yes — agency folder",
@@ -845,14 +851,15 @@
       "issues": "Current adoption, roster and address coverage still need checking.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Martinez",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Martinez/Final Redistricting Materials/Final Shapefile City of Martinez 2022/City of Martinez Final Map 2022.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Martinez/Final Redistricting Materials/Final Shapefile City of Martinez 2022/City of Martinez Final Map 2022.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "millbrae",
       "instanceId": "millbrae",
       "name": "City of Millbrae",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -867,7 +874,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. Historical parcel address coverage is approximate, not a complete current rooftop-address dataset; new construction, address ranges and unit-specific addresses may be absent.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Millbrae",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Millbrae/Millbrae Final Map Submission 2022/City of Millbrae Final Plan from Parcels.shp\nCandidate_Final_Plan_Packages/City of Millbrae/Millbrae Final Map Submission 2022/City of Millbrae Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/City of Millbrae/Millbrae Final Map Submission 2022/Millbrae Draft Plan G - Adopted 3.8.2022.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Millbrae/Millbrae Final Map Submission 2022/City of Millbrae Final Plan from Parcels.shp\nCandidate_Final_Plan_Packages/City of Millbrae/Millbrae Final Map Submission 2022/City of Millbrae Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/City of Millbrae/Millbrae Final Map Submission 2022/Millbrae Draft Plan G - Adopted 3.8.2022.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "mission-viejo",
@@ -1116,7 +1124,7 @@
       "instanceId": "petaluma",
       "name": "City of Petaluma",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 6,
       "districtLabels": "1, 2, 3, 4, 5, 6",
       "rpProjectFiles": "Yes — agency folder",
@@ -1131,7 +1139,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Petaluma",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Petaluma/Final Plan for Submission/City of Petaluma Final Plan from IC2.shp\nCandidate_Final_Plan_Packages/City of Petaluma/Final Plan for Submission/Petaluma Final Plan Shape Files/City of Petaluma Final Plan from IC2.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Petaluma/Final Plan for Submission/City of Petaluma Final Plan from IC2.shp\nCandidate_Final_Plan_Packages/City of Petaluma/Final Plan for Submission/Petaluma Final Plan Shape Files/City of Petaluma Final Plan from IC2.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "placentia",
@@ -1402,7 +1411,7 @@
       "instanceId": "san-mateo",
       "name": "City of San Mateo",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "22, 25, 31, 34, 86",
       "rpProjectFiles": "Yes — agency folder",
@@ -1417,7 +1426,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. Historical parcel address coverage is approximate, not a complete current rooftop-address dataset; new construction, address ranges and unit-specific addresses may be absent.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of San Mateo",
-      "filePaths": "Candidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Draft Plan 3b with Numbers.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Parcel Aligned Shapes/City of San Mateo Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Parcel Aligned Shapes/City of San Mateo Final Plan Parcels.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Draft Plan 3b with Numbers.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Parcel Aligned Shapes/City of San Mateo Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/City of San Mateo/Final Plan Folder/City of San Mateo Parcel Aligned Shapes/City of San Mateo Final Plan Parcels.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "santa-ana",
@@ -1446,7 +1456,7 @@
       "instanceId": "santa-rosa",
       "name": "City of Santa Rosa",
       "category": "Cities",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 7,
       "districtLabels": "1, 2, 3, 4, 5, 6, 7",
       "rpProjectFiles": "Yes — agency folder",
@@ -1461,7 +1471,8 @@
       "issues": "October 11, 2026 comparison: the current city GIS export contains invalid geometry and could not be compared reliably with this archived RP plan. Resolve the current adopted source before promoting the lookup. Confirm December 2026 council transition and officer titles before public launch. Optional extended biographies can be added in the editor.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "City of Santa Rosa",
-      "filePaths": "Candidate_Final_Plan_Packages/City of Santa Rosa/Final Plan for Submission/City of Santa Rosa Final Plan from A2.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/City of Santa Rosa/Final Plan for Submission/City of Santa Rosa Final Plan from A2.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "santee",
@@ -1688,7 +1699,7 @@
       "instanceId": "butte-county",
       "name": "Butte County",
       "category": "Counties",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -1703,7 +1714,8 @@
       "issues": "Current adoption, roster and address coverage still need checking.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Butte County",
-      "filePaths": "Candidate_Final_Plan_Packages/Butte County/Final Map Packet for Submission/Butte Co Final Plan fr A5-C Rev SB 12_6.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Butte County/Final Map Packet for Submission/Butte Co Final Plan fr A5-C Rev SB 12_6.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "san-francisco",
@@ -1776,7 +1788,7 @@
       "instanceId": "imperial-county",
       "name": "Imperial County",
       "category": "Counties",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -1791,7 +1803,8 @@
       "issues": "Agency confirmation needed for RP Final Plan 3a versus small differences in the current county GIS layer; all searchable addresses agree uniquely in both maps. Six ambiguous or differing address points were excluded. Term-end dates and optional extended biographies remain to be supplied.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Imperial County",
-      "filePaths": "Candidate_Final_Plan_Packages/Imperial County/Imperial County Final Plan Submission Folder/Imperial County Final Plan from Plan 3a.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Imperial County/Imperial County Final Plan Submission Folder/Imperial County Final Plan from Plan 3a.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "kern-county",
@@ -1974,7 +1987,7 @@
       "instanceId": "solano-county",
       "name": "Solano County",
       "category": "Counties",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -1989,7 +2002,8 @@
       "issues": "Current adoption, roster and address coverage still need checking.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Solano County BOS",
-      "filePaths": "Candidate_Final_Plan_Packages/Solano County BOS/Final Plan Submission Packet/Solano County Final Plan.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Solano County BOS/Final Plan Submission Packet/Solano County Final Plan.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "ventura-county",
@@ -2018,7 +2032,7 @@
       "instanceId": "yolo-county",
       "name": "Yolo County",
       "category": "Counties",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -2033,7 +2047,8 @@
       "issues": "Current adoption, roster and address coverage still need checking.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Yolo County",
-      "filePaths": "Candidate_Final_Plan_Packages/Yolo County/Yolo County Final Plan Files/Yolo County Draft Plan 5.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Yolo County/Yolo County Final Plan Files/Yolo County Draft Plan 5.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "abc-unified-school-district",
@@ -2128,7 +2143,7 @@
       "instanceId": "belmont-redwood-shores-school-district",
       "name": "Belmont-Redwood Shores School District",
       "category": "School districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -2143,7 +2158,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. 1 feature(s) with blank district assignments excluded from the district map. The official roster currently shows three continuing at-large members and trustees in Areas 2 and 4. Preserve this mixed representation until the incoming board is sworn in. December 14, 2026 is the reported swearing-in date for Areas 1, 3 and 5. Confirm the installed board and officers, then publish the transition before public launch.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Belmont-Redwood Shores SD",
-      "filePaths": "Candidate_Final_Plan_Packages/Belmont-Redwood Shores SD/FINAL MATERIALS/BRSSD Final Plan 2023/Shapefile Final Plan 2023/Final Plan Draft E - Parcel Aligned.shp\nCandidate_Final_Plan_Packages/Belmont-Redwood Shores SD/FINAL MATERIALS/BRSSD Final Plan 2023/Shapefile Final Plan 2023/Final Plan Draft E.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Belmont-Redwood Shores SD/FINAL MATERIALS/BRSSD Final Plan 2023/Shapefile Final Plan 2023/Final Plan Draft E - Parcel Aligned.shp\nCandidate_Final_Plan_Packages/Belmont-Redwood Shores SD/FINAL MATERIALS/BRSSD Final Plan 2023/Shapefile Final Plan 2023/Final Plan Draft E.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "brea-olinda-unified-school-district",
@@ -2543,23 +2559,23 @@
     },
     {
       "id": "magnolia-school-district",
-      "instanceId": "",
+      "instanceId": "magnolia-school-district",
       "name": "Magnolia School District",
       "category": "School districts",
-      "stage": "Prepared geometry — adoption review",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Regional source",
       "candidateFiles": 0,
       "regionalFile": "OC Elementary_School_Subdistrict.zip",
-      "selectedSource": "OC Elementary_School_Subdistrict.zip",
+      "selectedSource": "https://ocvote.gov/bin/maps/shapefiles/",
       "sourceModified": "",
-      "mapConfirmed": false,
-      "preview": false,
-      "url": "",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/magnolia-school-district",
       "caOfficial": "Pending / not applicable",
-      "issues": "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "Obtain agency approval of the layout, content and portraits before public launch. Confirm annual board officer titles after the December organizational meeting. The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review. Add expanded biographies and individual trustee email addresses when provided; the verified board office contact is available.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
       "folders": "",
       "filePaths": "OC Elementary_School_Subdistrict.zip :: Elementary_School_Subdistrict.shp"
     },
@@ -2678,7 +2694,7 @@
       "instanceId": "placer-union-high-school",
       "name": "Placer Union High School District",
       "category": "School districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -2693,7 +2709,8 @@
       "issues": "Agency review of the map, current officials, and public address coverage before launch. Confirm Emerson Lake continues the at-large term for the Area 4 residency seat until the 2026 district term begins.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Placer Union High School District",
-      "filePaths": "Candidate_Final_Plan_Packages/Placer Union High School District/FINAL MATERIALS/PUHSD Final Map Placer County/Shapefile PUHSD Adopted A3/PUHSD Adopted Map A3.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Placer Union High School District/FINAL MATERIALS/PUHSD Final Map Placer County/Shapefile PUHSD Adopted A3/PUHSD Adopted Map A3.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "riverdale-joint-unified-school-district",
@@ -2866,8 +2883,8 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "The current profile page is stale: the district reports Tina Gurney died October 25, 2026 and Area 2 is subject to a provisional-appointment process. Separately, county certified results show David Johnson elected to Westminster City Council District 1; verify his school-board departure and any resulting Area 1 vacancy. Do not copy the current five-member profile into the January roster. Areas 3 and 5 were not on the ballot; obtain the unopposed appointment record rather than infer renewals from ballot absence.",
+      "nextStep": "Confirm Area 2 provisional appointment and Area 1 vacancy/succession with Annette Arora before preparing the January 2027 board.",
       "folders": "",
       "filePaths": "OC Elementary_School_Subdistrict.zip :: Elementary_School_Subdistrict.shp"
     },
@@ -3052,7 +3069,7 @@
       "instanceId": "barstow-college",
       "name": "Barstow Community College District",
       "category": "Community colleges",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "A, B, C, D, E",
       "rpProjectFiles": "Yes — agency folder",
@@ -3067,7 +3084,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. September 2026 verification: Area C in this saved shapefile includes territory absent from the adopted PDF and current agency-linked map. The Barstow lookup uses the agency-linked geometry verified against the adopted PDF; this library view preserves the original source for review. Agency review of the map, current officials, and public address coverage before launch.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Barstow CCD",
-      "filePaths": "Candidate_Final_Plan_Packages/Barstow CCD/Base Data/Barstow_CCD_Adopted_Green 2020-02-25.shp\nCandidate_Final_Plan_Packages/Barstow CCD/Final Map Folder/Barstow CCD FInal Approved Map Shapefile/Barstow FInal Approved Map Shapefile.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Barstow CCD/Base Data/Barstow_CCD_Adopted_Green 2020-02-25.shp\nCandidate_Final_Plan_Packages/Barstow CCD/Final Map Folder/Barstow CCD FInal Approved Map Shapefile/Barstow FInal Approved Map Shapefile.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "cabrillo-community-college-district",
@@ -3426,7 +3444,7 @@
       "instanceId": "san-jose-evergreen",
       "name": "San Jose-Evergreen Community College District",
       "category": "Community colleges",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 7,
       "districtLabels": "1, 2, 3, 4, 5, 6, 7",
       "rpProjectFiles": "Yes — agency folder",
@@ -3441,7 +3459,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. Agency review of the map, current officials, and public address coverage before launch. The current linked web display contains overlapping district edges; this preview retains the valid adopted D5 final source instead. Confirm current boundaries with the agency.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "San Jose Evergreen CCD",
-      "filePaths": "Candidate_Final_Plan_Packages/San Jose Evergreen CCD/San Jose Evergreen Final Map Submission Folder/San Jose Evergreen CCD Final Map based on Parcels.shp\nCandidate_Final_Plan_Packages/San Jose Evergreen CCD/San Jose Evergreen Final Map Submission Folder/San Jose Evergreen CCD Final Map Parcels.shp\nCandidate_Final_Plan_Packages/San Jose Evergreen CCD/San Jose Evergreen Final Map Submission Folder/San Jose Evergreen Final Map 2022 - Plan D5.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/San Jose Evergreen CCD/San Jose Evergreen Final Map Submission Folder/San Jose Evergreen CCD Final Map based on Parcels.shp\nCandidate_Final_Plan_Packages/San Jose Evergreen CCD/San Jose Evergreen Final Map Submission Folder/San Jose Evergreen CCD Final Map Parcels.shp\nCandidate_Final_Plan_Packages/San Jose Evergreen CCD/San Jose Evergreen Final Map Submission Folder/San Jose Evergreen Final Map 2022 - Plan D5.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "san-luis-obispo-county-community-college-district-cuesta",
@@ -3646,7 +3665,7 @@
       "instanceId": "coastside-county-water-district",
       "name": "Coastside County Water District",
       "category": "Special districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -3661,7 +3680,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. Director headshots and optional biographies remain to be supplied. Photo display is off by default. December 8, 2026 agenda schedules Joey P. Silva to replace the Zone 5 incumbent, new terms for Chris Mickelsen and David Dickson, and selection of officers. Update after swearing-in; do not infer officer titles or contact details. Term display is off pending confirmation.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Coastside Water District",
-      "filePaths": "Candidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water District Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water District Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water District Final Plan Shapefile.shp\nCandidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water Final Shapefile/Coastside Water District Final Plan Shapefile.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water District Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water District Final Plan Parcels.shp\nCandidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water District Final Plan Shapefile.shp\nCandidate_Final_Plan_Packages/Coastside Water District/Coastside Water Final Folder/Coastside Water Final Shapefile/Coastside Water District Final Plan Shapefile.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "coastside-fire-district",
@@ -3822,7 +3842,7 @@
       "instanceId": "midpeninsula-water",
       "name": "Midpeninsula Water District",
       "category": "Special districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -3837,14 +3857,15 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. Parcel/block versions require dissolving by the actual district field, not NAME or record ID. At least one candidate has geometry defects; repair and compare before import. Historical parcel addresses are approximate, not rooftop geocodes; new construction, ranges and unit-specific addresses may be missing.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Midpeninsula Water District",
-      "filePaths": "Candidate_Final_Plan_Packages/Midpeninsula Water District/Final Plan for Submission/Mid Peninsula WD Final Plan from 2.shp\nCandidate_Final_Plan_Packages/Midpeninsula Water District/Final Plan for Submission/Mid Peninsula WD Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/Midpeninsula Water District/Final Plan for Submission/Mid Peninsula WD Final Plan Parcels.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Midpeninsula Water District/Final Plan for Submission/Mid Peninsula WD Final Plan from 2.shp\nCandidate_Final_Plan_Packages/Midpeninsula Water District/Final Plan for Submission/Mid Peninsula WD Final Plan From Parcels.shp\nCandidate_Final_Plan_Packages/Midpeninsula Water District/Final Plan for Submission/Mid Peninsula WD Final Plan Parcels.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "montara-water-and-sanitary-district",
       "instanceId": "montara-water-and-sanitary-district",
       "name": "Montara Water and Sanitary District",
       "category": "Special districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -3859,7 +3880,8 @@
       "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source. The agency currently lists three continuing at-large directors and elected directors for Divisions 2 and 4. Confirm installation of the 2026 Division 1, 3 and 5 members and officer titles before public launch. Headshots and optional biographies are not published on the agency board pages. Photo display is off until supplied. The archived final map differs from the linked RP webmap by 107.28 square meters in Division 2. All 2,534 accepted addresses agree between both maps; request agency confirmation before public launch.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Montara Water and Sanitary District",
-      "filePaths": "Candidate_Final_Plan_Packages/Montara Water and Sanitary District/Draft Plans/FINAL Map MWSD.shp\nCandidate_Final_Plan_Packages/Montara Water and Sanitary District/FINAL MATERIALS/MWSD FINAL DISTRICTING PACKET 2023/Shapefile Final Map MWSD/MWSD FINAL MAP PARCEL ALIGNED.shp\nCandidate_Final_Plan_Packages/Montara Water and Sanitary District/FINAL MATERIALS/MWSD FINAL DISTRICTING PACKET 2023/Shapefile Final Map MWSD/MWSD FINAL MAP.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Montara Water and Sanitary District/Draft Plans/FINAL Map MWSD.shp\nCandidate_Final_Plan_Packages/Montara Water and Sanitary District/FINAL MATERIALS/MWSD FINAL DISTRICTING PACKET 2023/Shapefile Final Map MWSD/MWSD FINAL MAP PARCEL ALIGNED.shp\nCandidate_Final_Plan_Packages/Montara Water and Sanitary District/FINAL MATERIALS/MWSD FINAL DISTRICTING PACKET 2023/Shapefile Final Map MWSD/MWSD FINAL MAP.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "north-coast-county-water-district",
@@ -3954,7 +3976,7 @@
       "instanceId": "olivenhain-water",
       "name": "Olivenhain Municipal Water District",
       "category": "Special districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -3969,7 +3991,8 @@
       "issues": "Agency review of the map, current officials, and public address coverage before launch.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "Olivenhain Water District",
-      "filePaths": "Candidate_Final_Plan_Packages/Olivenhain Water District/Final Plan for Submission/Olivenhain WD Final Plan from C2.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Olivenhain Water District/Final Plan for Submission/Olivenhain WD Final Plan from C2.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "ramona-municipal-water-district",
@@ -4042,7 +4065,7 @@
       "instanceId": "san-mateo-county-harbor-district",
       "name": "San Mateo County Harbor District",
       "category": "Special districts",
-      "stage": "Working preview — recheck December roster",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -4057,7 +4080,8 @@
       "issues": "1 feature(s) with blank district assignments excluded from the district map. Confirm the December 2026 installation of commissioners for Districts 2 and 3 and the next officer rotation before public launch. Boundary labels and major divisions visually match the Plan E PDF linked by the agency. Agency confirmation of the saved final shapefile remains a public-launch check. Optional biographies for Commissioners Zemke and Slater-Carter can be added in the editor.",
       "nextStep": "Confirm incoming roster and annual officer titles, run address/layout/editor checks, then obtain agency approval before public launch.",
       "folders": "San Mateo Harbor District",
-      "filePaths": "Candidate_Final_Plan_Packages/San Mateo Harbor District/Final Plan Shape.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/San Mateo Harbor District/Final Plan Shape.shp",
+      "liveVerifiedAt": "2026-12-07"
     },
     {
       "id": "santa-clara-valley-open-space-authority",

@@ -57,6 +57,7 @@ const prefixes: Record<string, string> = {
   'irvine-unified-school-district': 'IUSD',
   'fullerton-school-district': 'FSD',
   'ocean-view-school-district': 'OVSD',
+  'magnolia-school-district': 'MAGSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

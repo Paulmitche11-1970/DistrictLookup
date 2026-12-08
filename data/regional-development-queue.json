@@ -1799,18 +1799,20 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Add expanded biographies and individual trustee email addresses when provided; the verified board office contact is available."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "The Registrar trustee-map exterior differs from the CDE service-area file. No CA Official badge is applied; public address points outside either footprint are excluded pending agency GIS review.",
+        "Add expanded biographies and individual trustee email addresses when provided; the verified board office contact is available."
       ],
       "schoolExteriorReview": {
         "id": "magnolia-school-district",
@@ -1832,7 +1834,12 @@
         "currentMapSha256": "02205a6749c42704bafd56d1fda4e843f59c400bfc8ada09415d803533498873",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/magnolia-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "ocean-view-school-district",
@@ -2027,11 +2034,9 @@
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Confirm Area 2 provisional appointment and Area 1 vacancy/succession with Annette Arora before preparing the January 2027 board.",
+        "Verify 2026 unopposed appointments for Areas 3 and 5.",
+        "Confirm current trustee map, then complete the address index, portraits, bios and layout/editor verification."
       ],
       "schoolExteriorReview": {
         "id": "westminster-school-district",
@@ -2053,6 +2058,13 @@
         "currentMapSha256": "fa1c49e5358d0eb7425b99e58a2c14c15ca24037e78ff6c5b47b194b5c6fe692",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
+      },
+      "rosterReview": {
+        "checkedAt": "2026-12-07",
+        "source": "https://www.wsdk8.us/aboutboard-of-education/board-vacancy-application-packet",
+        "finding": "The current profile page is stale: the district reports Tina Gurney died October 25, 2026 and Area 2 is subject to a provisional-appointment process. Separately, county certified results show David Johnson elected to Westminster City Council District 1; verify his school-board departure and any resulting Area 1 vacancy. Do not copy the current five-member profile into the January roster. Areas 3 and 5 were not on the ballot; obtain the unopposed appointment record rather than infer renewals from ballot absence.",
+        "resultsSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+        "staffContact": "Annette Arora, Executive Assistant to the Superintendent and Board of Education, aarora@wsdk8.us, (714) 894-7311 ext. 1002"
       }
     },
     {
