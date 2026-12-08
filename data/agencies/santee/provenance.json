@@ -1,0 +1,264 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cityofsanteeca.gov/departments/mayor-city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results reelect Rob McNelis in District 1 and Ronn Hall in District 2 through 2030. Mayor John Minto, Laura Koval and Dustin Trotter continue through 2028. Annual vice-mayor assignments are left for agency confirmation.",
+  "profileSources": [
+    {
+      "name": "John W. Minto",
+      "url": "https://www.cityofsanteeca.gov/departments/mayor-city-council/john-w-minto"
+    },
+    {
+      "name": "Rob McNelis",
+      "url": "https://www.cityofsanteeca.gov/departments/mayor-city-council/rob-mcnelis"
+    },
+    {
+      "name": "Ronn Hall",
+      "url": "https://www.cityofsanteeca.gov/departments/mayor-city-council/ronn-hall"
+    },
+    {
+      "name": "Laura Koval",
+      "url": "https://www.cityofsanteeca.gov/departments/mayor-city-council/laura-koval"
+    },
+    {
+      "name": "Dustin Trotter",
+      "url": "https://www.cityofsanteeca.gov/departments/mayor-city-council/dustin-trotter"
+    }
+  ],
+  "contactSource": "https://www.cityofsanteeca.gov/departments/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://services8.arcgis.com/J9lw6cHYdxcsRYgI/arcgis/rest/services/Council_Districts/FeatureServer/0"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.cityofsanteeca.gov/documents/city-clerk/council-agendas/2022/2022-03-23.pdf",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own published GIS district layer independently confirms district numbering. All accepted addresses fall in the same district in the selected map, election precincts and city GIS. Small edge differences with city GIS reach 149.6 meters, but none of the 20,743 accepted addresses changes district. 0 records conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map.",
+    "acceptedCount": 20743,
+    "byDistrict": {
+      "2": 4618,
+      "3": 6234,
+      "4": 4674,
+      "1": 5217
+    },
+    "bySource": {
+      "sandag-ng911": 20743
+    },
+    "exclusions": {
+      "invalidLabel": 501,
+      "deduplicated": 388,
+      "conflictingDuplicate": 149,
+      "agencyGISDisagreement": 0
+    },
+    "sha256": "e62857ea82eb94f4f1d317b47bf3e9853b1a4b1c1912450d147c5d097c9ff787",
+    "samples": [
+      {
+        "label": "10000 Waynecrest Lane",
+        "city": "Santee",
+        "zip": "92071",
+        "lon": -116.9758508,
+        "lat": 32.8593119,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "d8bd9d232c1fdf25a2b5"
+      },
+      {
+        "label": "300 Pepper Drive",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -116.9605839,
+        "lat": 32.8259443,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "8a316f4eb5c57d1fff22"
+      },
+      {
+        "label": "10 Town Center Parkway",
+        "city": "Santee",
+        "zip": "92071",
+        "lon": -116.9889364,
+        "lat": 32.8391283,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "bb9bb9782a2fa4ebde87"
+      },
+      {
+        "label": "100 Rock Court",
+        "city": "Santee",
+        "zip": "92071",
+        "lon": -116.9889906,
+        "lat": 32.8457312,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "7632c3a37d92945bf6ee"
+      }
+    ],
+    "crossCountySamples": [],
+    "agencyGISSource": "https://services8.arcgis.com/J9lw6cHYdxcsRYgI/arcgis/rest/services/Council_Districts/FeatureServer/0"
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9986317198066023,
+        "hausdorffM": 1.2333459127478754,
+        "differenceM2": 19273.795633030375
+      },
+      {
+        "district": "2",
+        "iou": 0.9984937880525441,
+        "hausdorffM": 1.2332082579765928,
+        "differenceM2": 15114.681538334557
+      },
+      {
+        "district": "3",
+        "iou": 0.9984736355588685,
+        "hausdorffM": 1.233875544207596,
+        "differenceM2": 13107.857124310149
+      },
+      {
+        "district": "4",
+        "iou": 0.9983637447218171,
+        "hausdorffM": 1.2336936336458395,
+        "differenceM2": 17370.088891428666
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9899416921900271,
+        "differenceM2": 141793.3038973683
+      },
+      {
+        "district": "2",
+        "iou": 0.9870591765691648,
+        "differenceM2": 131097.48081552572
+      },
+      {
+        "district": "3",
+        "iou": 0.9659778710842253,
+        "differenceM2": 298145.59215018153
+      },
+      {
+        "district": "4",
+        "iou": 0.9687475984595477,
+        "differenceM2": 335722.03129639174
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "agencyGISComparison": [
+      {
+        "district": "1",
+        "iou": 0.9960743267088942,
+        "differenceM2": 55302.584715838035,
+        "hausdorffM": 149.55642010446633
+      },
+      {
+        "district": "2",
+        "iou": 0.995453589778071,
+        "differenceM2": 45692.10431783668,
+        "hausdorffM": 63.10344344630768
+      },
+      {
+        "district": "3",
+        "iou": 0.9912047893276935,
+        "differenceM2": 75661.14792686135,
+        "hausdorffM": 24.841514886373975
+      },
+      {
+        "district": "4",
+        "iou": 0.9930874947378386,
+        "differenceM2": 73610.15059690147,
+        "hausdorffM": 126.78687075123683
+      }
+    ],
+    "agencyGISSource": "https://services8.arcgis.com/J9lw6cHYdxcsRYgI/arcgis/rest/services/Council_Districts/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "santee",
+      "id": "john-w-minto",
+      "path": "/portraits/santee/john-w-minto.webp",
+      "source": "https://www.cityofsanteeca.gov/resized/squares/5a29fc8c_263037a0.jpg",
+      "sourceSize": [
+        320,
+        320
+      ]
+    },
+    {
+      "agency": "santee",
+      "id": "ronn-hall",
+      "path": "/portraits/santee/ronn-hall.webp",
+      "source": "https://www.cityofsanteeca.gov/resized/squares/ab2c404b_6dcc7dde.jpg",
+      "sourceSize": [
+        320,
+        320
+      ]
+    },
+    {
+      "agency": "santee",
+      "id": "rob-mcnelis",
+      "path": "/portraits/santee/rob-mcnelis.webp",
+      "source": "https://www.cityofsanteeca.gov/resized/squares/6dccdbf9_43364d59.jpg",
+      "sourceSize": [
+        320,
+        320
+      ]
+    },
+    {
+      "agency": "santee",
+      "id": "laura-koval",
+      "path": "/portraits/santee/laura-koval.webp",
+      "source": "https://www.cityofsanteeca.gov/resized/squares/e6f48240_3ea4da7e.jpg",
+      "sourceSize": [
+        320,
+        320
+      ]
+    },
+    {
+      "agency": "santee",
+      "id": "dustin-trotter",
+      "path": "/portraits/santee/dustin-trotter.webp",
+      "source": "https://www.cityofsanteeca.gov/resized/squares/ad1797b0_b8ffc229.jpg",
+      "sourceSize": [
+        320,
+        320
+      ]
+    },
+    {
+      "agency": "santee",
+      "id": "logo",
+      "path": "/branding/agencies/santee.webp",
+      "source": "https://www.cityofsanteeca.gov/images/uploads/footer/city-seal.png",
+      "sourceSize": [
+        102,
+        101
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the next deputy-mayor selection.",
+    "Approve biographies, portrait crops and branding before public launch."
+  ],
+  "portraitCredit": "Source credits are recorded for every portrait. Campaign or older public-service portraits are interim images for agency review."
+}

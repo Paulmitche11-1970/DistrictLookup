@@ -1861,5 +1861,97 @@
     "previewDirectory": "/design-previews/los-rios-community-college-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "poway",
+    "name": "City of Poway",
+    "shortName": "Poway",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/poway",
+    "bounds": [
+      -117.09425818077251,
+      32.917229396142666,
+      -116.93037400489824,
+      33.076388224249506
+    ],
+    "logo": "/branding/agencies/poway.webp",
+    "addressMode": "local",
+    "sampleAddress": "11801 Allbrook Drive",
+    "addressNote": "Search addresses within Poway boundaries.",
+    "previewDirectory": "/design-previews/poway",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "san-marcos",
+    "name": "City of San Marcos",
+    "shortName": "San Marcos",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/san-marcos",
+    "bounds": [
+      -117.23986274930624,
+      33.070562999054104,
+      -117.10087570358746,
+      33.19825339498054
+    ],
+    "logo": "/branding/agencies/san-marcos.webp",
+    "addressMode": "local",
+    "sampleAddress": "500 Grove Road",
+    "addressNote": "Search addresses within San Marcos boundaries.",
+    "previewDirectory": "/design-previews/san-marcos",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "encinitas",
+    "name": "City of Encinitas",
+    "shortName": "Encinitas",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/encinitas",
+    "bounds": [
+      -117.32290294403187,
+      32.98927202952834,
+      -117.18568394390076,
+      33.09895602936532
+    ],
+    "logo": "/branding/agencies/encinitas.webp",
+    "addressMode": "local",
+    "sampleAddress": "124 La Costa Avenue",
+    "addressNote": "Search addresses within Encinitas boundaries.",
+    "previewDirectory": "/design-previews/encinitas",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "santee",
+    "name": "City of Santee",
+    "shortName": "Santee",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/santee",
+    "bounds": [
+      -117.04840211215635,
+      32.80562021896589,
+      -116.9279681300969,
+      32.91336720518024
+    ],
+    "logo": "/branding/agencies/santee.webp",
+    "addressMode": "local",
+    "sampleAddress": "10000 Waynecrest Lane",
+    "addressNote": "Search addresses within Santee boundaries.",
+    "previewDirectory": "/design-previews/santee",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

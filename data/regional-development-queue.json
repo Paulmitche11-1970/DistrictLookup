@@ -3426,19 +3426,24 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/san-marcos",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "encinitas",
@@ -3456,19 +3461,26 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm official city email addresses for Rimga Viskanta, Arielle Golden and Brad Lefkowits; council staff contact remains available.",
+        "Approve interim incoming-official portraits and the two city-published council portraits displayed from the June 2026 budget report."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm official city email addresses for Rimga Viskanta, Arielle Golden and Brad Lefkowits; council staff contact remains available.",
+        "Approve interim incoming-official portraits and the two city-published council portraits displayed from the June 2026 budget report."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/encinitas",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "solana-beach",
@@ -3547,19 +3559,22 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/santee",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "national-city",
@@ -3764,19 +3779,22 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/poway",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "san-jose",

@@ -1,0 +1,29 @@
+{
+  "slug": "encinitas",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 22766,
+  "pending": [
+    "Confirm installation of incoming officials and the next deputy-mayor selection.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Confirm official city email addresses for Rimga Viskanta, Arielle Golden and Brad Lefkowits; council staff contact remains available.",
+    "Approve interim incoming-official portraits and the two city-published council portraits displayed from the June 2026 budget report."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

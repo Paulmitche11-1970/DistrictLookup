@@ -1096,5 +1096,41 @@
     "status": "in-progress",
     "website": "https://losrios.edu",
     "logo": "/branding/agencies/los-rios-community-college-district.webp"
+  },
+  {
+    "id": "poway",
+    "name": "City of Poway",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://poway.org",
+    "logo": "/branding/agencies/poway.webp"
+  },
+  {
+    "id": "san-marcos",
+    "name": "City of San Marcos",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.sanmarcosca.gov",
+    "logo": "/branding/agencies/san-marcos.webp"
+  },
+  {
+    "id": "encinitas",
+    "name": "City of Encinitas",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.encinitasca.gov",
+    "logo": "/branding/agencies/encinitas.webp"
+  },
+  {
+    "id": "santee",
+    "name": "City of Santee",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofsanteeca.gov",
+    "logo": "/branding/agencies/santee.webp"
   }
 ]

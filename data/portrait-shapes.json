@@ -334,5 +334,21 @@
   "los-rios-community-college-district": {
     "ratio": 1,
     "imageCount": 7
+  },
+  "poway": {
+    "ratio": 0.90909,
+    "imageCount": 5
+  },
+  "san-marcos": {
+    "ratio": 0.6675,
+    "imageCount": 5
+  },
+  "encinitas": {
+    "ratio": 0.66633,
+    "imageCount": 5
+  },
+  "santee": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

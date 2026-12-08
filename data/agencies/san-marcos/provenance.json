@@ -1,0 +1,249 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.sanmarcosca.gov/City-Government/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Sharon Jenkins mayor, reelect María Nuñez in District 1 and elect Justin Matsushita in District 2. Danielle LeBlang and Ed Musgrove continue through 2028. Rebecca Jones and Mike Sannella are excluded from the incoming roster.",
+  "profileSources": [
+    {
+      "name": "Sharon Jenkins",
+      "url": "https://www.sharonjenkinsformayor.com/"
+    },
+    {
+      "name": "María Nuñez",
+      "url": "https://www.sanmarcosca.gov/City-Government/City-Council"
+    },
+    {
+      "name": "Dr. Justin Matsushita",
+      "url": "https://justin4sanmarcos.com/"
+    },
+    {
+      "name": "Danielle LeBlang",
+      "url": "https://www.sanmarcosca.gov/City-Government/City-Council"
+    },
+    {
+      "name": "Ed Musgrove",
+      "url": "https://www.sanmarcosca.gov/City-Government/City-Council"
+    }
+  ],
+  "contactSource": "https://www.sanmarcosca.gov/City-Government/City-Clerk/Elections",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.sanmarcosca.gov/files/assets/city/v/1/city-council/documents/citycouncildistricts_36x48.pdf",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city-published council map also visually matches the selected district layout and numbering. 1 records conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records.",
+    "acceptedCount": 41937,
+    "byDistrict": {
+      "2": 8296,
+      "1": 10446,
+      "4": 8606,
+      "3": 14589
+    },
+    "bySource": {
+      "sandag-ng911": 41937
+    },
+    "exclusions": {
+      "invalidLabel": 1455,
+      "boundarySourceDisagreement": 1,
+      "deduplicated": 1058,
+      "conflictingDuplicate": 2024
+    },
+    "sha256": "cfd9a69bc1b8e50b2385e476bd7da1d34cf194a95d44fe6834a57796d907a125",
+    "samples": [
+      {
+        "label": "500 Grove Road",
+        "city": "Escondido",
+        "zip": "92025",
+        "lon": -117.1505665,
+        "lat": 33.1480848,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "860974cd03b876157f08"
+      },
+      {
+        "label": "2028 Caracol Court",
+        "city": "Carlsbad",
+        "zip": "92009",
+        "lon": -117.2013571,
+        "lat": 33.0957732,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "03bd870e9f0076c74cdd"
+      },
+      {
+        "label": "1 Creekside Drive",
+        "city": "San Marcos",
+        "zip": "92078",
+        "lon": -117.1808408,
+        "lat": 33.1342573,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "ba3b29eb725f6b968fcb"
+      },
+      {
+        "label": "1 Cassou Road",
+        "city": "San Marcos",
+        "zip": "92069",
+        "lon": -117.1568671,
+        "lat": 33.1780898,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "07849cce621d9df3deb2"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [
+    {
+      "label": "1 Bella Vita",
+      "city": "San Marcos",
+      "zip": "92078",
+      "lon": -117.1619003,
+      "lat": 33.1129597,
+      "district": "2",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "3"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9984378430147743,
+        "hausdorffM": 1.2358739282799815,
+        "differenceM2": 15273.316544183215
+      },
+      {
+        "district": "2",
+        "iou": 0.9983883991760726,
+        "hausdorffM": 1.2360607037239175,
+        "differenceM2": 31685.715702747093
+      },
+      {
+        "district": "3",
+        "iou": 0.9985209137535579,
+        "hausdorffM": 1.2359552568346062,
+        "differenceM2": 22958.115234789628
+      },
+      {
+        "district": "4",
+        "iou": 0.998549591170298,
+        "hausdorffM": 1.2357496737605895,
+        "differenceM2": 26968.931373053958
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9872164572658606,
+        "differenceM2": 125506.53036545457
+      },
+      {
+        "district": "2",
+        "iou": 0.9897197802648141,
+        "differenceM2": 202843.62961598774
+      },
+      {
+        "district": "3",
+        "iou": 0.9910810121290141,
+        "differenceM2": 139468.77550371346
+      },
+      {
+        "district": "4",
+        "iou": 0.9909009365300814,
+        "differenceM2": 170222.05378271913
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "san-marcos",
+      "id": "maria-nunez",
+      "path": "/portraits/san-marcos/maria-nunez.webp",
+      "source": "https://www.sanmarcosca.gov/files/assets/city/v/3/city-council/images/maría-nuñez.jpg",
+      "sourceSize": [
+        1920,
+        2878
+      ]
+    },
+    {
+      "agency": "san-marcos",
+      "id": "danielle-leblang",
+      "path": "/portraits/san-marcos/danielle-leblang.webp",
+      "source": "https://www.sanmarcosca.gov/files/assets/city/v/3/city-council/images/danielle-leblang.jpg",
+      "sourceSize": [
+        1920,
+        2878
+      ]
+    },
+    {
+      "agency": "san-marcos",
+      "id": "ed-musgrove",
+      "path": "/portraits/san-marcos/ed-musgrove.webp",
+      "source": "https://www.sanmarcosca.gov/files/assets/city/v/3/city-council/images/ed-musgrove.jpg",
+      "sourceSize": [
+        1920,
+        2878
+      ]
+    },
+    {
+      "agency": "san-marcos",
+      "id": "sharon-jenkins",
+      "path": "/portraits/san-marcos/sharon-jenkins.webp",
+      "source": "https://static.wixstatic.com/media/3bc3b0_21d8fd11ab3847e4bc2fc7a20597c65d~mv2.jpg/v1/fill/w_363,h_459,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/3bc3b0_21d8fd11ab3847e4bc2fc7a20597c65d~mv2.jpg",
+      "sourceSize": [
+        363,
+        459
+      ]
+    },
+    {
+      "agency": "san-marcos",
+      "id": "justin-matsushita",
+      "path": "/portraits/san-marcos/justin-matsushita.webp",
+      "source": "https://justin4sanmarcos.com/assets/hero-Bed7nSNR.jpg",
+      "sourceSize": [
+        720,
+        966
+      ]
+    },
+    {
+      "agency": "san-marcos",
+      "id": "logo",
+      "path": "/branding/agencies/san-marcos.webp",
+      "source": "https://www.sanmarcosca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/2390e74a-a6d7-4414-a5a1-4f268b6087f2/v/125/logo-sprite.svg?t=639311626332012182",
+      "sourceSize": [
+        270,
+        58
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the next deputy-mayor selection.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
+  ],
+  "portraitCredit": "Source credits are recorded for every portrait. Campaign or older public-service portraits are interim images for agency review."
+}

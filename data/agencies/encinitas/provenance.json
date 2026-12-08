@@ -1,0 +1,282 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.encinitasca.gov/government/elected-officials",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Rimga Viskanta mayor for the city’s two-year mayoral term, Arielle Golden in District 3 and Brad Lefkowits in District 4. Luke Shaffer and Jim O’Hara continue through 2028. Bruce Ehlers, Joy Lyndes and Marco San Antonio are excluded from the incoming roster.",
+  "profileSources": [
+    {
+      "name": "Rimga Viskanta",
+      "url": "https://www.sduhsd.net/Our-District/Board-of-Trustees/Rimga-Viskanta/index.html"
+    },
+    {
+      "name": "Luke Shaffer",
+      "url": "https://www.encinitasca.gov/government/elected-officials"
+    },
+    {
+      "name": "Jim O’Hara",
+      "url": "https://www.encinitasca.gov/government/elected-officials"
+    },
+    {
+      "name": "Arielle Golden",
+      "url": "https://www.agoldenencinitas.com/"
+    },
+    {
+      "name": "Brad Lefkowits",
+      "url": "https://www.bradlefkowits.com/"
+    }
+  ],
+  "contactSource": "https://www.encinitasca.gov/government/elected-officials",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://coemapservices.encinitasca.gov/hypegis/rest/services/PublicServices/Voting_Districts/FeatureServer/0"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.encinitasca.gov/government/departments/city-clerk/city-council-redistricting",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own published GIS district layer independently confirms district numbering. All accepted addresses fall in the same district in the selected map, election precincts and city GIS. The city GIS already identifies incoming Golden and Lefkowits for Districts 3 and 4. 1 records conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map.",
+    "acceptedCount": 22766,
+    "byDistrict": {
+      "3": 5665,
+      "1": 6282,
+      "2": 5414,
+      "4": 5405
+    },
+    "bySource": {
+      "sandag-ng911": 22766
+    },
+    "exclusions": {
+      "invalidLabel": 906,
+      "boundarySourceDisagreement": 1,
+      "deduplicated": 956,
+      "conflictingDuplicate": 1011,
+      "agencyGISDisagreement": 0
+    },
+    "sha256": "f6a97c7a1f1c625e5829e0ae470195d91bac37095d7abb4f084272e1ece1aa98",
+    "samples": [
+      {
+        "label": "124 La Costa Avenue",
+        "city": "Carlsbad",
+        "zip": "92011",
+        "lon": -117.3078031,
+        "lat": 33.083445,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "bab8440dcf62337fdfae"
+      },
+      {
+        "label": "10 East I Street",
+        "city": "Encinitas",
+        "zip": "92024",
+        "lon": -117.2914676,
+        "lat": 33.0397481,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "2b7e29cf91b396965beb"
+      },
+      {
+        "label": "1003 Sandcastle Drive",
+        "city": "Cardiff",
+        "zip": "92007",
+        "lon": -117.2696304,
+        "lat": 33.0291693,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "f8859dcc65a076cf6bdf"
+      },
+      {
+        "label": "100 Smart Court",
+        "city": "Encinitas",
+        "zip": "92024",
+        "lon": -117.2531004,
+        "lat": 33.0459476,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "895cab1b3ca2b928b6a3"
+      }
+    ],
+    "crossCountySamples": [],
+    "agencyGISSource": "https://coemapservices.encinitasca.gov/hypegis/rest/services/PublicServices/Voting_Districts/FeatureServer/0"
+  },
+  "addressDisagreements": [
+    {
+      "label": "3050 Manchester Avenue",
+      "city": "Cardiff By The Sea",
+      "zip": "92007",
+      "lon": -117.2634683,
+      "lat": 33.0103773,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "4"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9986851664376442,
+        "hausdorffM": 1.2370795875334863,
+        "differenceM2": 17761.30579894943
+      },
+      {
+        "district": "2",
+        "iou": 0.9986580748397769,
+        "hausdorffM": 1.2370184726325955,
+        "differenceM2": 11097.906928499151
+      },
+      {
+        "district": "3",
+        "iou": 0.9987716955889442,
+        "hausdorffM": 1.2369119573082776,
+        "differenceM2": 15008.130938618813
+      },
+      {
+        "district": "4",
+        "iou": 0.9983683852559855,
+        "hausdorffM": 1.2365285626939706,
+        "differenceM2": 29773.389482706094
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9672481962869999,
+        "differenceM2": 446702.14051363856
+      },
+      {
+        "district": "2",
+        "iou": 0.9336418294278744,
+        "differenceM2": 548722.3876381839
+      },
+      {
+        "district": "3",
+        "iou": 0.9520919277660842,
+        "differenceM2": 586203.7585122266
+      },
+      {
+        "district": "4",
+        "iou": 0.9898002498275031,
+        "differenceM2": 187466.52369888668
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "agencyGISComparison": [
+      {
+        "district": "1",
+        "iou": 0.9974851989266774,
+        "differenceM2": 33965.7116579814,
+        "hausdorffM": 9.96068621552721
+      },
+      {
+        "district": "2",
+        "iou": 0.9940238683766778,
+        "differenceM2": 49514.86398180045,
+        "hausdorffM": 9.960686213471101
+      },
+      {
+        "district": "3",
+        "iou": 0.9987716881430929,
+        "differenceM2": 15008.221987869463,
+        "hausdorffM": 1.23696580210793
+      },
+      {
+        "district": "4",
+        "iou": 0.9983683791929162,
+        "differenceM2": 29773.500224463096,
+        "hausdorffM": 1.2365486260810652
+      }
+    ],
+    "agencyGISSource": "https://coemapservices.encinitasca.gov/hypegis/rest/services/PublicServices/Voting_Districts/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "encinitas",
+      "id": "rimga-viskanta",
+      "path": "/portraits/encinitas/rimga-viskanta.webp",
+      "source": "https://www.sduhsd.net/pictures/School%20Board%20Images/ViskantaRimga39050-052.jpg",
+      "sourceSize": [
+        333,
+        500
+      ]
+    },
+    {
+      "agency": "encinitas",
+      "id": "arielle-golden",
+      "path": "/portraits/encinitas/arielle-golden.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6998a9afcf18a5712936bdf0/3cc1eb6e-9056-4413-9320-781f26f0ef22/arielgolden-thelocalsclub-sept2026-3050+%281%29.jpg",
+      "sourceSize": [
+        864,
+        1296
+      ]
+    },
+    {
+      "agency": "encinitas",
+      "id": "brad-lefkowits",
+      "path": "/portraits/encinitas/brad-lefkowits.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6968185f7a8abc0449f55514/b19638f9-a6d9-442e-8c44-9b2f72f57b51/Lefkowits2025.jpg",
+      "sourceSize": [
+        2500,
+        1667
+      ]
+    },
+    {
+      "agency": "encinitas",
+      "id": "luke-shaffer",
+      "path": "/portraits/encinitas/luke-shaffer.webp",
+      "source": "https://encinitas.granicus.com/MetaViewer.php?clip_id=3853&meta_id=208866&view_id=7#page=43",
+      "sourceSize": [
+        1222,
+        444
+      ],
+      "note": "Unmodified embedded image from city June 2026 agenda report, page 43; display crop selects the named councilmember."
+    },
+    {
+      "agency": "encinitas",
+      "id": "jim-ohara",
+      "path": "/portraits/encinitas/jim-ohara.webp",
+      "source": "https://encinitas.granicus.com/MetaViewer.php?clip_id=3853&meta_id=208866&view_id=7#page=43",
+      "sourceSize": [
+        1222,
+        444
+      ],
+      "note": "Unmodified embedded image from city June 2026 agenda report, page 43; display crop selects the named councilmember."
+    },
+    {
+      "agency": "encinitas",
+      "id": "logo",
+      "path": "/branding/agencies/encinitas.webp",
+      "source": "https://encinitas.granicus.com/MetaViewer.php?clip_id=3853&meta_id=208866&view_id=7#page=1",
+      "sourceSize": [
+        378,
+        378
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the next deputy-mayor selection.",
+    "Approve biographies, portrait crops and branding before public launch.",
+    "Confirm official city email addresses for Rimga Viskanta, Arielle Golden and Brad Lefkowits; council staff contact remains available.",
+    "Approve interim incoming-official portraits and the two city-published council portraits displayed from the June 2026 budget report."
+  ],
+  "portraitCredit": "Source credits are recorded for every portrait. Campaign or older public-service portraits are interim images for agency review."
+}

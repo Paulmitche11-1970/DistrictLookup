@@ -1,0 +1,266 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://poway.org/163/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results reelect Mayor Steve Vaus and District 3 Councilmember Peter De Hoff and elect Christopher Pikus to a full District 1 term. Anita Edmondson won the June 2026 District 2 special election and serves through 2028; Jenny Maeda continues in District 4 despite losing the mayoral election. All five portraits and direct emails are published in the city directory.",
+  "profileSources": [
+    {
+      "name": "Steve Vaus",
+      "url": "https://poway.org/m/directory/employee?eid=70"
+    },
+    {
+      "name": "Christopher Pikus",
+      "url": "https://poway.org/m/directory/employee?eid=67"
+    },
+    {
+      "name": "Anita Edmondson",
+      "url": "https://poway.org/m/directory/employee?eid=66"
+    },
+    {
+      "name": "Peter De Hoff",
+      "url": "https://poway.org/m/directory/employee?eid=69"
+    },
+    {
+      "name": "Jenny Maeda",
+      "url": "https://poway.org/m/directory/employee?eid=68"
+    }
+  ],
+  "contactSource": "https://www.poway.org/m/directory/department?did=5",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://powaygis.poway.org/powaygis/rest/services/Public/PowHUB_Boundary_Layers/MapServer/1",
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/24/en/Index_24.html",
+    "https://powayca.new.swagit.com/videos/392971"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://poway.org/1086/2021-Redistricting-Process",
+  "boundaryReview": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own published GIS district layer independently confirms district numbering. All accepted addresses fall in the same district in the selected map, election precincts and city GIS. 0 records conflicting with election precincts are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records. Accepted points also agree with the city-published GIS district map.",
+    "acceptedCount": 16325,
+    "byDistrict": {
+      "2": 4294,
+      "4": 4125,
+      "1": 3811,
+      "3": 4095
+    },
+    "bySource": {
+      "sandag-ng911": 16325
+    },
+    "exclusions": {
+      "invalidLabel": 856,
+      "deduplicated": 173,
+      "conflictingDuplicate": 180,
+      "agencyGISDisagreement": 0
+    },
+    "sha256": "c673bac40b1afc0e331fc02f1aae27cf16b46f4ad688a6a02f715e3ca2023b62",
+    "samples": [
+      {
+        "label": "11801 Allbrook Drive",
+        "city": "Poway",
+        "zip": "92064",
+        "lon": -117.0752427,
+        "lat": 32.9489273,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "80bd4edbf2eb99835873"
+      },
+      {
+        "label": "14911 Highland Valley Road",
+        "city": "Escondido",
+        "zip": "92025",
+        "lon": -117.0178652,
+        "lat": 33.0641278,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "8d48f40a7240bd4f8fa6"
+      },
+      {
+        "label": "12405 Laja Drive",
+        "city": "Poway",
+        "zip": "92064",
+        "lon": -117.0586668,
+        "lat": 32.9856661,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "e7c4fbb199a96eef6189"
+      },
+      {
+        "label": "11301 Creek Road",
+        "city": "Poway",
+        "zip": "92064",
+        "lon": -117.0273754,
+        "lat": 32.931904,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "323e1f35fe560b7cdd69"
+      }
+    ],
+    "crossCountySamples": [],
+    "agencyGISSource": "https://powaygis.poway.org/powaygis/rest/services/Public/PowHUB_Boundary_Layers/MapServer/1"
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-07",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9983762804763983,
+        "hausdorffM": 1.2343753152467722,
+        "differenceM2": 16423.341467111888
+      },
+      {
+        "district": "2",
+        "iou": 0.9991868864368602,
+        "hausdorffM": 1.233957526540714,
+        "differenceM2": 50139.80394772566
+      },
+      {
+        "district": "3",
+        "iou": 0.9987311451593895,
+        "hausdorffM": 1.2340943941970377,
+        "differenceM2": 15083.142973531634
+      },
+      {
+        "district": "4",
+        "iou": 0.9989077136497955,
+        "hausdorffM": 1.234274479996844,
+        "differenceM2": 19356.347746098974
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9982186754355669,
+        "differenceM2": 18019.43140130263
+      },
+      {
+        "district": "2",
+        "iou": 0.9989314926889474,
+        "differenceM2": 65895.90705859136
+      },
+      {
+        "district": "3",
+        "iou": 0.9985909550473729,
+        "differenceM2": 16750.665274541057
+      },
+      {
+        "district": "4",
+        "iou": 0.996538558082228,
+        "differenceM2": 61495.313305282354
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "agencyGISComparison": [
+      {
+        "district": "1",
+        "iou": 0.9983762804747076,
+        "differenceM2": 16423.341484218352,
+        "hausdorffM": 1.234375315862198
+      },
+      {
+        "district": "2",
+        "iou": 0.9991868864358492,
+        "differenceM2": 50139.804009980515,
+        "hausdorffM": 1.2339575297036274
+      },
+      {
+        "district": "3",
+        "iou": 0.9987311451583791,
+        "differenceM2": 15083.142985538097,
+        "hausdorffM": 1.2340943954284556
+      },
+      {
+        "district": "4",
+        "iou": 0.9989077136478376,
+        "differenceM2": 19356.347780790697,
+        "hausdorffM": 1.2342744811738795
+      }
+    ],
+    "agencyGISSource": "https://powaygis.poway.org/powaygis/rest/services/Public/PowHUB_Boundary_Layers/MapServer/1"
+  },
+  "assets": [
+    {
+      "agency": "poway",
+      "id": "logo",
+      "path": "/branding/agencies/poway.webp",
+      "source": "https://poway.org/ImageRepository/Document?documentID=10590",
+      "sourceSize": [
+        652,
+        522
+      ]
+    },
+    {
+      "agency": "poway",
+      "id": "steve-vaus",
+      "path": "/portraits/poway/steve-vaus.webp",
+      "source": "https://poway.org/ImageRepository/Document?documentID=916",
+      "sourceSize": [
+        200,
+        220
+      ]
+    },
+    {
+      "agency": "poway",
+      "id": "christopher-pikus",
+      "path": "/portraits/poway/christopher-pikus.webp",
+      "source": "https://poway.org/ImageRepository/Document?documentID=11581",
+      "sourceSize": [
+        200,
+        220
+      ]
+    },
+    {
+      "agency": "poway",
+      "id": "anita-edmondson",
+      "path": "/portraits/poway/anita-edmondson.webp",
+      "source": "https://poway.org/ImageRepository/Document?documentID=10150",
+      "sourceSize": [
+        200,
+        220
+      ]
+    },
+    {
+      "agency": "poway",
+      "id": "peter-de-hoff",
+      "path": "/portraits/poway/peter-de-hoff.webp",
+      "source": "https://poway.org/ImageRepository/Document?documentID=10083",
+      "sourceSize": [
+        200,
+        220
+      ]
+    },
+    {
+      "agency": "poway",
+      "id": "jenny-maeda",
+      "path": "/portraits/poway/jenny-maeda.webp",
+      "source": "https://poway.org/ImageRepository/Document?documentID=11510",
+      "sourceSize": [
+        200,
+        220
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and the next deputy-mayor selection.",
+    "Approve biographies, portrait crops and branding before public launch."
+  ],
+  "portraitCredit": "Source credits are recorded for every portrait. Campaign or older public-service portraits are interim images for agency review."
+}

@@ -8218,11 +8218,11 @@
       "name": "City of San Marcos",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city-published council map also visually matches the selected district layout and numbering. 1 records conflicting with election precincts are withheld.",
       "districts": [
         "1",
         "2",
@@ -8233,10 +8233,12 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
         "1": 1,
@@ -8259,11 +8261,11 @@
       "name": "City of Encinitas",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own published GIS district layer independently confirms district numbering. All accepted addresses fall in the same district in the selected map, election precincts and city GIS. The city GIS already identifies incoming Golden and Lefkowits for Districts 3 and 4. 1 records conflicting with election precincts are withheld.",
       "districts": [
         "1",
         "2",
@@ -8274,10 +8276,13 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch.",
+        "Confirm official city email addresses for Rimga Viskanta, Arielle Golden and Brad Lefkowits; council staff contact remains available.",
+        "Approve interim incoming-official portraits and the two city-published council portraits displayed from the June 2026 budget report."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
         "1": 1,
@@ -8384,11 +8389,11 @@
       "name": "City of Santee",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own published GIS district layer independently confirms district numbering. All accepted addresses fall in the same district in the selected map, election precincts and city GIS. Small edge differences with city GIS reach 149.6 meters, but none of the 20,743 accepted addresses changes district. 0 records conflicting with election precincts are withheld.",
       "districts": [
         "1",
         "2",
@@ -8399,10 +8404,11 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
         "1": 1,
@@ -8690,11 +8696,11 @@
       "name": "City of Poway",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Selected SANDAG council-district geometry agrees with the current SANDAG council layer within 1.3 meters. District numbering is independently checked against August 2026 election precincts. All four polygons are valid and non-overlapping. The city’s own published GIS district layer independently confirms district numbering. All accepted addresses fall in the same district in the selected map, election precincts and city GIS. 0 records conflicting with election precincts are withheld.",
       "districts": [
         "1",
         "2",
@@ -8705,16 +8711,17 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of incoming officials and the next deputy-mayor selection.",
+        "Approve biographies, portrait crops and branding before public launch."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
+        "1": 1,
         "2": 1,
-        "4": 1,
         "3": 1,
-        "1": 1
+        "4": 1
       },
       "overlaps": [],
       "mapSha256": "43b8f60743d771d9cc795df46458468409ec6e82ce7306e62761ef15eb0a9be9",
