@@ -1,0 +1,30 @@
+{
+  "slug": "napa-county",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 64553,
+  "pending": [
+    "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+    "Confirm 2027 board chair and vice-chair assignments.",
+    "Review 31 address points withheld because adopted RP Plan ID82492 and current county GIS disagree or overlap; every accepted address agrees uniquely with both.",
+    "Current county GIS contains approximately 50,037 square metres of overlap; the non-overlapping adopted RP final plan is retained."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -1,0 +1,278 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.slocounty.ca.gov/departments/board-of-supervisors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified June 2, 2026 primary results elect Jim Dantona in District 2 and reelect Jimmy Paulding in District 4. John Peschong, Dawn Ortiz-Legg and Heather Moreno continue through January 2029. Dantona replaces Bruce Gibson in January 2027. The 2023 adopted Map A replaces the archived RP 2021 plan and is fully phased in for this January 2027 preview.",
+  "profileSources": [
+    {
+      "name": "John Peschong",
+      "url": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-1-supervisor-john-peschong"
+    },
+    {
+      "name": "Jim Dantona",
+      "url": "https://jimdantona.com/about"
+    },
+    {
+      "name": "Dawn Ortiz-Legg",
+      "url": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-3-supervisor-dawn-ortiz-legg"
+    },
+    {
+      "name": "Jimmy Paulding",
+      "url": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-4-supervisor-jimmy-paulding"
+    },
+    {
+      "name": "Heather Moreno",
+      "url": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-5-supervisor-heather-moreno"
+    }
+  ],
+  "contactSource": "https://www.slocounty.ca.gov/departments/administrative-office/clerk-of-the-board/clerk-of-the-board-services/board-of-supervisors-meetings-and-public-participation",
+  "supplementalRosterSources": [
+    "https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/elections-and-voting/current-elections/2026-06-02-california-primary-election/reports-and-results/2026-primary-results",
+    "https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/elections-and-voting/current-officeholders-information"
+  ],
+  "electionSource": "https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/elections-and-voting/current-elections/2026-06-02-california-primary-election/reports-and-results/2026-primary-results",
+  "selectedBoundarySource": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/92",
+  "agencyComparisonSource": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/92",
+  "boundaryPage": "https://www.slocounty.ca.gov/departments/administrative-office/countywide-projects-programs/redistricting",
+  "boundaryReview": "Use the county’s current Open Data Supervisorial Districts 2023 layer (92), corresponding to Plan A adopted April 18, 2023 and the adopted PDF linked by the county. This replaces the archived December 2021 RP plan, which has materially different assignments. The five current polygons are valid and non-overlapping. Clerk-Recorder layer 38 is a non-spatial table and is not misrepresented as an independent polygon check. The January 2027 incoming board completes the phase-in of this map.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0",
+      "method": "Public address points strictly inside one selected district; Napa status Current only; SLO blank/unclassified or Active/Active Alias, excluding all explicitly retired, temporary and Other statuses and, where specified, agreeing uniquely with current election GIS. No owner or voter records."
+    },
+    "acceptedCount": 141522,
+    "byDistrict": {
+      "4": 24740,
+      "3": 33726,
+      "5": 28740,
+      "1": 28206,
+      "2": 26110
+    },
+    "exclusions": {
+      "inactiveOrUnverified": 228,
+      "invalidLabel": 1,
+      "deduplicated": 616,
+      "conflictingDuplicate": 1039
+    },
+    "sha256": "2341820bf70c22803aac408985a8de36d23b351fffe3e10ea3e355d48c06e94b",
+    "samples": [
+      {
+        "label": "1000 Garcia Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.7149218,
+        "lat": 35.5239788,
+        "district": "1",
+        "id": "88fe2c44c22c3b84bf8e"
+      },
+      {
+        "label": "10515 Toro Creek Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.7501515,
+        "lat": 35.4582831,
+        "district": "2",
+        "id": "40d6c62cf5aef26e6311"
+      },
+      {
+        "label": "100 E Ormonde Rd",
+        "city": "Arroyo Grande",
+        "zip": "93420",
+        "lon": -120.5943626,
+        "lat": 35.1680396,
+        "district": "3",
+        "id": "ce52c072009bb2ac1ea5"
+      },
+      {
+        "label": "100 Barnett St",
+        "city": "Arroyo Grande",
+        "zip": "93420",
+        "lon": -120.5859977,
+        "lat": 35.1208603,
+        "district": "4",
+        "id": "ca22ef0522d03276fef1"
+      },
+      {
+        "label": "1 High School Hill Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.6711079,
+        "lat": 35.4840785,
+        "district": "5",
+        "id": "07b9e940fcaa2bed3b39"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "Current agency-owned GIS election districts",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 49.82670527108998,
+        "differenceM2": 1519061923.7496815,
+        "hausdorffMeters": 44962.722950864525
+      },
+      {
+        "district": "2",
+        "iouPercent": 49.185161842921836,
+        "differenceM2": 1362979139.656689,
+        "hausdorffMeters": 32751.156894412532
+      },
+      {
+        "district": "3",
+        "iouPercent": 2.021847734590368,
+        "differenceM2": 579664553.6215098,
+        "hausdorffMeters": 19000.09910179588
+      },
+      {
+        "district": "4",
+        "iouPercent": 46.67105287972591,
+        "differenceM2": 2228548589.7573667,
+        "hausdorffMeters": 30587.589584086916
+      },
+      {
+        "district": "5",
+        "iouPercent": 0.0,
+        "differenceM2": 3459089168.5569873,
+        "hausdorffMeters": 94864.71009929238
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Monterey County",
+        "areaKm2": 0.05831861408680191,
+        "bounds": [
+          -121.43818001919321,
+          35.78897699973107,
+          -120.21397899988068,
+          35.79665946301889
+        ]
+      },
+      {
+        "county": "Santa Barbara County",
+        "areaKm2": 0.03162961371516647,
+        "bounds": [
+          -120.70279536411437,
+          34.89758081849159,
+          -119.53576422187652,
+          35.11448792948926
+        ]
+      },
+      {
+        "county": "Kern County",
+        "areaKm2": 0.036503818597139755,
+        "bounds": [
+          -120.19398800024403,
+          35.07666907528012,
+          -119.47256448805892,
+          35.61440185609009
+        ]
+      },
+      {
+        "county": "San Luis Obispo County",
+        "areaKm2": 9364.591465861691,
+        "bounds": [
+          -121.43817600014431,
+          34.89747982058387,
+          -119.47250147275521,
+          35.79665500035294
+        ]
+      }
+    ],
+    "excludedFeatures": []
+  },
+  "assets": [
+    {
+      "agency": "san-luis-obispo-county",
+      "id": "john-peschong",
+      "path": "/portraits/san-luis-obispo-county/john-peschong-20261208.webp",
+      "source": "https://www.slocounty.ca.gov/getmedia/dd2f809f-6d59-4e6f-9f52-b865a1ba0159/JP-New.png",
+      "sourcePage": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-1-supervisor-john-peschong",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county",
+      "id": "dawn-ortiz-legg",
+      "path": "/portraits/san-luis-obispo-county/dawn-ortiz-legg-20261208.webp",
+      "source": "https://www.slocounty.ca.gov/getmedia/7bbf7995-c42e-47a2-b119-acbb56a2a406/Sup-DOL-2024.jpg",
+      "sourcePage": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-3-supervisor-dawn-ortiz-legg",
+      "sourceSize": [
+        171,
+        241
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county",
+      "id": "jimmy-paulding",
+      "path": "/portraits/san-luis-obispo-county/jimmy-paulding-20261208.webp",
+      "source": "https://www.slocounty.ca.gov/getmedia/70cdba2e-e982-4f85-b984-ab91cf0e5f0a/supervisorjimmypaulding.jpg",
+      "sourcePage": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-4-supervisor-jimmy-paulding",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county",
+      "id": "heather-moreno",
+      "path": "/portraits/san-luis-obispo-county/heather-moreno-20261208.webp",
+      "source": "https://www.slocounty.ca.gov/getmedia/239c1efd-bcfd-4ffa-a3de-9e80c4eef939/hmoreno.jpeg",
+      "sourcePage": "https://www.slocounty.ca.gov/departments/board-of-supervisors/district-5-supervisor-heather-moreno",
+      "sourceSize": [
+        1024,
+        682
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county",
+      "id": "jim-dantona",
+      "path": "/portraits/san-luis-obispo-county/jim-dantona-20261208.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/685ae73f8fb63a56e5a0185b/2164eba8-e27f-47ca-a1ac-af968a942e65/JD+Headshot.jpg",
+      "sourcePage": "https://jimdantona.com/about",
+      "sourceSize": [
+        2002,
+        2150
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county",
+      "id": "logo",
+      "path": "/branding/agencies/san-luis-obispo-county-20261208.webp",
+      "source": "https://www.slocounty.ca.gov/getmedia/65c5d387-f61c-4734-968a-5e187f01bc95/coslo-official-seal-cmyk-(web).png",
+      "sourcePage": "https://www.slocounty.ca.gov/departments/board-of-supervisors",
+      "sourceSize": [
+        280,
+        280
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+    "Confirm Jim Dantona’s new supervisor email and office number; the Clerk of the Board provides interim contact.",
+    "The county address layer leaves many status fields blank; these unclassified records are included, while explicitly retired, temporary and Other records are excluded.",
+    "Review 1,039 ambiguous duplicate address records withheld from lookup."
+  ],
+  "portraitCredit": "Official agency portraits, plus the incoming Jim Dantona portrait from his campaign biography. Source URLs and dimensions are preserved. Agency approval remains pending."
+}

@@ -4695,6 +4695,117 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "san-luis-obispo-county",
+      "name": "San Luis Obispo County",
+      "category": "Counties",
+      "sourceFile": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/92",
+      "sourceUrl": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/92",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-luis-obispo-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/92",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Confirm Jim Dantona’s new supervisor email and office number; the Clerk of the Board provides interim contact.",
+        "The county address layer leaves many status fields blank; these unclassified records are included, while explicitly retired, temporary and Other records are excluded.",
+        "Review 1,039 ambiguous duplicate address records withheld from lookup."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Confirm Jim Dantona’s new supervisor email and office number; the Clerk of the Board provides interim contact.",
+        "The county address layer leaves many status fields blank; these unclassified records are included, while explicitly retired, temporary and Other records are excluded.",
+        "Review 1,039 ambiguous duplicate address records withheld from lookup."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "napa",
+      "name": "City of Napa",
+      "category": "Cities",
+      "sourceFile": "https://services.arcgis.com/KYQI4l6C3kTBM5OU/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
+      "sourceUrl": "https://services.arcgis.com/KYQI4l6C3kTBM5OU/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/napa",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services.arcgis.com/KYQI4l6C3kTBM5OU/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Review 24 address points withheld because the city and county copies of District 3 differ at the exterior.",
+        "Confirm the 2027 vice-mayor selection; no rotating title is carried forward automatically."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Review 24 address points withheld because the city and county copies of District 3 differ at the exterior.",
+        "Confirm the 2027 vice-mayor selection; no rotating title is carried forward automatically."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "napa-county",
+      "name": "Napa County",
+      "category": "Counties",
+      "sourceFile": "Napa County/Final Plan for Submission/Napa County Final Plan from Plan ID82492.shp",
+      "sourceUrl": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Supervisor_Districts_2022/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/napa-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Napa County/Final Plan for Submission/Napa County Final Plan from Plan ID82492.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Confirm 2027 board chair and vice-chair assignments.",
+        "Review 31 address points withheld because adopted RP Plan ID82492 and current county GIS disagree or overlap; every accepted address agrees uniquely with both.",
+        "Current county GIS contains approximately 50,037 square metres of overlap; the non-overlapping adopted RP final plan is retained."
+      ],
+      "nextSteps": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Confirm 2027 board chair and vice-chair assignments.",
+        "Review 31 address points withheld because adopted RP Plan ID82492 and current county GIS disagree or overlap; every accepted address agrees uniquely with both.",
+        "Current county GIS contains approximately 50,037 square metres of overlap; the non-overlapping adopted RP final plan is retained."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

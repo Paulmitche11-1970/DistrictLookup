@@ -112,13 +112,13 @@
     "logoNote": "Downloaded candidate was not the agency brand; logo pending verification"
   },
   {
-    "name": "Napa",
-    "type": "cities",
+    "name": "City of Napa",
+    "type": "city",
     "website": "https://www.cityofnapa.org/",
     "state": "CA",
     "id": "napa",
-    "status": "beginning-soon",
-    "logo": "/branding/agencies/napa.webp",
+    "status": "in-progress",
+    "logo": "/branding/agencies/napa-20261208.webp",
     "logoSource": "https://www.cityofnapa.org/ImageRepository/Document?documentID=9599",
     "logoAlt": "Home page"
   },
@@ -361,12 +361,12 @@
   },
   {
     "name": "Napa County",
-    "type": "counties",
+    "type": "county",
     "website": "https://www.napacounty.gov/",
     "state": "CA",
     "id": "napa-county",
-    "status": "beginning-soon",
-    "logo": "/branding/agencies/napa-county.webp",
+    "status": "in-progress",
+    "logo": "/branding/agencies/napa-county-20261208.webp",
     "logoSource": "https://www.napacounty.gov/ImageRepository/Document?documentID=44833",
     "logoAlt": "Napa California Homepage"
   },
@@ -394,12 +394,12 @@
   },
   {
     "name": "San Luis Obispo County",
-    "type": "counties",
-    "website": "https://www.slocounty.ca.gov/",
+    "type": "county",
+    "website": "https://www.slocounty.ca.gov",
     "state": "CA",
     "id": "san-luis-obispo-county",
-    "status": "beginning-soon",
-    "logo": "/branding/agencies/san-luis-obispo-county.webp",
+    "status": "in-progress",
+    "logo": "/branding/agencies/san-luis-obispo-county-20261208.webp",
     "logoSource": "https://www.slocounty.ca.gov/images/optimized/logo_CSL.svg",
     "logoAlt": "County of San Luis Obispo home",
     "logoDark": true

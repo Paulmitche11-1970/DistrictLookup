@@ -410,5 +410,17 @@
   "westminster": {
     "ratio": 0.8025,
     "imageCount": 4
+  },
+  "san-luis-obispo-county": {
+    "ratio": 0.93083,
+    "imageCount": 5
+  },
+  "napa": {
+    "ratio": 0.80064,
+    "imageCount": 5
+  },
+  "napa-county": {
+    "ratio": 0.8,
+    "imageCount": 5
   }
 }

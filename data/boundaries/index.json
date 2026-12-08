@@ -4057,41 +4057,45 @@
       "name": "City of Napa",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "City of Napa/Final Submission Folder/City of Napa Final Districts 2020-05-10.shp",
+      "source": "https://services.arcgis.com/KYQI4l6C3kTBM5OU/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
       "shapefile": "City of Napa Final Districts 2020-05-10.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use the city-owned CouncilDistricts layer linked from the city’s district lookup application, corresponding to the 2020 map re-adopted March 8, 2022. Compare independently with the county’s Napa City Council District layer. County districtid values do not correspond to district numbers: the name field is used after geometry checks. Districts 1, 2 and 4 agree to greater than 99.9999 percent; District 3 agrees to 99.7119 percent. All 24 conflicting address points are withheld. Detached city polygons are retained.",
       "districts": [
         "1",
         "2",
         "3",
         "4"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "Number",
       "sourceRecords": 5,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Review 24 address points withheld because the city and county copies of District 3 differ at the exterior.",
+        "Confirm the 2027 vice-mayor selection; no rotating title is carried forward automatically."
       ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4019",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -122.357907,
-        38.221091,
-        -122.222196,
-        38.350834
+        -122.358818732779,
+        38.208697587243,
+        -122.222209188023,
+        38.3508571997826
       ],
       "parts": {
-        "3": 7,
-        "1": 3,
+        "1": 2,
         "2": 1,
+        "3": 5,
         "4": 1
       },
       "overlaps": [],
-      "mapSha256": "47ac7c512c737e6152aa354f4157e062f2be50a1d6fd75a0b702ea0559e2449c",
-      "compressedBytes": 15027
+      "mapSha256": "d3cb646856a4558e7cccd3dbdfc78b28357cd80fc0ff9b5017d87d32e412efc2",
+      "compressedBytes": 72705,
+      "previousSource": "City of Napa/Final Submission Folder/City of Napa Final Districts 2020-05-10.shp"
     },
     {
       "id": "norwich",
@@ -4909,7 +4913,7 @@
       "mapAvailable": true,
       "source": "Napa County/Final Plan for Submission/Napa County Final Plan from Plan ID82492.shp",
       "shapefile": "Napa County Final Plan from Plan ID82492.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Retain the archived RP Final Plan ID82492, explicitly identified by the county as the plan adopted December 13, 2021. Current county GIS contains approximately 50,037 square metres of polygon overlap, while the adopted RP polygons are valid and non-overlapping. Every accepted address must agree uniquely with both sources; 31 conflicting or multiply assigned points are withheld. Differences and the overlap are disclosed for agency review.",
       "districts": [
         "1",
         "2",
@@ -4920,9 +4924,15 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Confirm 2027 board chair and vice-chair assignments.",
+        "Review 31 address points withheld because adopted RP Plan ID82492 and current county GIS disagree or overlap; every accepted address agrees uniquely with both.",
+        "Current county GIS contains approximately 50,037 square metres of overlap; the non-overlapping adopted RP final plan is retained."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.646421,
@@ -4969,9 +4979,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "San Luis Obispo County/Final Plan for Submission/San Luis Obispo County FInal Plan 2021.shp",
+      "source": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/92",
       "shapefile": "San Luis Obispo County FInal Plan 2021.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Use the county’s current Open Data Supervisorial Districts 2023 layer (92), corresponding to Plan A adopted April 18, 2023 and the adopted PDF linked by the county. This replaces the archived December 2021 RP plan, which has materially different assignments. The five current polygons are valid and non-overlapping. Clerk-Recorder layer 38 is a non-spatial table and is not misrepresented as an independent polygon check. The January 2027 incoming board completes the phase-in of this map.",
       "districts": [
         "1",
         "2",
@@ -4982,15 +4992,21 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+        "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+        "Confirm Jim Dantona’s new supervisor email and office number; the Clerk of the Board provides interim contact.",
+        "The county address layer leaves many status fields blank; these unclassified records are included, while explicitly retired, temporary and Other records are excluded.",
+        "Review 1,039 ambiguous duplicate address records withheld from lookup."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -121.438176,
-        34.897475,
-        -119.472489,
-        35.796655
+        -121.43818886477838,
+        34.89747982058387,
+        -119.47250147275521,
+        35.796659787055226
       ],
       "parts": {
         "1": 1,
@@ -5000,8 +5016,9 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "798d9bb84833a3c8298e719ca1f3318a5f1a0039a5ed09e5050e2617099a4aad",
-      "compressedBytes": 86859
+      "mapSha256": "6d9b3b1d6766961739ea466ff1432423af5d0dcb94d82bf62a6be1f1c4c4de66",
+      "compressedBytes": 410148,
+      "previousSource": "San Luis Obispo County/Final Plan for Submission/San Luis Obispo County FInal Plan 2021.shp"
     },
     {
       "id": "santa-clara-county",

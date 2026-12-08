@@ -39,9 +39,9 @@ void test('Each real agency has independent sessions and setup credentials; regi
   process.env.ADMIN_SETUP_TOKEN_SOLANO_COUNTY = 'solano-only';
   assert.throws(() => inAgency('../martinez', () => true));
   assert.equal(
-    instanceFor('napa-county'),
+    instanceFor('unconfigured-agency'),
     undefined,
-    'Unresolved maps are not activated',
+    'Unknown agencies are not activated',
   );
   const [martinez, solano] = await Promise.all([
     inAgency('martinez', async () => {

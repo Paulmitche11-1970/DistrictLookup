@@ -1,0 +1,625 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.napacounty.gov/1326/Board-of-Supervisors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The Board’s July 28, 2026 minutes declare Joelle Gallagher and Anne Cottrell elected from the certified June primary. They begin new terms in January 2027. Liz Alessio, Amber Manfree and Belia Ramos continue from 2024. Calendar-year term labels follow the county’s published convention. Annual chair and vice-chair assignments are not assumed for 2027.",
+  "profileSources": [
+    {
+      "name": "Joelle Gallagher",
+      "url": "https://www.napacounty.gov/1352/About-Joelle-Gallagher"
+    },
+    {
+      "name": "Liz Alessio",
+      "url": "https://www.napacounty.gov/2115/About-Liz-Alessio"
+    },
+    {
+      "name": "Anne Cottrell",
+      "url": "https://www.napacounty.gov/1368/About-Anne-Cottrell"
+    },
+    {
+      "name": "Amber Manfree",
+      "url": "https://www.napacounty.gov/2039/About-Amber-Manfree"
+    },
+    {
+      "name": "Belia Ramos",
+      "url": "https://www.napacounty.gov/1384/About-Belia-Ramos"
+    }
+  ],
+  "contactSource": "https://www.napacounty.gov/1409/Clerk-of-the-Board",
+  "supplementalRosterSources": [
+    "https://napa.granicus.com/DocumentViewer.php?file=napa_3b80ca4f0c175393813d5cad3d88cbb2.pdf&view=1#page=11",
+    "https://www.napacounty.gov/m/newsflash?cat=17"
+  ],
+  "electionSource": "https://napa.granicus.com/DocumentViewer.php?file=napa_3b80ca4f0c175393813d5cad3d88cbb2.pdf&view=1#page=11",
+  "selectedBoundarySource": "Napa County/Final Plan for Submission/Napa County Final Plan from Plan ID82492.shp",
+  "agencyComparisonSource": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Supervisor_Districts_2022/FeatureServer/0",
+  "boundaryPage": "https://www.napacounty.gov/398/2021-Redistricting",
+  "boundaryReview": "Retain the archived RP Final Plan ID82492, explicitly identified by the county as the plan adopted December 13, 2021. Current county GIS contains approximately 50,037 square metres of polygon overlap, while the adopted RP polygons are valid and non-overlapping. Every accepted address must agree uniquely with both sources; 31 conflicting or multiply assigned points are withheld. Differences and the overlap are disclosed for agency review.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Addresses_All/FeatureServer/0",
+      "method": "Public address points strictly inside one selected district; Napa status Current only; SLO blank/unclassified or Active/Active Alias, excluding all explicitly retired, temporary and Other statuses and, where specified, agreeing uniquely with current election GIS. No owner or voter records."
+    },
+    "acceptedCount": 64553,
+    "byDistrict": {
+      "5": 11127,
+      "3": 13608,
+      "2": 11638,
+      "4": 14030,
+      "1": 14150
+    },
+    "exclusions": {
+      "sourceDisagreement": 31,
+      "invalidLabel": 1,
+      "deduplicated": 61,
+      "conflictingDuplicate": 70
+    },
+    "sha256": "f27a2694c0a6727c70bf39e4c420b3388d71472491e14a410fd6b758e2c1c6a7",
+    "samples": [
+      {
+        "label": "1 Belvedere Ct",
+        "city": "Napa",
+        "zip": "94559",
+        "lon": -122.2683442,
+        "lat": 38.2869656,
+        "district": "1",
+        "id": "2a64e774e3419c8f1330"
+      },
+      {
+        "label": "4360 Cavedale Rd",
+        "city": "Glen Ellen",
+        "zip": "94558",
+        "lon": -122.4474497,
+        "lat": 38.3596028,
+        "district": "2",
+        "id": "4cda48249f4644f02c9c"
+      },
+      {
+        "label": "1 Angwin Plz",
+        "city": "Angwin",
+        "zip": "94508",
+        "lon": -122.4430255,
+        "lat": 38.5705225,
+        "district": "3",
+        "id": "1cae15923a062cc6bbd5"
+      },
+      {
+        "label": "1 Amanda Ct",
+        "city": "Napa",
+        "zip": "94559",
+        "lon": -122.274119,
+        "lat": 38.3073848,
+        "district": "4",
+        "id": "4aecefdd93dc13936d0a"
+      },
+      {
+        "label": "1 Corbin Dr",
+        "city": "American Canyon",
+        "zip": "94503",
+        "lon": -122.2544385,
+        "lat": 38.1593279,
+        "district": "5",
+        "id": "ac5bf09ad89eb7eb9d7c"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "100 California Dr Unit 024",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3691601,
+      "lat": 38.3974322,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 025",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.368205,
+      "lat": 38.3977801,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 012",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3688254,
+      "lat": 38.3934326,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 011",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3685542,
+      "lat": 38.3932438,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 010",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3682975,
+      "lat": 38.3930377,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit E2",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3693405,
+      "lat": 38.3935918,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit E3",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3692651,
+      "lat": 38.3935072,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit E4",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3690788,
+      "lat": 38.3932682,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit E5",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3689963,
+      "lat": 38.3931744,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit E8",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3686676,
+      "lat": 38.3925543,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit E9",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3686086,
+      "lat": 38.3924678,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 06",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3682058,
+      "lat": 38.3897819,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 05",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3679175,
+      "lat": 38.3900339,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 07",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3686702,
+      "lat": 38.3895641,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 01",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3681781,
+      "lat": 38.3893954,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 19",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3679495,
+      "lat": 38.3891365,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 20",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3678088,
+      "lat": 38.3888484,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 21",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.367628,
+      "lat": 38.388621,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 22",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3673958,
+      "lat": 38.3883939,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 23",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3672093,
+      "lat": 38.3899034,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 16",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3677538,
+      "lat": 38.3895612,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 17",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3675838,
+      "lat": 38.3893079,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "100 California Dr Unit 18",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3675054,
+      "lat": 38.389034,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "190 California Dr",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3671463,
+      "lat": 38.3906756,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "2121 Buhman Ave",
+      "city": "Napa",
+      "zip": "94558",
+      "lon": -122.3380983,
+      "lat": 38.2797606,
+      "district": "2",
+      "comparisonDistricts": [
+        "1"
+      ]
+    },
+    {
+      "label": "260 California Dr",
+      "city": "Yountville",
+      "zip": "94599",
+      "lon": -122.3694121,
+      "lat": 38.3964592,
+      "district": "2",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "4001 Spring Mountain Rd",
+      "city": "St Helena",
+      "zip": "94574",
+      "lon": -122.5438436,
+      "lat": 38.5198284,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "4547 Lovall Valley Rd",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.4002349,
+      "lat": 38.2896545,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "55 Greaves Rd",
+      "city": "Napa",
+      "zip": "94558",
+      "lon": -122.1261539,
+      "lat": 38.4963498,
+      "district": "4",
+      "comparisonDistricts": [
+        "3"
+      ]
+    },
+    {
+      "label": "5933 Haire Ln",
+      "city": "Napa",
+      "zip": "95476",
+      "lon": -122.3740882,
+      "lat": 38.2478694,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "6004 Wragg Canyon Rd",
+      "city": "Napa",
+      "zip": "94558",
+      "lon": -122.1581073,
+      "lat": 38.4820868,
+      "district": "3",
+      "comparisonDistricts": [
+        "4"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "RP final Plan ID82492, matched to the county’s adopted December 13, 2021 plan; independently checked against current county GIS at every accepted address",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 94.59483475354784,
+        "differenceM2": 6329054.4621673,
+        "hausdorffMeters": 1135.1815029693269
+      },
+      {
+        "district": "2",
+        "iouPercent": 94.7139448498122,
+        "differenceM2": 7217678.9880542755,
+        "hausdorffMeters": 1657.5221719630244
+      },
+      {
+        "district": "3",
+        "iouPercent": 98.62353215669694,
+        "differenceM2": 17406056.057616588,
+        "hausdorffMeters": 1657.5221719630244
+      },
+      {
+        "district": "4",
+        "iouPercent": 98.97498283063909,
+        "differenceM2": 4208044.247557301,
+        "hausdorffMeters": 520.9101490688442
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.22953724914645,
+        "differenceM2": 1058713.5682450703,
+        "hausdorffMeters": 319.7960619787434
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Yolo County",
+        "areaKm2": 0.2910613586189834,
+        "bounds": [
+          -122.39531081351593,
+          38.51334800000106,
+          -122.10328100000014,
+          38.864245
+        ]
+      },
+      {
+        "county": "Napa County",
+        "areaKm2": 2040.1395583463593,
+        "bounds": [
+          -122.646421,
+          38.154933,
+          -122.06142002587322,
+          38.863992729533116
+        ]
+      },
+      {
+        "county": "Sonoma County",
+        "areaKm2": 0.7540883525320854,
+        "bounds": [
+          -122.64584915184209,
+          38.155672246807505,
+          -122.34971420355328,
+          38.667598121952636
+        ]
+      },
+      {
+        "county": "Solano County",
+        "areaKm2": 0.5606433289695147,
+        "bounds": [
+          -122.40678600008033,
+          38.15495756460049,
+          -122.061379,
+          38.51337100023674
+        ]
+      },
+      {
+        "county": "Lake County",
+        "areaKm2": 0.5506538342000504,
+        "bounds": [
+          -122.41088922122024,
+          38.772990996138994,
+          -122.37420300006566,
+          38.85620600012959
+        ]
+      }
+    ],
+    "excludedFeatures": [],
+    "currentAgencyGisOverlapM2": 50037
+  },
+  "assets": [
+    {
+      "agency": "napa-county",
+      "id": "joelle-gallagher",
+      "path": "/portraits/napa-county/joelle-gallagher-20261208.webp",
+      "source": "https://www.napacounty.gov/ImageRepository/Document?documentId=27508",
+      "sourcePage": "https://www.napacounty.gov/1352/About-Joelle-Gallagher",
+      "sourceSize": [
+        160,
+        200
+      ]
+    },
+    {
+      "agency": "napa-county",
+      "id": "liz-alessio",
+      "path": "/portraits/napa-county/liz-alessio-20261208.webp",
+      "source": "https://www.napacounty.gov/ImageRepository/Document?documentId=35468",
+      "sourcePage": "https://www.napacounty.gov/2115/About-Liz-Alessio",
+      "sourceSize": [
+        160,
+        200
+      ]
+    },
+    {
+      "agency": "napa-county",
+      "id": "anne-cottrell",
+      "path": "/portraits/napa-county/anne-cottrell-20261208.webp",
+      "source": "https://www.napacounty.gov/ImageRepository/Document?documentId=27506",
+      "sourcePage": "https://www.napacounty.gov/1368/About-Anne-Cottrell",
+      "sourceSize": [
+        160,
+        200
+      ]
+    },
+    {
+      "agency": "napa-county",
+      "id": "amber-manfree",
+      "path": "/portraits/napa-county/amber-manfree-20261208.webp",
+      "source": "https://www.napacounty.gov/ImageRepository/Document?documentId=35469",
+      "sourcePage": "https://www.napacounty.gov/2039/About-Amber-Manfree",
+      "sourceSize": [
+        160,
+        200
+      ]
+    },
+    {
+      "agency": "napa-county",
+      "id": "belia-ramos",
+      "path": "/portraits/napa-county/belia-ramos-20261208.webp",
+      "source": "https://www.napacounty.gov/ImageRepository/Document?documentId=27507",
+      "sourcePage": "https://www.napacounty.gov/1384/About-Belia-Ramos",
+      "sourceSize": [
+        160,
+        200
+      ]
+    },
+    {
+      "agency": "napa-county",
+      "id": "logo",
+      "path": "/branding/agencies/napa-county-20261208.webp",
+      "source": "https://www.napacounty.gov/ImageRepository/Document?documentId=35458",
+      "sourcePage": "https://www.napacounty.gov/1/Home",
+      "sourceSize": [
+        707,
+        240
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+    "Confirm 2027 board chair and vice-chair assignments.",
+    "Review 31 address points withheld because adopted RP Plan ID82492 and current county GIS disagree or overlap; every accepted address agrees uniquely with both.",
+    "Current county GIS contains approximately 50,037 square metres of overlap; the non-overlapping adopted RP final plan is retained."
+  ],
+  "portraitCredit": "Official agency portraits, plus the incoming Jim Dantona portrait from his campaign biography. Source URLs and dimensions are preserved. Agency approval remains pending."
+}

@@ -2298,5 +2298,74 @@
     "previewDirectory": "/design-previews/westminster",
     "districtCount": 4,
     "officialCount": 4
+  },
+  {
+    "id": "san-luis-obispo-county",
+    "name": "San Luis Obispo County",
+    "shortName": "San Luis Obispo County",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/san-luis-obispo-county",
+    "bounds": [
+      -121.44818886477839,
+      34.88747982058387,
+      -119.4625014727552,
+      35.806659787055224
+    ],
+    "logo": "/branding/agencies/san-luis-obispo-county-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Garcia Rd",
+    "addressNote": "Search addresses within San Luis Obispo County boundaries.",
+    "previewDirectory": "/design-previews/san-luis-obispo-county",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "napa",
+    "name": "City of Napa",
+    "shortName": "Napa",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/napa",
+    "bounds": [
+      -122.368818732779,
+      38.198697587243004,
+      -122.212209188023,
+      38.3608571997826
+    ],
+    "logo": "/branding/agencies/napa-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Abruzzini Ct",
+    "addressNote": "Search addresses within Napa boundaries.",
+    "previewDirectory": "/design-previews/napa",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "napa-county",
+    "name": "Napa County",
+    "shortName": "Napa County",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/napa-county",
+    "bounds": [
+      -122.65642100000001,
+      38.144933,
+      -122.051379,
+      38.874244999999995
+    ],
+    "logo": "/branding/agencies/napa-county-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Belvedere Ct",
+    "addressNote": "Search addresses within Napa County boundaries.",
+    "previewDirectory": "/design-previews/napa-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

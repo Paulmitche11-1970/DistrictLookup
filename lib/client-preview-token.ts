@@ -108,6 +108,9 @@ const prefixes: Record<string, string> = {
   'san-clemente': 'SANCLEMENTE',
   'costa-mesa': 'COSTAMESA',
   'westminster': 'WESTMINSTER',
+  'san-luis-obispo-county': 'SANLUISOBISPOCOUNTY',
+  'napa': 'NAPA',
+  'napa-county': 'NAPACOUNTY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

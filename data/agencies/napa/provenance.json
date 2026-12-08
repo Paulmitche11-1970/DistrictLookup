@@ -1,0 +1,445 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.cityofnapa.org/251/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified December 2, 2026 results confirm Christopher DeNatale in District 1 and Mary Luros in District 3 for new four-year terms. Scott Sedgley, Beth Painter and Bernie Narvaez continue through December 2028. The current council roster supersedes stale term dates and former titles on individual biography pages; biography text is used only for career background.",
+  "profileSources": [
+    {
+      "name": "Scott Sedgley",
+      "url": "https://www.cityofnapa.org/256/Scott-Sedgley"
+    },
+    {
+      "name": "Christopher DeNatale",
+      "url": "https://www.cityofnapa.org/1351/Chris-DeNatale"
+    },
+    {
+      "name": "Beth Painter",
+      "url": "https://www.cityofnapa.org/977/Beth-Painter"
+    },
+    {
+      "name": "Mary Luros",
+      "url": "https://www.cityofnapa.org/257/Mary-Luros"
+    },
+    {
+      "name": "Bernie Narvaez",
+      "url": "https://www.cityofnapa.org/978/Bernie-Narvaez"
+    }
+  ],
+  "contactSource": "https://www.cityofnapa.org/m/directory/employee?eid=8",
+  "supplementalRosterSources": [
+    "https://www.napacounty.gov/DocumentCenter/View/47051/Final-Certified-Election-Results---November-3-2026-General-Election-PDF"
+  ],
+  "electionSource": "https://www.napacounty.gov/DocumentCenter/View/47051/Final-Certified-Election-Results---November-3-2026-General-Election-PDF",
+  "selectedBoundarySource": "https://services.arcgis.com/KYQI4l6C3kTBM5OU/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
+  "agencyComparisonSource": "https://services.arcgis.com/KYQI4l6C3kTBM5OU/arcgis/rest/services/CouncilDistricts/FeatureServer/0",
+  "boundaryPage": "https://www.cityofnapa.org/155/Elections",
+  "boundaryReview": "Use the city-owned CouncilDistricts layer linked from the city’s district lookup application, corresponding to the 2020 map re-adopted March 8, 2022. Compare independently with the county’s Napa City Council District layer. County districtid values do not correspond to district numbers: the name field is used after geometry checks. Districts 1, 2 and 4 agree to greater than 99.9999 percent; District 3 agrees to 99.7119 percent. All 24 conflicting address points are withheld. Detached city polygons are retained.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0.0001623597836783349,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 2,
+      "2": 1,
+      "3": 5,
+      "4": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": {
+      "url": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Addresses_All/FeatureServer/0",
+      "method": "Public address points strictly inside one selected district; Napa status Current only; SLO blank/unclassified or Active/Active Alias, excluding all explicitly retired, temporary and Other statuses and, where specified, agreeing uniquely with current election GIS. No owner or voter records."
+    },
+    "acceptedCount": 36795,
+    "byDistrict": {
+      "3": 10277,
+      "2": 8470,
+      "1": 8505,
+      "4": 9543
+    },
+    "exclusions": {
+      "sourceDisagreement": 24,
+      "deduplicated": 47,
+      "conflictingDuplicate": 24
+    },
+    "sha256": "de9516004a872c6fdfd56abe7e4d1b7cc49e004311f3b476310727379f3217b5",
+    "samples": [
+      {
+        "label": "1 Abruzzini Ct",
+        "city": "Napa",
+        "zip": "94558",
+        "lon": -122.3296167,
+        "lat": 38.3453029,
+        "district": "1",
+        "id": "fc2441f76f44ac1e0f1a"
+      },
+      {
+        "label": "1 Arrowwood Ave",
+        "city": "Napa",
+        "zip": "94558",
+        "lon": -122.3102007,
+        "lat": 38.2984195,
+        "district": "2",
+        "id": "5e2fb468906f30454d33"
+      },
+      {
+        "label": "270 Kirkland Ranch Rd",
+        "city": "American Canyon",
+        "zip": "94558",
+        "lon": -122.2247235,
+        "lat": 38.2234701,
+        "district": "3",
+        "id": "be349fc66783296b409a"
+      },
+      {
+        "label": "1 Bridgegate Way",
+        "city": "Napa",
+        "zip": "94559",
+        "lon": -122.2938902,
+        "lat": 38.2811532,
+        "district": "4",
+        "id": "f8de1dc9c229031669e6"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "1002 Wyatt Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.26927,
+      "lat": 38.2917401,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1010 Wyatt Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2688072,
+      "lat": 38.2917806,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1012 Wyatt Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2688001,
+      "lat": 38.2921238,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1020 Wyatt Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2683106,
+      "lat": 38.292285,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "20 Mallard Ct",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2700931,
+      "lat": 38.2889829,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "2005 Shurtleff Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2656011,
+      "lat": 38.2893624,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "2007 Shurtleff Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2662867,
+      "lat": 38.2893902,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "2145 Wilkins Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.270951,
+      "lat": 38.2822053,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "2147 Wilkins Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.270811,
+      "lat": 38.282039,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1112 Terrace Dr",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2692256,
+      "lat": 38.2921391,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "360 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2747944,
+      "lat": 38.2923051,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "362 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.27429,
+      "lat": 38.2923226,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "364 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2740658,
+      "lat": 38.2924405,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "386 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2740061,
+      "lat": 38.2926754,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "388 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2743817,
+      "lat": 38.2926893,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "390 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2747305,
+      "lat": 38.2926518,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "392 Silverado Trl",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2750433,
+      "lat": 38.2925954,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "40 Mallard Ct",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2700712,
+      "lat": 38.2892624,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1114 Terrace Dr",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2692078,
+      "lat": 38.2919092,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1125 Terrace Dr",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.270589,
+      "lat": 38.2914906,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1131 Terrace Dr",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2715013,
+      "lat": 38.290703,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1131 Terrace Dr Unit A",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2709021,
+      "lat": 38.2906824,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "46 Mallard Ct",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2699935,
+      "lat": 38.2896944,
+      "district": "3",
+      "comparisonDistricts": []
+    },
+    {
+      "label": "1183 Shurtleff Ave",
+      "city": "Napa",
+      "zip": "94559",
+      "lon": -122.2665016,
+      "lat": 38.2899393,
+      "district": "3",
+      "comparisonDistricts": []
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "Current agency-owned GIS election districts",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 94.9564739750047,
+        "differenceM2": 478184.69536609837,
+        "hausdorffMeters": 352.7710793919148
+      },
+      {
+        "district": "2",
+        "iouPercent": 92.77288920310274,
+        "differenceM2": 888653.1660838147,
+        "hausdorffMeters": 411.382196527416
+      },
+      {
+        "district": "3",
+        "iouPercent": 89.40920192410591,
+        "differenceM2": 2110342.753026042,
+        "hausdorffMeters": 3485.033125233143
+      },
+      {
+        "district": "4",
+        "iouPercent": 97.42587621691868,
+        "differenceM2": 191465.64399455854,
+        "hausdorffMeters": 1833.7991095965922
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Napa County",
+        "areaKm2": 47.619512404286766,
+        "bounds": [
+          -122.358818732779,
+          38.208697587243,
+          -122.222209188023,
+          38.3508571997826
+        ]
+      }
+    ],
+    "excludedFeatures": []
+  },
+  "assets": [
+    {
+      "agency": "napa",
+      "id": "scott-sedgley",
+      "path": "/portraits/napa/scott-sedgley-20261208.webp",
+      "source": "https://www.cityofnapa.org/ImageRepository/Document?documentId=355",
+      "sourcePage": "https://www.cityofnapa.org/256/Scott-Sedgley",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "napa",
+      "id": "chris-denatale",
+      "path": "/portraits/napa/chris-denatale-20261208.webp",
+      "source": "https://www.cityofnapa.org/ImageRepository/Document?documentId=14063",
+      "sourcePage": "https://www.cityofnapa.org/1351/Chris-DeNatale",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "napa",
+      "id": "beth-painter",
+      "path": "/portraits/napa/beth-painter-20261208.webp",
+      "source": "https://www.cityofnapa.org/ImageRepository/Document?documentId=7313",
+      "sourcePage": "https://www.cityofnapa.org/977/Beth-Painter",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "napa",
+      "id": "mary-luros",
+      "path": "/portraits/napa/mary-luros-20261208.webp",
+      "source": "https://www.cityofnapa.org/ImageRepository/Document?documentId=4533",
+      "sourcePage": "https://www.cityofnapa.org/257/Mary-Luros",
+      "sourceSize": [
+        200,
+        249
+      ]
+    },
+    {
+      "agency": "napa",
+      "id": "bernie-narvaez",
+      "path": "/portraits/napa/bernie-narvaez-20261208.webp",
+      "source": "https://www.cityofnapa.org/ImageRepository/Document?documentId=7314",
+      "sourcePage": "https://www.cityofnapa.org/978/Bernie-Narvaez",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "napa",
+      "id": "logo",
+      "path": "/branding/agencies/napa-20261208.webp",
+      "source": "https://www.cityofnapa.org/ImageRepository/Document?documentId=9597",
+      "sourcePage": "https://www.cityofnapa.org/251/City-Council",
+      "sourceSize": [
+        82,
+        150
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+    "Review 24 address points withheld because the city and county copies of District 3 differ at the exterior.",
+    "Confirm the 2027 vice-mayor selection; no rotating title is carried forward automatically."
+  ],
+  "portraitCredit": "Official agency portraits, plus the incoming Jim Dantona portrait from his campaign biography. Source URLs and dimensions are preserved. Agency approval remains pending."
+}

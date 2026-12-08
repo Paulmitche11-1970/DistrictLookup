@@ -1,0 +1,29 @@
+{
+  "slug": "napa",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 36795,
+  "pending": [
+    "Confirm installation of incoming officials and annual board chair or vice-mayor assignments.",
+    "Approve biographies, photographs and branding before public launch; several agency portraits are low-resolution originals.",
+    "Review 24 address points withheld because the city and county copies of District 3 differ at the exterior.",
+    "Confirm the 2027 vice-mayor selection; no rotating title is carried forward automatically."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
