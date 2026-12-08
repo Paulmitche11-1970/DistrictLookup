@@ -1,0 +1,29 @@
+{
+  "slug": "cypress",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified â€” incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 18995,
+  "pending": [
+    "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+    "Obtain agency approval of content, portrait files and branding before public launch.",
+    "Confirm city email addresses for Chang, Medrano, Le and Harper; shared clerk contact is available.",
+    "Expand Leo Medrano’s short introductory biography if desired."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

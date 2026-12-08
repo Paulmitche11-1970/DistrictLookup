@@ -1,0 +1,218 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cypressca.org/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster: David Burke (1), Helen Le (2) and Randy Harper (5) are the November 2026 winners. Kyle Chang (3) and Leo Medrano (4) continue through 2028. The transition is complete: there are no remaining at-large seats. Mayor and mayor pro tem for the new council are not assumed from the outgoing 2026 organization.",
+  "profileSources": [
+    {
+      "name": "David Burke",
+      "url": "https://www.davidburkeforcypress.com/"
+    },
+    {
+      "name": "Helen Le",
+      "url": "https://www.womenforfaircalifornia.com/candidates/november-2026/helen-le-cypress-city-council-district-2-cypress"
+    },
+    {
+      "name": "Kyle Chang",
+      "url": "https://www.cypressca.org/government/city-council/council-member-kyle-change"
+    },
+    {
+      "name": "Leo Medrano",
+      "url": "https://www.cypressca.org/government/city-council/council-member-leo-medrano"
+    },
+    {
+      "name": "Randy Harper",
+      "url": "https://harperforcypress.com/meet-randy"
+    }
+  ],
+  "contactSource": "https://www.cypressca.org/government/departments/city-management-city-clerk",
+  "supplementalRosterSources": [
+    "https://www.cypressca.org/government/2026-election"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+  "agencyComparisonSource": "https://www.arcgis.com/home/item.html?id=8a0b5df206f24ab79cf0627a67c68c56",
+  "boundaryPage": "https://www.cypressca.org/government/by-district-elections-information",
+  "boundaryReview": "Orange County city subdivision boundaries compared with the consultant-published adopted Map 146. District numbering and boundaries agree; edge digitization differs by 11–25 meters. No accepted address has a different assignment. All five polygons are valid, with no positive-area overlaps. The city confirms March 2024 adoption and elections in districts 1/2/5 in 2026.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned.",
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 18995,
+    "byDistrict": {
+      "5": 4055,
+      "4": 4139,
+      "1": 3829,
+      "3": 3390,
+      "2": 3582
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "96413369fc985cfa61e454c7b5770314f5f5c295cea0280d77b99fb62bc6104d",
+    "samples": [
+      {
+        "label": "4011 Orange Ave",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0630441,
+        "lat": 33.8244836,
+        "district": "1",
+        "id": "5dbeaa85c9bcfcc01ee9"
+      },
+      {
+        "label": "4742 Crescent Ave",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.050106,
+        "lat": 33.8387204,
+        "district": "2",
+        "id": "cb90b73f04f3261f017c"
+      },
+      {
+        "label": "4501 Victoria Ct",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0540454,
+        "lat": 33.8237653,
+        "district": "3",
+        "id": "1d2baef973c7f6cc508d"
+      },
+      {
+        "label": "10001 Delano Ln",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0583286,
+        "lat": 33.8173644,
+        "district": "4",
+        "id": "4c685070d4228153ce9f"
+      },
+      {
+        "label": "10001 Adore Cir",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0347711,
+        "lat": 33.8168218,
+        "district": "5",
+        "id": "195696ea356d1bf56784"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "selectedSource": "Orange County City_Subdistrict.zip",
+    "comparisonItem": "8a0b5df206f24ab79cf0627a67c68c56",
+    "comparisonLayer": "Adopted Draft 146",
+    "field": "DISTRICT",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.3231589799963,
+        "differenceM2": 21365.36511130288,
+        "hausdorffMeters": 13.04591117565381
+      },
+      {
+        "district": "2",
+        "iouPercent": 98.48768791711163,
+        "differenceM2": 38852.22968330642,
+        "hausdorffMeters": 24.753486711570442
+      },
+      {
+        "district": "3",
+        "iouPercent": 98.90135737298384,
+        "differenceM2": 29191.06151673232,
+        "hausdorffMeters": 11.211702225971443
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.00939810547959,
+        "differenceM2": 44257.08835666562,
+        "hausdorffMeters": 12.732145497497282
+      },
+      {
+        "district": "5",
+        "iouPercent": 98.8966064761411,
+        "differenceM2": 48444.9370281759,
+        "hausdorffMeters": 12.732145497497282
+      }
+    ],
+    "overlaps": []
+  },
+  "assets": [
+    {
+      "agency": "cypress",
+      "id": "logo",
+      "path": "/branding/agencies/cypress.webp",
+      "source": "local:cypress-logo.png",
+      "sourceSize": [
+        308,
+        306
+      ]
+    },
+    {
+      "agency": "cypress",
+      "id": "david-burke",
+      "path": "/portraits/cypress/david-burke.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/62b20b780098254884673156/b43033c0-b539-448e-b82d-66c99cc9d999/2026+Photo+5+Cropped.png",
+      "sourceSize": [
+        1487,
+        836
+      ]
+    },
+    {
+      "agency": "cypress",
+      "id": "helen-le",
+      "path": "/portraits/cypress/helen-le.webp",
+      "source": "https://drpchlbfntilgwoluosk.supabase.co/storage/v1/object/public/candidate-photos/3c6414b9-69f7-4012-b54f-4736492e126f/HelenLe-1791371932079.jpeg",
+      "sourceSize": [
+        848,
+        404
+      ]
+    },
+    {
+      "agency": "cypress",
+      "id": "kyle-chang",
+      "path": "/portraits/cypress/kyle-chang.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/62b20b780098254884673156/cf70b583-6cf2-4467-a6bd-586a5d877b79/Endorsement+Kyle+Chang+3.jpg",
+      "sourceSize": [
+        240,
+        265
+      ]
+    },
+    {
+      "agency": "cypress",
+      "id": "leo-medrano",
+      "path": "/portraits/cypress/leo-medrano.webp",
+      "source": "https://leo4cypress.com/static/d005e17fb122ec77df91673cff12be84/b6b89/leo-cutout.png",
+      "sourceSize": [
+        858,
+        934
+      ]
+    },
+    {
+      "agency": "cypress",
+      "id": "randy-harper",
+      "path": "/portraits/cypress/randy-harper.webp",
+      "source": "https://harperforcypress.com/images/blazer-portrait2.jpg",
+      "sourceSize": [
+        1366,
+        2048
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+    "Obtain agency approval of content, portrait files and branding before public launch.",
+    "Confirm city email addresses for Chang, Medrano, Le and Harper; shared clerk contact is available.",
+    "Expand Leo Medrano’s short introductory biography if desired."
+  ],
+  "portraitCredit": "Candidate-published portraits for Burke, Chang, Medrano and Harper; Helen Le portrait from her Women for a Fair California profile. Agency seal extracted unchanged from the May 13, 2026 city budget agenda. Agency approval/replacement requested before launch."
+}

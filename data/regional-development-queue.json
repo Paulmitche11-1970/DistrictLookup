@@ -152,19 +152,26 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+        "Obtain agency approval of content, portrait files and branding before public launch.",
+        "Confirm city email addresses for Chang, Medrano, Le and Harper; shared clerk contact is available.",
+        "Expand Leo Medrano’s short introductory biography if desired."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+        "Obtain agency approval of content, portrait files and branding before public launch.",
+        "Confirm city email addresses for Chang, Medrano, Le and Harper; shared clerk contact is available.",
+        "Expand Leo Medrano’s short introductory biography if desired."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/cypress",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified â€” incoming board"
     },
     {
       "id": "dana-point",
@@ -579,20 +586,28 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+        "Obtain agency approval of content, portrait files and branding before public launch.",
+        "Obtain official city email addresses for Romero and Moeller.",
+        "Confirm three East Main Street address points on an exterior map discrepancy; they are withheld from the address index.",
+        "Replace the interim monochrome seal and approve or replace interim portraits."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "nextSteps": [
-        "Incoming roster identified: Mayor Dan Slater; Brandy Romero D1, Denis Bilodeau D4 and Brendon Moeller D6 through 2030; continuing D2/D3/D5. Official city pages blocked direct retrieval; finish city map comparison, portraits and contact checks before promotion.",
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+        "Obtain agency approval of content, portrait files and branding before public launch.",
+        "Obtain official city email addresses for Romero and Moeller.",
+        "Confirm three East Main Street address points on an exterior map discrepancy; they are withheld from the address index.",
+        "Replace the interim monochrome seal and approve or replace interim portraits."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/orange",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified â€” incoming board"
     },
     {
       "id": "placentia",

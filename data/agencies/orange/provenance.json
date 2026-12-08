@@ -1,0 +1,291 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cityoforange.org/our-city/local-government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster: incoming Brandy Romero (1) and Brendon Moeller (6), reelected Denis Bilodeau (4), and reelected citywide Mayor Dan Slater. Jon Dumitru (2), Kathy Tavoularis (3), and Ana Gutierrez (5) continue through 2028. Mayor Slater has a two-year term; district seats have four-year terms. Do not carry the outgoing pro tem title forward without agency confirmation.",
+  "profileSources": [
+    {
+      "name": "Brandy Romero",
+      "url": "https://brandyfororange.com/"
+    },
+    {
+      "name": "Jon Dumitru",
+      "url": "https://jondumitru.com/about"
+    },
+    {
+      "name": "Kathy Tavoularis",
+      "url": "https://www.octa.net/about/leadership/board-of-directors/board-members/kathy-tavoularis/"
+    },
+    {
+      "name": "Denis Bilodeau",
+      "url": "https://www.ocwd.com/news-events/newsletter/2019/february-2019/ocwd-director-denis-bilodeau-inducted-into-uci-engineering-hall-of-fame/"
+    },
+    {
+      "name": "Ana Gutierrez",
+      "url": "https://orangereview.com/article/674/ana-gutierrez"
+    },
+    {
+      "name": "Brendon Moeller",
+      "url": "https://moellerfororange.com/about"
+    },
+    {
+      "name": "Dan Slater",
+      "url": "https://www.cityoforange.org/our-city/local-government/city-council/mayor-dan-slater"
+    }
+  ],
+  "contactSource": "https://www.cityoforange.org/our-city/local-government/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.cityoforange.org/our-city/local-government/city-clerk/elections"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "Orange County City_Subdistrict.zip",
+  "agencyComparisonSource": "https://www.arcgis.com/home/item.html?id=843f7895d6884c1ca5cbddeb4f5b66b2",
+  "boundaryPage": "https://orangedistricts.org/selected-map/",
+  "boundaryReview": "Orange County city subdivision boundaries compared with NDC adopted Map 128 (March 22, 2022). Internal district assignments agree for every accepted address. Three East Main Street points differ on the exterior and are withheld from lookup. Larger exterior differences include unincorporated enclaves; no artificial filling. Six valid polygons, no positive-area overlaps.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned.",
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one city council district; no owner or voter records"
+    },
+    "acceptedCount": 43219,
+    "byDistrict": {
+      "2": 6043,
+      "1": 7161,
+      "6": 8619,
+      "5": 5712,
+      "3": 8136,
+      "4": 7548
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sha256": "0549fba1c2fd54a381675120a81736b2ae99882220159ac9e0f6c6cbb4f12768",
+    "samples": [
+      {
+        "label": "1 University Dr",
+        "city": "Orange",
+        "zip": "92866",
+        "lon": -117.8524664,
+        "lat": 33.793419,
+        "district": "1",
+        "id": "f30c08e31e63344f110f"
+      },
+      {
+        "label": "1 City Blvd W",
+        "city": "Orange",
+        "zip": "92868",
+        "lon": -117.8931972,
+        "lat": 33.7808255,
+        "district": "2",
+        "id": "c6ea3f578dabb75b3e64"
+      },
+      {
+        "label": "1000 E Amber Ave",
+        "city": "Orange",
+        "zip": "92865",
+        "lon": -117.8430914,
+        "lat": 33.829182,
+        "district": "3",
+        "id": "8aa80f0b37c0066259aa"
+      },
+      {
+        "label": "1001 E Lincoln Ave",
+        "city": "Orange",
+        "zip": "92865",
+        "lon": -117.8430628,
+        "lat": 33.8370365,
+        "district": "4",
+        "id": "a001171433592d1b4361"
+      },
+      {
+        "label": "100 N Mcpherson Rd",
+        "city": "Orange",
+        "zip": "92869",
+        "lon": -117.8225279,
+        "lat": 33.7881334,
+        "district": "5",
+        "id": "887ff9a47ce52c82ef90"
+      },
+      {
+        "label": "100 N Calle Alta",
+        "city": "Orange",
+        "zip": "92869",
+        "lon": -117.7821684,
+        "lat": 33.7896364,
+        "district": "6",
+        "id": "a3c1e45c9c2531121e45"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "address": "792 E MAIN ST    ",
+      "city": "ORANGE",
+      "unit": null,
+      "lon": -117.8453857,
+      "lat": 33.8368177,
+      "cityDistrict": "4",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "820 E MAIN ST    ",
+      "city": "ORANGE",
+      "unit": null,
+      "lon": -117.8452807,
+      "lat": 33.8368177,
+      "cityDistrict": "4",
+      "countyDistrict": "outside"
+    },
+    {
+      "address": "742 E MAIN ST    ",
+      "city": "ORANGE",
+      "unit": null,
+      "lon": -117.8455042,
+      "lat": 33.8368177,
+      "cityDistrict": "4",
+      "countyDistrict": "outside"
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "Orange County City_Subdistrict.zip",
+    "comparisonItem": "843f7895d6884c1ca5cbddeb4f5b66b2",
+    "comparisonLayer": "Adopted Map (2022-2031)",
+    "field": "DISTRICT",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 99.85303132138482,
+        "differenceM2": 10125.970183785923,
+        "hausdorffMeters": 18.06731272257841
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.20934721422354,
+        "differenceM2": 62761.435462390305,
+        "hausdorffMeters": 19.334379410975963
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.83399389144707,
+        "differenceM2": 20904.16180198546,
+        "hausdorffMeters": 533.1510750429217
+      },
+      {
+        "district": "4",
+        "iouPercent": 98.61907496678704,
+        "differenceM2": 136804.66261987382,
+        "hausdorffMeters": 386.6055207873555
+      },
+      {
+        "district": "5",
+        "iouPercent": 98.53411823930512,
+        "differenceM2": 103166.59043743969,
+        "hausdorffMeters": 55.112090129438954
+      },
+      {
+        "district": "6",
+        "iouPercent": 99.09874657341032,
+        "differenceM2": 204977.31126593877,
+        "hausdorffMeters": 59.971053376147054
+      }
+    ],
+    "overlaps": []
+  },
+  "assets": [
+    {
+      "agency": "orange",
+      "id": "logo",
+      "path": "/branding/agencies/orange.webp",
+      "source": "local:orange-logo.png",
+      "sourceSize": [
+        370,
+        375
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "brandy-romero",
+      "path": "/portraits/orange/brandy-romero.webp",
+      "source": "https://brandyfororange.com/wp-content/uploads/2026/08/BRANDY-FOR-ORANGE-e1787247761641-903x1024.jpg",
+      "sourceSize": [
+        903,
+        1024
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "jon-dumitru",
+      "path": "/portraits/orange/jon-dumitru.webp",
+      "source": "https://img1.wsimg.com/isteam/ip/3645dfbf-6ce8-4612-a4b3-5f14f27ca73f/Council%20Dumitru%20Headshot.jpeg",
+      "sourceSize": [
+        816,
+        964
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "kathy-tavoularis",
+      "path": "/portraits/orange/kathy-tavoularis.webp",
+      "source": "https://www.octa.net/img/BoardMember-kathy-tavoularis.jpg",
+      "sourceSize": [
+        320,
+        400
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "denis-bilodeau",
+      "path": "/portraits/orange/denis-bilodeau.webp",
+      "source": "https://ocwd-live.s3.amazonaws.com/wp-content/uploads/3_bilodeau_uci-inductee_660-1.jpg",
+      "sourceSize": [
+        660,
+        528
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "ana-gutierrez",
+      "path": "/portraits/orange/ana-gutierrez.webp",
+      "source": "https://orangereview.com/uploads/U4bCtLLuz8DgbPxx0y7Q22WWv9zldV7xDfCO68Kd.jpg",
+      "sourceSize": [
+        1080,
+        720
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "brendon-moeller",
+      "path": "/portraits/orange/brendon-moeller.webp",
+      "source": "https://moellerfororange.com/images/campaign-orangetie.jpg",
+      "sourceSize": [
+        1080,
+        1616
+      ]
+    },
+    {
+      "agency": "orange",
+      "id": "dan-slater",
+      "path": "/portraits/orange/dan-slater.webp",
+      "source": "https://www.chapman.edu/campus-services/marketing-public-affairs/community-relations/_files/638090214365300000.jpeg",
+      "sourceSize": [
+        1920,
+        2640
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+    "Obtain agency approval of content, portrait files and branding before public launch.",
+    "Obtain official city email addresses for Romero and Moeller.",
+    "Confirm three East Main Street address points on an exterior map discrepancy; they are withheld from the address index.",
+    "Replace the interim monochrome seal and approve or replace interim portraits."
+  ],
+  "portraitCredit": "Campaign portraits for incoming members and Dumitru; Tavoularis from OCTA; Slater from Chapman University; Bilodeau from OCWD; Gutierrez from Orange Plaza Review (photo Kristin Smetona). Interim monochrome seal from a city-clerk resolution. Request city-approved high-resolution replacements."
+}

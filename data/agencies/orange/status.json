@@ -1,0 +1,30 @@
+{
+  "slug": "orange",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified â€” incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 6,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 43219,
+  "pending": [
+    "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+    "Obtain agency approval of content, portrait files and branding before public launch.",
+    "Obtain official city email addresses for Romero and Moeller.",
+    "Confirm three East Main Street address points on an exterior map discrepancy; they are withheld from the address index.",
+    "Replace the interim monochrome seal and approve or replace interim portraits."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -84,6 +84,8 @@ const prefixes: Record<string, string> = {
   'santa-clara-county': 'SCC',
   'san-jose': 'SJ',
   'gilroy': 'GILROY',
+  'cypress': 'CYPRESS',
+  'orange': 'ORANGE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

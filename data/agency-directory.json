@@ -1051,5 +1051,23 @@
     "status": "in-progress",
     "website": "https://www.cityofgilroy.org",
     "logo": "/branding/agencies/gilroy.svg"
+  },
+  {
+    "id": "cypress",
+    "name": "City of Cypress",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cypressca.org",
+    "logo": "/branding/agencies/cypress.webp"
+  },
+  {
+    "id": "orange",
+    "name": "City of Orange",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityoforange.org",
+    "logo": "/branding/agencies/orange.webp"
   }
 ]

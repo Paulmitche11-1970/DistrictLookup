@@ -314,5 +314,13 @@
   "gilroy": {
     "ratio": 0.66667,
     "imageCount": 7
+  },
+  "cypress": {
+    "ratio": 0.91863,
+    "imageCount": 5
+  },
+  "orange": {
+    "ratio": 0.84647,
+    "imageCount": 7
   }
 }

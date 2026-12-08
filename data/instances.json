@@ -1746,5 +1746,51 @@
     "previewDirectory": "/design-previews/gilroy",
     "districtCount": 6,
     "officialCount": 7
+  },
+  {
+    "id": "cypress",
+    "name": "City of Cypress",
+    "shortName": "Cypress",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/cypress",
+    "bounds": [
+      -118.07333071184104,
+      33.782002549293395,
+      -118.00077256359305,
+      33.85620275124347
+    ],
+    "logo": "/branding/agencies/cypress.webp",
+    "addressMode": "local",
+    "sampleAddress": "4011 Orange Ave",
+    "addressNote": "Search addresses within Cypress boundaries.",
+    "previewDirectory": "/design-previews/cypress",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "orange",
+    "name": "City of Orange",
+    "shortName": "Orange",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/orange",
+    "bounds": [
+      -117.91474332185031,
+      33.7580917297855,
+      -117.71978270029871,
+      33.8571816973308
+    ],
+    "logo": "/branding/agencies/orange.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 University Dr",
+    "addressNote": "Search addresses within Orange boundaries.",
+    "previewDirectory": "/design-previews/orange",
+    "districtCount": 6,
+    "officialCount": 7
   }
 ]

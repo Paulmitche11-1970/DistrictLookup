@@ -5287,11 +5287,11 @@
       "name": "City of Cypress",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Orange County city subdivision boundaries compared with the consultant-published adopted Map 146. District numbering and boundaries agree; edge digitization differs by 11–25 meters. No accepted address has a different assignment. All five polygons are valid, with no positive-area overlaps. The city confirms March 2024 adoption and elections in districts 1/2/5 in 2026.",
       "districts": [
         "1",
         "2",
@@ -5303,10 +5303,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+        "Obtain agency approval of content, portrait files and branding before public launch.",
+        "Confirm city email addresses for Chang, Medrano, Le and Harper; shared clerk contact is available.",
+        "Expand Leo Medrano’s short introductory biography if desired."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
@@ -5790,11 +5793,11 @@
       "name": "City of Orange",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "Orange County City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Orange County city subdivision boundaries compared with NDC adopted Map 128 (March 22, 2022). Internal district assignments agree for every accepted address. Three East Main Street points differ on the exterior and are withheld from lookup. Larger exterior differences include unincorporated enclaves; no artificial filling. Six valid polygons, no positive-area overlaps.",
       "districts": [
         "1",
         "2",
@@ -5807,10 +5810,14 @@
       "sourceRecords": 6,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm incoming council installation and the next mayor/pro tem organizational selections.",
+        "Obtain agency approval of content, portrait files and branding before public launch.",
+        "Obtain official city email addresses for Romero and Moeller.",
+        "Confirm three East Main Street address points on an exterior map discrepancy; they are withheld from the address index.",
+        "Replace the interim monochrome seal and approve or replace interim portraits."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
