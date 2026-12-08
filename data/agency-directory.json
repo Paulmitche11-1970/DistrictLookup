@@ -1375,5 +1375,14 @@
     "status": "in-progress",
     "website": "https://www.ieua.org/",
     "logo": "/branding/agencies/inland-empire-utilities-agency-20261208.webp"
+  },
+  {
+    "id": "new-haven-unified-school-district",
+    "name": "New Haven Unified School District",
+    "type": "school",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://mynhusd.org/",
+    "logo": "/branding/agencies/new-haven-unified-school-district-20261208.webp"
   }
 ]

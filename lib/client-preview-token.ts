@@ -130,6 +130,7 @@ const prefixes: Record<string, string> = {
   'victor-valley-community-college-district': 'VVCCD',
   'san-bernardino-community-college-district': 'SBCCD',
   'inland-empire-utilities-agency': 'IEUA',
+  'new-haven-unified-school-district': 'NHUSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

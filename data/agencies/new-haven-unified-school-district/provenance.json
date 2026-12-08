@@ -1,0 +1,280 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://mynhusd.org/school-board/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 25, 2026 county results renew Shruti Kumar in Area 4 and elect Francis Rojas in Area 5, replacing Shamsa Rafay. Urbi, Freeberg and Gonzales continue through 2028. Annual leadership titles await the incoming board’s organizational meeting.",
+  "profileSources": [
+    {
+      "name": "Patricio R. Urbi, Jr.",
+      "url": "https://mynhusd.org/school-board/"
+    },
+    {
+      "name": "Melanie Freeberg",
+      "url": "https://mynhusd.org/school-board/"
+    },
+    {
+      "name": "Michael Gonzales",
+      "url": "https://mynhusd.org/school-board/"
+    },
+    {
+      "name": "Shruti Kumar",
+      "url": "https://mynhusd.org/school-board/"
+    },
+    {
+      "name": "Dr. Francis Rojas",
+      "url": "https://francisrojas.org/"
+    }
+  ],
+  "contactSource": "https://mynhusd.org/blog/uncategorized/a-message-from-superintendent-thompson-march-14-2025/",
+  "supplementalRosterSources": [
+    "https://francisrojas.org/",
+    "https://cdeunifiedstoragewest.blob.core.windows.net/lcaps/7c7c3707-0d4b-4065-86ca-595efe8e3141.pdf"
+  ],
+  "electionSource": "https://alamedacountyca.gov/rovresults/260/index.htm",
+  "selectedBoundarySource": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Unified_School_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Unified_School_Districts/FeatureServer/0",
+  "boundaryPage": "https://mynhusd.org/school-board/",
+  "boundaryReview": "RP final B2 matches its published final webmap at greater than 99.999999% in every trustee area, and the district’s current board page displays the same landward plan. April 12, 2022 local agency minutes record adoption. Selected the current Alameda County election GIS to retain its full Bay-side Area 5 extent and current edge refinements. All 24,667 accepted address assignments agree with RP final B2; two discrepancies are withheld for agency confirmation. The current county source is valid and nonoverlapping. Strict CDE exterior comparison remains unverified; no CA Official badge.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "method": "Current county election polygons; all five valid with no positive-area overlap. No repair or clipping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "acceptedCount": 24667,
+    "byDistrict": {
+      "2": 4485,
+      "3": 6205,
+      "1": 5004,
+      "4": 4622,
+      "5": 4351
+    },
+    "sourceRecordCount": 69807,
+    "source": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0",
+    "exclusions": {
+      "invalidLabel": 1,
+      "deduplicated": 0
+    },
+    "sourceDisagreements": 2,
+    "samples": [
+      {
+        "id": "new-haven-unified-school-district-561976",
+        "label": "31180 Chicoine Ave",
+        "city": "Hayward",
+        "zip": "94544",
+        "lon": -122.03362317051536,
+        "lat": 37.620501760299746,
+        "district": "1"
+      },
+      {
+        "id": "new-haven-unified-school-district-359043",
+        "label": "1 Becker Pl",
+        "city": "Hayward",
+        "zip": "94544",
+        "lon": -122.03986456629474,
+        "lat": 37.61489950280115,
+        "district": "2"
+      },
+      {
+        "id": "new-haven-unified-school-district-93562",
+        "label": "1001 Whipple Rd",
+        "city": "Hayward",
+        "zip": "94544",
+        "lon": -122.0417360058649,
+        "lat": 37.61244806276761,
+        "district": "3"
+      },
+      {
+        "id": "new-haven-unified-school-district-418192",
+        "label": "1 Tara Ct",
+        "city": "Union City",
+        "zip": "94587",
+        "lon": -122.08362860316986,
+        "lat": 37.599691765759914,
+        "district": "4"
+      },
+      {
+        "id": "new-haven-unified-school-district-50560",
+        "label": "2734 Hanford Ct",
+        "city": "Union City",
+        "zip": "94587",
+        "lon": -122.06241799231304,
+        "lat": 37.58262169702958,
+        "district": "5"
+      }
+    ],
+    "sha256": "2c419d1592c2d07f3fa86ec31d4bd77cfa969495daa0df5d7b6a74ae945902c7",
+    "method": "Actual Alameda County public situs point geometry. All 24,667 included assignments agree between RP’s adopted final B2 map and the current county election GIS; two discrepant addresses are withheld. No ownership or voter records."
+  },
+  "addressDisagreements": [
+    {
+      "id": "new-haven-unified-school-district-33407",
+      "label": "34151 Palomares Rd",
+      "city": "Castro Valley",
+      "zip": "94552",
+      "lon": -121.96040606143661,
+      "lat": 37.63566633424334,
+      "district": "0",
+      "countyDistrict": "1"
+    },
+    {
+      "id": "new-haven-unified-school-district-476743",
+      "label": "29959 Union City Blvd",
+      "city": "Union City",
+      "zip": "94587",
+      "lon": -122.08245106724095,
+      "lat": 37.60408331200611,
+      "district": "3",
+      "countyDistrict": "4"
+    }
+  ],
+  "boundaryComparison": {
+    "publishedFinal": [
+      {
+        "district": "1",
+        "iou": 0.999999999999159,
+        "distanceDegrees": 4.263256414560601e-14
+      },
+      {
+        "district": "2",
+        "iou": 0.9999999999977836,
+        "distanceDegrees": 4.0194366942304644e-14
+      },
+      {
+        "district": "3",
+        "iou": 0.9999999999987818,
+        "distanceDegrees": 3.552713678800501e-14
+      },
+      {
+        "district": "4",
+        "iou": 0.9999999999983477,
+        "distanceDegrees": 3.1776437161565096e-14
+      },
+      {
+        "district": "5",
+        "iou": 0.9999999999985345,
+        "distanceDegrees": 2.929642751054232e-14
+      }
+    ],
+    "countyCurrent": [
+      {
+        "district": "1",
+        "iou": 0.9906591098680988,
+        "hausdorffM": 122.1776651735874,
+        "rpArea": 28393606.485839628,
+        "countyArea": 28263313.965912566
+      },
+      {
+        "district": "2",
+        "iou": 0.9718681801081926,
+        "hausdorffM": 142.8358012404505,
+        "rpArea": 3626067.402367265,
+        "countyArea": 3595667.121752029
+      },
+      {
+        "district": "3",
+        "iou": 0.9827735969420356,
+        "hausdorffM": 56.03094681176718,
+        "rpArea": 11749369.581991935,
+        "countyArea": 11738517.627034908
+      },
+      {
+        "district": "4",
+        "iou": 0.9860637083130961,
+        "hausdorffM": 52.63813531868159,
+        "rpArea": 6379563.515790018,
+        "countyArea": 6418631.922020564
+      },
+      {
+        "district": "5",
+        "iou": 0.18636220693243935,
+        "hausdorffM": 6449.826288015829,
+        "rpArea": 4371765.544295806,
+        "countyArea": 23401914.401461106
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "patricio-urbi",
+      "url": "https://mynhusd.org/wp-content/uploads/2025/04/156-Final-P-Urbi-Headshot-2024-1.jpg",
+      "agency": "new-haven-unified-school-district",
+      "path": "/portraits/new-haven-unified-school-district/patricio-urbi-20261208.webp",
+      "source": "https://mynhusd.org/wp-content/uploads/2025/04/156-Final-P-Urbi-Headshot-2024-1.jpg",
+      "sourceSize": [
+        768,
+        960
+      ]
+    },
+    {
+      "id": "melanie-freeberg",
+      "url": "https://mynhusd.org/wp-content/uploads/2025/04/129-Final-M-Freeberg-Headshot-2024-1.jpg",
+      "agency": "new-haven-unified-school-district",
+      "path": "/portraits/new-haven-unified-school-district/melanie-freeberg-20261208.webp",
+      "source": "https://mynhusd.org/wp-content/uploads/2025/04/129-Final-M-Freeberg-Headshot-2024-1.jpg",
+      "sourceSize": [
+        768,
+        960
+      ]
+    },
+    {
+      "id": "michael-gonzales",
+      "url": "https://mynhusd.org/wp-content/uploads/2021/11/M.-Gonzales-2021-22-e1650918135543.jpg",
+      "agency": "new-haven-unified-school-district",
+      "path": "/portraits/new-haven-unified-school-district/michael-gonzales-20261208.webp",
+      "source": "https://mynhusd.org/wp-content/uploads/2021/11/M.-Gonzales-2021-22-e1650918135543.jpg",
+      "sourceSize": [
+        201,
+        251
+      ]
+    },
+    {
+      "id": "shruti-kumar",
+      "url": "https://mynhusd.org/wp-content/uploads/2021/11/S.Kumar-2023-Website.jpg",
+      "agency": "new-haven-unified-school-district",
+      "path": "/portraits/new-haven-unified-school-district/shruti-kumar-20261208.webp",
+      "source": "https://mynhusd.org/wp-content/uploads/2021/11/S.Kumar-2023-Website.jpg",
+      "sourceSize": [
+        768,
+        960
+      ]
+    },
+    {
+      "id": "logo",
+      "url": "https://mynhusd.org/wp-content/uploads/2021/11/horizontal-logo.png",
+      "agency": "new-haven-unified-school-district",
+      "path": "/branding/agencies/new-haven-unified-school-district-20261208.webp",
+      "source": "https://mynhusd.org/wp-content/uploads/2021/11/horizontal-logo.png",
+      "sourceSize": [
+        290,
+        85
+      ]
+    },
+    {
+      "id": "francis-rojas",
+      "url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/IMG-1365_20260922_064623_34817_1.jpeg",
+      "agency": "new-haven-unified-school-district",
+      "path": "/portraits/new-haven-unified-school-district/francis-rojas-20261208.webp",
+      "source": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/IMG-1365_20260922_064623_34817_1.jpeg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm incoming board installation and annual president, vice president and clerk titles before public launch.",
+    "Confirm Francis Rojas’s official district email and preferred portrait; the preview uses his candidate-provided image and district office contact.",
+    "Confirm two withheld addresses: 34151 Palomares Road and 29959 Union City Boulevard. Included address assignments agree between the adopted RP final map and county election GIS.",
+    "Confirm the county’s full Bay-side Area 5 extent and other perimeter refinements relative to the RP final map. No county-only Area 5 address points were found. The strict CDE exterior comparison does not pass, so no CA Official badge is applied.",
+    "Approve biographies, uniform portrait framing and public contact preferences."
+  ],
+  "portraitCredit": "Four continuing board portraits and branding are from the district. Francis Rojas’s portrait was supplied with his 2026 candidate survey and requires district approval. Shared 3:4 framing preserves source proportions.",
+  "stateExteriorComparison": {
+    "overlap": 0.9675998363410899,
+    "hausdorffM": 764.9181532636076,
+    "differenceM2": 2411438.795274115
+  },
+  "adoptionRecord": "New Haven Unified/Final Plan/Final Adoption of Plan B2 4.12.22.pdf"
+}

@@ -5490,6 +5490,44 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "new-haven-unified-school-district",
+      "name": "New Haven Unified School District",
+      "category": "School districts",
+      "sourceFile": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Unified_School_Districts/FeatureServer/0",
+      "sourceUrl": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Unified_School_Districts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/new-haven-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Unified_School_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm incoming board installation and annual president, vice president and clerk titles before public launch.",
+        "Confirm Francis Rojas’s official district email and preferred portrait; the preview uses his candidate-provided image and district office contact.",
+        "Confirm two withheld addresses: 34151 Palomares Road and 29959 Union City Boulevard. Included address assignments agree between the adopted RP final map and county election GIS.",
+        "Confirm the county’s full Bay-side Area 5 extent and other perimeter refinements relative to the RP final map. No county-only Area 5 address points were found. The strict CDE exterior comparison does not pass, so no CA Official badge is applied.",
+        "Approve biographies, uniform portrait framing and public contact preferences."
+      ],
+      "nextSteps": [
+        "Confirm incoming board installation and annual president, vice president and clerk titles before public launch.",
+        "Confirm Francis Rojas’s official district email and preferred portrait; the preview uses his candidate-provided image and district office contact.",
+        "Confirm two withheld addresses: 34151 Palomares Road and 29959 Union City Boulevard. Included address assignments agree between the adopted RP final map and county election GIS.",
+        "Confirm the county’s full Bay-side Area 5 extent and other perimeter refinements relative to the RP final map. No county-only Area 5 address points were found. The strict CDE exterior comparison does not pass, so no CA Official badge is applied.",
+        "Approve biographies, uniform portrait framing and public contact preferences."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

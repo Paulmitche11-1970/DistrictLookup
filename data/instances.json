@@ -2804,5 +2804,28 @@
     "previewDirectory": "/design-previews/inland-empire-utilities-agency",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "new-haven-unified-school-district",
+    "name": "New Haven Unified School District",
+    "shortName": "New Haven Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/new-haven-unified-school-district",
+    "bounds": [
+      -122.15902201186401,
+      37.550439563656,
+      -121.92976683659299,
+      37.646595520458895
+    ],
+    "logo": "/branding/agencies/new-haven-unified-school-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "31180 Chicoine Ave",
+    "addressNote": "Search addresses within New Haven Unified boundaries.",
+    "previewDirectory": "/design-previews/new-haven-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]
