@@ -132,6 +132,7 @@ const prefixes: Record<string, string> = {
   'inland-empire-utilities-agency': 'IEUA',
   'new-haven-unified-school-district': 'NHUSD',
   'hayward-area-recreation-and-park-district': 'HARD',
+  'alameda-county-board-of-education': 'ACOE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

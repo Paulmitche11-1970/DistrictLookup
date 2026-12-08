@@ -1,0 +1,28 @@
+{
+  "slug": "alameda-county-board-of-education",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 637530,
+  "pending": [
+    "Confirm 75 county/address-to-map discrepancies and 107 conflicting duplicate address records excluded from autocomplete. All 637,530 included addresses agree between the adopted final map and current county election GIS.",
+    "Confirm county GIS perimeter refinements relative to the adopted RP final plan before public launch.",
+    "Approve portrait framing, concise biographies and public contact preferences; confirm annual board officer changes if any."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

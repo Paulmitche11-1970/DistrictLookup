@@ -2850,5 +2850,28 @@
     "previewDirectory": "/design-previews/hayward-area-recreation-and-park-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "alameda-county-board-of-education",
+    "name": "Alameda County Board of Education",
+    "shortName": "Alameda County Board of Education",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/alameda-county-board-of-education",
+    "bounds": [
+      -122.35668100000001,
+      37.444186,
+      -121.45921399999999,
+      37.915824
+    ],
+    "logo": "/branding/agencies/alameda-county-board-of-education-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Buchanan St",
+    "addressNote": "Search addresses within Alameda County Board of Education boundaries.",
+    "previewDirectory": "/design-previews/alameda-county-board-of-education",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

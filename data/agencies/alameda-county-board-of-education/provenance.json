@@ -1,0 +1,1085 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.acoe.org/48374_2",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The current official board page already includes 2026 incoming trustee Ana Vasudeo and renewed Knowles/Cook-Kallio. This county board uses July-to-June terms, rather than December installation. Published continuing terms and board officer titles are retained.",
+  "profileSources": [
+    {
+      "name": "Ana Vasudeo",
+      "url": "https://www.acoe.org/48374_2"
+    },
+    {
+      "name": "Angela Normand",
+      "url": "https://www.acoe.org/48374_2"
+    },
+    {
+      "name": "Ken Berrick",
+      "url": "https://www.acoe.org/48374_2"
+    },
+    {
+      "name": "Aisha Knowles",
+      "url": "https://www.acoe.org/48374_2"
+    },
+    {
+      "name": "Janevette Cole",
+      "url": "https://www.acoe.org/48374_2"
+    },
+    {
+      "name": "Eileen McDonald",
+      "url": "https://www.acoe.org/48374_2"
+    },
+    {
+      "name": "Cheryl Cook-Kallio",
+      "url": "https://www.acoe.org/48374_2"
+    }
+  ],
+  "contactSource": "https://www.acoe.org/staff",
+  "supplementalRosterSources": [
+    "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_d5f7f23c4e8545d3ab376887182db98c.pdf&view=1#page=34"
+  ],
+  "electionSource": "https://alamedacountyca.gov/rovresults/259/",
+  "selectedBoundarySource": "Alameda COE/Alameda COE Final Plan Submission/Alameda COE Final Plan Shapefile/Alameda COE Final Plan.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/01/Alameda-COE-Final-Plan1.html",
+  "boundaryPage": "https://www.acoe.org/48374_2",
+  "boundaryReview": "RP final-submission shapefile matches the published January 2022 Final Plan web map at greater than 99.999999% per area. Agency January 14, 2022 press release confirms adoption of Plan A4 on January 13, effective immediately; current agency trustee-page PDF links use this Final Plan. Current county GIS has shoreline/perimeter differences. Retain the adopted full RP final geometry. 637,530 accepted county address points agree in both sources; 75 disagreements and 107 conflicting duplicate records are withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "acceptedCount": 637530,
+    "byDistrict": {
+      "2": 81847,
+      "7": 105029,
+      "1": 105949,
+      "3": 69993,
+      "4": 80338,
+      "5": 85768,
+      "6": 108606
+    },
+    "sourceRecordCount": 637953,
+    "source": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0",
+    "exclusions": {
+      "invalidLabel": 122,
+      "deduplicated": 115,
+      "conflictingDuplicate": 107
+    },
+    "sourceDisagreements": 75,
+    "samples": [
+      {
+        "id": "alameda-county-board-of-education-257025",
+        "label": "1000 Buchanan St",
+        "city": "Albany",
+        "zip": "94706",
+        "lon": -122.30150268188841,
+        "lat": 37.886899340864915,
+        "district": "1"
+      },
+      {
+        "id": "alameda-county-board-of-education-489516",
+        "label": "1 Applegate Way",
+        "city": "Alameda",
+        "zip": "94502",
+        "lon": -122.25537605245982,
+        "lat": 37.74164211380688,
+        "district": "2"
+      },
+      {
+        "id": "alameda-county-board-of-education-315357",
+        "label": "151 Vicente Rd",
+        "city": "Berkeley",
+        "zip": "94705",
+        "lon": -122.2346142219526,
+        "lat": 37.85687861676904,
+        "district": "3"
+      },
+      {
+        "id": "alameda-county-board-of-education-495721",
+        "label": "10014 Shadow Creek Cir",
+        "city": "Castro Valley",
+        "zip": "94552",
+        "lon": -122.04708711909541,
+        "lat": 37.70056814438644,
+        "district": "4"
+      },
+      {
+        "id": "alameda-county-board-of-education-127953",
+        "label": "29240 Palomares Rd",
+        "city": "Castro Valley",
+        "zip": "94552",
+        "lon": -121.99869820928623,
+        "lat": 37.66850490866685,
+        "district": "5"
+      },
+      {
+        "id": "alameda-county-board-of-education-436246",
+        "label": "1 Brook Ter",
+        "city": "Fremont",
+        "zip": "94538",
+        "lon": -121.95960512442764,
+        "lat": 37.511832665807674,
+        "district": "6"
+      },
+      {
+        "id": "alameda-county-board-of-education-594587",
+        "label": "15616 Kelso Rd",
+        "city": "Alameda County",
+        "zip": "95391",
+        "lon": -121.58985136157186,
+        "lat": 37.79949728653843,
+        "district": "7"
+      }
+    ],
+    "sha256": "ade6d8dc07d7c31617ec4ac2720de0ff0a0b1b534dc5de0b1511e94db1b9dfbe"
+  },
+  "addressDisagreements": [
+    {
+      "id": "alameda-county-board-of-education-2181",
+      "label": "2121 12Th Ave",
+      "city": "Oakland",
+      "zip": "94606",
+      "lon": -122.23937819541513,
+      "lat": 37.783845826629424,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "alameda-county-board-of-education-4005",
+      "label": "708 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09335948670413,
+      "lat": 37.67639274369081,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-24907",
+      "label": "4391 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87756639127386,
+      "lat": 37.738464841840894,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-27789",
+      "label": "4259 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87581616407995,
+      "lat": 37.73888386751377,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-34859",
+      "label": "726 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09317574080434,
+      "lat": 37.676626619266976,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-40793",
+      "label": "1901 E 12Th St",
+      "city": "Oakland",
+      "zip": "94606",
+      "lon": -122.24171604926396,
+      "lat": 37.78528927275429,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "alameda-county-board-of-education-44946",
+      "label": "4365 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87717909072396,
+      "lat": 37.73855417378066,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-45517",
+      "label": "4415 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87795910147841,
+      "lat": 37.738363457854774,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-48107",
+      "label": "4369 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87713869258731,
+      "lat": 37.73843271615965,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-61915",
+      "label": "4181 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87523061702493,
+      "lat": 37.73902934636554,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-68524",
+      "label": "2029 E 12Th St",
+      "city": "Oakland",
+      "zip": "94606",
+      "lon": -122.24063330625873,
+      "lat": 37.784640076311476,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "alameda-county-board-of-education-72275",
+      "label": "4563 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.88063911553411,
+      "lat": 37.7376580476871,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-88583",
+      "label": "390 Smalley Ave",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09532512990319,
+      "lat": 37.67080498982202,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-106764",
+      "label": "417 Laurel Ave",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09497186562106,
+      "lat": 37.67121768449954,
+      "district": "5",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "alameda-county-board-of-education-107461",
+      "label": "4323 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87655694630428,
+      "lat": 37.73857927712398,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-124908",
+      "label": "4289 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87616144413582,
+      "lat": 37.73867035863412,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-137072",
+      "label": "380 Smalley Ave U4",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.0955284608728,
+      "lat": 37.670754900738515,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-140867",
+      "label": "4253 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87576524128143,
+      "lat": 37.738768711649335,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-152988",
+      "label": "398 Smalley Ave A",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09518335778502,
+      "lat": 37.67097070648814,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-157635",
+      "label": "4271 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87595720137618,
+      "lat": 37.738718927768815,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-173428",
+      "label": "235 University Ave",
+      "city": "Berkeley",
+      "zip": "94710",
+      "lon": -122.30810021925377,
+      "lat": 37.86200231326009,
+      "district": "1",
+      "countyDistrict": "0"
+    },
+    {
+      "id": "alameda-county-board-of-education-173995",
+      "label": "4305 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87635721308736,
+      "lat": 37.738617804136204,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-181562",
+      "label": "7440 Tassajara Rd",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87299401768165,
+      "lat": 37.739556492933104,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-206841",
+      "label": "4329 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87659442042467,
+      "lat": 37.73870533929755,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-209290",
+      "label": "4295 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87620785918821,
+      "lat": 37.73879555681103,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-245026",
+      "label": "4491 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87960894732923,
+      "lat": 37.73790815243528,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-247963",
+      "label": "4153 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87479323270298,
+      "lat": 37.738997188251126,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-250243",
+      "label": "4439 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87893095375003,
+      "lat": 37.73807271889395,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-258147",
+      "label": "4411 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87776743513278,
+      "lat": 37.73841513803122,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-260774",
+      "label": "4385 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87736984258466,
+      "lat": 37.73850834667742,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-261103",
+      "label": "718 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09330594441823,
+      "lat": 37.67653874839571,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-261816",
+      "label": "4527 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.88012155118318,
+      "lat": 37.73778370436694,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-262210",
+      "label": "4335 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87679532055309,
+      "lat": 37.73865469082079,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-265201",
+      "label": "4121 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87440596808567,
+      "lat": 37.7390946727316,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-267882",
+      "label": "382 Smalley Ave U3",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.0954819703619,
+      "lat": 37.67068183691411,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-294789",
+      "label": "4407 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87771630751837,
+      "lat": 37.738294718077725,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-297418",
+      "label": "4539 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.88029517486636,
+      "lat": 37.737741551007545,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-306777",
+      "label": "4343 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.8767459248906,
+      "lat": 37.738529780827506,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-310720",
+      "label": "697 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09340201025472,
+      "lat": 37.67586635990751,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-312951",
+      "label": "4265 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87600623411934,
+      "lat": 37.73884147111518,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-317494",
+      "label": "4575 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.8808781248919,
+      "lat": 37.73761131852209,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-323028",
+      "label": "4217 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87541734353483,
+      "lat": 37.73898487285745,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-325415",
+      "label": "518 Simon St",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09380123144845,
+      "lat": 37.674983697812586,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-326702",
+      "label": "1203 Tower Rd",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.90499822264717,
+      "lat": 37.73186356970032,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-359414",
+      "label": "677 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09360650364431,
+      "lat": 37.675661407613894,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-362106",
+      "label": "4381 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87732630214116,
+      "lat": 37.73839007654586,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-365559",
+      "label": "4361 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87698393622007,
+      "lat": 37.73860282752893,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-378040",
+      "label": "4223 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87561417609167,
+      "lat": 37.73892741472772,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-388716",
+      "label": "4551 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.88046879944783,
+      "lat": 37.737699397624205,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-399699",
+      "label": "4147 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.8748422636495,
+      "lat": 37.73911973184727,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-403047",
+      "label": "683 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09347919260561,
+      "lat": 37.675759229266546,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-403637",
+      "label": "2015 E 12Th St",
+      "city": "Oakland",
+      "zip": "94606",
+      "lon": -122.24031177137078,
+      "lat": 37.78444551903056,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "alameda-county-board-of-education-406042",
+      "label": "706 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09343705443229,
+      "lat": 37.6764554384462,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-415304",
+      "label": "2121 E 12Th St",
+      "city": "Oakland",
+      "zip": "94606",
+      "lon": -122.23937819541513,
+      "lat": 37.783845826629424,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "alameda-county-board-of-education-417122",
+      "label": "4189 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87518158607843,
+      "lat": 37.738906802619766,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-423422",
+      "label": "111 Alvarado Rd",
+      "city": "Berkeley",
+      "zip": "94705",
+      "lon": -122.23949436195441,
+      "lat": 37.857469298644276,
+      "district": "1",
+      "countyDistrict": "3"
+    },
+    {
+      "id": "alameda-county-board-of-education-425538",
+      "label": "4431 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87869982351563,
+      "lat": 37.73814031512931,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-452178",
+      "label": "49220 Park Ter",
+      "city": "Fremont",
+      "zip": "94539",
+      "lon": -121.91614274721476,
+      "lat": 37.45893315228034,
+      "district": "0",
+      "countyDistrict": "6"
+    },
+    {
+      "id": "alameda-county-board-of-education-452563",
+      "label": "4515 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87995619469557,
+      "lat": 37.73782384867588,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-471554",
+      "label": "7588 Howell Mountain Rd",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.88104851643666,
+      "lat": 37.73745997885231,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-474435",
+      "label": "4173 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87498330274238,
+      "lat": 37.738954794758946,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-479557",
+      "label": "49215 Honeysuckle Ter",
+      "city": "Fremont",
+      "zip": "94539",
+      "lon": -121.91593591371385,
+      "lat": 37.45903501400602,
+      "district": "0",
+      "countyDistrict": "6"
+    },
+    {
+      "id": "alameda-county-board-of-education-479944",
+      "label": "306 A St",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09589573528005,
+      "lat": 37.668880958535354,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-490039",
+      "label": "4419 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87791220403071,
+      "lat": 37.73824695283909,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-501492",
+      "label": "4503 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87978257101238,
+      "lat": 37.737866001278,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-503670",
+      "label": "4395 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87752398719921,
+      "lat": 37.73834213874139,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-521574",
+      "label": "4299 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87640137336841,
+      "lat": 37.73874802348475,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-536389",
+      "label": "384 Smalley Ave U2",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09544043585642,
+      "lat": 37.67061325547617,
+      "district": "4",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "alameda-county-board-of-education-547481",
+      "label": "4479 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87943532274775,
+      "lat": 37.73795030427898,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-558755",
+      "label": "4357 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87693417673985,
+      "lat": 37.738475551108614,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-566763",
+      "label": "4467 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87926169726796,
+      "lat": 37.737992456098674,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-572407",
+      "label": "4211 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87536642073631,
+      "lat": 37.73886971786054,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-581822",
+      "label": "4177 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87503422464259,
+      "lat": 37.73906995033397,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-582601",
+      "label": "4455 Pine Mountain Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87909633988203,
+      "lat": 37.738032599584066,
+      "district": "0",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "alameda-county-board-of-education-589907",
+      "label": "4141 Healdsburg Way",
+      "city": "Dublin",
+      "zip": "94568",
+      "lon": -121.87459712598488,
+      "lat": 37.73905937896858,
+      "district": "0",
+      "countyDistrict": "7"
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "Alameda COE/Alameda COE Final Plan Submission/Alameda COE Final Plan Shapefile/Alameda COE Final Plan.shp",
+    "finalWebMap": "https://redistrictingpartners.com/wp-content/uploads/2022/01/Alameda-COE-Final-Plan1.html",
+    "officialPdfLinks": [
+      "https://drive.google.com/file/d/1-mMhwoze8SI9beW6nC6Q_iF4_gsn8Zlg/view?usp=sharing",
+      "https://drive.google.com/file/d/1-r36Eb_ELTHrkmYjo4flCQGMlLyYZXJX/view?usp=sharing",
+      "https://drive.google.com/file/d/1-rqhb4K3g7102rGz1WTd9o7wQwwDfm4p/view?usp=sharing",
+      "https://drive.google.com/file/d/1-uN4sVKD5S4RfCbG7hENZS-oj9O6Odoz/view?usp=sharing",
+      "https://drive.google.com/file/d/1-upVf_l7ebur7y6R2iKZqBTmwH9vCfPj/view?usp=sharing",
+      "https://drive.google.com/file/d/1-yspx26xzeTaHzSIK2HOLcfRnWSpVgW4/view?usp=sharing"
+    ],
+    "comparison": [
+      {
+        "district": "1",
+        "publishedIoU": 0.9999999999995925,
+        "countyIoU": 0.8243709181661846,
+        "countyHausdorffMetres": 1526.736216820796
+      },
+      {
+        "district": "2",
+        "publishedIoU": 0.9999999999996915,
+        "countyIoU": 0.9043865798927263,
+        "countyHausdorffMetres": 2010.218150024754
+      },
+      {
+        "district": "3",
+        "publishedIoU": 1.0,
+        "countyIoU": 0.9962578749054942,
+        "countyHausdorffMetres": 254.22213674032903
+      },
+      {
+        "district": "4",
+        "publishedIoU": 0.9999999999997794,
+        "countyIoU": 0.9712128883970281,
+        "countyHausdorffMetres": 1199.1487601293022
+      },
+      {
+        "district": "5",
+        "publishedIoU": 1.0,
+        "countyIoU": 0.9487354612124503,
+        "countyHausdorffMetres": 1042.8066038019117
+      },
+      {
+        "district": "6",
+        "publishedIoU": 0.9999999999998246,
+        "countyIoU": 0.9401735918771716,
+        "countyHausdorffMetres": 3039.743464320548
+      },
+      {
+        "district": "7",
+        "publishedIoU": 1.0,
+        "countyIoU": 0.9939931468516874,
+        "countyHausdorffMetres": 462.4400914474964
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "ana-vasudeo",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/ana-vasudeo_1783723969.png",
+      "path": "/portraits/alameda-county-board-of-education/ana-vasudeo-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/ana-vasudeo_1783723969.png",
+      "sourceSize": [
+        630,
+        900
+      ]
+    },
+    {
+      "id": "angela-normand",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_ppl_2ting4_300x5000.png",
+      "path": "/portraits/alameda-county-board-of-education/angela-normand-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_ppl_2ting4_300x5000.png",
+      "sourceSize": [
+        300,
+        375
+      ]
+    },
+    {
+      "id": "ken-berrick",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_ppl_gtbstt_300x5000.png",
+      "path": "/portraits/alameda-county-board-of-education/ken-berrick-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_ppl_gtbstt_300x5000.png",
+      "sourceSize": [
+        300,
+        375
+      ]
+    },
+    {
+      "id": "aisha-knowles",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_ppl_bbeoca.png",
+      "path": "/portraits/alameda-county-board-of-education/aisha-knowles-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_ppl_bbeoca.png",
+      "sourceSize": [
+        500,
+        625
+      ]
+    },
+    {
+      "id": "janevette-cole",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/ex0lye.jpg",
+      "path": "/portraits/alameda-county-board-of-education/janevette-cole-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/ex0lye.jpg",
+      "sourceSize": [
+        140,
+        200
+      ]
+    },
+    {
+      "id": "eileen-mcdonald",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/ytwuwe.jpg",
+      "path": "/portraits/alameda-county-board-of-education/eileen-mcdonald-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/ytwuwe.jpg",
+      "sourceSize": [
+        140,
+        200
+      ]
+    },
+    {
+      "id": "cheryl-cook-kallio",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/cook-kalio_1788537980.png",
+      "path": "/portraits/alameda-county-board-of-education/cheryl-cook-kallio-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/cook-kalio_1788537980.png",
+      "sourceSize": [
+        300,
+        375
+      ]
+    },
+    {
+      "id": "logo",
+      "agency": "alameda-county-board-of-education",
+      "url": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_pd_115233_rnyq9p.png",
+      "path": "/branding/agencies/alameda-county-board-of-education-20261208.webp",
+      "source": "https://files.smartsites.parentsquare.com/4467/_variants/contain-2048w/img_pd_115233_rnyq9p.png",
+      "sourceSize": [
+        800,
+        800
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 75 county/address-to-map discrepancies and 107 conflicting duplicate address records excluded from autocomplete. All 637,530 included addresses agree between the adopted final map and current county election GIS.",
+    "Confirm county GIS perimeter refinements relative to the adopted RP final plan before public launch.",
+    "Approve portrait framing, concise biographies and public contact preferences; confirm annual board officer changes if any."
+  ],
+  "portraitCredit": "All seven portraits and the Board of Education logo come from the current official trustee page. A common 4:5 frame preserves image proportions.",
+  "adoptionRecord": "Alameda COE/Alameda COE Final Plan Submission/Press Release for Final Plans.PNG",
+  "officialAtlasReview": [
+    {
+      "district": 1,
+      "officialVectorHash": "7c54c8d8cfec338810a7ba1419c6105c4512879c63143780d501581011af3461",
+      "localVectorHash": "7c54c8d8cfec338810a7ba1419c6105c4512879c63143780d501581011af3461",
+      "exactVectorMatch": true,
+      "page": 3
+    },
+    {
+      "district": 2,
+      "officialVectorHash": "d899885ade377046c53777cadd7c2a5f7911067f7913f93e82d47c103d955a1d",
+      "localVectorHash": "d899885ade377046c53777cadd7c2a5f7911067f7913f93e82d47c103d955a1d",
+      "exactVectorMatch": true,
+      "page": 4
+    },
+    {
+      "district": 3,
+      "officialVectorHash": "5c9236e33876d32107fb48026193b19dc328a447c4f5efb195c48b408b5e70c5",
+      "localVectorHash": "5c9236e33876d32107fb48026193b19dc328a447c4f5efb195c48b408b5e70c5",
+      "exactVectorMatch": true,
+      "page": 5
+    },
+    {
+      "district": 4,
+      "officialVectorHash": "ff738fd094b4660e66296693aa5447e5eb6b306430913d8d1765c072820a55e6",
+      "localVectorHash": "ff738fd094b4660e66296693aa5447e5eb6b306430913d8d1765c072820a55e6",
+      "exactVectorMatch": true,
+      "page": 6
+    },
+    {
+      "district": 5,
+      "officialVectorHash": "ef8baa126d00be0c76fb67416186cbddd3726c65fa0460728a70a83fe8f36753",
+      "localVectorHash": "ef8baa126d00be0c76fb67416186cbddd3726c65fa0460728a70a83fe8f36753",
+      "exactVectorMatch": true,
+      "page": 7
+    },
+    {
+      "district": 7,
+      "officialVectorHash": "1ec0da6b6a84650ee278f27ec77336014a6fe564fe807a2092e1dbd8ec7ed89c",
+      "localVectorHash": "1ec0da6b6a84650ee278f27ec77336014a6fe564fe807a2092e1dbd8ec7ed89c",
+      "exactVectorMatch": true,
+      "page": 9
+    }
+  ]
+}

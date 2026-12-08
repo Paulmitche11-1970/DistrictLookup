@@ -613,7 +613,7 @@
       "mapAvailable": true,
       "source": "Alameda COE/Alameda COE Final Plan Submission/Alameda COE Final Plan Shapefile/Alameda COE Final Plan.shp",
       "shapefile": "Alameda COE Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final-submission shapefile matches the published January 2022 Final Plan web map at greater than 99.999999% per area. Agency January 14, 2022 press release confirms adoption of Plan A4 on January 13, effective immediately; current agency trustee-page PDF links use this Final Plan. Current county GIS has shoreline/perimeter differences. Retain the adopted full RP final geometry. 637,530 accepted county address points agree in both sources; 75 disagreements and 107 conflicting duplicate records are withheld.",
       "districts": [
         "1",
         "2",
@@ -627,10 +627,12 @@
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm 75 county/address-to-map discrepancies and 107 conflicting duplicate address records excluded from autocomplete. All 637,530 included addresses agree between the adopted final map and current county election GIS.",
+        "Confirm county GIS perimeter refinements relative to the adopted RP final plan before public launch.",
+        "Approve portrait framing, concise biographies and public contact preferences; confirm annual board officer changes if any."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.346681,

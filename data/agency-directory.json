@@ -1393,5 +1393,14 @@
     "status": "in-progress",
     "website": "https://www.haywardrec.org/",
     "logo": "/branding/agencies/hayward-area-recreation-and-park-district-20261208.webp"
+  },
+  {
+    "id": "alameda-county-board-of-education",
+    "name": "Alameda County Board of Education",
+    "type": "school",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.acoe.org/",
+    "logo": "/branding/agencies/alameda-county-board-of-education-20261208.webp"
   }
 ]
