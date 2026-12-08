@@ -470,5 +470,13 @@
   "cosumnes-community-services-district": {
     "ratio": 0.91667,
     "imageCount": 5
+  },
+  "sacramento-metropolitan-fire-district": {
+    "ratio": 0.66804,
+    "imageCount": 8
+  },
+  "monterey": {
+    "ratio": 0.66727,
+    "imageCount": 4
   }
 }

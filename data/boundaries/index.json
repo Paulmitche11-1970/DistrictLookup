@@ -3956,7 +3956,7 @@
       "mapAvailable": true,
       "source": "City of Monterey/City of Monterey Districting Final Materials/City of Monterey Final Districted Map 2022/City of Monterey 2022 Shapefile/MontereyCouncilDistricts.shp",
       "shapefile": "MontereyCouncilDistricts.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "City-published downloadable Councilmember Districts shapefile matches all four RP final-plan districts to better than 0.001 meters (minimum footprint overlap 99.99996%). The city confirms Ordinance 3646 adopted February 15, 2022. Mayor elected at large; districts 1/2 elected in 2026 and districts 3/4 in 2024. Whole city within Monterey County. All accepted public address points agree in both sources; conflicting duplicate addresses excluded. No topology overlaps.",
       "districts": [
         "1",
         "2",
@@ -3966,9 +3966,12 @@
       "districtField": "DISTRICT",
       "sourceRecords": 4,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+        "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.92711400000002,
@@ -3978,9 +3981,9 @@
       ],
       "parts": {
         "1": 1,
+        "2": 2,
         "3": 1,
-        "4": 1,
-        "2": 2
+        "4": 1
       },
       "overlaps": [],
       "mapSha256": "d840e4112fd7008f9586c359157a2aeb113b2c9c78973252065d153bf7934303",

@@ -1,0 +1,195 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Current city page and December 1 city news confirm Williamson/Barber reelected, Alec Manas replacing Ed Smith in District 2, and Jean Rasch serving as 2027 Vice Mayor. All five official city email addresses are published on the roster page. The mayor is elected at large for two years; district members for four years.",
+  "profileSources": [
+    {
+      "name": "Tyller Williamson",
+      "url": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php"
+    },
+    {
+      "name": "Dr. Kim Barber",
+      "url": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php"
+    },
+    {
+      "name": "Alec Manas",
+      "url": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php"
+    },
+    {
+      "name": "Jean Rasch",
+      "url": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php"
+    },
+    {
+      "name": "Gino Garcia",
+      "url": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php"
+    }
+  ],
+  "contactSource": "https://monterey.gov/your_city_hall/city_clerk/index.php",
+  "supplementalRosterSources": [
+    "https://monterey.gov/your_city_hall/city_clerk/elections.php",
+    "https://agendas.monterey.gov/OnBaseAgendaOnline/Meetings/ViewMeeting?doctype=2&id=6391"
+  ],
+  "electionSource": "https://monterey.gov/news_detail_T39_R145.php",
+  "selectedBoundarySource": "City of Monterey/City of Monterey Districting Final Materials/City of Monterey Final Districted Map 2022/City of Monterey 2022 Shapefile/MontereyCouncilDistricts.shp",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/efda2892afdb45b4969c5fe2d39ed5d6/data",
+  "boundaryPage": "https://monterey.gov/your_city_hall/city_clerk/city_council_districting.php",
+  "boundaryReview": "City-published downloadable Councilmember Districts shapefile matches all four RP final-plan districts to better than 0.001 meters (minimum footprint overlap 99.99996%). The city confirms Ordinance 3646 adopted February 15, 2022. Mayor elected at large; districts 1/2 elected in 2026 and districts 3/4 in 2024. Whole city within Monterey County. All accepted public address points agree in both sources; conflicting duplicate addresses excluded. No topology overlaps.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://maps.co.monterey.ca.us/server/rest/services/Parcel_Report/Parcel_Report/MapServer/1",
+    "sourceRecords": 33767,
+    "sourceEnvelope": [
+      -121.94,
+      36.56,
+      -121.79,
+      36.67
+    ],
+    "acceptedCount": 11659,
+    "byDistrict": {
+      "3": 2004,
+      "2": 3537,
+      "4": 3159,
+      "1": 2959
+    },
+    "exclusions": {
+      "invalidLabel": 8,
+      "deduplicated": 142,
+      "conflictingDuplicate": 75
+    },
+    "sha256": "a686f137ad6dbf3d74eed799290f697cad7ae66a0ca41d5a674374856ce0d7d2",
+    "samples": [
+      {
+        "id": "monterey-177652",
+        "label": "100 Hawthorne Street",
+        "city": "Monterey",
+        "zip": "93940",
+        "lon": -121.89849304643776,
+        "lat": 36.60852710408631,
+        "district": "1"
+      },
+      {
+        "id": "monterey-218373",
+        "label": "1 Abinante Way",
+        "city": "Monterey",
+        "zip": "93940",
+        "lon": -121.86975134391132,
+        "lat": 36.57545703818866,
+        "district": "2"
+      },
+      {
+        "id": "monterey-159793",
+        "label": "23625 Hwy 68",
+        "city": "Carmel",
+        "zip": "93923",
+        "lon": -121.91368782294094,
+        "lat": 36.57897468796627,
+        "district": "3"
+      },
+      {
+        "id": "monterey-163474",
+        "label": "1 Airport Road",
+        "city": "Monterey",
+        "zip": "93940",
+        "lon": -121.8519440124606,
+        "lat": 36.59169323689241,
+        "district": "4"
+      }
+    ],
+    "method": "Public Monterey County address points; classifications must agree in RP adopted final map and city-published downloadable shapefile. Conflicting/distant duplicate addresses and edge points excluded. No owner or voter records."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iouPercent": 99.99997587627121,
+      "hausdorffMeters": 0.00020737171728349492,
+      "differenceM2": 0.8830849689829084
+    },
+    {
+      "district": "2",
+      "iouPercent": 99.9999609479795,
+      "hausdorffMeters": 0.0001997557775494975,
+      "differenceM2": 4.29324498293961
+    },
+    {
+      "district": "3",
+      "iouPercent": 99.99997229015436,
+      "hausdorffMeters": 0.00020156092904890998,
+      "differenceM2": 1.2192481115201717
+    },
+    {
+      "district": "4",
+      "iouPercent": 99.99997802391019,
+      "hausdorffMeters": 0.00020735621754001878,
+      "differenceM2": 2.7911978620717353
+    }
+  ],
+  "assets": [
+    {
+      "agency": "monterey",
+      "id": "tyller-williamson",
+      "path": "/portraits/monterey/tyller-williamson-20261208.webp",
+      "source": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php",
+      "sourceSize": [
+        1067,
+        1600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "monterey",
+      "id": "kim-barber",
+      "path": "/portraits/monterey/kim-barber-20261208.webp",
+      "source": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php",
+      "sourceSize": [
+        1067,
+        1600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "monterey",
+      "id": "gino-garcia",
+      "path": "/portraits/monterey/gino-garcia-20261208.webp",
+      "source": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php",
+      "sourceSize": [
+        1067,
+        1600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "monterey",
+      "id": "jean-rasch",
+      "path": "/portraits/monterey/jean-rasch-20261208.webp",
+      "source": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php",
+      "sourceSize": [
+        324,
+        453
+      ],
+      "crop": null
+    },
+    {
+      "agency": "monterey",
+      "id": "logo",
+      "path": "/branding/agencies/monterey-20261208.webp",
+      "source": "https://monterey.gov/your_city_hall/city_council/meet_the_mayor_and_council.php",
+      "sourceSize": [
+        1663,
+        358
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+    "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
+  ],
+  "portraitCredit": "Four current portraits and city logo from the official roster page. Alec Manas portrait pending. Original proportions retained with a common 2:3 display ratio."
+}

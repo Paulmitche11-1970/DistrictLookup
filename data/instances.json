@@ -2666,5 +2666,28 @@
     "previewDirectory": "/design-previews/sacramento-metropolitan-fire-district",
     "districtCount": 9,
     "officialCount": 9
+  },
+  {
+    "id": "monterey",
+    "name": "City of Monterey",
+    "shortName": "Monterey",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/monterey",
+    "bounds": [
+      -121.93711400000002,
+      36.5615,
+      -121.796774,
+      36.664584
+    ],
+    "logo": "/branding/agencies/monterey-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Hawthorne Street",
+    "addressNote": "Search addresses within Monterey boundaries.",
+    "previewDirectory": "/design-previews/monterey",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

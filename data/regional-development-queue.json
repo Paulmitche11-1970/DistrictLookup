@@ -5284,6 +5284,37 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "monterey",
+      "name": "City of Monterey",
+      "category": "Cities",
+      "sourceFile": "City of Monterey/City of Monterey Districting Final Materials/City of Monterey Final Districted Map 2022/City of Monterey 2022 Shapefile/MontereyCouncilDistricts.shp",
+      "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/efda2892afdb45b4969c5fe2d39ed5d6/data",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/monterey",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Monterey/City of Monterey Districting Final Materials/City of Monterey Final Districted Map 2022/City of Monterey 2022 Shapefile/MontereyCouncilDistricts.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+        "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
+      ],
+      "nextSteps": [
+        "Obtain Alec Manas’s official council portrait; the city currently publishes his biography and email but no photo. Four other portraits and city logo are included.",
+        "Confirm portrait selection, contact preferences and launch date with the city; review excluded conflicting duplicate addresses."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

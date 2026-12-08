@@ -210,13 +210,13 @@
     "logoAlt": "City of Riverside Logo"
   },
   {
-    "name": "Monterey",
-    "type": "cities",
+    "name": "City of Monterey",
+    "type": "city",
     "website": "https://monterey.gov/",
     "state": "CA",
     "id": "monterey",
-    "status": "beginning-soon",
-    "logo": "/branding/agencies/monterey.webp",
+    "status": "in-progress",
+    "logo": "/branding/agencies/monterey-20261208.webp",
     "logoSource": "https://monterey.gov/_assets_/images/logo.png",
     "logoAlt": "City of Monterey Logo Homepage"
   },
