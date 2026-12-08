@@ -2528,5 +2528,28 @@
     "previewDirectory": "/design-previews/novato-fire-protection-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "goleta-water-district",
+    "name": "Goleta Water District",
+    "shortName": "Goleta Water",
+    "kind": "special",
+    "districtLabel": "District",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/goleta-water-district",
+    "bounds": [
+      -120.01096000000001,
+      34.394544,
+      -119.718064,
+      34.503312
+    ],
+    "logo": "/branding/agencies/goleta-water-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "1430 San Marcos Pass Rd",
+    "addressNote": "Search addresses within Goleta Water boundaries.",
+    "previewDirectory": "/design-previews/goleta-water-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

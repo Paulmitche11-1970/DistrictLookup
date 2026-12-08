@@ -5072,6 +5072,40 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "goleta-water-district",
+      "name": "Goleta Water District",
+      "category": "Special districts",
+      "sourceFile": "Goleta Water District/Final Plan/Goleta Water District Final Plan from D2.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2022/03/Goleta-Water-District-Final-Plan-1.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/goleta-water-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Goleta Water District/Final Plan/Goleta Water District Final Plan from D2.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm 2027 board officer titles after the December 8 organizational meeting and approve the public launch date.",
+        "Approve the five official portraits and brief bios; some source portraits are only 150 pixels square. Higher-resolution originals would improve large displays.",
+        "Review campus and multi-unit address coverage: ambiguous, distant duplicate address points were withheld; inconsistent county unit-range fields were not synthesized into addresses."
+      ],
+      "nextSteps": [
+        "Confirm 2027 board officer titles after the December 8 organizational meeting and approve the public launch date.",
+        "Approve the five official portraits and brief bios; some source portraits are only 150 pixels square. Higher-resolution originals would improve large displays.",
+        "Review campus and multi-unit address coverage: ambiguous, distant duplicate address points were withheld; inconsistent county unit-range fields were not synthesized into addresses."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

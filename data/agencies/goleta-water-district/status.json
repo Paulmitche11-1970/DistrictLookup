@@ -1,0 +1,28 @@
+{
+  "slug": "goleta-water-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 18550,
+  "pending": [
+    "Confirm 2027 board officer titles after the December 8 organizational meeting and approve the public launch date.",
+    "Approve the five official portraits and brief bios; some source portraits are only 150 pixels square. Higher-resolution originals would improve large displays.",
+    "Review campus and multi-unit address coverage: ambiguous, distant duplicate address points were withheld; inconsistent county unit-range fields were not synthesized into addresses."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

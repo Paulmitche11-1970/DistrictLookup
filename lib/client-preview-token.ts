@@ -118,6 +118,7 @@ const prefixes: Record<string, string> = {
   'sonoma': 'SONOMA',
   'el-cerrito': 'ELCERRITO',
   'novato-fire-protection-district': 'NOVATOFIRE',
+  'goleta-water-district': 'GOLETAWATER',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

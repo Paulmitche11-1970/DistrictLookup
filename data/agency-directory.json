@@ -1312,5 +1312,14 @@
     "status": "in-progress",
     "website": "https://www.novatofire.org/",
     "logo": ""
+  },
+  {
+    "id": "goleta-water-district",
+    "name": "Goleta Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.goletawater.com/",
+    "logo": "/branding/agencies/goleta-water-district-20261208.webp"
   }
 ]

@@ -1,0 +1,244 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.goletawater.com/about-the-district/board-of-directors/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. The December 8, 2026 induction staff report expressly confirms receipt of the county Certificate of Appointment for Tom Evans, District 1, and Certificate of Election for Kathleen Werner, District 2. County certified results show Werner reelected with 4,596 votes. Continuing 2024 directors are Lauren Hanson (3), David Linville (4), and Susan Klein-Rothschild (5), with terms ending in 2028. Annual 2027 president and vice president assignments are scheduled for December 8 and are not inferred from the current website.",
+  "profileSources": [
+    {
+      "name": "Tom Evans",
+      "url": "https://www.goletawater.com/about-the-district/board-of-directors/"
+    },
+    {
+      "name": "Kathleen Werner",
+      "url": "https://www.goletawater.com/about-the-district/board-of-directors/"
+    },
+    {
+      "name": "Lauren Hanson",
+      "url": "https://www.goletawater.com/about-the-district/board-of-directors/"
+    },
+    {
+      "name": "David Linville",
+      "url": "https://www.goletawater.com/about-the-district/board-of-directors/"
+    },
+    {
+      "name": "Susan Klein-Rothschild",
+      "url": "https://www.goletawater.com/about-the-district/board-of-directors/"
+    }
+  ],
+  "contactSource": "https://www.goletawater.com/about-the-district/executive-management-team/",
+  "supplementalRosterSources": [
+    "https://d2kbkoa27fdvtw.cloudfront.net/goletawater/dac3a7a42dc14fc475fe191cb69d09b90.pdf",
+    "https://www.goletawater.com/mtgdocs/19724/12-8-2026_BOD_Agenda.pdf",
+    "https://content.civicplus.com/api/assets/86ebfcce-e32a-4833-b91c-c4c4b66f9b90",
+    "https://www.sbcvote.com/sampleballotandpollplacelookup/ballots/bt000042.pdf"
+  ],
+  "electionSource": "https://www.sbcvote.com/Elections/results/2026nov03/results-1.htm",
+  "selectedBoundarySource": "Goleta Water District/Final Plan/Goleta Water District Final Plan from D2.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/03/Goleta-Water-District-Final-Plan-1.html",
+  "boundaryPage": "https://www.goletawater.com/about-the-district/district-based-elections/",
+  "boundaryReview": "RP Final Plan from D2.shp exactly matches all five districts in the final interactive map linked by Goleta Water District. Ordinance 2022-02 adopted March 8, 2022. Complete multi-part geometries retained, including detached service-area pieces; all parts are within Santa Barbara County. All 18,550 accepted county addresses agree in both independently published map sources, with no district-assignment discrepancies.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 7,
+      "2": 1,
+      "3": 11,
+      "4": 1,
+      "5": 7
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0",
+    "sourceItem": "8f91c915bdcb46dcb9b606b4a8fce893",
+    "sourceOwner": "GWiz_COSB_ent",
+    "sourceCount": 56578,
+    "acceptedCount": 18550,
+    "byDistrict": {
+      "2": 4314,
+      "5": 3882,
+      "3": 3444,
+      "4": 1022,
+      "1": 5888
+    },
+    "byCity": {
+      "Goleta": 7717,
+      "Hope Ranch": 750,
+      "Isla Vista": 1452,
+      "Los Padres National Forest": 29,
+      "Old San Marcos Road": 1,
+      "Santa Barbara": 91,
+      "Santa Barbara Unincorporated": 8509,
+      "Stb": 1
+    },
+    "exclusions": {
+      "deduplicated": 2832,
+      "distantOrCrossDistrictDuplicate": 1970
+    },
+    "samples": [
+      {
+        "id": "sb-1518171",
+        "label": "1430 San Marcos Pass Rd",
+        "city": "Los Padres National Forest",
+        "zip": "93110",
+        "lon": -119.75978451224526,
+        "lat": 34.47191450689182,
+        "district": "1"
+      },
+      {
+        "id": "sb-1549747",
+        "label": "1 N Los Carneros Rd",
+        "city": "Goleta",
+        "zip": "93117",
+        "lon": -119.85314043182963,
+        "lat": 34.43731339392814,
+        "district": "2"
+      },
+      {
+        "id": "sb-1501453",
+        "label": "1000 Via Tranquila",
+        "city": "Hope Ranch",
+        "zip": "93110",
+        "lon": -119.76743996913594,
+        "lat": 34.42475913731524,
+        "district": "3"
+      },
+      {
+        "id": "sb-1585876",
+        "label": "1000 El Embarcadero Rd",
+        "city": "Isla Vista",
+        "zip": "93117",
+        "lon": -119.85595914956309,
+        "lat": 34.41022095807389,
+        "district": "4"
+      },
+      {
+        "id": "sb-1582784",
+        "label": "10 Calaveras Av",
+        "city": "Goleta",
+        "zip": "93117",
+        "lon": -119.87775636958189,
+        "lat": 34.43352129103476,
+        "district": "5"
+      }
+    ],
+    "sha256": "2f7c15a3c62b7fc8158da2fb5c18cbb359137feee5fef53a4bf1c9047f89c0cd",
+    "method": "Santa Barbara County official address points within exactly one district. All accepted addresses agree in the RP final shapefile and agency-linked adopted webmap. Published addressLine1 retained; inconsistent unit-range fields not synthesized into addresses. Distant or cross-district duplicates excluded. Both complete agencies are within Santa Barbara County; no county-edge clipping."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "comparison": [
+      {
+        "district": "1",
+        "valid": true,
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 7.450612571278328e-09
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 4.1909579017003234e-09
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 5.781929573863947e-09
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "iouPercent": 99.99999999982688,
+        "differenceM2": 4.189881061810974e-06,
+        "hausdorffMeters": 5.5879428491748e-09
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "iouPercent": 100.0,
+        "differenceM2": 0.0,
+        "hausdorffMeters": 5.587946105823743e-09
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "goleta-water-district",
+      "id": "logo",
+      "path": "/branding/agencies/goleta-water-district-20261208.webp",
+      "source": "https://www.goletawater.com/wp-content/themes/hec/src/images/heading/goleta-water-district-logo.png",
+      "sourceSize": [
+        190,
+        207
+      ],
+      "crop": null
+    },
+    {
+      "agency": "goleta-water-district",
+      "id": "lauren-hanson",
+      "path": "/portraits/goleta-water-district/lauren-hanson-20261208.webp",
+      "source": "https://www.goletawater.com/wp-content/uploads/HansonPhotoWeb.jpg",
+      "sourceSize": [
+        150,
+        150
+      ],
+      "crop": null
+    },
+    {
+      "agency": "goleta-water-district",
+      "id": "susan-klein-rothschild",
+      "path": "/portraits/goleta-water-district/susan-klein-rothschild-20261208.webp",
+      "source": "https://www.goletawater.com/wp-content/uploads/Susan-KR-Bio-Photo-Websquare.jpg",
+      "sourceSize": [
+        487,
+        487
+      ],
+      "crop": null
+    },
+    {
+      "agency": "goleta-water-district",
+      "id": "tom-evans",
+      "path": "/portraits/goleta-water-district/tom-evans-20261208.webp",
+      "source": "https://www.goletawater.com/wp-content/uploads/TomEvansPhotoCopy.jpg",
+      "sourceSize": [
+        225,
+        225
+      ],
+      "crop": null
+    },
+    {
+      "agency": "goleta-water-district",
+      "id": "david-linville",
+      "path": "/portraits/goleta-water-district/david-linville-20261208.webp",
+      "source": "https://www.goletawater.com/wp-content/uploads/DavidLinvilleBODPhotoCrop2x2.jpg",
+      "sourceSize": [
+        602,
+        600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "goleta-water-district",
+      "id": "kathleen-werner",
+      "path": "/portraits/goleta-water-district/kathleen-werner-20261208.webp",
+      "source": "https://www.goletawater.com/wp-content/uploads/Kathleen-Werner-photo-cropped-2webCopy.jpg",
+      "sourceSize": [
+        150,
+        150
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 board officer titles after the December 8 organizational meeting and approve the public launch date.",
+    "Approve the five official portraits and brief bios; some source portraits are only 150 pixels square. Higher-resolution originals would improve large displays.",
+    "Review campus and multi-unit address coverage: ambiguous, distant duplicate address points were withheld; inconsistent county unit-range fields were not synthesized into addresses."
+  ],
+  "portraitCredit": "All five portraits and the agency logo are from the official Goleta Water District website. Original aspect ratios retained; the agency uses a common square display ratio."
+}

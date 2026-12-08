@@ -2368,7 +2368,7 @@
       "mapAvailable": true,
       "source": "Goleta Water District/Final Plan/Goleta Water District Final Plan from D2.shp",
       "shapefile": "Goleta Water District Final Plan from D2.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP Final Plan from D2.shp exactly matches all five districts in the final interactive map linked by Goleta Water District. Ordinance 2022-02 adopted March 8, 2022. Complete multi-part geometries retained, including detached service-area pieces; all parts are within Santa Barbara County. All 18,550 accepted county addresses agree in both independently published map sources, with no district-assignment discrepancies.",
       "districts": [
         "1",
         "2",
@@ -2379,9 +2379,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Confirm 2027 board officer titles after the December 8 organizational meeting and approve the public launch date.",
+        "Approve the five official portraits and brief bios; some source portraits are only 150 pixels square. Higher-resolution originals would improve large displays.",
+        "Review campus and multi-unit address coverage: ambiguous, distant duplicate address points were withheld; inconsistent county unit-range fields were not synthesized into addresses."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -120.00096,
@@ -2390,11 +2394,11 @@
         34.493312
       ],
       "parts": {
-        "5": 7,
-        "4": 1,
-        "3": 11,
         "1": 7,
-        "2": 1
+        "2": 1,
+        "3": 11,
+        "4": 1,
+        "5": 7
       },
       "overlaps": [],
       "mapSha256": "d5f8c8ddba3a3f0f7bb986c1e051aba7bb1ec810dce0729fa052200dc0863f0c",
