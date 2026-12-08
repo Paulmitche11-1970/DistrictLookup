@@ -11,6 +11,7 @@ import { backfillOfficialBiographies } from './biography-backfill';
 import { isClientPreview } from './client-preview-scope';
 import { correctPreparedBoundary } from './boundary-correction';
 import { refreshPreparedRoster } from './prepared-roster-refresh';
+import { refreshPreparedAddresses } from './prepared-address-refresh';
 const databases = new Map<string, DatabaseSync>();
 let postalCodes: Record<string, string> | undefined;
 let portraitShapes: Record<string, { ratio: number }> | undefined;
@@ -232,6 +233,7 @@ export function database() {
     }
   }
   backfillOfficialPortraits(conn, currentAgencyId());
+  refreshPreparedAddresses(conn, currentAgencyId(), seedDir, normalizeSearch);
   backfillOfficialBiographies(conn, currentAgencyId());
   backfillOfficialBiographies(conn, currentAgencyId(), 'client_preview_state');
   correctPreparedBoundary(conn, currentAgencyId());

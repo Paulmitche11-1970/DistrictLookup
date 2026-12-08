@@ -1,0 +1,27 @@
+{
+  "grossmont-cuyamaca-community-college-district": {
+    "previousHash": "47d3fa9a67224e82099b593261909ffe78c20c599bc186d1670bc32a794cca89",
+    "replacementHash": "c7fcbd0f7366c441c445e3e56ec009812fedf45449d4606a24547e98b76d5fa9",
+    "replacementCount": 148145
+  },
+  "poway": {
+    "previousHash": "7a8026a9c8bb867f502deb639fd6a84667f2d68a7385a26dab8c73b5ff1bcb9d",
+    "replacementHash": "0bb9749d874e2a045194b44b63399ad07f6e351cedb12581b65293f6c13fbefc",
+    "replacementCount": 16291
+  },
+  "san-marcos": {
+    "previousHash": "31dd535e7ff3e41efbc4c52de1a183d1ab9f21eda4c1c8e7dba169a7ef48049f",
+    "replacementHash": "5ece039643e425850f9750569dadfba0008a42188f8f9d2684d8e12e8226604f",
+    "replacementCount": 41852
+  },
+  "encinitas": {
+    "previousHash": "dfd4ea505398e7cdc12b400a755b9dda87824938667d9e8ff415c09dcba958a9",
+    "replacementHash": "9782b2e5c8ffad0a35c3f2fcded009e1bf31f9d934d04ba8819bcd9fb9d04643",
+    "replacementCount": 22704
+  },
+  "santee": {
+    "previousHash": "432c88d13987c359770d122e271e4518e6198072cf8180cdea8d30ac2ae2018c",
+    "replacementHash": "fd3664e6a5d2c3479b2614915038c2f7fa081d44f7e1c40a79f29da881c77fc4",
+    "replacementCount": 20720
+  }
+}
