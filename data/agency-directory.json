@@ -1204,5 +1204,41 @@
     "status": "in-progress",
     "website": "https://www.vistafireprotectiondistrict.org",
     "logo": "/branding/agencies/vista-fire-protection-district.svg"
+  },
+  {
+    "id": "imperial-beach",
+    "name": "City of Imperial Beach",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.imperialbeachca.gov",
+    "logo": "/branding/agencies/imperial-beach.webp"
+  },
+  {
+    "id": "national-city",
+    "name": "City of National City",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.nationalcityca.gov",
+    "logo": "/branding/agencies/national-city.webp"
+  },
+  {
+    "id": "solana-beach",
+    "name": "City of Solana Beach",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://cityofsolanabeach.ca.gov",
+    "logo": "/branding/agencies/solana-beach.webp"
+  },
+  {
+    "id": "vista",
+    "name": "City of Vista",
+    "type": "city",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.vista.gov",
+    "logo": "/branding/agencies/vista.webp"
   }
 ]

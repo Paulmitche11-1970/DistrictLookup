@@ -101,6 +101,10 @@ const prefixes: Record<string, string> = {
   'ramona-municipal-water-district': 'RAMONA',
   'rincon-del-diablo-municipal-water-district': 'RINCON',
   'vista-fire-protection-district': 'VISTAFIRE',
+  'imperial-beach': 'IMPERIALBEACH',
+  'national-city': 'NATIONALCITY',
+  'solana-beach': 'SOLANABEACH',
+  'vista': 'VISTA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

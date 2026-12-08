@@ -1,0 +1,246 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.nationalcityca.gov/government/mayor-and-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Jose Rodriguez mayor, Cindy López in District 1 and Ditas Yamane in District 3. Marcus Bush continues in District 4 through 2028. Rodriguez previously held District 2 with a term through 2028. The incoming preview therefore leaves District 2 vacant after his move to mayor; no replacement is verified. Do not interpret this preview as the council composition before installation.",
+  "profileSources": [
+    {
+      "name": "Jose Rodriguez",
+      "url": "https://www.nationalcityca.gov/government/mayor-and-council/councilmember-jose-rodriguez"
+    },
+    {
+      "name": "Cindy López",
+      "url": "https://www.nsd.us/apps/pages/index.jsp?pREC_ID=1162321&termREC_ID=&type=d&uREC_ID=605756"
+    },
+    {
+      "name": "Vacant",
+      "url": "https://www.nationalcityca.gov/government/mayor-and-council"
+    },
+    {
+      "name": "Ditas Yamane",
+      "url": "https://www.nationalcityca.gov/government/mayor-and-council/councilmember-ditas-yamane"
+    },
+    {
+      "name": "Marcus Bush",
+      "url": "https://www.nationalcityca.gov/government/mayor-and-council/councilmember-marcus-bush"
+    }
+  ],
+  "contactSource": "https://www.nationalcityca.gov/government/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.cityofsolanabeach.org/sites/default/files/Solana%20Beach/Meetings/City%20Council/2024/12-11-24/12-11-24%20spec/D.1.%20Report%20-%2012-11-24%20-%20O.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.nationalcityca.gov/government/city-clerk/elections-and-running-for-local-office/interactive-city-councilmember-district-map",
+  "boundaryReview": "The selected four district polygons match the current SANDAG Council Districts layer within approximately 1.24 meters, attributable to coordinate transformation. District assignment is independently checked against the county’s August 2026 election precincts. One conflicting address is withheld. Valid non-overlapping council polygons retain the city’s waterfront and other nonresidential boundary areas; the electoral districts are not replaced with precinct outlines.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records.",
+    "acceptedCount": 9656,
+    "byDistrict": {
+      "4": 2675,
+      "1": 2246,
+      "2": 2314,
+      "3": 2421
+    },
+    "bySource": {
+      "sandag-ng911": 9656
+    },
+    "exclusions": {
+      "invalidLabel": 382,
+      "boundarySourceDisagreement": 1,
+      "deduplicated": 67,
+      "conflictingDuplicate": 21
+    },
+    "sha256": "238d6c6d36c70dff2df4372d89d6cc9c7b34d1283ef46036b533f04804aa33e7",
+    "samples": [
+      {
+        "label": "3400 Highland Avenue",
+        "city": "Chula Vista",
+        "zip": "91910",
+        "lon": -117.089261,
+        "lat": 32.6527319,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "fd7ebdd981664901a38e"
+      },
+      {
+        "label": "10 North S Avenue",
+        "city": "National City",
+        "zip": "91950",
+        "lon": -117.0901773,
+        "lat": 32.6886649,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "dc1a710a910d53a33654"
+      },
+      {
+        "label": "1000 Harbison Place",
+        "city": "National City",
+        "zip": "91950",
+        "lon": -117.0734154,
+        "lat": 32.6834358,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "b09dda8fd2ad40056a0a"
+      },
+      {
+        "label": "3354 Valley Road",
+        "city": "Bonita",
+        "zip": "91902",
+        "lon": -117.0577942,
+        "lat": 32.6622884,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "445714409d0a916f0c3c"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [
+    {
+      "label": "2417 Prospect Street",
+      "city": "National City",
+      "zip": "91950",
+      "lon": -117.0788836,
+      "lat": 32.6679993,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": []
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-08",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9979455189469686,
+        "hausdorffM": 1.2351428895970022,
+        "differenceM2": 26479.748400762735
+      },
+      {
+        "district": "2",
+        "iou": 0.996855266944439,
+        "hausdorffM": 1.2347727954858099,
+        "differenceM2": 9076.723661168488
+      },
+      {
+        "district": "3",
+        "iou": 0.9975693331765385,
+        "hausdorffM": 1.2346426016192258,
+        "differenceM2": 7937.810555140322
+      },
+      {
+        "district": "4",
+        "iou": 0.995531216300497,
+        "hausdorffM": 1.2346641670854297,
+        "differenceM2": 20610.240286600907
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9289640455863886,
+        "differenceM2": 957448.3946840342
+      },
+      {
+        "district": "2",
+        "iou": 0.9956681877423995,
+        "differenceM2": 12513.473169490184
+      },
+      {
+        "district": "3",
+        "iou": 0.9940378686526787,
+        "differenceM2": 19476.28079155189
+      },
+      {
+        "district": "4",
+        "iou": 0.9313144369580715,
+        "differenceM2": 335651.98683639243
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "national-city",
+      "id": "ditas-yamane",
+      "path": "/portraits/national-city/ditas-yamane.webp",
+      "source": "https://sdcommunitypower.org/wp-content/uploads/2025/08/35.png",
+      "sourcePage": "https://sdcommunitypower.org/our-people/",
+      "sourceSize": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "agency": "national-city",
+      "id": "marcus-bush",
+      "path": "/portraits/national-city/marcus-bush.webp",
+      "source": "https://www.sdmts.com/sites/default/files/styles/board_member/public/bush-marcus.jpg?itok=ZIM88_ns",
+      "sourcePage": "https://www.sdmts.com/about/meetings-and-agendas/board-directors",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "national-city",
+      "id": "logo",
+      "path": "/branding/agencies/national-city.webp",
+      "source": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/372767/Agenda_Package_-_RCCM_Jan20_2026.pdf#page=3",
+      "sourcePage": "https://www.nationalcityca.gov/government/city-clerk",
+      "sourceSize": [
+        807,
+        370
+      ]
+    },
+    {
+      "agency": "national-city",
+      "id": "jose-rodriguez",
+      "path": "/portraits/national-city/jose-rodriguez.webp",
+      "source": "https://static.wixstatic.com/media/b47dc4_cb62fe3f6975416193b2fccff477bdc2~mv2.jpg",
+      "sourcePage": "https://www.votejoserodriguez.com/home",
+      "sourceSize": [
+        2560,
+        1708
+      ]
+    },
+    {
+      "agency": "national-city",
+      "id": "cindy-lopez",
+      "path": "/portraits/national-city/cindy-lopez.webp",
+      "source": "https://www.nsd.us/ourpages/auto/2025/5/8/44348625/CURRENT.%20Cindy%20Lopez.jpg?rnd=1746753778873",
+      "sourcePage": "https://www.nsd.us/apps/pages/index.jsp?pREC_ID=1162321&termREC_ID=&type=d&uREC_ID=605756",
+      "sourceSize": [
+        300,
+        375
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Confirm the District 2 replacement or vacancy handling after Jose Rodriguez becomes mayor; no successor has been verified.",
+    "Confirm Cindy López’s city email and any changed mayor contact information; school-board or campaign emails are not used as city contacts.",
+    "Review the one address withheld because county election assignment disagrees with the selected boundary.",
+    "Approve higher-resolution official photographs for Ditas Yamane and Marcus Bush."
+  ],
+  "portraitCredit": "Public source credits and original dimensions are recorded for every image. Campaign, professional and community-organization portraits are interim images for agency review. Missing photographs remain visibly unfilled."
+}

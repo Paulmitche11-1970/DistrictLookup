@@ -8202,11 +8202,11 @@
       "name": "City of Imperial Beach",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The selected four district polygons match the current SANDAG Council Districts layer within approximately 1.24 meters, attributable to coordinate transformation. District assignment is independently checked against the county’s August 2026 election precincts. All accepted addresses agree with both sources. Four polygons are valid and non-overlapping; the adopted coastal exterior is retained.",
       "districts": [
         "1",
         "2",
@@ -8217,14 +8217,18 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
+        "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
+        "Approve higher-resolution council portraits where the source images are small."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
-        "2": 1,
         "1": 1,
+        "2": 1,
         "3": 1,
         "4": 1
       },
@@ -8330,13 +8334,12 @@
       "name": "City of Solana Beach",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "San Diego Council_Districts_shapefile.zip",
+      "source": "https://services1.arcgis.com/66rlqhJHNZTkrmk1/arcgis/rest/services/Adopted_202_Council_Districts/FeatureServer/0",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The selected agency-owned adopted 2022 council layer is linked directly from the current city election page and visually matches its adopted PDF. Its four numbered districts are valid and non-overlapping. A separate unlabeled, zero-population coastal context polygon is excluded; the earlier inventory incorrectly normalized it as District 0. All accepted addresses agree with current county election precinct assignments.",
       "districts": [
-        "0",
         "1",
         "2",
         "3",
@@ -8344,29 +8347,32 @@
       ],
       "districtField": "DISTRICT",
       "sourceRecords": 5,
-      "excludedRecords": 0,
+      "excludedRecords": 1,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Obtain Jenna Wolfe-Dellamano’s official portrait and city email address.",
+        "The agency’s adopted map excludes its unlabeled zero-population contextual coastal polygon from resident district assignment."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:2230",
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
-        "0": 1,
         "1": 1,
         "2": 1,
         "3": 1,
         "4": 1
       },
       "overlaps": [],
-      "mapSha256": "ac8fc547e684d7fff8b46e85a83b45f10eaf7472161054f7fa39255b47b30b9e",
-      "compressedBytes": 13502,
+      "mapSha256": "13a9e787723ebcfa9729aa6014be265e02328ea540aebe60403fba472e64a89b",
+      "compressedBytes": 11493,
       "bounds": [
-        -117.27945600111426,
-        32.97936599902416,
-        -117.23715200068804,
-        33.00749199937804
-      ]
+        -117.278004941745,
+        32.9793707871387,
+        -117.237163934823,
+        33.0074967902219
+      ],
+      "previousSource": "San Diego Council_Districts_shapefile.zip"
     },
     {
       "id": "oceanside",
@@ -8457,11 +8463,11 @@
       "name": "City of National City",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The selected four district polygons match the current SANDAG Council Districts layer within approximately 1.24 meters, attributable to coordinate transformation. District assignment is independently checked against the county’s August 2026 election precincts. One conflicting address is withheld. Valid non-overlapping council polygons retain the city’s waterfront and other nonresidential boundary areas; the electoral districts are not replaced with precinct outlines.",
       "districts": [
         "1",
         "2",
@@ -8472,16 +8478,21 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm the District 2 replacement or vacancy handling after Jose Rodriguez becomes mayor; no successor has been verified.",
+        "Confirm Cindy López’s city email and any changed mayor contact information; school-board or campaign emails are not used as city contacts.",
+        "Review the one address withheld because county election assignment disagrees with the selected boundary.",
+        "Approve higher-resolution official photographs for Ditas Yamane and Marcus Bush."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
-        "3": 1,
-        "4": 1,
         "1": 1,
-        "2": 1
+        "2": 1,
+        "3": 1,
+        "4": 1
       },
       "overlaps": [],
       "mapSha256": "3b77dde448d7daec04cd0d49acb0f2c6fee004582bdeb95f963b2bdf40fa5c55",
@@ -8540,11 +8551,11 @@
       "name": "City of Vista",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Diego Council_Districts_shapefile.zip",
       "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "The selected four district polygons match the current SANDAG Council Districts layer within approximately 1.24 meters, attributable to coordinate transformation. The city identifies March 8, 2022 as its redistricting adoption date. District assignment is independently checked against the county’s August 2026 election precincts. All accepted addresses agree. Valid non-overlapping district polygons retain the adopted exterior; detached election precincts from other cities are not included.",
       "districts": [
         "1",
         "2",
@@ -8555,10 +8566,13 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm Kenneth Zuniga’s and Jeff Fox’s direct city email addresses; the City Council office contact is provided.",
+        "Approve interim professional, campaign and community-organization portraits, including the small NCTD portrait for Corinna Contreras."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:2230",
       "parts": {
         "1": 1,

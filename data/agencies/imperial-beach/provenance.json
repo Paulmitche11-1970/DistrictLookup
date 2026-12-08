@@ -1,0 +1,233 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.imperialbeachca.gov/175/Office-of-Mayor-and-City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Mitch McKay as mayor, Jose A. Lopez Eguino in District 1 and Mariko Nakawatase in District 3. The city’s election notice specifies terms expiring November 2030. Jack Fisher and Matthew Leyba-González continue through 2028. This is the incoming council; Carol Seabury is excluded. Direct incumbent emails are confirmed in the official City Council directory.",
+  "profileSources": [
+    {
+      "name": "Mitch McKay",
+      "url": "https://imperialbeachca.gov/m/directory/employee?eid=34"
+    },
+    {
+      "name": "Jose A. Lopez Eguino",
+      "url": "https://www.joseforib.com/"
+    },
+    {
+      "name": "Jack Fisher",
+      "url": "https://www.imperialbeachca.gov/m/directory/employee?eid=35"
+    },
+    {
+      "name": "Mariko Nakawatase",
+      "url": "https://www.imperialbeachca.gov/directory.aspx?EID=36"
+    },
+    {
+      "name": "Matthew Leyba-González",
+      "url": "https://www.imperialbeachca.gov/m/directory/department?did=43"
+    }
+  ],
+  "contactSource": "https://imperialbeachca.gov/201/Election-Information",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.cityofsolanabeach.org/sites/default/files/Solana%20Beach/Meetings/City%20Council/2024/12-11-24/12-11-24%20spec/D.1.%20Report%20-%2012-11-24%20-%20O.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.imperialbeachca.gov/175/Office-of-Mayor-and-City-Council",
+  "boundaryReview": "The selected four district polygons match the current SANDAG Council Districts layer within approximately 1.24 meters, attributable to coordinate transformation. District assignment is independently checked against the county’s August 2026 election precincts. All accepted addresses agree with both sources. Four polygons are valid and non-overlapping; the adopted coastal exterior is retained.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records.",
+    "acceptedCount": 6152,
+    "byDistrict": {
+      "2": 1807,
+      "4": 967,
+      "1": 1293,
+      "3": 2085
+    },
+    "bySource": {
+      "sandag-ng911": 6152
+    },
+    "exclusions": {
+      "invalidLabel": 98,
+      "deduplicated": 204,
+      "conflictingDuplicate": 8
+    },
+    "sha256": "f47bd98cd999d30800f2480e2afed38bf52c5f680b92c9b2d071774c2b931210",
+    "samples": [
+      {
+        "label": "1285 Donax Avenue",
+        "city": "Imperial Bch",
+        "zip": "91932",
+        "lon": -117.1060368,
+        "lat": 32.5820084,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "b2e2015a1418f1a47ba3"
+      },
+      {
+        "label": "1009 9Th Street",
+        "city": "Imperial Bch",
+        "zip": "91932",
+        "lon": -117.1139763,
+        "lat": 32.5788,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "67c368320954713dabbf"
+      },
+      {
+        "label": "211 Date Avenue",
+        "city": "Imperial Bch",
+        "zip": "91932",
+        "lon": -117.1292379,
+        "lat": 32.5808009,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "aa3890c8074db182e8d9"
+      },
+      {
+        "label": "1166 Holly Avenue Unit 15",
+        "city": "Imperial Bch",
+        "zip": "91932",
+        "lon": -117.1087119,
+        "lat": 32.5719988,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "b7da3e17e5c7dd693a81"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-08",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9963933691105361,
+        "hausdorffM": 1.235034431279487,
+        "differenceM2": 4472.336761543403
+      },
+      {
+        "district": "2",
+        "iou": 0.9974437461841893,
+        "hausdorffM": 1.235165986672407,
+        "differenceM2": 4901.689039843753
+      },
+      {
+        "district": "3",
+        "iou": 0.9970737479500731,
+        "hausdorffM": 1.2351687067914088,
+        "differenceM2": 8891.313899885983
+      },
+      {
+        "district": "4",
+        "iou": 0.9974678433281221,
+        "hausdorffM": 1.2351626627828522,
+        "differenceM2": 13439.340094732155
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9898189934346836,
+        "differenceM2": 12623.370259769063
+      },
+      {
+        "district": "2",
+        "iou": 0.9974757800093382,
+        "differenceM2": 4840.286205425236
+      },
+      {
+        "district": "3",
+        "iou": 0.9972057967101172,
+        "differenceM2": 8489.944541462162
+      },
+      {
+        "district": "4",
+        "iou": 0.99525440377866,
+        "differenceM2": 25197.188584383282
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "imperial-beach",
+      "id": "logo",
+      "path": "/branding/agencies/imperial-beach.webp",
+      "source": "https://www.governmentjobs.com/AgencyPages/imperialbeachca/agencyImages/download/IB%20Woody%20NEW%20Color.png",
+      "sourcePage": "https://www.governmentjobs.com/careers/imperialbeachca/privacypolicy",
+      "sourceSize": [
+        1436,
+        848
+      ]
+    },
+    {
+      "agency": "imperial-beach",
+      "id": "jose-lopez-eguino",
+      "path": "/portraits/imperial-beach/jose-lopez-eguino.webp",
+      "source": "https://static.wixstatic.com/media/13f3e3_9e8216d50b4f4122ae6106540af82c23~mv2.png/v1/fill/w_454,h_623,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Headshot%20Jose_edit-image.png",
+      "sourcePage": "https://www.joseforib.com/",
+      "sourceSize": [
+        454,
+        623
+      ]
+    },
+    {
+      "agency": "imperial-beach",
+      "id": "jack-fisher",
+      "path": "/portraits/imperial-beach/jack-fisher.webp",
+      "source": "https://sdcommunitypower.org/wp-content/uploads/2026/01/Jack-Fisher.png",
+      "sourcePage": "https://sdcommunitypower.org/our-people/",
+      "sourceSize": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "agency": "imperial-beach",
+      "id": "matthew-leyba-gonzalez",
+      "path": "/portraits/imperial-beach/matthew-leyba-gonzalez.webp",
+      "source": "https://www.sdmts.com/sites/default/files/styles/board_member/public/leyba-gonzalez_matthew-edited.jpg?itok=haKqma4j",
+      "sourcePage": "https://www.sdmts.com/about/meetings-and-agendas/board-directors",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "imperial-beach",
+      "id": "mariko-nakawatase",
+      "path": "/portraits/imperial-beach/mariko-nakawatase.webp",
+      "source": "https://mariko4ib.com/_assets/media/f534b87e68cf5edf2ae2e3b9b2a0b6b8.jpg",
+      "sourcePage": "https://mariko4ib.com/",
+      "sourceSize": [
+        533,
+        800
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
+    "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
+    "Approve higher-resolution council portraits where the source images are small."
+  ],
+  "portraitCredit": "Public source credits and original dimensions are recorded for every image. Campaign, professional and community-organization portraits are interim images for agency review. Missing photographs remain visibly unfilled."
+}

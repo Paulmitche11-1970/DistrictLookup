@@ -366,5 +366,37 @@
   "el-cajon": {
     "ratio": 0.75,
     "imageCount": 5
+  },
+  "southwestern-community-college-district": {
+    "ratio": 0.77229,
+    "imageCount": 5
+  },
+  "ramona-municipal-water-district": {
+    "ratio": 0.8,
+    "imageCount": 0
+  },
+  "rincon-del-diablo-municipal-water-district": {
+    "ratio": 0.81667,
+    "imageCount": 5
+  },
+  "vista-fire-protection-district": {
+    "ratio": 0.6675,
+    "imageCount": 5
+  },
+  "imperial-beach": {
+    "ratio": 0.72151,
+    "imageCount": 4
+  },
+  "national-city": {
+    "ratio": 1,
+    "imageCount": 4
+  },
+  "solana-beach": {
+    "ratio": 0.99965,
+    "imageCount": 4
+  },
+  "vista": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

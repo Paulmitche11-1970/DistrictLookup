@@ -1,0 +1,32 @@
+{
+  "slug": "imperial-beach",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Mitch McKay"
+  ],
+  "addressCount": 6152,
+  "pending": [
+    "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
+    "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
+    "Approve higher-resolution council portraits where the source images are small."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

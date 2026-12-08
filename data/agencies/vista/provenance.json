@@ -1,0 +1,243 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.vista.gov/city-hall/elected-officials",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Kenneth Zuniga mayor and reelect Corinna Contreras in District 1 and Dan O’Donnell in District 4. Jeff Fox (District 2) and Katie Melendez (District 3) continue through 2028. Zuniga replaces John Franklin; he is not a departing district councilmember, so no district vacancy is created by this mayoral change.",
+  "profileSources": [
+    {
+      "name": "Kenneth Zuniga",
+      "url": "https://www.zunigaforvista.com/"
+    },
+    {
+      "name": "Corinna Contreras",
+      "url": "https://www.vista.gov/city-hall/elected-officials/corinna-contreras"
+    },
+    {
+      "name": "Jeff Fox",
+      "url": "https://www.vista.gov/city-hall/elected-officials/jeff-fox"
+    },
+    {
+      "name": "Katie Melendez",
+      "url": "https://www.vista.gov/city-hall/elected-officials/katie-melendez"
+    },
+    {
+      "name": "Dan O’Donnell",
+      "url": "https://www.danforvista.com/meetdanodonnell"
+    }
+  ],
+  "contactSource": "https://www.vista.gov/city-hall/elected-officials",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.cityofsolanabeach.org/sites/default/files/Solana%20Beach/Meetings/City%20Council/2024/12-11-24/12-11-24%20spec/D.1.%20Report%20-%2012-11-24%20-%20O.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+  "agencyComparisonSource": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.vista.gov/city-hall/city-clerk/election-information",
+  "boundaryReview": "The selected four district polygons match the current SANDAG Council Districts layer within approximately 1.24 meters, attributable to coordinate transformation. The city identifies March 8, 2022 as its redistricting adoption date. District assignment is independently checked against the county’s August 2026 election precincts. All accepted addresses agree. Valid non-overlapping district polygons retain the adopted exterior; detached election precincts from other cities are not included.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records.",
+    "acceptedCount": 24829,
+    "byDistrict": {
+      "3": 5646,
+      "2": 7264,
+      "4": 7666,
+      "1": 4253
+    },
+    "bySource": {
+      "sandag-ng911": 24829
+    },
+    "exclusions": {
+      "invalidLabel": 766,
+      "deduplicated": 357,
+      "conflictingDuplicate": 347
+    },
+    "sha256": "e9dd2dbafa9182686191425904eac2c83910d4dfd0a1e1c4f7c950c39aa19063",
+    "samples": [
+      {
+        "label": "100 Flores Lane",
+        "city": "Vista",
+        "zip": "92083",
+        "lon": -117.2488648,
+        "lat": 33.2283577,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "9407b17429168a99a687"
+      },
+      {
+        "label": "1 Panther Way",
+        "city": "Vista",
+        "zip": "92084",
+        "lon": -117.2385341,
+        "lat": 33.2242374,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "b71c08a4951267d69127"
+      },
+      {
+        "label": "3609 Santa Clara Way",
+        "city": "Carlsbad",
+        "zip": "92010",
+        "lon": -117.253341,
+        "lat": 33.2020147,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "7283da201950edadbce9"
+      },
+      {
+        "label": "1 Viper Way Unit 101",
+        "city": "Vista",
+        "zip": "92081",
+        "lon": -117.2192646,
+        "lat": 33.15516,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "9f55865322eee899abc4"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-08",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9981874995588091,
+        "hausdorffM": 1.2364118638146744,
+        "differenceM2": 12817.206865632326
+      },
+      {
+        "district": "2",
+        "iou": 0.9976713266233141,
+        "hausdorffM": 1.2362773254129662,
+        "differenceM2": 32558.359406454587
+      },
+      {
+        "district": "3",
+        "iou": 0.9979362152486307,
+        "hausdorffM": 1.2367363314352626,
+        "differenceM2": 17106.80244259384
+      },
+      {
+        "district": "4",
+        "iou": 0.9984723695332689,
+        "hausdorffM": 1.2364007961372958,
+        "differenceM2": 29638.106612966298
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.995516159296204,
+        "differenceM2": 31734.50946300939
+      },
+      {
+        "district": "2",
+        "iou": 0.9944701499574378,
+        "differenceM2": 77475.02735160333
+      },
+      {
+        "district": "3",
+        "iou": 0.9943102482769205,
+        "differenceM2": 47272.83905495777
+      },
+      {
+        "district": "4",
+        "iou": 0.9602340959415625,
+        "differenceM2": 795329.6793158319
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "vista",
+      "id": "logo",
+      "path": "/branding/agencies/vista.webp",
+      "source": "https://www.governmentjobs.com/images/AgencyImages/City_of_Vista_Logo_NeoGov.jpg",
+      "sourcePage": "https://www.governmentjobs.com/careers/vista/classspecs/newprint/1198535",
+      "sourceSize": [
+        214,
+        102
+      ]
+    },
+    {
+      "agency": "vista",
+      "id": "kenneth-zuniga",
+      "path": "/portraits/vista/kenneth-zuniga.webp",
+      "source": "https://cdn.prod.website-files.com/69d319793cf33a25f71c22cf/69d4a2f6e98838e14dd49cb5_4f7a32c7f950e80f2e2265ade1da9df6_Hero%20image.avif",
+      "sourcePage": "https://www.zunigaforvista.com/",
+      "sourceSize": [
+        3216,
+        4825
+      ]
+    },
+    {
+      "agency": "vista",
+      "id": "corinna-contreras",
+      "path": "/portraits/vista/corinna-contreras.webp",
+      "source": "https://d4lp5oxce4dvw.cloudfront.net/wp-content/uploads/014C-FY2026-Proposed-Budget-Document.pdf#page=6",
+      "sourcePage": "https://gonctd.com/",
+      "sourceSize": [
+        197,
+        184
+      ]
+    },
+    {
+      "agency": "vista",
+      "id": "jeff-fox",
+      "path": "/portraits/vista/jeff-fox.webp",
+      "source": "https://starfox.media/wp-content/uploads/2024/01/413215612_319392747744729_5936134695999828675_n.png",
+      "sourcePage": "https://starfox.media/",
+      "sourceSize": [
+        1046,
+        1046
+      ]
+    },
+    {
+      "agency": "vista",
+      "id": "katie-melendez",
+      "path": "/portraits/vista/katie-melendez.webp",
+      "source": "https://cdn.nationbuilderthemes.ca/httpdemocratsforequality/tr:q-80,c-at_max,dpr-2,w-840/pages/871/attachments/original/1742169878/Katie_Melendez.png?1742169878",
+      "sourcePage": "https://www.democratsforequality.org/north_coastal_area_director",
+      "sourceSize": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "agency": "vista",
+      "id": "dan-odonnell",
+      "path": "/portraits/vista/dan-odonnell.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/50f20d2ce4b02b3b221a1834/3515c76d-aa3f-459d-8a26-5f64f2962c48/image003.jpg",
+      "sourcePage": "https://rswa.squarespace.com/members",
+      "sourceSize": [
+        591,
+        788
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Confirm Kenneth Zuniga’s and Jeff Fox’s direct city email addresses; the City Council office contact is provided.",
+    "Approve interim professional, campaign and community-organization portraits, including the small NCTD portrait for Corinna Contreras."
+  ],
+  "portraitCredit": "Public source credits and original dimensions are recorded for every image. Campaign, professional and community-organization portraits are interim images for agency review. Missing photographs remain visibly unfilled."
+}

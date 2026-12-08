@@ -2137,5 +2137,97 @@
     "previewDirectory": "/design-previews/vista-fire-protection-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "imperial-beach",
+    "name": "City of Imperial Beach",
+    "shortName": "Imperial Beach",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/imperial-beach",
+    "bounds": [
+      -117.14322656096634,
+      32.5242726351624,
+      -117.08965382202824,
+      32.601368480315536
+    ],
+    "logo": "/branding/agencies/imperial-beach.webp",
+    "addressMode": "local",
+    "sampleAddress": "1285 Donax Avenue",
+    "addressNote": "Search addresses within Imperial Beach boundaries.",
+    "previewDirectory": "/design-previews/imperial-beach",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "national-city",
+    "name": "City of National City",
+    "shortName": "National City",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/national-city",
+    "bounds": [
+      -117.1454220015468,
+      32.59309399941189,
+      -117.0392800011313,
+      32.703291999630316
+    ],
+    "logo": "/branding/agencies/national-city.webp",
+    "addressMode": "local",
+    "sampleAddress": "3400 Highland Avenue",
+    "addressNote": "Search addresses within National City boundaries.",
+    "previewDirectory": "/design-previews/national-city",
+    "districtCount": 4,
+    "officialCount": 4
+  },
+  {
+    "id": "solana-beach",
+    "name": "City of Solana Beach",
+    "shortName": "Solana Beach",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/solana-beach",
+    "bounds": [
+      -117.288004941745,
+      32.9693707871387,
+      -117.227163934823,
+      33.0174967902219
+    ],
+    "logo": "/branding/agencies/solana-beach.webp",
+    "addressMode": "local",
+    "sampleAddress": "1002 Santa Queta",
+    "addressNote": "Search addresses within Solana Beach boundaries.",
+    "previewDirectory": "/design-previews/solana-beach",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "vista",
+    "name": "City of Vista",
+    "shortName": "Vista",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/vista",
+    "bounds": [
+      -117.29825300126973,
+      33.12113399951758,
+      -117.18225600111074,
+      33.248542999144966
+    ],
+    "logo": "/branding/agencies/vista.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Flores Lane",
+    "addressNote": "Search addresses within Vista boundaries.",
+    "previewDirectory": "/design-previews/vista",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

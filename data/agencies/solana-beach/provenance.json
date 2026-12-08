@@ -1,0 +1,267 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://cityofsolanabeach.ca.gov/en/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 results elect Kristi Becker in District 2 and Jenna Wolfe-Dellamano in District 4 through 2030. Lesa Heebner, David Zito and Jewel Edson were appointed in lieu of uncontested elections in 2024 for four-year terms. Jenna replaces Jill MacDonald. The agency’s adopted layer has four numbered districts plus an unlabeled zero-population coastal context polygon; that context is not a fifth district.",
+  "profileSources": [
+    {
+      "name": "Lesa Heebner",
+      "url": "https://cityofsolanabeach.ca.gov/en/government/city-council"
+    },
+    {
+      "name": "David A. Zito",
+      "url": "https://cityofsolanabeach.ca.gov/en/government/city-council"
+    },
+    {
+      "name": "Kristi Becker",
+      "url": "https://cityofsolanabeach.ca.gov/en/government/city-council"
+    },
+    {
+      "name": "Jewel Edson",
+      "url": "https://cityofsolanabeach.ca.gov/en/government/city-council"
+    },
+    {
+      "name": "Jenna Wolfe-Dellamano",
+      "url": "https://www.cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/City%20Clerk/Election%20Information/Candidates/candidate-s-statement-of-qualifications-dist-4-dellamano.pdf"
+    }
+  ],
+  "contactSource": "https://cityofsolanabeach.ca.gov/en/government/departments/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.cityofsolanabeach.org/sites/default/files/Solana%20Beach/Meetings/City%20Council/2024/12-11-24/12-11-24%20spec/D.1.%20Report%20-%2012-11-24%20-%20O.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "https://services1.arcgis.com/66rlqhJHNZTkrmk1/arcgis/rest/services/Adopted_202_Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://services1.arcgis.com/66rlqhJHNZTkrmk1/arcgis/rest/services/Adopted_202_Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://cityofsolanabeach.ca.gov/en/election-info",
+  "boundaryReview": "The selected agency-owned adopted 2022 council layer is linked directly from the current city election page and visually matches its adopted PDF. Its four numbered districts are valid and non-overlapping. A separate unlabeled, zero-population coastal context polygon is excluded; the earlier inventory incorrectly normalized it as District 0. All accepted addresses agree with current county election precinct assignments.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with current SANDAG 2026 election precinct assignments. No owner or voter records.",
+    "acceptedCount": 6161,
+    "byDistrict": {
+      "2": 1623,
+      "3": 1696,
+      "4": 1543,
+      "1": 1299
+    },
+    "bySource": {
+      "sandag-ng911": 6161
+    },
+    "exclusions": {
+      "invalidLabel": 138,
+      "deduplicated": 7232,
+      "conflictingDuplicate": 42
+    },
+    "sha256": "af6d100144cc8b5e2458ea7eae236979842069ebe59db7bb397bd373dbcef032",
+    "samples": [
+      {
+        "label": "1002 Santa Queta",
+        "city": "Solana Beach",
+        "zip": "92075",
+        "lon": -117.2541119,
+        "lat": 33.0071469,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "4cf900dc64179c8f5e69"
+      },
+      {
+        "label": "415 South Cedros Avenue",
+        "city": "County Of San Diego",
+        "zip": "",
+        "lon": -117.2705319,
+        "lat": 32.9886643,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "e3cc85e0f5af054ce817"
+      },
+      {
+        "label": "1001 America Way",
+        "city": "Del Mar",
+        "zip": "92014",
+        "lon": -117.2530347,
+        "lat": 32.9838566,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "9cc6a8f7643ea4ef1573"
+      },
+      {
+        "label": "1010 Solana Drive",
+        "city": "Del Mar",
+        "zip": "92014",
+        "lon": -117.2544059,
+        "lat": 32.9910496,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "5b8ff81398e755d66296"
+      }
+    ],
+    "crossCountySamples": []
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Council_Districts/FeatureServer/0",
+    "checkedAt": "2026-12-08",
+    "districts": [
+      {
+        "district": "1",
+        "iou": 0.9967609220665575,
+        "hausdorffM": 1.2367004346714627,
+        "differenceM2": 7328.738112468204
+      },
+      {
+        "district": "2",
+        "iou": 0.9969019516838257,
+        "hausdorffM": 1.2366626951854711,
+        "differenceM2": 6386.793352026882
+      },
+      {
+        "district": "3",
+        "iou": 0.994849415026782,
+        "hausdorffM": 1.2366525473286225,
+        "differenceM2": 6182.347460537436
+      },
+      {
+        "district": "4",
+        "iou": 0.99739532603849,
+        "hausdorffM": 1.2364464260276886,
+        "differenceM2": 8677.33701201585
+      }
+    ],
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9411268655106495,
+        "differenceM2": 140422.7970220604
+      },
+      {
+        "district": "2",
+        "iou": 0.9578600259587997,
+        "differenceM2": 90411.51625723802
+      },
+      {
+        "district": "3",
+        "iou": 0.9054913235797749,
+        "differenceM2": 122500.47195586326
+      },
+      {
+        "district": "4",
+        "iou": 0.9954360714090692,
+        "differenceM2": 15194.811442924127
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0",
+    "selectedSource": "https://services1.arcgis.com/66rlqhJHNZTkrmk1/arcgis/rest/services/Adopted_202_Council_Districts/FeatureServer/0",
+    "agencyPage": "https://cityofsolanabeach.ca.gov/en/election-info",
+    "agencyApp": "https://cityofsolanabeac.maps.arcgis.com/apps/instant/sidebar/index.html?appid=2edc2c869e0942bbb503f4c133b6fe24",
+    "agencyComparison": [
+      {
+        "district": "1",
+        "previousSourceIoU": 0.9967608894492221,
+        "hausdorffM": 1.2367700184022568
+      },
+      {
+        "district": "2",
+        "previousSourceIoU": 0.9969019558331915,
+        "hausdorffM": 1.236657058122058
+      },
+      {
+        "district": "3",
+        "previousSourceIoU": 0.9948494205585593,
+        "hausdorffM": 1.2366606558971849
+      },
+      {
+        "district": "4",
+        "previousSourceIoU": 0.9973953333165793,
+        "hausdorffM": 1.2364587087790306
+      }
+    ],
+    "excludedContext": [
+      {
+        "label": "",
+        "population": 0,
+        "area": 0.104337,
+        "reason": "Unassigned zero-population coastal context in agency adopted layer; not a council district."
+      }
+    ],
+    "note": "Agency-owned adopted 2022 layer linked from the current election page is selected. Its four numbered districts visually match the official adopted PDF. An unlabeled zero-population coastal polygon is excluded; the earlier inventory had incorrectly normalized its missing label to District 0."
+  },
+  "assets": [
+    {
+      "agency": "solana-beach",
+      "id": "logo",
+      "path": "/branding/agencies/solana-beach.webp",
+      "source": "https://cityofsolanabeach.ca.gov/sites/default/files/2022-03/Seal_of_Solana_Beach%2C_California.png",
+      "sourcePage": "https://cityofsolanabeach.ca.gov/en/government/city-council",
+      "sourceSize": [
+        339,
+        338
+      ]
+    },
+    {
+      "agency": "solana-beach",
+      "id": "lesa-heebner",
+      "path": "/portraits/solana-beach/lesa-heebner.webp",
+      "source": "https://cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/City%20Council/Pictures/Heebner%20headshot_0.jpg",
+      "sourcePage": "https://cityofsolanabeach.ca.gov/en/government/city-council",
+      "sourceSize": [
+        856,
+        856
+      ]
+    },
+    {
+      "agency": "solana-beach",
+      "id": "david-zito",
+      "path": "/portraits/solana-beach/david-zito.webp",
+      "source": "https://www.cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/City%20Council/Pictures/Zito%281%29.jpg",
+      "sourcePage": "https://cityofsolanabeach.ca.gov/en/government/city-council",
+      "sourceSize": [
+        539,
+        539
+      ]
+    },
+    {
+      "agency": "solana-beach",
+      "id": "kristi-becker",
+      "path": "/portraits/solana-beach/kristi-becker.webp",
+      "source": "https://www.cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/City%20Council/Pictures/Becker%20headshot.jpg",
+      "sourcePage": "https://cityofsolanabeach.ca.gov/en/government/city-council",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "solana-beach",
+      "id": "jewel-edson",
+      "path": "/portraits/solana-beach/jewel-edson.webp",
+      "source": "https://www.cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/City%20Council/Pictures/Jewel%20Edson%20headshop_0.jpg",
+      "sourcePage": "https://cityofsolanabeach.ca.gov/en/government/city-council",
+      "sourceSize": [
+        716,
+        717
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Obtain Jenna Wolfe-Dellamano’s official portrait and city email address.",
+    "The agency’s adopted map excludes its unlabeled zero-population contextual coastal polygon from resident district assignment."
+  ],
+  "portraitCredit": "Public source credits and original dimensions are recorded for every image. Campaign, professional and community-organization portraits are interim images for agency review. Missing photographs remain visibly unfilled.",
+  "supersededSource": "San Diego Council_Districts_shapefile.zip"
+}

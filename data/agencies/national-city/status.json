@@ -1,0 +1,31 @@
+{
+  "slug": "national-city",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 1,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 4,
+  "portraitCount": 4,
+  "missingPortraits": [],
+  "addressCount": 9656,
+  "pending": [
+    "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+    "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+    "Confirm the District 2 replacement or vacancy handling after Jose Rodriguez becomes mayor; no successor has been verified.",
+    "Confirm Cindy López’s city email and any changed mayor contact information; school-board or campaign emails are not used as city contacts.",
+    "Review the one address withheld because county election assignment disagrees with the selected boundary.",
+    "Approve higher-resolution official photographs for Ditas Yamane and Marcus Bush."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

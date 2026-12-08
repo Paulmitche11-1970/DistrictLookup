@@ -3403,19 +3403,28 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
+        "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
+        "Approve higher-resolution council portraits where the source images are small."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-08",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Obtain Mayor Mitch McKay’s portrait; the official image endpoint was unavailable during preparation.",
+        "Confirm incoming Councilmember Jose A. Lopez Eguino’s city email address.",
+        "Approve higher-resolution council portraits where the source images are small."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/imperial-beach",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "san-marcos",
@@ -3506,19 +3515,26 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Obtain Jenna Wolfe-Dellamano’s official portrait and city email address.",
+        "The agency’s adopted map excludes its unlabeled zero-population contextual coastal polygon from resident district assignment."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-08",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Obtain Jenna Wolfe-Dellamano’s official portrait and city email address.",
+        "The agency’s adopted map excludes its unlabeled zero-population contextual coastal polygon from resident district assignment."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/solana-beach",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services1.arcgis.com/66rlqhJHNZTkrmk1/arcgis/rest/services/Adopted_202_Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "oceanside",
@@ -3602,19 +3618,30 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm the District 2 replacement or vacancy handling after Jose Rodriguez becomes mayor; no successor has been verified.",
+        "Confirm Cindy López’s city email and any changed mayor contact information; school-board or campaign emails are not used as city contacts.",
+        "Review the one address withheld because county election assignment disagrees with the selected boundary.",
+        "Approve higher-resolution official photographs for Ditas Yamane and Marcus Bush."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-08",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm the District 2 replacement or vacancy handling after Jose Rodriguez becomes mayor; no successor has been verified.",
+        "Confirm Cindy López’s city email and any changed mayor contact information; school-board or campaign emails are not used as city contacts.",
+        "Review the one address withheld because county election assignment disagrees with the selected boundary.",
+        "Approve higher-resolution official photographs for Ditas Yamane and Marcus Bush."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/national-city",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "carlsbad",
@@ -3665,19 +3692,26 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm Kenneth Zuniga’s and Jeff Fox’s direct city email addresses; the City Council office contact is provided.",
+        "Approve interim professional, campaign and community-organization portraits, including the small NCTD portrait for Corinna Contreras."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-08",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Confirm installation of the incoming council and the next annual vice-mayor or deputy-mayor assignments.",
+        "Approve biographies, interim portraits, portrait crops and branding before public launch.",
+        "Confirm Kenneth Zuniga’s and Jeff Fox’s direct city email addresses; the City Council office contact is provided.",
+        "Approve interim professional, campaign and community-organization portraits, including the small NCTD portrait for Corinna Contreras."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/vista",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "chula-vista",
