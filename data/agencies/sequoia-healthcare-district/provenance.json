@@ -1,0 +1,214 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.seqhd.org/board-staff",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. The county’s final off-ballot list confirms William Fong (A), Rosanne Foust (C) and incoming Brian Greenberg (E) were unopposed. Cama Lock (B) and Ivan Martinez (D) continue through 2028.",
+  "profileSources": [
+    {
+      "name": "William L. Fong",
+      "url": "https://seqhd.specialdistrict.org/board-staff"
+    },
+    {
+      "name": "Cama Lock",
+      "url": "https://seqhd.specialdistrict.org/board-staff"
+    },
+    {
+      "name": "Rosanne Foust",
+      "url": "https://seqhd.specialdistrict.org/board-staff"
+    },
+    {
+      "name": "Ivan Martinez",
+      "url": "https://seqhd.specialdistrict.org/board-staff"
+    },
+    {
+      "name": "Dr. Brian Greenberg",
+      "url": "https://dignitymoves.org/team/dr-brian-greenberg/"
+    }
+  ],
+  "contactSource": "https://www.seqhd.org/board-staff",
+  "supplementalRosterSources": [
+    "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+    "https://smcacre.gov/elections/special-district-offices"
+  ],
+  "electionSource": "https://smcacre.gov/system/files/2026-12/52_ElectionSummaryReport_Final.pdf",
+  "selectedBoundarySource": "Sequoia Healthcare District/Final Plan Submission/Sequoia HC Final Plan from D.shp",
+  "agencyComparisonSource": "https://www.seqhd.org/files/cb2cddceb/Sequoia-HC-Final-Plan-from-Parcels.pdf",
+  "boundaryPage": "https://www.seqhd.org/",
+  "boundaryReview": "RP final Plan D preserves the complete five-zone geography. The current district-published Final Plan from Parcels PDF corroborates zone locations and numbering; April 6, 2022 minutes record adoption of Plan D. Original valid geometry is retained.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "geometryUnaltered": true
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceFetchedAt": "2026-12-06",
+    "sourceCount": 270948,
+    "acceptedCount": 84277,
+    "byDistrict": {
+      "B": 18099,
+      "D": 11591,
+      "E": 17826,
+      "A": 18786,
+      "C": 17975
+    },
+    "byCity": {
+      "Atherton": 2736,
+      "Belmont": 9034,
+      "Devonshire": 2,
+      "Emerald Hills": 39,
+      "Emerald Lake Hills": 24,
+      "Foster City": 7032,
+      "Half Moon Bay": 2,
+      "La Honda": 6,
+      "Ladera": 2,
+      "Menlo Park": 9848,
+      "North Fair Oaks": 21,
+      "Palomar Park": 10,
+      "Pescadero": 1,
+      "Portola Valley": 2535,
+      "Redwood City": 31854,
+      "San Carlos": 12311,
+      "San Gregorio": 6,
+      "San Mateo": 6403,
+      "Sky Londa": 1,
+      "West Menlo Park": 2,
+      "Woodside": 2408
+    },
+    "exclusions": {
+      "missingOrAmbiguousAddress": 245,
+      "deduplicated": 4620,
+      "distantOrCrossDistrictDuplicate": 327
+    },
+    "samples": [
+      {
+        "id": "sequoia-healthcare-district-133864",
+        "label": "1 Dairy Ln",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.26833104218629,
+        "lat": 37.52360238566632,
+        "district": "A"
+      },
+      {
+        "id": "sequoia-healthcare-district-129593",
+        "label": "1 Acacia Dr",
+        "city": "Atherton",
+        "zip": "94027",
+        "lon": -122.1803304577092,
+        "lat": 37.46722690020942,
+        "district": "B"
+      },
+      {
+        "id": "sequoia-healthcare-district-28462",
+        "label": "100 Harbor Blvd #74",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.26673372356476,
+        "lat": 37.52227214603376,
+        "district": "C"
+      },
+      {
+        "id": "sequoia-healthcare-district-80297",
+        "label": "120 Amherst Ave",
+        "city": "Atherton",
+        "zip": "94025",
+        "lon": -122.20592448005523,
+        "lat": 37.46823695038932,
+        "district": "D"
+      },
+      {
+        "id": "sequoia-healthcare-district-60001",
+        "label": "1 Arroyo View Cir",
+        "city": "Belmont",
+        "zip": "94002",
+        "lon": -122.30530359709716,
+        "lat": 37.51075348834273,
+        "district": "E"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "48bb9718960e06467b5d7332feb053b1d9a8084be06b9ec9ae2ff746d561b435",
+    "method": "County public address points inside exactly one adopted final-plan district. Where an agency publishes parcel-adjusted GIS, require matching single-district assignment in both maps. Exclude ambiguous address duplicates and address ranges."
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "sequoia-healthcare-district",
+      "id": "logo",
+      "path": "/branding/agencies/sequoia-healthcare-district.webp",
+      "source": "https://streamline.imgix.net/bbd4724b-1733-43f2-a114-4e817ba70f87/9e3059bb-f0b0-481a-a80e-56448e8ae05e/SHDlogoFYH-3.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=5bf2a280fa404c66b3fb16bfaa395d58",
+      "sourceSize": [
+        1145,
+        825
+      ]
+    },
+    {
+      "agency": "sequoia-healthcare-district",
+      "id": "william-fong",
+      "path": "/portraits/sequoia-healthcare-district/william-fong.webp",
+      "source": "https://streamline.imgix.net/bbd4724b-1733-43f2-a114-4e817ba70f87/5256a284-09c7-415f-afe8-4f3e03e3f118/Bill.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a1e269c1e0a82e42e48f5cf48f802cea",
+      "sourceSize": [
+        1100,
+        1500
+      ]
+    },
+    {
+      "agency": "sequoia-healthcare-district",
+      "id": "cama-lock",
+      "path": "/portraits/sequoia-healthcare-district/cama-lock.webp",
+      "source": "https://streamline.imgix.net/bbd4724b-1733-43f2-a114-4e817ba70f87/80a0a3c9-e384-4f2c-bbd5-6ddb0ca6beea/Cama.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a236f778e481abe9b9845ca9425a95e7",
+      "sourceSize": [
+        1100,
+        1500
+      ]
+    },
+    {
+      "agency": "sequoia-healthcare-district",
+      "id": "rosanne-foust",
+      "path": "/portraits/sequoia-healthcare-district/rosanne-foust.webp",
+      "source": "https://streamline.imgix.net/bbd4724b-1733-43f2-a114-4e817ba70f87/dc381134-29b2-4cbd-ba29-6a52ac004f43/Rosanne.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=860be349170bfb85062be9636a4b024e",
+      "sourceSize": [
+        1100,
+        1500
+      ]
+    },
+    {
+      "agency": "sequoia-healthcare-district",
+      "id": "ivan-martinez",
+      "path": "/portraits/sequoia-healthcare-district/ivan-martinez.webp",
+      "source": "https://streamline.imgix.net/bbd4724b-1733-43f2-a114-4e817ba70f87/b36708d8-7185-455c-ab73-8b7434a19006/Ivan.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=3827833da6cff78d1e70f09cad006628",
+      "sourceSize": [
+        1100,
+        1500
+      ]
+    },
+    {
+      "agency": "sequoia-healthcare-district",
+      "id": "brian-greenberg",
+      "path": "/portraits/sequoia-healthcare-district/brian-greenberg.webp",
+      "source": "https://dignitymoves.org/wp-content/uploads/2022/11/Brian-G-scaled-e1745936588813.jpg",
+      "sourceSize": [
+        500,
+        585
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Confirm Brian Greenberg’s district email and approve his interim professional portrait."
+  ],
+  "portraitCredit": "Four agency portraits; Brian Greenberg uses the professional portrait published by DignityMoves pending agency approval.",
+  "adoptionRecord": "https://www.seqhd.org/files/00c19af54/6-1-2022%2Bpacket%2B3.pdf"
+}

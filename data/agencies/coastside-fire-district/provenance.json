@@ -1,0 +1,200 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.coastsidefire.org/board-of-directors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Certified county results confirm Ryan McGraw (D) and Gary Burke (E). The final qualified-candidate roster confirms Patrick Hanna (C) ran unopposed. Districts A and B continue through 2028.",
+  "profileSources": [
+    {
+      "name": "JB Cockrell",
+      "url": "https://www.coastsidefire.org/jb-cockrell"
+    },
+    {
+      "name": "Bruce MacKimmie",
+      "url": "https://www.coastsidefire.org/bruce-mackimmie"
+    },
+    {
+      "name": "Patrick Hanna",
+      "url": "https://www.coastsidefire.org/patrick-hanna"
+    },
+    {
+      "name": "Ryan McGraw",
+      "url": "https://www.mcgrawforfireboard.com/"
+    },
+    {
+      "name": "Gary Burke",
+      "url": "https://www.coastsidefire.org/gary-burke"
+    }
+  ],
+  "contactSource": "https://www.coastsidefire.org/administrative-staff",
+  "supplementalRosterSources": [
+    "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+    "https://smcacre.gov/elections/special-district-offices"
+  ],
+  "electionSource": "https://smcacre.gov/system/files/2026-12/52_ElectionSummaryReport_Final.pdf",
+  "selectedBoundarySource": "Coastside Fire District/Final Submission Folder/Coastside-Fire-Final-Map.html",
+  "agencyComparisonSource": "https://services1.arcgis.com/ivsyBnYvCqD5QZwO/arcgis/rest/services/CoastsideFireDistricts/FeatureServer/0",
+  "boundaryPage": "https://www.coastsidefire.org/coastside-fire-protection-districts-map",
+  "boundaryReview": "Use the clean, original final webmap geometry from the RP Final Submission Folder. Current agency-linked ArcGIS uses a parcel-adjusted version with shared-edge overlaps. All 10,377 indexed address assignments agree across both maps; no lines were redrawn. Adoption was April 13, 2022.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "geometryUnaltered": true
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceFetchedAt": "2026-12-06",
+    "sourceCount": 270948,
+    "acceptedCount": 10377,
+    "byDistrict": {
+      "A": 1674,
+      "C": 2330,
+      "B": 2400,
+      "E": 2097,
+      "D": 1876
+    },
+    "byCity": {
+      "El Granada": 2055,
+      "Half Moon Bay": 5803,
+      "Miramar": 18,
+      "Montara": 1118,
+      "Moss Beach": 1349,
+      "Princeton": 32,
+      "San Mateo": 2
+    },
+    "exclusions": {
+      "missingOrAmbiguousAddress": 1,
+      "deduplicated": 293,
+      "distantOrCrossDistrictDuplicate": 64
+    },
+    "samples": [
+      {
+        "id": "coastside-fire-district-51142",
+        "label": "10 Sea Crest Ct",
+        "city": "El Granada",
+        "zip": "94019",
+        "lon": -122.48803804038344,
+        "lat": 37.513593920151706,
+        "district": "A"
+      },
+      {
+        "id": "coastside-fire-district-88396",
+        "label": "100 Columbia Ave",
+        "city": "El Granada",
+        "zip": "94019",
+        "lon": -122.4892061988052,
+        "lat": 37.50332146277707,
+        "district": "B"
+      },
+      {
+        "id": "coastside-fire-district-114749",
+        "label": "100 Avenue Portola",
+        "city": "El Granada",
+        "zip": "94018",
+        "lon": -122.469119703913,
+        "lat": 37.50256817106015,
+        "district": "C"
+      },
+      {
+        "id": "coastside-fire-district-18876",
+        "label": "10 Amesport Lndg",
+        "city": "Half Moon Bay",
+        "zip": "94019",
+        "lon": -122.43092559697226,
+        "lat": 37.460769556863816,
+        "district": "D"
+      },
+      {
+        "id": "coastside-fire-district-126294",
+        "label": "1 Apple Orchard Way",
+        "city": "Half Moon Bay",
+        "zip": "94019",
+        "lon": -122.41883584391307,
+        "lat": 37.43393114230893,
+        "district": "E"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "286c9a77a5ef9848e0d73cf180971c904f27197c71a731bed10d956e3a01dfa9",
+    "method": "County public address points inside exactly one adopted final-plan district. Where an agency publishes parcel-adjusted GIS, require matching single-district assignment in both maps. Exclude ambiguous address duplicates and address ranges."
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "coastside-fire-district",
+      "id": "logo",
+      "path": "/branding/agencies/coastside-fire-district.webp",
+      "source": "https://d2blwilx4xw5sk.cloudfront.net/3b48ea46-051b-4709-a27f-f0b37f363264/37f9886a-9c2b-40db-a2bf-5f59faf80a68/Coastside.jpeg?response-content-disposition=attachment%3B%20filename%3D%22Coastside.jpeg%22%3B%20filename%2A%3DUTF-8%27%27Coastside.jpeg&response-content-type=image%2Fjpeg&Expires=2147483647&Signature=KsYNSvS~9WeupX5gZp2rmXkiNz5LHawIz98cqBf0TuVt10SH~6LER8gPjLvSQm48MOWfAFV~b5fzmNCpxz3sGO2zdeJbqv3VevhSlZlUD8qbLMKwbmsGNqcq2ceJ9Sc8pOmYbh59Y0FQEb5sxCOsONRGlBxd1X~XeiOU0dlN6bu-d2KRCHisQDKigRQA~Z407Q6AP~AO3AYWXJ8tECEPR5FVGwUaXYQyEgcvmKvx8D3iOx5nQlbQiv0DoLSt6VgwJDw7V5EOoFwiL4Td9LUVbf2IJhX-bq7oiSmXPYlX6-~Eml5RnULXv4VNxQYT4KTxDhScx1quTIbf8fu8zSMKjg__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+      "sourceSize": [
+        1296,
+        500
+      ]
+    },
+    {
+      "agency": "coastside-fire-district",
+      "id": "jb-cockrell",
+      "path": "/portraits/coastside-fire-district/jb-cockrell.webp",
+      "source": "https://streamline.imgix.net/3b48ea46-051b-4709-a27f-f0b37f363264/0584bb6c-ac84-405e-895b-c7aadc7e8e7d/J.B.%20Cockrell%2C%20Vice%20President%20012623.JPG?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=cf52ae0360a52360d61390ffffa5b83a",
+      "sourceSize": [
+        2000,
+        1893
+      ]
+    },
+    {
+      "agency": "coastside-fire-district",
+      "id": "bruce-mackimmie",
+      "path": "/portraits/coastside-fire-district/bruce-mackimmie.webp",
+      "source": "https://streamline.imgix.net/3b48ea46-051b-4709-a27f-f0b37f363264/a2c0e2ea-a62c-4296-b7fa-504ea2073376/Bruce%20MacKimmie%2C%20Board%20Director%20012623.JPG?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=ff767d5e0154230e1e747c193fd210fc",
+      "sourceSize": [
+        2000,
+        1885
+      ]
+    },
+    {
+      "agency": "coastside-fire-district",
+      "id": "patrick-hanna",
+      "path": "/portraits/coastside-fire-district/patrick-hanna.webp",
+      "source": "https://streamline.imgix.net/3b48ea46-051b-4709-a27f-f0b37f363264/7d59abbb-8df0-47cd-8e22-2480343a5b21/Patrick%20Hanna%2C%20Board%20Director%20012623.JPG?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a8deaaa3447d8a29648b3b41d8cbfe8c",
+      "sourceSize": [
+        2000,
+        1815
+      ]
+    },
+    {
+      "agency": "coastside-fire-district",
+      "id": "ryan-mcgraw",
+      "path": "/portraits/coastside-fire-district/ryan-mcgraw.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6aa8ac1fc87ec630dc5ab599/cade1128-f446-48e0-81da-7a4cc7406734/picture",
+      "sourceSize": [
+        1316,
+        1558
+      ]
+    },
+    {
+      "agency": "coastside-fire-district",
+      "id": "gary-burke",
+      "path": "/portraits/coastside-fire-district/gary-burke.webp",
+      "source": "https://streamline.imgix.net/3b48ea46-051b-4709-a27f-f0b37f363264/03f3b7e3-ffad-455a-ac5b-03ba9cba881a/Gary%20Burke%2C%20Board%20President%20012623%285%29.JPG?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=c726b5fe975f4a15ea20178dee85db8d",
+      "sourceSize": [
+        2000,
+        1970
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Replace Ryan McGraw’s campaign portrait with an agency-approved photo and confirm his district email.",
+    "Reconcile parcel-adjusted map edges with district GIS staff; all indexed addresses agree with the current agency GIS."
+  ],
+  "portraitCredit": "Agency-published portraits; Ryan McGraw uses his campaign portrait pending district approval."
+}

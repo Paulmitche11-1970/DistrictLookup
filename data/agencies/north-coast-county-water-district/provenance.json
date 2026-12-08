@@ -1,0 +1,786 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.nccwd.com/board-of-directors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The agency’s November 2026 election update explicitly confirms Hauser (A), DeJarnatt (B) and Ash (E) ran unopposed and continue for four years beginning January 2027. Cosgrove (C) and Vallero (D) continue through 2028.",
+  "profileSources": [
+    {
+      "name": "William Hauser",
+      "url": "https://www.nccwd.com/william-hauser"
+    },
+    {
+      "name": "Anne DeJarnatt",
+      "url": "https://www.nccwd.com/anne-dejarnatt"
+    },
+    {
+      "name": "Joshua Cosgrove",
+      "url": "https://www.nccwd.com/joshua-cosgrove"
+    },
+    {
+      "name": "John Vallero",
+      "url": "https://www.nccwd.com/john-vallero"
+    },
+    {
+      "name": "Ron Ash",
+      "url": "https://www.nccwd.com/ron-ash"
+    }
+  ],
+  "contactSource": "https://www.nccwd.com/staff",
+  "supplementalRosterSources": [
+    "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
+    "https://smcacre.gov/elections/special-district-offices",
+    "https://www.nccwd.com/elections"
+  ],
+  "electionSource": "https://smcacre.gov/system/files/2026-12/52_ElectionSummaryReport_Final.pdf",
+  "selectedBoundarySource": "North Coast County Water District/2021 Draft Round 1/2022 Final Packet/North Coast County Water District Final Plan.shp",
+  "agencyComparisonSource": "https://services3.arcgis.com/P3CSQ3yYkYkhJwGi/arcgis/rest/services/PACIFICA_ELECTION_DISTRICT_WFL1/FeatureServer/0",
+  "boundaryPage": "https://www.nccwd.com/elections",
+  "boundaryReview": "Replace the superseded 2020 B3 map with the nested 2022 Final Packet / North Coast County Water District Final Plan. Resolution 1137 and March 16, 2022 minutes confirm adoption of Plan 2 – Hills and Coasts. Original coordinates exactly match the companion Plan C shapefile with NAD83 projection. Current agency-linked parcel GIS corroborates the zone pattern; 58 differing/ambiguous address assignments are omitted. No geometry is redrawn.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "geometryUnaltered": true
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "source": "https://gis.smcgov.org/maps/rest/services/Common/SMC_GIS/FeatureServer/0",
+    "sourceFields": "OBJECTID,FULL_ADDR,HOUSE_NUM,UNIT_NUM,CITY,ZIPCODE",
+    "sourceFetchedAt": "2026-12-06",
+    "sourceCount": 270948,
+    "acceptedCount": 13002,
+    "byDistrict": {
+      "D": 2801,
+      "E": 2856,
+      "A": 2129,
+      "C": 2861,
+      "B": 2355
+    },
+    "byCity": {
+      "Pacifica": 13002
+    },
+    "exclusions": {
+      "agencyMapDisagreementOrAmbiguity": 58,
+      "deduplicated": 400,
+      "distantOrCrossDistrictDuplicate": 23
+    },
+    "samples": [
+      {
+        "id": "north-coast-county-water-district-53342",
+        "label": "1 Beverly Pl",
+        "city": "Pacifica",
+        "zip": "94044",
+        "lon": -122.48544688964277,
+        "lat": 37.65391317577952,
+        "district": "A"
+      },
+      {
+        "id": "north-coast-county-water-district-98361",
+        "label": "1 Hibbert Ct",
+        "city": "Pacifica",
+        "zip": "94044",
+        "lon": -122.48216894804858,
+        "lat": 37.650041996235515,
+        "district": "B"
+      },
+      {
+        "id": "north-coast-county-water-district-161635",
+        "label": "1 Carmel Ave",
+        "city": "Pacifica",
+        "zip": "94044",
+        "lon": -122.49391531475858,
+        "lat": 37.63603547898579,
+        "district": "C"
+      },
+      {
+        "id": "north-coast-county-water-district-187708",
+        "label": "1 Acacia Ct",
+        "city": "Pacifica",
+        "zip": "94044",
+        "lon": -122.48050644036047,
+        "lat": 37.59023539854019,
+        "district": "D"
+      },
+      {
+        "id": "north-coast-county-water-district-89841",
+        "label": "1 Andorra Ct",
+        "city": "Pacifica",
+        "zip": "94044",
+        "lon": -122.48314250461642,
+        "lat": 37.59860287363531,
+        "district": "E"
+      }
+    ],
+    "retainedFields": [
+      "id",
+      "label",
+      "city",
+      "zip",
+      "lon",
+      "lat",
+      "district"
+    ],
+    "sha256": "2241f965d5f268c482f74ad35b86a0dc61428a0c40ddc4835a85323514af0501",
+    "method": "County public address points inside exactly one adopted final-plan district. Where an agency publishes parcel-adjusted GIS, require matching single-district assignment in both maps. Exclude ambiguous address duplicates and address ranges."
+  },
+  "addressDisagreements": [
+    {
+      "id": "north-coast-county-water-district-39426",
+      "label": "1197 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.4855714564568,
+      "lat": 37.661787916239795,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-42454",
+      "label": "1323 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49028707180746,
+      "lat": 37.66128445721922,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-44423",
+      "label": "1329 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49057734798772,
+      "lat": 37.66145324508852,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-45497",
+      "label": "1193 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48548154924485,
+      "lat": 37.66187075599511,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-47528",
+      "label": "1297 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48935108529456,
+      "lat": 37.661064889005125,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-52173",
+      "label": "2085 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46932174580346,
+      "lat": 37.63773203721418,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-54981",
+      "label": "1335 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49082909901918,
+      "lat": 37.661663816844104,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-56410",
+      "label": "1247 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48744525170669,
+      "lat": 37.66109210212851,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-57958",
+      "label": "2065 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46956678796764,
+      "lat": 37.637418025845264,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-60629",
+      "label": "1327 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49048761708744,
+      "lat": 37.661393534484205,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-62638",
+      "label": "1185 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48533155776151,
+      "lat": 37.662064417071974,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-69242",
+      "label": "1303 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48971668093809,
+      "lat": 37.66110288757305,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-70104",
+      "label": "1315 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49006435482322,
+      "lat": 37.66119368842714,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-72904",
+      "label": "2055 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46966954495065,
+      "lat": 37.637274219702036,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-73392",
+      "label": "1307 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48983430758996,
+      "lat": 37.66112578703835,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-76592",
+      "label": "1301 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48959622764104,
+      "lat": 37.661082513302496,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-81940",
+      "label": "1285 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48888438395916,
+      "lat": 37.66105895362295,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-85159",
+      "label": "1337 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.4909066803417,
+      "lat": 37.66173934952945,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-98149",
+      "label": "1331 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49066610338303,
+      "lat": 37.66151953861829,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-98959",
+      "label": "1289 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48901045212381,
+      "lat": 37.66106143769525,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-102795",
+      "label": "3 Crenshaw Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48804605143702,
+      "lat": 37.6610399234898,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-106102",
+      "label": "1243 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48722002171564,
+      "lat": 37.66116363644985,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-107407",
+      "label": "2100 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46870631055029,
+      "lat": 37.63811046810966,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-107905",
+      "label": "1291 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48912441306788,
+      "lat": 37.661063723383144,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-108557",
+      "label": "1245 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48732894424845,
+      "lat": 37.661123556583206,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-109518",
+      "label": "2000 Cabrillo Hwy",
+      "city": "Pacifica",
+      "zip": "94044",
+      "lon": -122.48326066919125,
+      "lat": 37.617900938880055,
+      "district": "C",
+      "agencyMapAreas": [
+        "B"
+      ]
+    },
+    {
+      "id": "north-coast-county-water-district-110957",
+      "label": "2045 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46976811167214,
+      "lat": 37.6371362768221,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-120047",
+      "label": "1333 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49074933554294,
+      "lat": 37.661590233465475,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-121688",
+      "label": "1311 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.4899485407855,
+      "lat": 37.66115701811702,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-121699",
+      "label": "1339 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49098250261586,
+      "lat": 37.66181688294983,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-122600",
+      "label": "650 Cape Breton Dr",
+      "city": "Pacifica",
+      "zip": "94044",
+      "lon": -122.45898950806495,
+      "lat": 37.59529923904249,
+      "district": "D",
+      "agencyMapAreas": [
+        "B"
+      ]
+    },
+    {
+      "id": "north-coast-county-water-district-126867",
+      "label": "1341 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49106795922023,
+      "lat": 37.661916022096676,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-127874",
+      "label": "1295 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48923839275265,
+      "lat": 37.661065988816624,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-128269",
+      "label": "1257 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48792440444109,
+      "lat": 37.661036751767774,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-132138",
+      "label": "1251 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48768373779288,
+      "lat": 37.661049989144416,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-132816",
+      "label": "1189 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48540653906261,
+      "lat": 37.661964960569726,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-133694",
+      "label": "1186 Fassler Ave",
+      "city": "Pacifica",
+      "zip": "94044",
+      "lon": -122.47777640095431,
+      "lat": 37.600811250222336,
+      "district": "D",
+      "agencyMapAreas": [
+        "C"
+      ]
+    },
+    {
+      "id": "north-coast-county-water-district-139279",
+      "label": "1241 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48711369896542,
+      "lat": 37.66120233036525,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-148048",
+      "label": "1255 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48780215650947,
+      "lat": 37.661039685206305,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-148974",
+      "label": "1181 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.4852572457535,
+      "lat": 37.662173709256585,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-150496",
+      "label": "1299 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48947088962645,
+      "lat": 37.66107015786314,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-153513",
+      "label": "1237 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48700949439483,
+      "lat": 37.66123909400231,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-157047",
+      "label": "2025 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46997756156263,
+      "lat": 37.636847067833735,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-176434",
+      "label": "2035 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46987271508283,
+      "lat": 37.63699756226014,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-181675",
+      "label": "2075 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46946838653471,
+      "lat": 37.637555733250586,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-183587",
+      "label": "2091 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46923432361858,
+      "lat": 37.63787160827996,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-185679",
+      "label": "1249 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.48756629265266,
+      "lat": 37.661067116090045,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-185923",
+      "label": "1325 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49039305577641,
+      "lat": 37.66133865507471,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-187647",
+      "label": "1319 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94015",
+      "lon": -122.49017717330837,
+      "lat": 37.66123563651412,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-190022",
+      "label": "2095 Spyglass Dr",
+      "city": "San Bruno",
+      "zip": "94066",
+      "lon": -122.46910154547665,
+      "lat": 37.63805634632683,
+      "district": "B",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-195165",
+      "label": "1165 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48535464717808,
+      "lat": 37.662713062363984,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-195259",
+      "label": "1173 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48520532237815,
+      "lat": 37.662553243879174,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-198968",
+      "label": "1179 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48517320814638,
+      "lat": 37.66229848391194,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-206736",
+      "label": "1159 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48547735650055,
+      "lat": 37.66288301983153,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-209603",
+      "label": "1161 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48541426475082,
+      "lat": 37.66279563389291,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-213294",
+      "label": "1175 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.48511205430772,
+      "lat": 37.662441332801606,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-216879",
+      "label": "1169 Skyline Dr",
+      "city": "Daly City",
+      "zip": "94044",
+      "lon": -122.485297594681,
+      "lat": 37.66263403630655,
+      "district": "A",
+      "agencyMapAreas": []
+    },
+    {
+      "id": "north-coast-county-water-district-256564",
+      "label": "1 Rifle Range Rd",
+      "city": "Pacifica",
+      "zip": "94044",
+      "lon": -122.48465581620397,
+      "lat": 37.622838078794665,
+      "district": "C",
+      "agencyMapAreas": [
+        "B"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "agency": "north-coast-county-water-district",
+      "id": "logo",
+      "path": "/branding/agencies/north-coast-county-water-district.webp",
+      "source": "https://d2blwilx4xw5sk.cloudfront.net/0794a0a5-ca6a-46fd-b203-2fbbdcd54c79/41d80c9c-f939-4bf1-9992-a073087b58cf/District_Logo_8-removebg-preview.png?response-content-disposition=attachment%3B%20filename%3D%22District_Logo_8-removebg-preview.png%22%3B%20filename%2A%3DUTF-8%27%27District_Logo_8-removebg-preview.png&response-content-type=image%2Fpng&Expires=2147483647&Signature=ZFF4pMnzpyTHksO4ptG3vWbygxyJwFRkjPQljaGVNy55KPNioGDYAzElXG8o9N5FgaUrvwNW9RlTv~cNSdbXgal~B2dUTTPRYW-NFuEl7zh-F7zdoN7LpzRahgAi4Ocy2Tde2uJGUl9ruMBVhuiToWb99uHv9b7FHSWQxX4wtWHB86JwWwMu4YsZUumt9GbDp-vMgs~kNDGqrMR7nX829~hsJl~9EneNdDb7AQR7zfI8OLLj4ZlUeC9Th8TEdODOr0775mZ1nDLSOHHuhjU4OlQ7oaWJtpI9tzU4ieaPkcceRzYe8BZvQncqCEXngpY3FQuHuna0Viy-Q2V99SV6CQ__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+      "sourceSize": [
+        607,
+        411
+      ]
+    },
+    {
+      "agency": "north-coast-county-water-district",
+      "id": "william-hauser",
+      "path": "/portraits/north-coast-county-water-district/william-hauser.webp",
+      "source": "https://streamline.imgix.net/0794a0a5-ca6a-46fd-b203-2fbbdcd54c79/87635f49-3c97-4293-9156-d86b6e6ef599/Will9910x.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a24647d8a57c29dab79706e043368c89",
+      "sourceSize": [
+        1429,
+        2000
+      ]
+    },
+    {
+      "agency": "north-coast-county-water-district",
+      "id": "anne-dejarnatt",
+      "path": "/portraits/north-coast-county-water-district/anne-dejarnatt.webp",
+      "source": "https://streamline.imgix.net/0794a0a5-ca6a-46fd-b203-2fbbdcd54c79/72394d68-d84a-4af1-b4c8-6330cc89cec9/image.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=41044f1fede9f0f2ecf2210f08d60cb3",
+      "sourceSize": [
+        200,
+        280
+      ]
+    },
+    {
+      "agency": "north-coast-county-water-district",
+      "id": "joshua-cosgrove",
+      "path": "/portraits/north-coast-county-water-district/joshua-cosgrove.webp",
+      "source": "https://streamline.imgix.net/0794a0a5-ca6a-46fd-b203-2fbbdcd54c79/32a627f0-7f12-43ec-b07d-93eed03fff86/Joshua9854x.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=ce8fead14a06c106836052ea2d17dfb2",
+      "sourceSize": [
+        1429,
+        2000
+      ]
+    },
+    {
+      "agency": "north-coast-county-water-district",
+      "id": "john-vallero",
+      "path": "/portraits/north-coast-county-water-district/john-vallero.webp",
+      "source": "https://streamline.imgix.net/0794a0a5-ca6a-46fd-b203-2fbbdcd54c79/b681431b-edb4-4ebb-bd19-d9b66310b628/fotor-2024071813305.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=7d03ef27b9151d9a0abbdf25de6eff5a",
+      "sourceSize": [
+        1429,
+        2000
+      ]
+    },
+    {
+      "agency": "north-coast-county-water-district",
+      "id": "ron-ash",
+      "path": "/portraits/north-coast-county-water-district/ron-ash.webp",
+      "source": "https://streamline.imgix.net/0794a0a5-ca6a-46fd-b203-2fbbdcd54c79/ecff7a95-d27c-4243-86bd-3cd4b7c476ee/image.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=018bad56c6ef9e6b46cd5eee01689b80",
+      "sourceSize": [
+        200,
+        280
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm board officer titles after the next organizational meeting.",
+    "Reconcile 58 address assignments that differ between the adopted 2022 line map and current parcel-adjusted agency GIS; these addresses are excluded from suggestions.",
+    "Confirm direct contact emails for Anne DeJarnatt and Ron Ash; the district office contact is supplied."
+  ],
+  "portraitCredit": "All five portraits are published in the district’s director profiles.",
+  "adoptionRecord": "https://www.nccwd.com/files/2d6b905b8/BoardPacket_042022.pdf",
+  "supersededSource": "North Coast County Water District/Final Packet/NCCWD Plan B3 Final.shp"
+}

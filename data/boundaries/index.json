@@ -2261,11 +2261,11 @@
       "id": "coastside-fire-district",
       "name": "Coastside Fire District",
       "category": "Special districts",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Coastside Fire District/Final Submission Folder/Coastside Fire Parcel/Coastside Fire District Final Plan from Parcels.shp",
+      "source": "Coastside Fire District/Final Submission Folder/Coastside-Fire-Final-Map.html",
       "shapefile": "Coastside Fire District Final Plan from Parcels.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Use the clean, original final webmap geometry from the RP Final Submission Folder. Current agency-linked ArcGIS uses a parcel-adjusted version with shared-edge overlaps. All 10,377 indexed address assignments agree across both maps; no lines were redrawn. Adoption was April 13, 2022.",
       "districts": [
         "A",
         "B",
@@ -2277,77 +2277,31 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "District polygons overlap. Review the recorded overlap areas before address lookup."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Replace Ryan McGraw’s campaign portrait with an agency-approved photo and confirm his district email.",
+        "Reconcile parcel-adjusted map edges with district GIS staff; all indexed addresses agree with the current agency GIS."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -122.51951238262184,
-        37.36524985218054,
-        -122.35664431326974,
-        37.55112395583692
+        -122.51950999999998,
+        37.365247999999994,
+        -122.35664299999998,
+        37.551120999999995
       ],
       "parts": {
+        "A": 1,
+        "B": 17,
         "C": 2,
         "D": 2,
-        "E": 1,
-        "A": 1,
-        "B": 69
+        "E": 3
       },
-      "overlaps": [
-        {
-          "districts": [
-            "A",
-            "B"
-          ],
-          "squareMeters": 469.106
-        },
-        {
-          "districts": [
-            "A",
-            "C"
-          ],
-          "squareMeters": 94.071
-        },
-        {
-          "districts": [
-            "B",
-            "C"
-          ],
-          "squareMeters": 396.693
-        },
-        {
-          "districts": [
-            "B",
-            "D"
-          ],
-          "squareMeters": 170.018
-        },
-        {
-          "districts": [
-            "C",
-            "D"
-          ],
-          "squareMeters": 26.217
-        },
-        {
-          "districts": [
-            "C",
-            "E"
-          ],
-          "squareMeters": 282.06
-        },
-        {
-          "districts": [
-            "D",
-            "E"
-          ],
-          "squareMeters": 258.067
-        }
-      ],
-      "mapSha256": "21c4f30daff2e99211cb013aaa2d455c8bb662dba1754e389fe920db83920b4c",
-      "compressedBytes": 211849
+      "overlaps": [],
+      "mapSha256": "9949155bfbc0ba662138fccf149585afb0bcf7f4fab4744f72ea71cec23a089b",
+      "compressedBytes": 42589,
+      "previousSource": "Coastside Fire District/Final Submission Folder/Coastside Fire Parcel/Coastside Fire District Final Plan from Parcels.shp"
     },
     {
       "id": "cosumnes-community-services-district",
@@ -2757,9 +2711,9 @@
       "category": "Special districts",
       "status": "imported",
       "mapAvailable": true,
-      "source": "North Coast County Water District/Final Packet/NCCWD Plan B3 Final.shp",
+      "source": "North Coast County Water District/2021 Draft Round 1/2022 Final Packet/North Coast County Water District Final Plan.shp",
       "shapefile": "NCCWD Plan B3 Final.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Replace the superseded 2020 B3 map with the nested 2022 Final Packet / North Coast County Water District Final Plan. Resolution 1137 and March 16, 2022 minutes confirm adoption of Plan 2 – Hills and Coasts. Original coordinates exactly match the companion Plan C shapefile with NAD83 projection. Current agency-linked parcel GIS corroborates the zone pattern; 58 differing/ambiguous address assignments are omitted. No geometry is redrawn.",
       "districts": [
         "A",
         "B",
@@ -2770,15 +2724,20 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "PROJCS[\"Mercator_2SP\",GEOGCS[\"GCS_unnamed ellipse\",DATUM[\"D_unknown\",SPHEROID[\"Unknown\",6378137,0]],PRIMEM[\"Unknown\",0],UNIT[\"Degree\",0.017453292519943295]],PROJECTION[\"Mercator\"],PARAMETER[\"standard_parallel_1\",0],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1]]",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Reconcile 58 address assignments that differ between the adopted 2022 line map and current parcel-adjusted agency GIS; these addresses are excluded from suggestions.",
+        "Confirm direct contact emails for Anne DeJarnatt and Ron Ash; the district office contact is supplied."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4269 (confirmed by exact geometry match to companion Plan C Hills and Coasts.shp with PRJ)",
       "bounds": [
         -122.515326,
         37.566037,
-        -122.44342200000001,
-        37.666957999999994
+        -122.443422,
+        37.666958
       ],
       "parts": {
         "A": 1,
@@ -2788,8 +2747,9 @@
         "E": 1
       },
       "overlaps": [],
-      "mapSha256": "9e33a254a528a34d9f7f73d94c028c2d42a3b999a2242337981d5ae5a825070f",
-      "compressedBytes": 18569
+      "mapSha256": "192b30f8b7a922c828464204f3fe88be9164531252ea9e2dc8cfd5f355c2d41f",
+      "compressedBytes": 16109,
+      "previousSource": "North Coast County Water District/Final Packet/NCCWD Plan B3 Final.shp"
     },
     {
       "id": "north-marin-water-district",
@@ -3370,7 +3330,7 @@
       "mapAvailable": true,
       "source": "Sequoia Healthcare District/Final Plan Submission/Sequoia HC Final Plan from D.shp",
       "shapefile": "Sequoia HC Final Plan from D.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final Plan D preserves the complete five-zone geography. The current district-published Final Plan from Parcels PDF corroborates zone locations and numbering; April 6, 2022 minutes record adoption of Plan D. Original valid geometry is retained.",
       "districts": [
         "A",
         "B",
@@ -3381,9 +3341,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm Brian Greenberg’s district email and approve his interim professional portrait."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.368517,
@@ -3450,7 +3414,7 @@
       "mapAvailable": true,
       "source": "Westborough Water District/Final Districting Materials/Westborough Water District Final Plan.shp",
       "shapefile": "Westborough Water District Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The current district Elections page links the RP April 2022 final webmap. All five polygons match the RP final shapefile to within less than 0.000003 square meters per zone. Original valid geometry is retained.",
       "districts": [
         "1",
         "2",
@@ -3461,26 +3425,29 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
-        -122.472117,
+        -122.47211699999998,
         37.63449,
-        -122.439865,
+        -122.43986499999997,
         37.650555
       ],
       "parts": {
-        "2": 1,
         "1": 1,
+        "2": 1,
         "3": 1,
         "4": 1,
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "0b758b3502ef5d9e9678a0e548813356bdd0248d1fb23d733ffda9a9e6a13cdc",
-      "compressedBytes": 4340
+      "mapSha256": "cc28c1ea28e38466c3f756cbcd992e86347c999933eff5d72fb70976eacd6790",
+      "compressedBytes": 5179
     },
     {
       "id": "bakersfield",

@@ -988,5 +988,41 @@
     "status": "in-progress",
     "website": "https://www.riohondo.edu",
     "logo": "/branding/agencies/rio-hondo-community-college-district.webp"
+  },
+  {
+    "id": "coastside-fire-district",
+    "name": "Coastside Fire Protection District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.coastsidefire.org",
+    "logo": "/branding/agencies/coastside-fire-district.webp"
+  },
+  {
+    "id": "north-coast-county-water-district",
+    "name": "North Coast County Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.nccwd.com",
+    "logo": "/branding/agencies/north-coast-county-water-district.webp"
+  },
+  {
+    "id": "sequoia-healthcare-district",
+    "name": "Sequoia Healthcare District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.seqhd.org",
+    "logo": "/branding/agencies/sequoia-healthcare-district.webp"
+  },
+  {
+    "id": "westborough-water-district",
+    "name": "Westborough Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.westboroughwater.org",
+    "logo": "/branding/agencies/westborough-water-district.webp"
   }
 ]

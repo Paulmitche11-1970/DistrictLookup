@@ -75,6 +75,10 @@ const prefixes: Record<string, string> = {
   'pasadena-area-community-college-district': 'PCC',
   'mt-san-antonio-community-college-district': 'MTSAC',
   'rio-hondo-community-college-district': 'RIOHONDO',
+  'coastside-fire-district': 'CFPD',
+  'north-coast-county-water-district': 'NCCWD',
+  'sequoia-healthcare-district': 'SEQHD',
+  'westborough-water-district': 'WWD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

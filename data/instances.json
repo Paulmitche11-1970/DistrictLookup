@@ -1539,5 +1539,97 @@
     "previewDirectory": "/design-previews/rio-hondo-community-college-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "coastside-fire-district",
+    "name": "Coastside Fire Protection District",
+    "shortName": "Coastside Fire",
+    "kind": "special",
+    "districtLabel": "District",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/coastside-fire-district",
+    "bounds": [
+      -122.52950999999999,
+      37.355247999999996,
+      -122.34664299999997,
+      37.56112099999999
+    ],
+    "logo": "/branding/agencies/coastside-fire-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Sea Crest Ct",
+    "addressNote": "Search addresses within Coastside Fire boundaries.",
+    "previewDirectory": "/design-previews/coastside-fire-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "north-coast-county-water-district",
+    "name": "North Coast County Water District",
+    "shortName": "North Coast County Water",
+    "kind": "special",
+    "districtLabel": "Zone",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/north-coast-county-water-district",
+    "bounds": [
+      -122.525326,
+      37.556037,
+      -122.433422,
+      37.676958
+    ],
+    "logo": "/branding/agencies/north-coast-county-water-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Beverly Pl",
+    "addressNote": "Search addresses within North Coast County Water boundaries.",
+    "previewDirectory": "/design-previews/north-coast-county-water-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "sequoia-healthcare-district",
+    "name": "Sequoia Healthcare District",
+    "shortName": "Sequoia Healthcare",
+    "kind": "special",
+    "districtLabel": "Zone",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/sequoia-healthcare-district",
+    "bounds": [
+      -122.378517,
+      37.308795,
+      -122.15162799999999,
+      37.575934
+    ],
+    "logo": "/branding/agencies/sequoia-healthcare-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Dairy Ln",
+    "addressNote": "Search addresses within Sequoia Healthcare boundaries.",
+    "previewDirectory": "/design-previews/sequoia-healthcare-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "westborough-water-district",
+    "name": "Westborough Water District",
+    "shortName": "Westborough Water",
+    "kind": "special",
+    "districtLabel": "Zone",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/westborough-water-district",
+    "bounds": [
+      -122.48211699999999,
+      37.62449,
+      -122.42986499999996,
+      37.660554999999995
+    ],
+    "logo": "/branding/agencies/westborough-water-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "2301 Galway Dr",
+    "addressNote": "Search addresses within Westborough Water boundaries.",
+    "previewDirectory": "/design-previews/westborough-water-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -278,5 +278,21 @@
   "rio-hondo-community-college-district": {
     "ratio": 0.79985,
     "imageCount": 5
+  },
+  "coastside-fire-district": {
+    "ratio": 1.05867,
+    "imageCount": 5
+  },
+  "north-coast-county-water-district": {
+    "ratio": 0.71421,
+    "imageCount": 5
+  },
+  "sequoia-healthcare-district": {
+    "ratio": 0.73333,
+    "imageCount": 5
+  },
+  "westborough-water-district": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

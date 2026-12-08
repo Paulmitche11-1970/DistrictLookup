@@ -4027,6 +4027,144 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "coastside-fire-district",
+      "name": "Coastside Fire Protection District",
+      "category": "Special districts",
+      "sourceFile": "Coastside Fire District/Final Submission Folder/Coastside-Fire-Final-Map.html",
+      "sourceUrl": "https://services1.arcgis.com/ivsyBnYvCqD5QZwO/arcgis/rest/services/CoastsideFireDistricts/FeatureServer/0",
+      "districts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/coastside-fire-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Coastside Fire District/Final Submission Folder/Coastside-Fire-Final-Map.html",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Replace Ryan McGraw’s campaign portrait with an agency-approved photo and confirm his district email.",
+        "Reconcile parcel-adjusted map edges with district GIS staff; all indexed addresses agree with the current agency GIS."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Replace Ryan McGraw’s campaign portrait with an agency-approved photo and confirm his district email.",
+        "Reconcile parcel-adjusted map edges with district GIS staff; all indexed addresses agree with the current agency GIS."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "north-coast-county-water-district",
+      "name": "North Coast County Water District",
+      "category": "Special districts",
+      "sourceFile": "North Coast County Water District/2021 Draft Round 1/2022 Final Packet/North Coast County Water District Final Plan.shp",
+      "sourceUrl": "https://services3.arcgis.com/P3CSQ3yYkYkhJwGi/arcgis/rest/services/PACIFICA_ELECTION_DISTRICT_WFL1/FeatureServer/0",
+      "districts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceCrs": "EPSG:4269 (confirmed by exact geometry match to companion Plan C Hills and Coasts.shp with PRJ)",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/north-coast-county-water-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "North Coast County Water District/2021 Draft Round 1/2022 Final Packet/North Coast County Water District Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Reconcile 58 address assignments that differ between the adopted 2022 line map and current parcel-adjusted agency GIS; these addresses are excluded from suggestions.",
+        "Confirm direct contact emails for Anne DeJarnatt and Ron Ash; the district office contact is supplied."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Reconcile 58 address assignments that differ between the adopted 2022 line map and current parcel-adjusted agency GIS; these addresses are excluded from suggestions.",
+        "Confirm direct contact emails for Anne DeJarnatt and Ron Ash; the district office contact is supplied."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "sequoia-healthcare-district",
+      "name": "Sequoia Healthcare District",
+      "category": "Special districts",
+      "sourceFile": "Sequoia Healthcare District/Final Plan Submission/Sequoia HC Final Plan from D.shp",
+      "sourceUrl": "https://www.seqhd.org/files/cb2cddceb/Sequoia-HC-Final-Plan-from-Parcels.pdf",
+      "districts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/sequoia-healthcare-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Sequoia Healthcare District/Final Plan Submission/Sequoia HC Final Plan from D.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm Brian Greenberg’s district email and approve his interim professional portrait."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting.",
+        "Confirm Brian Greenberg’s district email and approve his interim professional portrait."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "westborough-water-district",
+      "name": "Westborough Water District",
+      "category": "Special districts",
+      "sourceFile": "Westborough Water District/Final Districting Materials/Westborough Water District Final Plan.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2022/04/Final-WWD-2022-Map.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/westborough-water-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Westborough Water District/Final Districting Materials/Westborough Water District Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm board officer titles after the next organizational meeting."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }
