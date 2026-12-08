@@ -1,0 +1,201 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.lbcc.edu/board-trustees",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. The district’s current board-info page records December 2030 terms for Uduak-Joe Ntuk (1) and Sunny Zia (3), who returned unopposed. Certified county results confirm Huy “Henry” Nguyen succeeds Virginia Baxter in Area 5 through 2030. Vivian Malauulu (2) and Ennette Morton (4) continue through 2028.",
+  "profileSources": [
+    {
+      "name": "Uduak-Joe Ntuk",
+      "url": "https://www.lbcc.edu/press-release/uduak-joe-ntuk-and-dr-ennette-morton-lead-long-beach-community-college-district"
+    },
+    {
+      "name": "Dr. Vivian Malauulu",
+      "url": "https://www.lbcc.edu/board-trustees"
+    },
+    {
+      "name": "Sunny Zia",
+      "url": "https://www.lbcc.edu/board-trustees"
+    },
+    {
+      "name": "Dr. Ennette Morton",
+      "url": "https://www.lbcc.edu/board-trustees"
+    },
+    {
+      "name": "Huy “Henry” Nguyen",
+      "url": "https://www.votenguyen4lbcc.com/"
+    }
+  ],
+  "contactSource": "https://www.lbcc.edu/pod/lbccd-board-info",
+  "supplementalRosterSources": [
+    "https://www.lbcc.edu/pod/lbccd-board-info",
+    "https://www.lbcc.edu/alumni-hall-fame",
+    "https://lbcc-public.courseleaf.com/about-lbcc/general-information/college-organizational-structure/college-organizational-structure.pdf"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "Long Beach City College/Final Submissions Folder/Long Beach CCD Final Plan - D5.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Long-Beach-CCD-D5-Adopted.html",
+  "boundaryPage": "https://www.lbcc.edu/board-trustees",
+  "boundaryReview": "Every trustee polygon equals the current district-linked RP D5 adopted web map numerically (zero symmetric-difference area). Catalina Island is preserved in Area 4.",
+  "topology": {
+    "overlaps": [],
+    "method": "Preserve final RP geometry without simplification or clipping; district identifiers checked against official sources."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+    },
+    "method": "Public county address points strictly inside one final-plan trustee area. Cabrillo additionally requires the same area in current county election GIS. San Benito uses interior points of parcels wholly within one matching area; no owner or voter data.",
+    "acceptedCount": 198327,
+    "byDistrict": {
+      "4": 50482,
+      "1": 31613,
+      "5": 39485,
+      "3": 43058,
+      "2": 33689
+    },
+    "bySource": {
+      "la": 198327
+    },
+    "exclusions": {
+      "invalidLabel": 3027,
+      "deduplicated": 351,
+      "conflictingDuplicate": 219
+    },
+    "sha256": "9668cd23d7fd2da9c616de144ac40d790a68b05bbba21560def341635b07fbd9",
+    "samples": [
+      {
+        "label": "129 E Victoria St",
+        "city": "Carson",
+        "zip": "90746",
+        "lon": -118.2027873,
+        "lat": 33.8654597,
+        "district": "1",
+        "source": "la",
+        "id": "e9c4946fb46dac62ecd3"
+      },
+      {
+        "label": "1 Pier F Ave",
+        "city": "Long Beach",
+        "zip": "90802",
+        "lon": -118.214575,
+        "lat": 33.7478528,
+        "district": "2",
+        "source": "la",
+        "id": "b6f4cf8d408633956d81"
+      },
+      {
+        "label": "1 Bonito Ave",
+        "city": "Long Beach",
+        "zip": "90802",
+        "lon": -118.1811216,
+        "lat": 33.7664074,
+        "district": "3",
+        "source": "la",
+        "id": "687563c3b9bbdef85e94"
+      },
+      {
+        "label": "1 Airport Rd",
+        "city": "Avalon",
+        "zip": "90704",
+        "lon": -118.414818,
+        "lat": 33.4032406,
+        "district": "4",
+        "source": "la",
+        "id": "7e7dad9fd7fc62648d16"
+      },
+      {
+        "label": "22115 Pioneer Blvd",
+        "city": "Hawaiian Gardens",
+        "zip": "90716",
+        "lon": -118.0820894,
+        "lat": 33.8280916,
+        "district": "5",
+        "source": "la",
+        "id": "5f72e1beef5a26a5b25c"
+      }
+    ],
+    "crossCountyOrIslandSamples": [
+      {
+        "label": "1 Airport Rd",
+        "city": "Avalon",
+        "zip": "90704",
+        "lon": -118.414818,
+        "lat": 33.4032406,
+        "district": "4",
+        "source": "la",
+        "id": "7e7dad9fd7fc62648d16"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "long-beach-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/long-beach-community-college-district.webp",
+      "source": "https://www.lbcc.edu/sites/default/themes/dtheme/img/logo-theme.svg",
+      "sourceSize": [
+        900,
+        231
+      ]
+    },
+    {
+      "agency": "long-beach-community-college-district",
+      "id": "uduak-joe-ntuk",
+      "path": "/portraits/long-beach-community-college-district/uduak-joe-ntuk.webp",
+      "source": "https://www.lbcc.edu/sites/main/files/main-images/untuk-board-pic.jpg?1700181933",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "long-beach-community-college-district",
+      "id": "vivian-malauulu",
+      "path": "/portraits/long-beach-community-college-district/vivian-malauulu.webp",
+      "source": "https://www.lbcc.edu/sites/main/files/main-images/vmalauulu-pic-cr.png?1734471918",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "long-beach-community-college-district",
+      "id": "sunny-zia",
+      "path": "/portraits/long-beach-community-college-district/sunny-zia.webp",
+      "source": "https://www.lbcc.edu/sites/main/files/main-images/sziamid.jpg?1700182206",
+      "sourceSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "long-beach-community-college-district",
+      "id": "ennette-morton",
+      "path": "/portraits/long-beach-community-college-district/ennette-morton.webp",
+      "source": "https://www.lbcc.edu/sites/main/files/main-images/ennette2023-4.jpg?1734633059",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "long-beach-community-college-district",
+      "id": "huy-nguyen",
+      "path": "/portraits/long-beach-community-college-district/huy-nguyen.webp",
+      "source": "https://www.votenguyen4lbcc.com/images/hero/huy-nguyen-full.png",
+      "sourceSize": [
+        900,
+        1350
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
+    "Catalina Island remains included in Area 4. The map and address index must retain the island."
+  ],
+  "portraitCredit": "Four district-published portraits and Huy “Henry” Nguyen’s campaign portrait."
+}

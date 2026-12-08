@@ -1,0 +1,29 @@
+{
+  "slug": "long-beach-community-college-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming trustees for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 198327,
+  "pending": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
+    "Catalina Island remains included in Area 4. The map and address index must retain the island."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

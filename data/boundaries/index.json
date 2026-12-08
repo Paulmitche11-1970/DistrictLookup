@@ -1011,7 +1011,7 @@
       "mapAvailable": true,
       "source": "Cabrillo CCD/Final Plan/Cabrillo CCD Plan A Final Shape.shp",
       "shapefile": "Cabrillo CCD Plan A Final Shape.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The full RP final plan is retained, including Area 7 portions in Monterey and San Benito counties. Current Santa Cruz election GIS corroborates the seven area numbers and layout but has edge differences (98.865–99.827% per-area footprint overlap). Only addresses assigned to the same trustee area in both sources are indexed; 25 disagreement records are held for GIS review.",
       "districts": [
         "1",
         "2",
@@ -1025,10 +1025,14 @@
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Confirm district email addresses for incoming Melinda Newfarmer and Karen Cogswell. Newfarmer’s employer portrait is interim pending approval.",
+        "Confirm the RP final-plan/current county GIS edge differences with the board office. Addresses with differing assignments between the two maps are omitted from suggestions.",
+        "Area 7 spans Santa Cruz, Monterey and San Benito counties. Retain the complete geometry; San Benito parcel-based locations need agency confirmation."
       ],
-      "localRosterCount": 6,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.317237,
@@ -1113,20 +1117,26 @@
       "mapAvailable": true,
       "source": "Compton CCD/Compton Final Shape (2)/Compton Final Shape.zip :: Compton Final Shape.shp",
       "shapefile": "Compton Final Shape.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The district approved Resolution 02-28-2022A retaining existing boundaries. Visual comparison with its currently published February 2022 map confirms the RP final geography and nonalphabetical area-number crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2. Coordinates are unchanged.",
       "districts": [
-        "COMPA",
-        "COMPB",
-        "COMPC",
-        "COMPD",
-        "COMPE"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
       ],
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
+        "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
+        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4019",
       "bounds": [
         -118.273989,
@@ -1135,15 +1145,22 @@
         33.945441
       ],
       "parts": {
-        "COMPA": 2,
-        "COMPC": 1,
-        "COMPB": 2,
-        "COMPE": 1,
-        "COMPD": 1
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
       "overlaps": [],
-      "mapSha256": "f6a485e004deb05c42036d4b3b902bbbbc070e7aa24d114e9ff81659482e9b1d",
-      "compressedBytes": 13263
+      "mapSha256": "a89c2e9e80c2b37531055d7adefb9e2e910139210617e2e366ed43e4288ba2bb",
+      "compressedBytes": 14450,
+      "districtCrosswalk": {
+        "COMPA": "4",
+        "COMPB": "3",
+        "COMPC": "1",
+        "COMPD": "5",
+        "COMPE": "2"
+      }
     },
     {
       "id": "foothill-de-anza-community-college-district",
@@ -1279,7 +1296,7 @@
       "mapAvailable": true,
       "source": "Long Beach City College/Final Submissions Folder/Long Beach CCD Final Plan - D5.shp",
       "shapefile": "Long Beach CCD Final Plan - D5.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Every trustee polygon equals the current district-linked RP D5 adopted web map numerically (zero symmetric-difference area). Catalina Island is preserved in Area 4.",
       "districts": [
         "1",
         "2",
@@ -1291,10 +1308,13 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
+        "Catalina Island remains included in Area 4. The map and address index must retain the island."
       ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:3857",
       "bounds": [
         -118.60612144567136,
@@ -1305,9 +1325,9 @@
       "parts": {
         "1": 2,
         "2": 1,
-        "5": 1,
         "3": 1,
-        "4": 2
+        "4": 2,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "79efbdcb4259fe4d5904efa645e133986a32c9b7a26dab3d7723e86fa35ebf0e",

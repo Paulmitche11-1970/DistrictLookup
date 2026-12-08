@@ -1378,5 +1378,74 @@
     "previewDirectory": "/design-previews/brea-olinda-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "compton-community-college-district",
+    "name": "Compton Community College District",
+    "shortName": "Compton College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/compton-community-college-district",
+    "bounds": [
+      -118.283989,
+      33.843773,
+      -118.13242699999999,
+      33.955441
+    ],
+    "logo": "/branding/agencies/compton-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Edgemont Wy",
+    "addressNote": "Search addresses within Compton College boundaries.",
+    "previewDirectory": "/design-previews/compton-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "long-beach-community-college-district",
+    "name": "Long Beach Community College District",
+    "shortName": "Long Beach City College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/long-beach-community-college-district",
+    "bounds": [
+      -118.61612144567137,
+      33.289087308828606,
+      -118.06174648692608,
+      33.895467087341366
+    ],
+    "logo": "/branding/agencies/long-beach-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "129 E Victoria St",
+    "addressNote": "Search addresses within Long Beach City College boundaries.",
+    "previewDirectory": "/design-previews/long-beach-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "cabrillo-community-college-district",
+    "name": "Cabrillo Community College District",
+    "shortName": "Cabrillo College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Governing Board",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/cabrillo-community-college-district",
+    "bounds": [
+      -122.32723700000001,
+      36.800273000000004,
+      -121.57230799999999,
+      37.239368999999996
+    ],
+    "logo": "/branding/agencies/cabrillo-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "129 Johns Pl",
+    "addressNote": "Search addresses within Cabrillo College boundaries.",
+    "previewDirectory": "/design-previews/cabrillo-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

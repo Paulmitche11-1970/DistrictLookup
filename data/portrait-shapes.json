@@ -250,5 +250,17 @@
   "brea-olinda-unified-school-district": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "compton-community-college-district": {
+    "ratio": 0.79833,
+    "imageCount": 4
+  },
+  "long-beach-community-college-district": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "cabrillo-community-college-district": {
+    "ratio": 1,
+    "imageCount": 7
   }
 }

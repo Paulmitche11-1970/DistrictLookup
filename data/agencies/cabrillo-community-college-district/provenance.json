@@ -1,0 +1,552 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.cabrillo.edu/governing-board/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. County appointments-in-lieu list confirms Melinda Newfarmer (1), Adam Spickler (2) and Francisco Estrada (5, short term). County final results confirm Karen Cogswell (6). Continuing trustees Cuevas (3), Wagman (4), Estrada (5) and Trujillo (7) have 2028 term ends. Newfarmer, Spickler and Cogswell have 2030 term ends.",
+  "profileSources": [
+    {
+      "name": "Melinda Newfarmer",
+      "url": "https://www.iskme.org/team/melinda-newfarmer/"
+    },
+    {
+      "name": "Adam Spickler",
+      "url": "https://www.cabrillo.edu/directory/adam-spickler/"
+    },
+    {
+      "name": "Christina Cuevas",
+      "url": "https://www.cabrillo.edu/directory/christina-cuevas/"
+    },
+    {
+      "name": "Ken Wagman",
+      "url": "https://www.cabrillo.edu/directory/ken-wagman/"
+    },
+    {
+      "name": "Francisco Estrada",
+      "url": "https://www.cabrillo.edu/directory/166310/"
+    },
+    {
+      "name": "Karen Cogswell",
+      "url": "https://www.cabrillo.edu/directory/karen-cogswell/"
+    },
+    {
+      "name": "Steve Trujillo",
+      "url": "https://www.cabrillo.edu/directory/steve-trujillo/"
+    }
+  ],
+  "contactSource": "https://votescount.santacruzcountyca.gov/Home/Publicofficialsroster/ElectedOfficialsofSantaCruzCounty/CommunityCollege/Cabrillo.aspx",
+  "supplementalRosterSources": [
+    "https://votescount.santacruzcountyca.gov/Home/Elections/November3%2C2026CaliforniaGeneralElection/AppointedInLieu.aspx",
+    "https://votescount.santacruzcountyca.gov/Home/Publicofficialsroster/ElectedOfficialsofSantaCruzCounty/CommunityCollege/Cabrillo.aspx",
+    "https://www.linkedin.com/posts/mnewfarmer_its-my-pleasure-to-announce-that-this-morning-activity-7492633089177714689-Iw3m"
+  ],
+  "electionSource": "https://www2.santacruzcountyca.gov/ElectionSites/ElectionResults/Results",
+  "selectedBoundarySource": "Cabrillo CCD/Final Plan/Cabrillo CCD Plan A Final Shape.shp",
+  "agencyComparisonSource": "https://sccgis.santacruzcountyca.gov/server/rest/services/elections/MapServer/14",
+  "boundaryPage": "https://www.cabrillo.edu/governing-board/",
+  "boundaryReview": "The full RP final plan is retained, including Area 7 portions in Monterey and San Benito counties. Current Santa Cruz election GIS corroborates the seven area numbers and layout but has edge differences (98.865–99.827% per-area footprint overlap). Only addresses assigned to the same trustee area in both sources are indexed; 25 disagreement records are held for GIS review.",
+  "topology": {
+    "overlaps": [],
+    "method": "Preserve final RP geometry without simplification or clipping; district identifiers checked against official sources."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "sc": "https://sccgis.santacruzcountyca.gov/server/rest/services/elections/MapServer/4",
+      "monterey": "https://maps.co.monterey.ca.us/server/rest/services/Parcel_Report/Parcel_Report/MapServer/1",
+      "san-benito": "https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/Open_Data_Parcels/FeatureServer/0"
+    },
+    "method": "Public county address points strictly inside one final-plan trustee area. Cabrillo additionally requires the same area in current county election GIS. San Benito uses interior points of parcels wholly within one matching area; no owner or voter data.",
+    "acceptedCount": 113228,
+    "byDistrict": {
+      "6": 19017,
+      "3": 20270,
+      "7": 11640,
+      "1": 17617,
+      "4": 13744,
+      "2": 18138,
+      "5": 12802
+    },
+    "bySource": {
+      "sc": 109886,
+      "san-benito": 376,
+      "monterey": 2966
+    },
+    "exclusions": {
+      "invalidLabel": 824,
+      "rpCountyAssignmentDisagreement": 25,
+      "parcelCrossesBoundary": 18,
+      "deduplicated": 2932,
+      "conflictingDuplicate": 668
+    },
+    "sha256": "7a17e6800d9cbf9fd64ea808bf372fad86865aa5b0e5a6b1cbcb8d69c4fd4e0d",
+    "samples": [
+      {
+        "label": "129 Johns Pl",
+        "city": "Ben Lommond",
+        "zip": "95005",
+        "lon": -122.0859382,
+        "lat": 37.0812043,
+        "district": "1",
+        "source": "sc",
+        "id": "582f61ac399103eae1fd"
+      },
+      {
+        "label": "727 Frederick St",
+        "city": "Frederick",
+        "zip": "95062",
+        "lon": -122.0048964,
+        "lat": 36.9808927,
+        "district": "2",
+        "source": "sc",
+        "id": "c03f6dd6e8db7b70e1cb"
+      },
+      {
+        "label": "119 New Brighton Rd",
+        "city": "Aptos",
+        "zip": "95003",
+        "lon": -121.9311391,
+        "lat": 36.9796163,
+        "district": "3",
+        "source": "sc",
+        "id": "02f490fde1c6abf4cb9d"
+      },
+      {
+        "label": "10 Southwest Dr",
+        "city": "Bonny Doon",
+        "zip": "95060",
+        "lon": -122.1467267,
+        "lat": 37.0594448,
+        "district": "4",
+        "source": "sc",
+        "id": "dca49c2aa05ab703f617"
+      },
+      {
+        "label": "1 Carey Ave",
+        "city": "Freedom",
+        "zip": "95019",
+        "lon": -121.7721785,
+        "lat": 36.9321151,
+        "district": "5",
+        "source": "sc",
+        "id": "07e64f17546db94b005f"
+      },
+      {
+        "label": "1 Eugenia Ave",
+        "city": "Aptos",
+        "zip": "95003",
+        "lon": -121.8705722,
+        "lat": 36.9724476,
+        "district": "6",
+        "source": "sc",
+        "id": "5c064a92131411a34413"
+      },
+      {
+        "label": "1 Arriba Dr",
+        "city": "Aromas",
+        "zip": "95004",
+        "lon": -121.6285215,
+        "lat": 36.8869435,
+        "district": "7",
+        "source": "san-benito",
+        "id": "da37d8210dd9b1883cf0"
+      }
+    ],
+    "crossCountyOrIslandSamples": [
+      {
+        "label": "100 Carneros Road",
+        "city": "Aromas",
+        "zip": "95004",
+        "lon": -121.6469259,
+        "lat": 36.8684211,
+        "district": "7",
+        "source": "monterey",
+        "id": "7f76c4b53babfd56bc41"
+      },
+      {
+        "label": "1 Arriba Dr",
+        "city": "Aromas",
+        "zip": "95004",
+        "lon": -121.6285215,
+        "lat": 36.8869435,
+        "district": "7",
+        "source": "san-benito",
+        "id": "da37d8210dd9b1883cf0"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "1350 Green Hills Rd Unit 10",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0109862,
+      "lat": 37.0477188,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "560 Old Hazel Dell Rd",
+      "city": "Watsonville",
+      "zip": "",
+      "lon": -121.7461135,
+      "lat": 37.0057437,
+      "district": "6",
+      "source": "sc"
+    },
+    {
+      "label": "185 Rogers Rd",
+      "city": "Santa Cruz",
+      "zip": "95060",
+      "lon": -121.9589577,
+      "lat": 37.0704682,
+      "district": "3",
+      "source": "sc"
+    },
+    {
+      "label": "433 Spreading Oak Dr",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0367482,
+      "lat": 37.0300967,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "1350 Green Hills Rd Unit 18",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0112421,
+      "lat": 37.0477299,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "433 Spreading Oak Dr",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0367482,
+      "lat": 37.0300967,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "374 Old Hazel Dell Rd",
+      "city": "Watsonville",
+      "zip": "95076",
+      "lon": -121.7436114,
+      "lat": 37.0034597,
+      "district": "6",
+      "source": "sc"
+    },
+    {
+      "label": "522 Old Hazel Dell Unit X",
+      "city": "Watsonville",
+      "zip": "",
+      "lon": -121.7451641,
+      "lat": 37.0048471,
+      "district": "6",
+      "source": "sc"
+    },
+    {
+      "label": "149 Viking Ct",
+      "city": "Soquel",
+      "zip": "95073",
+      "lon": -121.9351859,
+      "lat": 36.9944876,
+      "district": "3",
+      "source": "sc"
+    },
+    {
+      "label": "80 Braemoor Dr",
+      "city": "Santa Cruz",
+      "zip": "95060",
+      "lon": -122.1462055,
+      "lat": 37.1139484,
+      "district": "1",
+      "source": "sc"
+    },
+    {
+      "label": "290 Mcgivern Way",
+      "city": "Santa Cruz",
+      "zip": "95060",
+      "lon": -122.1141154,
+      "lat": 37.0570208,
+      "district": "4",
+      "source": "sc"
+    },
+    {
+      "label": "290 Old Hazel Dell Rd",
+      "city": "Watsonville",
+      "zip": "95076",
+      "lon": -121.7414549,
+      "lat": 37.002278,
+      "district": "6",
+      "source": "sc"
+    },
+    {
+      "label": "144 Viking Ct",
+      "city": "Soquel",
+      "zip": "95073",
+      "lon": -121.9355898,
+      "lat": 36.9932242,
+      "district": "3",
+      "source": "sc"
+    },
+    {
+      "label": "2067 Green Valley Rd",
+      "city": "Watsonville",
+      "zip": "95076",
+      "lon": -121.7508582,
+      "lat": 37.0001488,
+      "district": "7",
+      "source": "sc"
+    },
+    {
+      "label": "1350 Green Hills Rd Unit 14",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0111154,
+      "lat": 37.0477243,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "1350 Green Hills Rd Unit 22",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0113688,
+      "lat": 37.0477338,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "800 Brommer St Unit 1",
+      "city": "Santa Cruz",
+      "zip": "95062",
+      "lon": -121.994291,
+      "lat": 36.9696974,
+      "district": "3",
+      "source": "sc"
+    },
+    {
+      "label": "370 Old Hazel Dell Rd",
+      "city": "Watsonville",
+      "zip": "95076",
+      "lon": -121.7436114,
+      "lat": 37.0034597,
+      "district": "6",
+      "source": "sc"
+    },
+    {
+      "label": "14571 Empire Grade",
+      "city": "Santa Cruz",
+      "zip": "95060",
+      "lon": -122.1751231,
+      "lat": 37.1388023,
+      "district": "4",
+      "source": "sc"
+    },
+    {
+      "label": "1350 Green Valley Rd Unit 6",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0108589,
+      "lat": 37.0477147,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "2015 Eureka Canyon Rd",
+      "city": "Watsonville",
+      "zip": "95076",
+      "lon": -121.8090378,
+      "lat": 37.0511342,
+      "district": "7",
+      "source": "sc"
+    },
+    {
+      "label": "200 Mcgivern Way",
+      "city": "Santa Cruz",
+      "zip": "95060",
+      "lon": -122.1140953,
+      "lat": 37.0542433,
+      "district": "4",
+      "source": "sc"
+    },
+    {
+      "label": "1350 Green Valley Rd Unit 2",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0107336,
+      "lat": 37.0477093,
+      "district": "2",
+      "source": "sc"
+    },
+    {
+      "label": "522 Old Hazel Dell",
+      "city": "Watsonville",
+      "zip": "",
+      "lon": -121.7451641,
+      "lat": 37.0048471,
+      "district": "6",
+      "source": "sc"
+    },
+    {
+      "label": "1350 Green Valley Rd",
+      "city": "Scotts Valley",
+      "zip": "95066",
+      "lon": -122.0108589,
+      "lat": 37.0477147,
+      "district": "2",
+      "source": "sc"
+    }
+  ],
+  "assets": [
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/cabrillo-community-college-district.webp",
+      "source": "https://www.cabrillo.edu/governing-board/",
+      "sourceSize": [
+        900,
+        453
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "melinda-newfarmer",
+      "path": "/portraits/cabrillo-community-college-district/melinda-newfarmer.webp",
+      "source": "https://i0.wp.com/www.iskme.org/wp-content/uploads/2025/03/IMG_3689.jpg?resize=1080%2C1080&ssl=1",
+      "sourceSize": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "adam-spickler",
+      "path": "/portraits/cabrillo-community-college-district/adam-spickler.webp",
+      "source": "https://www.cabrillo.edu/images/20261202133139/adam_spickler_bw.jpg?ixlib=js-3.8.0&auto=compress%2Cformat&fit=facearea&q=80&facepad=4&w=500&h=500",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "christina-cuevas",
+      "path": "/portraits/cabrillo-community-college-district/christina-cuevas.webp",
+      "source": "https://www.cabrillo.edu/images/20210412193430/Cuevas_600.png?ixlib=js-3.8.0&auto=compress%2Cformat&fit=facearea&q=80&facepad=4&w=500&h=500",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "ken-wagman",
+      "path": "/portraits/cabrillo-community-college-district/ken-wagman.webp",
+      "source": "https://www.cabrillo.edu/images/20241210113744/Wagman_5x3-BW.jpg?ixlib=js-3.8.0&auto=compress%2Cformat&fit=facearea&q=80&facepad=4&w=500&h=500",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "francisco-estrada",
+      "path": "/portraits/cabrillo-community-college-district/francisco-estrada.webp",
+      "source": "https://www.cabrillo.edu/images/20261201132610/Francisco-headshot-1.jpg?ixlib=js-3.8.0&auto=compress%2Cformat&fit=facearea&q=80&facepad=4&w=500&h=500",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "karen-cogswell",
+      "path": "/portraits/cabrillo-community-college-district/karen-cogswell.webp",
+      "source": "https://www.cabrillo.edu/images/20261201135839/Cogswell_Karen-Nov26bw.jpg?ixlib=js-3.8.0&auto=compress%2Cformat&fit=facearea&q=80&facepad=4&w=500&h=500",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "cabrillo-community-college-district",
+      "id": "steve-trujillo",
+      "path": "/portraits/cabrillo-community-college-district/steve-trujillo.webp",
+      "source": "https://www.cabrillo.edu/images/20210415110010/steve_trujillo.png?ixlib=js-3.8.0&auto=compress%2Cformat&fit=facearea&q=80&facepad=4&w=500&h=500",
+      "sourceSize": [
+        500,
+        500
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Confirm district email addresses for incoming Melinda Newfarmer and Karen Cogswell. Newfarmer’s employer portrait is interim pending approval.",
+    "Confirm the RP final-plan/current county GIS edge differences with the board office. Addresses with differing assignments between the two maps are omitted from suggestions.",
+    "Area 7 spans Santa Cruz, Monterey and San Benito counties. Retain the complete geometry; San Benito parcel-based locations need agency confirmation."
+  ],
+  "countyComparison": [
+    {
+      "district": "1",
+      "rpAreaM2": 283228948.3301506,
+      "countyAreaM2": 283277169.6138159,
+      "countyOutsideRpM2": 682269.9915869384,
+      "rpOutsideCountyM2": 634048.7079219491,
+      "countyCoveredPercent": 99.75915108424797
+    },
+    {
+      "district": "2",
+      "rpAreaM2": 70245843.20527539,
+      "countyAreaM2": 69503052.33855899,
+      "countyOutsideRpM2": 272670.19420063973,
+      "rpOutsideCountyM2": 1015461.0609171082,
+      "countyCoveredPercent": 99.60768601518053
+    },
+    {
+      "district": "3",
+      "rpAreaM2": 68581217.84730466,
+      "countyAreaM2": 69188342.3899449,
+      "countyOutsideRpM2": 785045.3791519284,
+      "rpOutsideCountyM2": 177920.8365116787,
+      "countyCoveredPercent": 98.86535021358443
+    },
+    {
+      "district": "4",
+      "rpAreaM2": 268489324.2895188,
+      "countyAreaM2": 269220731.6618423,
+      "countyOutsideRpM2": 1383030.116636004,
+      "rpOutsideCountyM2": 651622.7443123076,
+      "countyCoveredPercent": 99.48628394696861
+    },
+    {
+      "district": "5",
+      "rpAreaM2": 11354404.43465488,
+      "countyAreaM2": 11361836.235512378,
+      "countyOutsideRpM2": 19596.96079227417,
+      "rpOutsideCountyM2": 12165.15993475807,
+      "countyCoveredPercent": 99.82751942215975
+    },
+    {
+      "district": "6",
+      "rpAreaM2": 182679874.91213244,
+      "countyAreaM2": 182158268.49360538,
+      "countyOutsideRpM2": 589218.8635951439,
+      "rpOutsideCountyM2": 1110825.2821223855,
+      "countyCoveredPercent": 99.67653465941042
+    },
+    {
+      "district": "7",
+      "rpAreaM2": 282255777.0198942,
+      "countyAreaM2": 282889611.6408849,
+      "countyOutsideRpM2": 1142878.5771773204,
+      "rpOutsideCountyM2": 509043.95618896076,
+      "countyCoveredPercent": 99.5959983929602
+    }
+  ],
+  "portraitCredit": "Six district-published portraits and Melinda Newfarmer’s employer portrait from ISKME."
+}

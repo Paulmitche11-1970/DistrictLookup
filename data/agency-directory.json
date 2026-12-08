@@ -925,5 +925,32 @@
     "status": "in-progress",
     "website": "https://www.bousd.us",
     "logo": "/branding/agencies/brea-olinda-unified-school-district.webp"
+  },
+  {
+    "id": "compton-community-college-district",
+    "name": "Compton Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.compton.edu",
+    "logo": "/branding/agencies/compton-community-college-district.webp"
+  },
+  {
+    "id": "long-beach-community-college-district",
+    "name": "Long Beach Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lbcc.edu",
+    "logo": "/branding/agencies/long-beach-community-college-district.webp"
+  },
+  {
+    "id": "cabrillo-community-college-district",
+    "name": "Cabrillo Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cabrillo.edu",
+    "logo": "/branding/agencies/cabrillo-community-college-district.webp"
   }
 ]

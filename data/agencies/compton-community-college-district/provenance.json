@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-12-07",
+  "rosterSource": "https://www.compton.edu/district/board-of-trustees/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Certified Los Angeles County results confirm Andres Ramos (1), Juanita Doplemore (4) and Sharon R. Whitaker (5) through 2030. Nicole J. Jones won the short term for Area 2 ending December 2028, not a new four-year term. Sonia Lopez (3) continues through 2028.",
+  "profileSources": [
+    {
+      "name": "Andres Ramos",
+      "url": "https://www.compton.edu/district/board-of-trustees/"
+    },
+    {
+      "name": "Dr. Nicole J. Jones",
+      "url": "https://www.compton.edu/district/board-of-trustees/"
+    },
+    {
+      "name": "Sonia Lopez",
+      "url": "https://www.compton.edu/district/board-of-trustees/"
+    },
+    {
+      "name": "Juanita Doplemore",
+      "url": "https://www.compton.edu/district/board-of-trustees/"
+    },
+    {
+      "name": "Sharon R. Whitaker",
+      "url": "https://www.lavote.gov/Apps/CandidateList/Index?id=4348"
+    }
+  ],
+  "contactSource": "https://www.compton.edu/community/community-relations/",
+  "supplementalRosterSources": [
+    "https://www.compton.edu/district/board-of-trustees/elections.aspx",
+    "https://www.lavote.gov/Apps/CandidateList/Index?id=4348"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "Compton CCD/Compton Final Shape (2)/Compton Final Shape.zip :: Compton Final Shape.shp",
+  "agencyComparisonSource": "https://www.compton.edu/district/board-of-trustees/docs/CCCD-2022-Trustee-Areas-Map.pdf",
+  "boundaryPage": "https://www.compton.edu/district/board-of-trustees/",
+  "boundaryReview": "The district approved Resolution 02-28-2022A retaining existing boundaries. Visual comparison with its currently published February 2022 map confirms the RP final geography and nonalphabetical area-number crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2. Coordinates are unchanged.",
+  "topology": {
+    "overlaps": [],
+    "method": "Preserve final RP geometry without simplification or clipping; district identifiers checked against official sources."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-07",
+    "sources": {
+      "la": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+    },
+    "method": "Public county address points strictly inside one final-plan trustee area. Cabrillo additionally requires the same area in current county election GIS. San Benito uses interior points of parcels wholly within one matching area; no owner or voter data.",
+    "acceptedCount": 58632,
+    "byDistrict": {
+      "4": 10762,
+      "5": 14629,
+      "1": 9881,
+      "2": 13924,
+      "3": 9436
+    },
+    "bySource": {
+      "la": 58632
+    },
+    "exclusions": {
+      "invalidLabel": 572,
+      "deduplicated": 300,
+      "conflictingDuplicate": 180
+    },
+    "sha256": "ec80de3e5914b568e10c5843fb4980dd68414af99a8706c61e069b13ab66269f",
+    "samples": [
+      {
+        "label": "10 Edgemont Wy",
+        "city": "Compton",
+        "zip": "90221",
+        "lon": -118.2023727,
+        "lat": 33.9044149,
+        "district": "1",
+        "source": "la",
+        "id": "2127af72074a05eb1317"
+      },
+      {
+        "label": "1000 E 150Th St",
+        "city": "Compton",
+        "zip": "90220",
+        "lon": -118.2582687,
+        "lat": 33.8963639,
+        "district": "2",
+        "source": "la",
+        "id": "a620daa0fa386137be69"
+      },
+      {
+        "label": "12800 Paramount Blvd",
+        "city": "Downey",
+        "zip": "90242",
+        "lon": -118.1539443,
+        "lat": 33.9209525,
+        "district": "3",
+        "source": "la",
+        "id": "9bbbaa741b447525b8e3"
+      },
+      {
+        "label": "15311 Castana Ave",
+        "city": "Bellflower",
+        "zip": "90706",
+        "lon": -118.1453546,
+        "lat": 33.8941501,
+        "district": "4",
+        "source": "la",
+        "id": "f0952192992c77d44c45"
+      },
+      {
+        "label": "1000 E Victoria St",
+        "city": "Carson",
+        "zip": "90747",
+        "lon": -118.255761,
+        "lat": 33.8638833,
+        "district": "5",
+        "source": "la",
+        "id": "c079789dd848f1201d6b"
+      }
+    ],
+    "crossCountyOrIslandSamples": []
+  },
+  "addressDisagreements": [],
+  "assets": [
+    {
+      "agency": "compton-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/compton-community-college-district.webp",
+      "source": "https://www.compton.edu/_resources/images/logo.png",
+      "sourceSize": [
+        160,
+        213
+      ]
+    },
+    {
+      "agency": "compton-community-college-district",
+      "id": "andres-ramos",
+      "path": "/portraits/compton-community-college-district/andres-ramos.webp",
+      "source": "https://www.compton.edu/district/board-of-trustees/images/Ramos_Andres.jpg",
+      "sourceSize": [
+        288,
+        360
+      ]
+    },
+    {
+      "agency": "compton-community-college-district",
+      "id": "nicole-jones",
+      "path": "/portraits/compton-community-college-district/nicole-jones.webp",
+      "source": "https://www.compton.edu/district/board-of-trustees/images/jones_nciole-j_May-2026_2.jpg",
+      "sourceSize": [
+        1080,
+        1359
+      ]
+    },
+    {
+      "agency": "compton-community-college-district",
+      "id": "sonia-lopez",
+      "path": "/portraits/compton-community-college-district/sonia-lopez.webp",
+      "source": "https://www.compton.edu/district/board-of-trustees/images/Lopez_Sonia.jpg",
+      "sourceSize": [
+        288,
+        360
+      ]
+    },
+    {
+      "agency": "compton-community-college-district",
+      "id": "juanita-doplemore",
+      "path": "/portraits/compton-community-college-district/juanita-doplemore.webp",
+      "source": "https://www.compton.edu/district/board-of-trustees/images/juanita-doplemore.jpg",
+      "sourceSize": [
+        1365,
+        1364
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
+    "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
+    "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+  ],
+  "adoptionResolution": "https://www.compton.edu/about/accreditation/2024-self-eval/Standard4C/IVC9-08.pdf",
+  "portraitCredit": "Four district-published portraits. Incoming Sharon R. Whitaker’s portrait is pending."
+}

@@ -3790,6 +3790,120 @@
         "Check four layouts, editor, biographies and share link"
       ],
       "existingBoundaryPreserved": true
+    },
+    {
+      "id": "compton-community-college-district",
+      "name": "Compton Community College District",
+      "category": "Community colleges",
+      "sourceFile": "Compton CCD/Compton Final Shape (2)/Compton Final Shape.zip :: Compton Final Shape.shp",
+      "sourceUrl": "https://www.compton.edu/district/board-of-trustees/docs/CCCD-2022-Trustee-Areas-Map.pdf",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4019",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/compton-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Compton CCD/Compton Final Shape (2)/Compton Final Shape.zip :: Compton Final Shape.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
+        "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
+        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Obtain an approved portrait and expanded biography for incoming Sharon R. Whitaker.",
+        "Confirm official emails for Nicole Jones and Sharon Whitaker. The district’s Jones link points to a former trustee’s email and is intentionally omitted.",
+        "The RP final file uses COMPA–COMPE codes. Official-map crosswalk: COMPA=4, COMPB=3, COMPC=1, COMPD=5, COMPE=2."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "long-beach-community-college-district",
+      "name": "Long Beach Community College District",
+      "category": "Community colleges",
+      "sourceFile": "Long Beach City College/Final Submissions Folder/Long Beach CCD Final Plan - D5.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Long-Beach-CCD-D5-Adopted.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:3857",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/long-beach-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Long Beach City College/Final Submissions Folder/Long Beach CCD Final Plan - D5.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
+        "Catalina Island remains included in Area 4. The map and address index must retain the island."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
+        "Catalina Island remains included in Area 4. The map and address index must retain the island."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "cabrillo-community-college-district",
+      "name": "Cabrillo Community College District",
+      "category": "Community colleges",
+      "sourceFile": "Cabrillo CCD/Final Plan/Cabrillo CCD Plan A Final Shape.shp",
+      "sourceUrl": "https://sccgis.santacruzcountyca.gov/server/rest/services/elections/MapServer/14",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/cabrillo-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Cabrillo CCD/Final Plan/Cabrillo CCD Plan A Final Shape.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-07",
+      "warnings": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Confirm district email addresses for incoming Melinda Newfarmer and Karen Cogswell. Newfarmer’s employer portrait is interim pending approval.",
+        "Confirm the RP final-plan/current county GIS edge differences with the board office. Addresses with differing assignments between the two maps are omitted from suggestions.",
+        "Area 7 spans Santa Cruz, Monterey and San Benito counties. Retain the complete geometry; San Benito parcel-based locations need agency confirmation."
+      ],
+      "nextSteps": [
+        "Obtain agency approval of the layout, content and portraits before public launch.",
+        "Confirm annual board officer titles after the December organizational meeting.",
+        "Confirm district email addresses for incoming Melinda Newfarmer and Karen Cogswell. Newfarmer’s employer portrait is interim pending approval.",
+        "Confirm the RP final-plan/current county GIS edge differences with the board office. Addresses with differing assignments between the two maps are omitted from suggestions.",
+        "Area 7 spans Santa Cruz, Monterey and San Benito counties. Retain the complete geometry; San Benito parcel-based locations need agency confirmation."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

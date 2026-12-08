@@ -68,6 +68,9 @@ const prefixes: Record<string, string> = {
   'brea-olinda-unified-school-district': 'BOUSD',
 
 
+  'compton-community-college-district': 'COMPTON',
+  'long-beach-community-college-district': 'LBCCD',
+  'cabrillo-community-college-district': 'CABRILLO',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

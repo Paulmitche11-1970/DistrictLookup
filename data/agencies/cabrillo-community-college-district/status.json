@@ -1,0 +1,30 @@
+{
+  "slug": "cabrillo-community-college-district",
+  "checkedAt": "2026-12-07",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming trustees for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 113228,
+  "pending": [
+    "Obtain agency approval of the layout, content and portraits before public launch.",
+    "Confirm annual board officer titles after the December organizational meeting.",
+    "Confirm district email addresses for incoming Melinda Newfarmer and Karen Cogswell. Newfarmer’s employer portrait is interim pending approval.",
+    "Confirm the RP final-plan/current county GIS edge differences with the board office. Addresses with differing assignments between the two maps are omitted from suggestions.",
+    "Area 7 spans Santa Cruz, Monterey and San Benito counties. Retain the complete geometry; San Benito parcel-based locations need agency confirmation."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
