@@ -502,5 +502,9 @@
   "new-haven-unified-school-district": {
     "ratio": 0.8002,
     "imageCount": 5
+  },
+  "hayward-area-recreation-and-park-district": {
+    "ratio": 0.80023,
+    "imageCount": 5
   }
 }

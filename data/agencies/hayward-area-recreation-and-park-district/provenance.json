@@ -1,0 +1,589 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.haywardrec.org/268/Board-of-Directors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified 2026 results renew Lamnin in Area 2 and Hodges in Area 4. Hatcher, Rosen and Andrade remain at large through 2028. The live agency board and individual profiles checked December 8 now show Hatcher as President, Rosen as Vice President and Hodges as Secretary; use these updated roles rather than stale search-engine excerpts.",
+  "profileSources": [
+    {
+      "name": "Sara Lamnin",
+      "url": "https://www.haywardrec.org/m/directory/employee?eid=106"
+    },
+    {
+      "name": "Paul W. Hodges Jr.",
+      "url": "https://www.haywardrec.org/m/directory/employee?eid=46"
+    },
+    {
+      "name": "Rick Hatcher",
+      "url": "https://www.haywardrec.org/m/directory/employee?eid=49"
+    },
+    {
+      "name": "Peter Rosen",
+      "url": "https://www.haywardrec.org/m/directory/employee?eid=47"
+    },
+    {
+      "name": "Louis M. Andrade",
+      "url": "https://www.haywardrec.org/m/directory/employee?eid=45"
+    }
+  ],
+  "contactSource": "https://www.haywardrec.org/2029/Communications",
+  "supplementalRosterSources": [
+    "https://alamedacountyca.gov/rov_app/electedofficials",
+    "https://www.haywardrec.org/2029/Communications"
+  ],
+  "electionSource": "https://alamedacountyca.gov/rovresults/260/index.htm",
+  "selectedBoundarySource": "Hayward Parks & Rec/FINAL MATERIALS/HARD Final Materials for County/FINAL MAP shapefile/HARD Final Map.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2024/10/HARD-Final-Map-1.html",
+  "boundaryPage": "https://haywardrec.org/2059/District-Election",
+  "boundaryReview": "Final county-submission shapefile matches the October 2024 final web map at greater than 99.999999% per area. The older August Draft D2 link has superseded numbering (1/2 and 4/5 swapped) and is not used. September 16, 2024 transition and 2026/2028 sequencing are confirmed by the agency. Current county election GIS preserves the final numbering but includes perimeter refinements. Retain the adopted RP final map; 99,993 accepted county address points agree between both maps, with 35 conflicting source records withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "acceptedCount": 99993,
+    "byDistrict": {
+      "5": 20090,
+      "4": 21125,
+      "2": 22471,
+      "3": 15855,
+      "1": 20452
+    },
+    "sourceRecordCount": 195003,
+    "source": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0",
+    "exclusions": {
+      "invalidLabel": 3,
+      "deduplicated": 33,
+      "conflictingDuplicate": 2
+    },
+    "sourceDisagreements": 35,
+    "samples": [
+      {
+        "id": "hayward-area-recreation-and-park-district-107455",
+        "label": "10 W Tennyson Rd",
+        "city": "Hayward",
+        "zip": "94544",
+        "lon": -122.06319155765532,
+        "lat": 37.63382403381215,
+        "district": "1"
+      },
+      {
+        "id": "hayward-area-recreation-and-park-district-20547",
+        "label": "22400 Rockaway Ln 101-31",
+        "city": "Castro Valley",
+        "zip": "94546",
+        "lon": -122.07753195742382,
+        "lat": 37.67980982247411,
+        "district": "2"
+      },
+      {
+        "id": "hayward-area-recreation-and-park-district-465541",
+        "label": "10 Leighty Ct",
+        "city": "Hayward",
+        "zip": "94541",
+        "lon": -122.11170964789731,
+        "lat": 37.677184945859054,
+        "district": "3"
+      },
+      {
+        "id": "hayward-area-recreation-and-park-district-239809",
+        "label": "1981 Wingate Way",
+        "city": "Castro Valley",
+        "zip": "94541",
+        "lon": -122.06470567704986,
+        "lat": 37.684732088012545,
+        "district": "4"
+      },
+      {
+        "id": "hayward-area-recreation-and-park-district-495721",
+        "label": "10014 Shadow Creek Cir",
+        "city": "Castro Valley",
+        "zip": "94552",
+        "lon": -122.04708711909541,
+        "lat": 37.70056814438644,
+        "district": "5"
+      }
+    ],
+    "sha256": "09cd30ee7111e694ffcc0208a2e776a04e3afccbeada2682695c9ffbda95fede"
+  },
+  "addressDisagreements": [
+    {
+      "id": "hayward-area-recreation-and-park-district-4005",
+      "label": "708 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09335948670413,
+      "lat": 37.67639274369081,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-9960",
+      "label": "22581 7Th St 1-6",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.07122909531942,
+      "lat": 37.681233894298884,
+      "district": "5",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-14081",
+      "label": "15691 Hesperian Blvd",
+      "city": "San Leandro",
+      "zip": "94579",
+      "lon": -122.13039445309342,
+      "lat": 37.68485350856448,
+      "district": "3",
+      "countyDistrict": "0"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-33407",
+      "label": "34151 Palomares Rd",
+      "city": "Castro Valley",
+      "zip": "94552",
+      "lon": -121.96040606143661,
+      "lat": 37.63566633424334,
+      "district": "4",
+      "countyDistrict": "0"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-34859",
+      "label": "726 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09317574080434,
+      "lat": 37.676626619266976,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-40111",
+      "label": "2481 Grove Way",
+      "city": "Hayward",
+      "zip": "94546",
+      "lon": -122.07091644387131,
+      "lat": 37.683645796931955,
+      "district": "2",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-87536",
+      "label": "995 Glad Tidings Way Apt 10",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07478441341493,
+      "lat": 37.63347274755297,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-95084",
+      "label": "761 Shepherd Ave Apt 2",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07607836651313,
+      "lat": 37.636690645552704,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-109998",
+      "label": "24920 Whitman St",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07509221935041,
+      "lat": 37.656835534464626,
+      "district": "4",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-126415",
+      "label": "6012 Grassland Dr",
+      "city": "Castro Valley",
+      "zip": "94552",
+      "lon": -122.03215199687959,
+      "lat": 37.702053015950646,
+      "district": "5",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-152163",
+      "label": "713 Pardee Ct",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07651770826406,
+      "lat": 37.63748349979324,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-160863",
+      "label": "995 Glad Tidings Way Apt 9",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07485631367196,
+      "lat": 37.63364652807904,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-208729",
+      "label": "750 Schafer Rd Apt 14",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07786276472214,
+      "lat": 37.63986882998724,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-261103",
+      "label": "718 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09330594441823,
+      "lat": 37.67653874839571,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-267007",
+      "label": "22422 Rockaway Ln",
+      "city": "Castro Valley",
+      "zip": "94546",
+      "lon": -122.07703685544654,
+      "lat": 37.679311054838735,
+      "district": "5",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-289944",
+      "label": "761 Shepherd Ave Apt 1",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07605287142705,
+      "lat": 37.636691911088406,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-310720",
+      "label": "697 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09340201025472,
+      "lat": 37.67586635990751,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-325415",
+      "label": "518 Simon St",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09380123144845,
+      "lat": 37.674983697812586,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-333932",
+      "label": "6004 Grassland Dr",
+      "city": "Castro Valley",
+      "zip": "94552",
+      "lon": -122.03227938337677,
+      "lat": 37.70208720081379,
+      "district": "5",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-349942",
+      "label": "761 Shepherd Ave Apt 3",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07610386070087,
+      "lat": 37.63668938072836,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-359414",
+      "label": "677 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09360650364431,
+      "lat": 37.675661407613894,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-390462",
+      "label": "750 Schafer Rd Apt 13",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.0778322938677,
+      "lat": 37.63981389426695,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-398092",
+      "label": "750 Schafer Rd Apt 16",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07796064246052,
+      "lat": 37.64004683729064,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-403047",
+      "label": "683 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09347919260561,
+      "lat": 37.675759229266546,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-406042",
+      "label": "706 Sunset Blvd",
+      "city": "Hayward",
+      "zip": "94541",
+      "lon": -122.09343705443229,
+      "lat": 37.6764554384462,
+      "district": "3",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-410538",
+      "label": "722 Pardee Ct",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07615136451142,
+      "lat": 37.63686107367678,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-418722",
+      "label": "26881 Tyrrell Ave",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07707338813252,
+      "lat": 37.63850315653766,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-419178",
+      "label": "720 Pardee Ct 1-8",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07620591380872,
+      "lat": 37.637006897911334,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-459901",
+      "label": "750 Schafer Rd Apt 15",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07793091002127,
+      "lat": 37.6399928051078,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-479161",
+      "label": "761 Shepherd Ave",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07608226340483,
+      "lat": 37.63661792025262,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-488626",
+      "label": "711 Pardee Ct Apt 13",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07645803677299,
+      "lat": 37.63738415730162,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-491331",
+      "label": "1001 Glad Tidings Way Apt 7",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07470050268256,
+      "lat": 37.63316187049506,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-505461",
+      "label": "25 Industrial Pkwy",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.05217399917335,
+      "lat": 37.625173256574534,
+      "district": "0",
+      "countyDistrict": "1"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-555679",
+      "label": "761 Shepherd Ave Apt 4",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07612935578697,
+      "lat": 37.636688115192634,
+      "district": "1",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district-570512",
+      "label": "1001 Glad Tidings Way Apt 6",
+      "city": "Hayward",
+      "zip": "94544",
+      "lon": -122.07476895071396,
+      "lat": 37.633347402766056,
+      "district": "1",
+      "countyDistrict": "4"
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "RP county-submission HARD Final Map.shp",
+    "finalWebMap": "https://redistrictingpartners.com/wp-content/uploads/2024/10/HARD-Final-Map-1.html",
+    "supersededDraft": "https://redistrictingpartners.com/wp-content/uploads/2024/08/Draft-D2.html",
+    "comparison": [
+      {
+        "district": "1",
+        "countyIoU": 0.8981961081793886,
+        "countyHausdorff": 1042.8066038019117,
+        "agencyPublishedIoU": 1.9184120641409303e-14,
+        "agencyPublishedHausdorffMetres": 9095.4844610461,
+        "finalPublishedIoU": 0.9999999999996049,
+        "finalPublishedHausdorffMetres": 2.8916966049871923e-09
+      },
+      {
+        "district": "2",
+        "countyIoU": 0.9904026969468332,
+        "countyHausdorff": 49.3703525028721,
+        "agencyPublishedIoU": 2.7579122725033388e-14,
+        "agencyPublishedHausdorffMetres": 9095.484461044018,
+        "finalPublishedIoU": 0.999999999998929,
+        "finalPublishedHausdorffMetres": 2.8916966049871923e-09
+      },
+      {
+        "district": "3",
+        "countyIoU": 0.986461888311866,
+        "countyHausdorff": 303.0441395157976,
+        "agencyPublishedIoU": 0.9999999999991362,
+        "agencyPublishedHausdorffMetres": 2.8916966049871923e-09,
+        "finalPublishedIoU": 0.9999999999991362,
+        "finalPublishedHausdorffMetres": 2.8916966049871923e-09
+      },
+      {
+        "district": "4",
+        "countyIoU": 0.9951417784333226,
+        "countyHausdorff": 712.4956104035975,
+        "agencyPublishedIoU": 1.8391766841248847e-14,
+        "agencyPublishedHausdorffMetres": 11112.644686001539,
+        "finalPublishedIoU": 0.9999999999995333,
+        "finalPublishedHausdorffMetres": 2.8539566956766095e-09
+      },
+      {
+        "district": "5",
+        "countyIoU": 0.981304834790392,
+        "countyHausdorff": 1545.752145637348,
+        "agencyPublishedIoU": 1.2357830864486823e-14,
+        "agencyPublishedHausdorffMetres": 11112.644686000629,
+        "finalPublishedIoU": 0.9999999999997058,
+        "finalPublishedHausdorffMetres": 2.8916966049871923e-09
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "sara-lamnin",
+      "agency": "hayward-area-recreation-and-park-district",
+      "url": "https://www.haywardrec.org/ImageRepository/Document?documentID=9642",
+      "path": "/portraits/hayward-area-recreation-and-park-district/sara-lamnin-20261208.webp",
+      "source": "https://www.haywardrec.org/ImageRepository/Document?documentID=9642",
+      "sourceSize": [
+        1726,
+        2156
+      ]
+    },
+    {
+      "id": "paul-hodges",
+      "agency": "hayward-area-recreation-and-park-district",
+      "url": "https://www.haywardrec.org/ImageRepository/Document?documentID=2535",
+      "path": "/portraits/hayward-area-recreation-and-park-district/paul-hodges-20261208.webp",
+      "source": "https://www.haywardrec.org/ImageRepository/Document?documentID=2535",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "id": "rick-hatcher",
+      "agency": "hayward-area-recreation-and-park-district",
+      "url": "https://www.haywardrec.org/ImageRepository/Document?documentID=2536",
+      "path": "/portraits/hayward-area-recreation-and-park-district/rick-hatcher-20261208.webp",
+      "source": "https://www.haywardrec.org/ImageRepository/Document?documentID=2536",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "id": "peter-rosen",
+      "agency": "hayward-area-recreation-and-park-district",
+      "url": "https://www.haywardrec.org/ImageRepository/Document?documentID=7523",
+      "path": "/portraits/hayward-area-recreation-and-park-district/peter-rosen-20261208.webp",
+      "source": "https://www.haywardrec.org/ImageRepository/Document?documentID=7523",
+      "sourceSize": [
+        240,
+        300
+      ]
+    },
+    {
+      "id": "louis-andrade",
+      "agency": "hayward-area-recreation-and-park-district",
+      "url": "https://www.haywardrec.org/ImageRepository/Document?documentID=10752",
+      "path": "/portraits/hayward-area-recreation-and-park-district/louis-andrade-20261208.webp",
+      "source": "https://www.haywardrec.org/ImageRepository/Document?documentID=10752",
+      "sourceSize": [
+        1733,
+        2600
+      ]
+    },
+    {
+      "id": "logo",
+      "agency": "hayward-area-recreation-and-park-district",
+      "url": "https://www.haywardrec.org/ImageRepository/Document?documentID=8055",
+      "path": "/branding/agencies/hayward-area-recreation-and-park-district-20261208.webp",
+      "source": "https://www.haywardrec.org/ImageRepository/Document?documentID=8055",
+      "sourceSize": [
+        125,
+        162
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm agency approval of the mixed board presentation and the updated leadership titles before public launch.",
+    "Resolve 35 source-disagreement address records and two conflicting duplicate records withheld from search. Final RP map assignments and current county election GIS agree for all 99,993 included addresses.",
+    "Confirm county perimeter refinements relative to the adopted RP final map; full adopted geometry is retained, including its southern and shoreline extent.",
+    "Approve biographies, portrait framing and public contact preferences."
+  ],
+  "portraitCredit": "All five portraits and the logo come from the district’s official website. Shared 4:5 framing preserves source proportions.",
+  "adoptionRecord": "Hayward Parks & Rec/FINAL MATERIALS/HARD Final Materials for County/Board of Directors - Sep 16 2024 - Minutes - Html.pdf"
+}

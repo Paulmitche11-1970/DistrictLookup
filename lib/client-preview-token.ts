@@ -131,6 +131,7 @@ const prefixes: Record<string, string> = {
   'san-bernardino-community-college-district': 'SBCCD',
   'inland-empire-utilities-agency': 'IEUA',
   'new-haven-unified-school-district': 'NHUSD',
+  'hayward-area-recreation-and-park-district': 'HARD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

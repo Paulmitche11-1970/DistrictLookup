@@ -2827,5 +2827,28 @@
     "previewDirectory": "/design-previews/new-haven-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "hayward-area-recreation-and-park-district",
+    "name": "Hayward Area Recreation and Park District",
+    "shortName": "Hayward Area Recreation & Park",
+    "kind": "special",
+    "districtLabel": "Area",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/hayward-area-recreation-and-park-district",
+    "bounds": [
+      -122.177289,
+      37.549646,
+      -121.921022,
+      37.810083
+    ],
+    "logo": "/branding/agencies/hayward-area-recreation-and-park-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 W Tennyson Rd",
+    "addressNote": "Search addresses within Hayward Area Recreation & Park boundaries.",
+    "previewDirectory": "/design-previews/hayward-area-recreation-and-park-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

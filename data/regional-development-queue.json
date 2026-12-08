@@ -5528,6 +5528,42 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "hayward-area-recreation-and-park-district",
+      "name": "Hayward Area Recreation and Park District",
+      "category": "Special districts",
+      "sourceFile": "Hayward Parks & Rec/FINAL MATERIALS/HARD Final Materials for County/FINAL MAP shapefile/HARD Final Map.shp",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2024/10/HARD-Final-Map-1.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/hayward-area-recreation-and-park-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Hayward Parks & Rec/FINAL MATERIALS/HARD Final Materials for County/FINAL MAP shapefile/HARD Final Map.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm agency approval of the mixed board presentation and the updated leadership titles before public launch.",
+        "Resolve 35 source-disagreement address records and two conflicting duplicate records withheld from search. Final RP map assignments and current county election GIS agree for all 99,993 included addresses.",
+        "Confirm county perimeter refinements relative to the adopted RP final map; full adopted geometry is retained, including its southern and shoreline extent.",
+        "Approve biographies, portrait framing and public contact preferences."
+      ],
+      "nextSteps": [
+        "Confirm agency approval of the mixed board presentation and the updated leadership titles before public launch.",
+        "Resolve 35 source-disagreement address records and two conflicting duplicate records withheld from search. Final RP map assignments and current county election GIS agree for all 99,993 included addresses.",
+        "Confirm county perimeter refinements relative to the adopted RP final map; full adopted geometry is retained, including its southern and shoreline extent.",
+        "Approve biographies, portrait framing and public contact preferences."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

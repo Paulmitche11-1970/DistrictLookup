@@ -1384,5 +1384,14 @@
     "status": "in-progress",
     "website": "https://mynhusd.org/",
     "logo": "/branding/agencies/new-haven-unified-school-district-20261208.webp"
+  },
+  {
+    "id": "hayward-area-recreation-and-park-district",
+    "name": "Hayward Area Recreation and Park District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.haywardrec.org/",
+    "logo": "/branding/agencies/hayward-area-recreation-and-park-district-20261208.webp"
   }
 ]

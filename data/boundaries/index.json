@@ -2472,7 +2472,7 @@
       "mapAvailable": true,
       "source": "Hayward Parks & Rec/FINAL MATERIALS/HARD Final Materials for County/FINAL MAP shapefile/HARD Final Map.shp",
       "shapefile": "HARD Final Map.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Final county-submission shapefile matches the October 2024 final web map at greater than 99.999999% per area. The older August Draft D2 link has superseded numbering (1/2 and 4/5 swapped) and is not used. September 16, 2024 transition and 2026/2028 sequencing are confirmed by the agency. Current county election GIS preserves the final numbering but includes perimeter refinements. Retain the adopted RP final map; 99,993 accepted county address points agree between both maps, with 35 conflicting source records withheld.",
       "districts": [
         "1",
         "2",
@@ -2484,10 +2484,13 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm agency approval of the mixed board presentation and the updated leadership titles before public launch.",
+        "Resolve 35 source-disagreement address records and two conflicting duplicate records withheld from search. Final RP map assignments and current county election GIS agree for all 99,993 included addresses.",
+        "Confirm county perimeter refinements relative to the adopted RP final map; full adopted geometry is retained, including its southern and shoreline extent.",
+        "Approve biographies, portrait framing and public contact preferences."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.167289,
@@ -2496,11 +2499,11 @@
         37.800083
       ],
       "parts": {
-        "2": 1,
-        "5": 1,
-        "3": 1,
         "1": 1,
-        "4": 2
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "11c381dd46a1fc71e937166d53424a10c2c46eb9d24d09ebcfcedd9cbbbd8c54",

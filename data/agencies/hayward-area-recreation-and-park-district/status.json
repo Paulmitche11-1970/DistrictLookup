@@ -1,0 +1,29 @@
+{
+  "slug": "hayward-area-recreation-and-park-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 99993,
+  "pending": [
+    "Confirm agency approval of the mixed board presentation and the updated leadership titles before public launch.",
+    "Resolve 35 source-disagreement address records and two conflicting duplicate records withheld from search. Final RP map assignments and current county election GIS agree for all 99,993 included addresses.",
+    "Confirm county perimeter refinements relative to the adopted RP final map; full adopted geometry is retained, including its southern and shoreline extent.",
+    "Approve biographies, portrait framing and public contact preferences."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
