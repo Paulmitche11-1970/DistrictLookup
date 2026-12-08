@@ -2689,5 +2689,28 @@
     "previewDirectory": "/design-previews/monterey",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "ojai",
+    "name": "City of Ojai",
+    "shortName": "Ojai",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/ojai",
+    "bounds": [
+      -119.284569,
+      34.419244,
+      -119.21047999999999,
+      34.480661999999995
+    ],
+    "logo": "/branding/agencies/ojai-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "101 E Aliso St",
+    "addressNote": "Search addresses within Ojai boundaries.",
+    "previewDirectory": "/design-previews/ojai",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

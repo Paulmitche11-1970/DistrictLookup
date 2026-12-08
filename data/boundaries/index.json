@@ -4108,7 +4108,7 @@
       "mapAvailable": true,
       "source": "City of Ojai/Final Plan/City of Ojai Final Plan.shp",
       "shapefile": "City of Ojai Final Plan.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Agency confirms Final Map D adopted March 8, 2022. RP final shapefile matches all four county-published election districts within 1.259 meters, with a consistent datum shift. Every accepted address point agrees in both maps. No topology overlaps or invalid districts. Complete city lies inside Ventura County. Public county reference-address points are used, with distant/ambiguous duplicates withheld.",
       "districts": [
         "1",
         "2",
@@ -4118,9 +4118,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 4,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm Jordan Garst’s preferred official city email and portrait. The preview uses his published campaign portrait and city clerk contact; it does not invent a city email.",
+        "Confirm 2027 mayor pro tempore after the December 8 selection, and approve the public launch date.",
+        "Expand the brief official biographies and review the county reference-address coverage through the editor."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -119.274569,
@@ -4129,10 +4133,10 @@
         34.470662
       ],
       "parts": {
+        "1": 1,
         "2": 1,
         "3": 1,
-        "4": 1,
-        "1": 1
+        "4": 1
       },
       "overlaps": [],
       "mapSha256": "eae1d8c54ec5bd61c0dd43e737c1d7815de574d971a47915fcb05b69ff717496",

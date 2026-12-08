@@ -125,6 +125,7 @@ const prefixes: Record<string, string> = {
   'cosumnes-community-services-district': 'COSUMNES',
   'sacramento-metropolitan-fire-district': 'METROFIRE',
   'monterey': 'MONTEREY',
+  'ojai': 'OJAI',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

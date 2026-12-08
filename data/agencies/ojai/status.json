@@ -1,0 +1,28 @@
+{
+  "slug": "ojai",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 2969,
+  "pending": [
+    "Confirm Jordan Garst’s preferred official city email and portrait. The preview uses his published campaign portrait and city clerk contact; it does not invent a city email.",
+    "Confirm 2027 mayor pro tempore after the December 8 selection, and approve the public launch date.",
+    "Expand the brief official biographies and review the county reference-address coverage through the editor."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

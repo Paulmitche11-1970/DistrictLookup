@@ -1,0 +1,212 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.ojai.ca.gov/267/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming board based on certified Ventura County results included in the December 8 city certification report: Gilman 2492 votes (unopposed), Garst 432 versus Rule 315, Lang 687 versus Steingold 321, Whitman 510 (unopposed). Garst replaces Rule in District 1. Mayor serves two years; Districts 1/2/3 renewed through 2030, Mang continues through 2028. December 8 agenda schedules 2027 mayor-pro-tem selection; 2026 role is not carried forward without confirmation.",
+  "profileSources": [
+    {
+      "name": "Andy Gilman",
+      "url": "https://www.ojai.ca.gov/267/City-Council"
+    },
+    {
+      "name": "Jordan Garst",
+      "url": "https://jordangarst4ojaicouncil2026.com/meet_jordan"
+    },
+    {
+      "name": "Rachel Lang",
+      "url": "https://www.ojai.ca.gov/267/City-Council"
+    },
+    {
+      "name": "Andrew Whitman",
+      "url": "https://www.ojai.ca.gov/267/City-Council"
+    },
+    {
+      "name": "Kim Mang",
+      "url": "https://www.ojai.ca.gov/267/City-Council"
+    }
+  ],
+  "contactSource": "https://www.ojai.ca.gov/m/directory/employee?eid=7",
+  "supplementalRosterSources": [
+    "https://www.ojai.ca.gov/190/Election-Information",
+    "https://ojai.granicus.com/services/legistar/download/pdf/4526940/City_of_Ojai-_Certificate_of_the_County_Clerk.pdf",
+    "https://granicus_production_attachments.s3.amazonaws.com/ojai/36b1c6b226047c8b01752422aa5b1b480.html",
+    "https://jordangarst4ojaicouncil2026.com/"
+  ],
+  "electionSource": "https://ojai.granicus.com/services/legistar/download/pdf/4527026/Administrative_Report_-_November_2026_Election_Results.pdf",
+  "selectedBoundarySource": "City of Ojai/Final Plan/City of Ojai Final Plan.shp",
+  "agencyComparisonSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/12",
+  "boundaryPage": "https://www.ojai.ca.gov/424/Redistricting-2022",
+  "boundaryReview": "Agency confirms Final Map D adopted March 8, 2022. RP final shapefile matches all four county-published election districts within 1.259 meters, with a consistent datum shift. Every accepted address point agrees in both maps. No topology overlaps or invalid districts. Complete city lies inside Ventura County. Public county reference-address points are used, with distant/ambiguous duplicates withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+    "sourceRecords": 7543,
+    "sourceEnvelope": [
+      -119.32,
+      34.42,
+      -119.2,
+      34.49
+    ],
+    "acceptedCount": 2969,
+    "byDistrict": {
+      "4": 834,
+      "3": 743,
+      "2": 764,
+      "1": 628
+    },
+    "pointStatuses": {
+      "Provided": 3002
+    },
+    "exclusions": {
+      "invalidLabel": 8,
+      "deduplicated": 20,
+      "conflictingDuplicate": 5
+    },
+    "sha256": "b14ec2259f097fc814603f30428cad875eed5070569efbce83213a514768f856",
+    "samples": [
+      {
+        "id": "ojai-107618",
+        "label": "101 E Aliso St",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.24695880659456,
+        "lat": 34.44944507299573,
+        "district": "1"
+      },
+      {
+        "id": "ojai-205297",
+        "label": "1001 Ayers Ave",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.23460339702662,
+        "lat": 34.45762747425488,
+        "district": "2"
+      },
+      {
+        "id": "ojai-26190",
+        "label": "1000 N Foothill Rd",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.25597288992834,
+        "lat": 34.45717600227295,
+        "district": "3"
+      },
+      {
+        "id": "ojai-76874",
+        "label": "10 Taormina Ln",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.27063662876681,
+        "lat": 34.43897715837582,
+        "district": "4"
+      }
+    ],
+    "method": "Ventura County publicly published reference address points. Points must fall inside the same district in both RP adopted map and county election GIS. County describes these as compiled reference addresses, not an official addressing certification. Conflicting or distant duplicate addresses excluded. No owner or voter records."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iouPercent": 99.60327197736058,
+      "hausdorffMeters": 1.2582408408112837,
+      "differenceM2": 3014.2006320140977
+    },
+    {
+      "district": "2",
+      "iouPercent": 99.57332792439784,
+      "hausdorffMeters": 1.258174113539126,
+      "differenceM2": 6725.920704598622
+    },
+    {
+      "district": "3",
+      "iouPercent": 99.69653323254933,
+      "hausdorffMeters": 1.2585533905762583,
+      "differenceM2": 11307.879325488859
+    },
+    {
+      "district": "4",
+      "iouPercent": 99.76265823275907,
+      "hausdorffMeters": 1.2585049785515237,
+      "differenceM2": 12521.968096499602
+    }
+  ],
+  "assets": [
+    {
+      "agency": "ojai",
+      "id": "andy-gilman",
+      "path": "/portraits/ojai/andy-gilman-20261208.webp",
+      "source": "https://www.ojai.ca.gov/ImageRepository/Document?documentID=2628",
+      "sourceSize": [
+        2043,
+        2600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "ojai",
+      "id": "andrew-whitman",
+      "path": "/portraits/ojai/andrew-whitman-20261208.webp",
+      "source": "https://www.ojai.ca.gov/ImageRepository/Document?documentID=1801",
+      "sourceSize": [
+        1320,
+        1680
+      ],
+      "crop": null
+    },
+    {
+      "agency": "ojai",
+      "id": "rachel-lang",
+      "path": "/portraits/ojai/rachel-lang-20261208.webp",
+      "source": "https://www.ojai.ca.gov/ImageRepository/Document?documentID=1798",
+      "sourceSize": [
+        1320,
+        1680
+      ],
+      "crop": null
+    },
+    {
+      "agency": "ojai",
+      "id": "kim-mang",
+      "path": "/portraits/ojai/kim-mang-20261208.webp",
+      "source": "https://www.ojai.ca.gov/ImageRepository/Document?documentID=2627",
+      "sourceSize": [
+        2043,
+        2600
+      ],
+      "crop": null
+    },
+    {
+      "agency": "ojai",
+      "id": "logo",
+      "path": "/branding/agencies/ojai-20261208.webp",
+      "source": "https://www.ojai.ca.gov/ImageRepository/Document?documentID=65",
+      "sourceSize": [
+        400,
+        400
+      ],
+      "crop": null
+    },
+    {
+      "agency": "ojai",
+      "id": "jordan-garst",
+      "path": "/portraits/ojai/jordan-garst-20261208.webp",
+      "source": "https://content.campaignpartner.net/images/157030/Jordan_Garst_photo_-_2x3.JPG",
+      "sourceSize": [
+        1164,
+        1500
+      ],
+      "crop": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm Jordan Garst’s preferred official city email and portrait. The preview uses his published campaign portrait and city clerk contact; it does not invent a city email.",
+    "Confirm 2027 mayor pro tempore after the December 8 selection, and approve the public launch date.",
+    "Expand the brief official biographies and review the county reference-address coverage through the editor."
+  ],
+  "portraitCredit": "Four official portraits and city seal from Ojai. Jordan Garst’s portrait comes from his public candidate biography, pending city-approved replacement. Images retain original proportions with a common 4:5 display ratio."
+}

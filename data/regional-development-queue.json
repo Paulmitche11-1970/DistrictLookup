@@ -5315,6 +5315,39 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "ojai",
+      "name": "City of Ojai",
+      "category": "Cities",
+      "sourceFile": "City of Ojai/Final Plan/City of Ojai Final Plan.shp",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/12",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/ojai",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Ojai/Final Plan/City of Ojai Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm Jordan Garst’s preferred official city email and portrait. The preview uses his published campaign portrait and city clerk contact; it does not invent a city email.",
+        "Confirm 2027 mayor pro tempore after the December 8 selection, and approve the public launch date.",
+        "Expand the brief official biographies and review the county reference-address coverage through the editor."
+      ],
+      "nextSteps": [
+        "Confirm Jordan Garst’s preferred official city email and portrait. The preview uses his published campaign portrait and city clerk contact; it does not invent a city email.",
+        "Confirm 2027 mayor pro tempore after the December 8 selection, and approve the public launch date.",
+        "Expand the brief official biographies and review the county reference-address coverage through the editor."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

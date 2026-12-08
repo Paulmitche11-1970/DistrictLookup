@@ -259,13 +259,13 @@
     "officialCount": 5
   },
   {
-    "name": "Ojai",
-    "type": "cities",
-    "website": "https://ojai.ca.gov/",
+    "name": "City of Ojai",
+    "type": "city",
+    "website": "https://www.ojai.ca.gov/",
     "state": "CA",
     "id": "ojai",
-    "status": "beginning-soon",
-    "logo": "",
+    "status": "in-progress",
+    "logo": "/branding/agencies/ojai-20261208.webp",
     "logoSource": "",
     "logoNote": "HTTPError"
   },

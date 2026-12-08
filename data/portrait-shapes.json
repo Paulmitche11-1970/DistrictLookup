@@ -478,5 +478,9 @@
   "monterey": {
     "ratio": 0.66727,
     "imageCount": 4
+  },
+  "ojai": {
+    "ratio": 0.78364,
+    "imageCount": 5
   }
 }
