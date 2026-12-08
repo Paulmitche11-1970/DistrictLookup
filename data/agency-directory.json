@@ -1348,5 +1348,23 @@
     "status": "in-progress",
     "website": "https://metrofire.ca.gov/",
     "logo": "/branding/agencies/sacramento-metropolitan-fire-district-20261208.webp"
+  },
+  {
+    "id": "victor-valley-community-college-district",
+    "name": "Victor Valley Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.vvc.edu/",
+    "logo": "/branding/agencies/victor-valley-community-college-district-20261208.webp"
+  },
+  {
+    "id": "san-bernardino-community-college-district",
+    "name": "San Bernardino Community College District",
+    "type": "college",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://sbccd.edu/",
+    "logo": "/branding/agencies/san-bernardino-community-college-district-20261208.webp"
   }
 ]

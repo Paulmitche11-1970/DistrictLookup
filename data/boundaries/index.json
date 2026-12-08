@@ -1700,9 +1700,9 @@
       "category": "Community colleges",
       "status": "imported",
       "mapAvailable": true,
-      "source": "San Bernardino CCD/2022 Final Map Materials/San Bernardino CCD 2022 Final Map D/SBCCD Final Map Shapefile/SBCCD Final Map from Plan D.shp",
+      "source": "https://redistrictingpartners.com/wp-content/uploads/2022/01/San-Bernardino-CCD-Plan-D.html",
       "shapefile": "SBCCD Final Map from Plan D.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "The district’s currently published Plan D web map matches its official final atlas (each vector district overlaps by more than 99.9998%). This source replaces the RP local final file, which differs at 1325 and 1375 Camino Real; both belong to Area 1 in the agency’s published final atlas. Full Riverside County extent is preserved. No Foundation extent layer used.",
       "districts": [
         "1",
         "2",
@@ -1715,14 +1715,18 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Confirm 2027 board officer titles and the intended public launch date.",
+        "Confirm preferred trustee contact channels; preview uses the verified Chancellor’s Office contact because the agency directory supplies contact forms rather than published individual email addresses.",
+        "Review short biographies, uniform square portrait framing and address coverage."
+      ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -117.559218,
-        33.973576,
-        -116.606539,
+        -117.55921799999997,
+        33.973575999999994,
+        -116.60653899999998,
         34.383369
       ],
       "parts": {
@@ -1735,8 +1739,9 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "1fd421376f50cedfe8a27c48f55d7d51b4bd0d8a3e75634765f566f2b956b785",
-      "compressedBytes": 89490
+      "mapSha256": "84ea6a764e781ca621ae81492259c55283757d76ea1efb284c0213592103ae8d",
+      "compressedBytes": 109198,
+      "previousSource": "San Bernardino CCD/2022 Final Map Materials/San Bernardino CCD 2022 Final Map D/SBCCD Final Map Shapefile/SBCCD Final Map from Plan D.shp"
     },
     {
       "id": "san-joaquin-delta-community-college-district",
@@ -2111,7 +2116,7 @@
       "mapAvailable": true,
       "source": "Victor Valley CCD/2022 Final Submission Folder/Victor Valley Final 2022 Redistricting Map B/Shapefile Final Map B/Victor Valley Final Plan 2022 - Plan B.shp",
       "shapefile": "Victor Valley Final Plan 2022 - Plan B.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final Plan B is verified against the college’s final February 2022 adopted atlas (each vector district overlaps by more than 99.9999%). The college-linked January interactive draft differs at 24 Hesperia addresses; the adopted final atlas confirms all 24 belong to Area 3. Full Los Angeles County extent is preserved. No Foundation extent layer used.",
       "districts": [
         "1",
         "2",
@@ -2122,9 +2127,13 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 6,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Confirm December 16 board officer selections and public launch timing.",
+        "Supply Laura Dvareckas’s preferred college email and approve her Foundation portrait and short introductory biography.",
+        "Review uniform portrait framing and public contact preferences."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -117.695195,

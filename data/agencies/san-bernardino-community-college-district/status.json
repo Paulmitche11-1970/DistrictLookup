@@ -1,0 +1,28 @@
+{
+  "slug": "san-bernardino-community-college-district",
+  "checkedAt": "2026-12-08",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 298602,
+  "pending": [
+    "Confirm 2027 board officer titles and the intended public launch date.",
+    "Confirm preferred trustee contact channels; preview uses the verified Chancellor’s Office contact because the agency directory supplies contact forms rather than published individual email addresses.",
+    "Review short biographies, uniform square portrait framing and address coverage."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

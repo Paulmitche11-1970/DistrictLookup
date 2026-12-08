@@ -5384,6 +5384,76 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "victor-valley-community-college-district",
+      "name": "Victor Valley Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Victor Valley CCD/2022 Final Submission Folder/Victor Valley Final 2022 Redistricting Map B/Shapefile Final Map B/Victor Valley Final Plan 2022 - Plan B.shp",
+      "sourceUrl": "https://www.vvc.edu/sites/default/files/2022-02/Final%20Atlas%20Map%20B.pdf",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/victor-valley-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Victor Valley CCD/2022 Final Submission Folder/Victor Valley Final 2022 Redistricting Map B/Shapefile Final Map B/Victor Valley Final Plan 2022 - Plan B.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm December 16 board officer selections and public launch timing.",
+        "Supply Laura Dvareckas’s preferred college email and approve her Foundation portrait and short introductory biography.",
+        "Review uniform portrait framing and public contact preferences."
+      ],
+      "nextSteps": [
+        "Confirm December 16 board officer selections and public launch timing.",
+        "Supply Laura Dvareckas’s preferred college email and approve her Foundation portrait and short introductory biography.",
+        "Review uniform portrait framing and public contact preferences."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "san-bernardino-community-college-district",
+      "name": "San Bernardino Community College District",
+      "category": "Community college districts",
+      "sourceFile": "https://redistrictingpartners.com/wp-content/uploads/2022/01/San-Bernardino-CCD-Plan-D.html",
+      "sourceUrl": "https://redistrictingpartners.com/wp-content/uploads/2022/01/San-Bernardino-CCD-Plan-D.html",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-bernardino-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://redistrictingpartners.com/wp-content/uploads/2022/01/San-Bernardino-CCD-Plan-D.html",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-08",
+      "warnings": [
+        "Confirm 2027 board officer titles and the intended public launch date.",
+        "Confirm preferred trustee contact channels; preview uses the verified Chancellor’s Office contact because the agency directory supplies contact forms rather than published individual email addresses.",
+        "Review short biographies, uniform square portrait framing and address coverage."
+      ],
+      "nextSteps": [
+        "Confirm 2027 board officer titles and the intended public launch date.",
+        "Confirm preferred trustee contact channels; preview uses the verified Chancellor’s Office contact because the agency directory supplies contact forms rather than published individual email addresses.",
+        "Review short biographies, uniform square portrait framing and address coverage."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

@@ -1,0 +1,401 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://sbccd.edu/about-sbccd/board-of-trustees/index.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The county’s 2026 appointment-in-lieu notice confirms four-year terms for Joseph Williams (Area 2), Nathan D. Gonzales (Area 4), and Stephanie Houston (Area 6). Continuing odd-numbered area members were sworn in December 13, 2024 and serve through 2028. Annual board officer titles require confirmation for 2027.",
+  "profileSources": [
+    {
+      "name": "Frank Reyes",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/frank-reyes.php"
+    },
+    {
+      "name": "Joseph R. Williams",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/joseph-williams.php"
+    },
+    {
+      "name": "John Longville",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/john-longville.php"
+    },
+    {
+      "name": "Dr. Nathan D. Gonzales",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/nathan-gonzales.php"
+    },
+    {
+      "name": "Carlos Aguilera",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/carlos-aguilera.php"
+    },
+    {
+      "name": "Dr. Stephanie Houston",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/dr-stephanie-houston.php"
+    },
+    {
+      "name": "Dr. Cherina Betters",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/dr-cherina-betters.php"
+    }
+  ],
+  "contactSource": "https://sbccd.edu/directory/index.php?search_phrase=CHANCELLOR+-+DISTRICT",
+  "supplementalRosterSources": [
+    "https://sbccd.edu/meetings-and-agendas/board-of-trustees/2025/01-09/2025-01-09_board_book.pdf",
+    "https://sbccd.edu/about-sbccd/committees/chancellors-council/2026-03-09_chancellors_council_constitution.pdf"
+  ],
+  "electionSource": "https://uploads.rov.sbcounty.gov/rov/News/2026/1103/PublicNotice_AppointmentsInLieuSchools.pdf",
+  "selectedBoundarySource": "https://redistrictingpartners.com/wp-content/uploads/2022/01/San-Bernardino-CCD-Plan-D.html",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/01/San-Bernardino-CCD-Plan-D.html",
+  "boundaryPage": "https://sbccd.edu/about-sbccd/board-of-trustees/index.php",
+  "boundaryReview": "The district’s currently published Plan D web map matches its official final atlas (each vector district overlaps by more than 99.9998%). This source replaces the RP local final file, which differs at 1325 and 1375 Camino Real; both belong to Area 1 in the agency’s published final atlas. Full Riverside County extent is preserved. No Foundation extent layer used.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "acceptedCount": 298602,
+    "byDistrict": {
+      "7": 42767,
+      "6": 66266,
+      "1": 33694,
+      "2": 32933,
+      "4": 46996,
+      "5": 41687,
+      "3": 34259
+    },
+    "byCounty": {
+      "San Bernardino": 296094,
+      "Riverside": 2508
+    },
+    "pointStatuses": {
+      "Current": 297942,
+      "Retired": 5312,
+      "Other": 227,
+      "Pending": 621,
+      "Riverside 1": 2137,
+      "Riverside 8": 16,
+      "Riverside 2": 49,
+      "Riverside 4": 128,
+      "Riverside 5": 19,
+      "Riverside 6": 103,
+      "Riverside 3": 41,
+      "Riverside 10": 430,
+      "Riverside 7": 11
+    },
+    "exclusions": {
+      "nonCurrent": 6160,
+      "invalidLabel": 824,
+      "nonStreetAddress": 480,
+      "deduplicated": 722,
+      "conflictingDuplicate": 248
+    },
+    "sourceCounts": {
+      "San Bernardino": 304102,
+      "Riverside": 2934
+    },
+    "sha256": "6dc9408dab8f5757c1806fe387c9000a848bb5838d164b21ae3e47cfdff15750",
+    "samples": [
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-3521",
+        "label": "10001 Larch Ave",
+        "city": "Bloomington",
+        "zip": "92316",
+        "lon": -117.39172780353252,
+        "lat": 34.072208187149556,
+        "district": "1",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-374828",
+        "label": "1001 S Larch Ave",
+        "city": "Bloomington",
+        "zip": "92316",
+        "lon": -117.3918544141042,
+        "lat": 34.08287187015558,
+        "district": "2",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-307304",
+        "label": "1696 W Mill St",
+        "city": "Colton",
+        "zip": "92324",
+        "lon": -117.32469299400533,
+        "lat": 34.092788965712984,
+        "district": "3",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-299990",
+        "label": "11159 Anita St",
+        "city": "Bryn Mawr",
+        "zip": "92318",
+        "lon": -117.2362419680089,
+        "lat": 34.05082167728294,
+        "district": "4",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-1013228",
+        "label": "14757 Ca-138",
+        "city": "Cajon",
+        "zip": "92371",
+        "lon": -117.4790665702038,
+        "lat": 34.312944005504356,
+        "district": "5",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-685731",
+        "label": "1 Barton Flat Tract",
+        "city": "Angelus Oaks",
+        "zip": "92305",
+        "lon": -116.88767555796275,
+        "lat": 34.16684784226308,
+        "district": "6",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "san-bernardino-community-college-district-sanbernardino-493203",
+        "label": "26744 Ca-189",
+        "city": "Agua Fria",
+        "zip": "92317",
+        "lon": -117.21946374561927,
+        "lat": 34.23975086156682,
+        "district": "7",
+        "sourceCounty": "San Bernardino"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "id": "san-bernardino-community-college-district-riverside-849397",
+        "label": "8295 Oak Glen Rd",
+        "city": "Beaumont",
+        "zip": "92223",
+        "lon": -116.99988,
+        "lat": 34.004037,
+        "district": "6",
+        "sourceCounty": "Riverside"
+      }
+    ],
+    "method": "Public county situs address points, limited to full adopted trustee areas across county lines. Addresses use geometry verified against each agency’s published final map atlas: February 2022 final Map B for Victor Valley, and agency-published Plan D for San Bernardino. Older map differences are separately documented. Conflicting and distant duplicates excluded. Riverside supplies its published latitude/longitude attributes because spatial queries return service errors. No ownership or voter records."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iou": 0.9992885739268315,
+      "hausdorffM": 706.5632944595719
+    },
+    {
+      "district": "2",
+      "iou": 0.9999999999996744,
+      "hausdorffM": 6.055345510678264e-09
+    },
+    {
+      "district": "3",
+      "iou": 0.9989854784758354,
+      "hausdorffM": 706.5632944595719
+    },
+    {
+      "district": "4",
+      "iou": 0.999999999999759,
+      "hausdorffM": 7.292527928870841e-09
+    },
+    {
+      "district": "5",
+      "iou": 0.9999999999998027,
+      "hausdorffM": 7.451092170130706e-09
+    },
+    {
+      "district": "6",
+      "iou": 0.9999999999998984,
+      "hausdorffM": 7.454217687985916e-09
+    },
+    {
+      "district": "7",
+      "iou": 0.9999999999998036,
+      "hausdorffM": 7.439658655165908e-09
+    }
+  ],
+  "assets": [
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "frank-reyes",
+      "url": "https://sbccd.edu/_resources/images/trustees/reyes_frank_square-w-200-h-200-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/frank-reyes-20261208.webp",
+      "source": "https://sbccd.edu/_resources/images/trustees/reyes_frank_square-w-200-h-200-bc-ffffff.jpg",
+      "sourceSize": [
+        200,
+        199
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "joseph-williams",
+      "url": "https://sbccd.edu/_resources/images/trustees/williams_joseph_square-w-200-h-200-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/joseph-williams-20261208.webp",
+      "source": "https://sbccd.edu/_resources/images/trustees/williams_joseph_square-w-200-h-200-bc-ffffff.jpg",
+      "sourceSize": [
+        200,
+        199
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "john-longville",
+      "url": "https://sbccd.edu/_resources/images/trustees/longville_john_square-w-200-h-200-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/john-longville-20261208.webp",
+      "source": "https://sbccd.edu/_resources/images/trustees/longville_john_square-w-200-h-200-bc-ffffff.jpg",
+      "sourceSize": [
+        199,
+        200
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "nathan-gonzales",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/images/nathan-gonzales-w-200-h-200-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/nathan-gonzales-20261208.webp",
+      "source": "https://sbccd.edu/about-sbccd/board-of-trustees/trustees/images/nathan-gonzales-w-200-h-200-bc-ffffff.jpg",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "carlos-aguilera",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/images/carlos_aguilera_hs-w-200-h-200-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/carlos-aguilera-20261208.webp",
+      "source": "https://sbccd.edu/about-sbccd/board-of-trustees/images/carlos_aguilera_hs-w-200-h-200-bc-ffffff.jpg",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "stephanie-houston",
+      "url": "https://sbccd.edu/_resources/images/trustees/stephanie-houston-w-200-h-200-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/stephanie-houston-20261208.webp",
+      "source": "https://sbccd.edu/_resources/images/trustees/stephanie-houston-w-200-h-200-bc-ffffff.jpg",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "cherina-betters",
+      "url": "https://sbccd.edu/about-sbccd/board-of-trustees/images/2026-07_betters-w-200-h-199-bc-ffffff.jpg",
+      "path": "/portraits/san-bernardino-community-college-district/cherina-betters-20261208.webp",
+      "source": "https://sbccd.edu/about-sbccd/board-of-trustees/images/2026-07_betters-w-200-h-199-bc-ffffff.jpg",
+      "sourceSize": [
+        199,
+        199
+      ]
+    },
+    {
+      "agency": "san-bernardino-community-college-district",
+      "id": "logo",
+      "url": "https://sbccd.edu/_resources/images/logo-2023.png",
+      "path": "/branding/agencies/san-bernardino-community-college-district-20261208.webp",
+      "source": "https://sbccd.edu/_resources/images/logo-2023.png",
+      "sourceSize": [
+        556,
+        556
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 board officer titles and the intended public launch date.",
+    "Confirm preferred trustee contact channels; preview uses the verified Chancellor’s Office contact because the agency directory supplies contact forms rather than published individual email addresses.",
+    "Review short biographies, uniform square portrait framing and address coverage."
+  ],
+  "portraitCredit": "All seven portraits and the district seal are from the district’s official website. The shared square display ratio follows the source board roster.",
+  "finalAtlasReview": {
+    "source": "sbccd-final-atlas.pdf",
+    "page": 1,
+    "method": "Extracted colored district vector paths from published final atlas; affine geographic alignment through full-footprint Web Mercator and PDF path bounds.",
+    "districtComparisons": [
+      {
+        "district": "1",
+        "pdfPolygon": 0,
+        "iou": 0.9999986349098501
+      },
+      {
+        "district": "2",
+        "pdfPolygon": 1,
+        "iou": 0.9999990251380297
+      },
+      {
+        "district": "3",
+        "pdfPolygon": 2,
+        "iou": 0.9999985840203148
+      },
+      {
+        "district": "4",
+        "pdfPolygon": 3,
+        "iou": 0.9999988359848299
+      },
+      {
+        "district": "5",
+        "pdfPolygon": 4,
+        "iou": 0.9999995006479714
+      },
+      {
+        "district": "6",
+        "pdfPolygon": 5,
+        "iou": 0.999999612732065
+      },
+      {
+        "district": "7",
+        "pdfPolygon": 6,
+        "iou": 0.9999993654300471
+      }
+    ],
+    "disputedAddresses": [
+      {
+        "address": "1325 Camino Real",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "1",
+        "finalAtlasDistricts": [
+          "1"
+        ]
+      },
+      {
+        "address": "1375 Camino Real",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "1",
+        "finalAtlasDistricts": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "olderMapDiscrepancies": [
+    {
+      "id": "san-bernardino-community-college-district-sanbernardino-765316",
+      "label": "1325 Camino Real",
+      "city": "San Bernardino",
+      "zip": "92408",
+      "lon": -117.29721961221787,
+      "lat": 34.0766376898011,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    },
+    {
+      "id": "san-bernardino-community-college-district-sanbernardino-791100",
+      "label": "1375 Camino Real",
+      "city": "San Bernardino",
+      "zip": "92408",
+      "lon": -117.29667096187835,
+      "lat": 34.07610418313802,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "1"
+    }
+  ],
+  "addressSourceUrls": [
+    "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
+    "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/FeatureServer/8"
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "checkedAt": "2026-12-08",
+  "rosterSource": "https://www.vvc.edu/board-trustees",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 25 county results elect Joseph W. Brady in Area 2 and Laura K. Dvareckas in Area 5; Dvareckas replaces Stephen Tyrrell. The county appointment-in-lieu list confirms Brandon Arthur Wood for a four-year Area 4 term. Tarpley and Griffin continue through 2028. Annual board officers await the December 16 organizational meeting.",
+  "profileSources": [
+    {
+      "name": "Jennifer Tarpley",
+      "url": "https://www.vvc.edu/board-trustees"
+    },
+    {
+      "name": "Joseph W. Brady",
+      "url": "https://www.vvc.edu/board-trustees"
+    },
+    {
+      "name": "Dr. Chappelle Griffin",
+      "url": "https://www.vvc.edu/board-trustees"
+    },
+    {
+      "name": "Brandon A. Wood",
+      "url": "https://www.vvc.edu/board-trustees"
+    },
+    {
+      "name": "Laura K. Dvareckas",
+      "url": "https://vvcfoundation.com/boardofdirectors/"
+    }
+  ],
+  "contactSource": "https://www.vvc.edu/board-trustees",
+  "supplementalRosterSources": [
+    "https://uploads.rov.sbcounty.gov/rov/News/2026/1103/PublicNotice_AppointmentsInLieuSchools.pdf",
+    "https://catalog.vvc.edu/about-vvc/faculty-staff/",
+    "https://vvcfoundation.com/boardofdirectors/"
+  ],
+  "electionSource": "https://victorvilleca.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=41bcd680-0cc8-43e8-8715-ea51a23922d0",
+  "selectedBoundarySource": "Victor Valley CCD/2022 Final Submission Folder/Victor Valley Final 2022 Redistricting Map B/Shapefile Final Map B/Victor Valley Final Plan 2022 - Plan B.shp",
+  "agencyComparisonSource": "https://www.vvc.edu/sites/default/files/2022-02/Final%20Atlas%20Map%20B.pdf",
+  "boundaryPage": "https://www.vvc.edu/2020-trustee-redistricting-meetings-and-public-hearings/february-8-2022",
+  "boundaryReview": "RP final Plan B is verified against the college’s final February 2022 adopted atlas (each vector district overlaps by more than 99.9999%). The college-linked January interactive draft differs at 24 Hesperia addresses; the adopted final atlas confirms all 24 belong to Area 3. Full Los Angeles County extent is preserved. No Foundation extent layer used.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-08",
+    "acceptedCount": 159642,
+    "byDistrict": {
+      "1": 28872,
+      "3": 35441,
+      "5": 33902,
+      "4": 30131,
+      "2": 31296
+    },
+    "byCounty": {
+      "San Bernardino": 159524,
+      "Los Angeles": 118
+    },
+    "pointStatuses": {
+      "Current": 160064,
+      "Retired": 308,
+      "Other": 156,
+      "Pending": 3177
+    },
+    "exclusions": {
+      "nonCurrent": 3641,
+      "nonStreetAddress": 397,
+      "invalidLabel": 46,
+      "deduplicated": 55,
+      "conflictingDuplicate": 42
+    },
+    "sourceCounts": {
+      "San Bernardino": 163705,
+      "Los Angeles": 118
+    },
+    "sha256": "e5e742a712c0c9e92ceba99228243ac022fb11327b603d1683ce125c4a4bc908",
+    "samples": [
+      {
+        "id": "victor-valley-community-college-district-sanbernardino-344243",
+        "label": "10019 Yucca Rd",
+        "city": "Adelanto",
+        "zip": "92301",
+        "lon": -117.44613971104579,
+        "lat": 34.56439940840323,
+        "district": "1",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "victor-valley-community-college-district-sanbernardino-777253",
+        "label": "13200 Country Club Dr",
+        "city": "Spring Valley Lake",
+        "zip": "92395",
+        "lon": -117.26814110249079,
+        "lat": 34.492239953568216,
+        "district": "2",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "victor-valley-community-college-district-sanbernardino-356763",
+        "label": "8711 Palmdale Rd",
+        "city": "Adelanto",
+        "zip": "92301",
+        "lon": -117.47292174767679,
+        "lat": 34.50317931499386,
+        "district": "3",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "victor-valley-community-college-district-sanbernardino-236731",
+        "label": "10002 Redstone Rd",
+        "city": "Apple Valley",
+        "zip": "92308",
+        "lon": -117.23479353734858,
+        "lat": 34.43561671242505,
+        "district": "4",
+        "sourceCounty": "San Bernardino"
+      },
+      {
+        "id": "victor-valley-community-college-district-sanbernardino-194809",
+        "label": "2120 Sleepy Creek Rd",
+        "city": "Angelus Oaks",
+        "zip": "92305",
+        "lon": -116.67387479795991,
+        "lat": 34.210380606592565,
+        "district": "5",
+        "sourceCounty": "San Bernardino"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "id": "victor-valley-community-college-district-losangeles-345748",
+        "label": "43075 260Th St E",
+        "city": "Lancaster",
+        "zip": "93535",
+        "lon": -117.66711156891692,
+        "lat": 34.66585350990344,
+        "district": "1",
+        "sourceCounty": "Los Angeles"
+      }
+    ],
+    "method": "Public county situs address points, limited to full adopted trustee areas across county lines. Addresses use geometry verified against each agency’s published final map atlas: February 2022 final Map B for Victor Valley, and agency-published Plan D for San Bernardino. Older map differences are separately documented. Conflicting and distant duplicates excluded. Riverside supplies its published latitude/longitude attributes because spatial queries return service errors. No ownership or voter records."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": [
+    {
+      "district": "1",
+      "iou": 0.9999999999999368,
+      "hausdorffM": 6.987101755946371e-09
+    },
+    {
+      "district": "2",
+      "iou": 0.9999413599677484,
+      "hausdorffM": 4717.488029269475
+    },
+    {
+      "district": "3",
+      "iou": 0.9999311319327071,
+      "hausdorffM": 450.47493226498136
+    },
+    {
+      "district": "4",
+      "iou": 0.9995730070450971,
+      "hausdorffM": 450.47493226498136
+    },
+    {
+      "district": "5",
+      "iou": 0.9999984312901147,
+      "hausdorffM": 49.22648631327723
+    }
+  ],
+  "assets": [
+    {
+      "agency": "victor-valley-community-college-district",
+      "id": "jennifer-tarpley",
+      "url": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2026/images/Jennifer%20Tarpley.JPG?h=6c91828b&itok=CEo5mPpz",
+      "path": "/portraits/victor-valley-community-college-district/jennifer-tarpley-20261208.webp",
+      "source": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2026/images/Jennifer%20Tarpley.JPG?h=6c91828b&itok=CEo5mPpz",
+      "sourceSize": [
+        300,
+        400
+      ]
+    },
+    {
+      "agency": "victor-valley-community-college-district",
+      "id": "joseph-brady",
+      "url": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2026/images/Joe%20Brady%20Headshot_edited.jpg?h=8f0b2d98&itok=bQxfxtXf",
+      "path": "/portraits/victor-valley-community-college-district/joseph-brady-20261208.webp",
+      "source": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2026/images/Joe%20Brady%20Headshot_edited.jpg?h=8f0b2d98&itok=bQxfxtXf",
+      "sourceSize": [
+        300,
+        400
+      ]
+    },
+    {
+      "agency": "victor-valley-community-college-district",
+      "id": "chappelle-griffin",
+      "url": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2025/images/Griffin%20-%20BOT%2025-26%20%28002%29.jpg?h=8f0b2d98&itok=BIr_m3PA",
+      "path": "/portraits/victor-valley-community-college-district/chappelle-griffin-20261208.webp",
+      "source": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2025/images/Griffin%20-%20BOT%2025-26%20%28002%29.jpg?h=8f0b2d98&itok=BIr_m3PA",
+      "sourceSize": [
+        300,
+        400
+      ]
+    },
+    {
+      "agency": "victor-valley-community-college-district",
+      "id": "brandon-wood",
+      "url": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2026/images/Brandon%20Wood.jpg?h=0c7e5469&itok=QXGMSeq5",
+      "path": "/portraits/victor-valley-community-college-district/brandon-wood-20261208.webp",
+      "source": "https://www.vvc.edu/sites/default/files/styles/inline_media_300x400/public/2026/images/Brandon%20Wood.jpg?h=0c7e5469&itok=QXGMSeq5",
+      "sourceSize": [
+        300,
+        400
+      ]
+    },
+    {
+      "agency": "victor-valley-community-college-district",
+      "id": "laura-dvareckas",
+      "url": "https://vvcfoundation.com/wp-content/uploads/vvcf/Laura_Dvareckas.jpg",
+      "path": "/portraits/victor-valley-community-college-district/laura-dvareckas-20261208.webp",
+      "source": "https://vvcfoundation.com/wp-content/uploads/vvcf/Laura_Dvareckas.jpg",
+      "sourceSize": [
+        2560,
+        1707
+      ]
+    },
+    {
+      "agency": "victor-valley-community-college-district",
+      "id": "logo",
+      "url": "https://www.vvc.edu/themes/custom/vvc/logo.svg",
+      "path": "/branding/agencies/victor-valley-community-college-district-20261208.webp",
+      "source": "https://www.vvc.edu/themes/custom/vvc/logo.svg",
+      "sourceSize": [
+        326,
+        50
+      ],
+      "extraction": "Original college seal embedded in the official header SVG; white wordmark excluded for legibility."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm December 16 board officer selections and public launch timing.",
+    "Supply Laura Dvareckas’s preferred college email and approve her Foundation portrait and short introductory biography.",
+    "Review uniform portrait framing and public contact preferences."
+  ],
+  "portraitCredit": "Four portraits and the college seal are from Victor Valley College. Laura Dvareckas’s portrait is from the Victor Valley College Foundation. Shared 3:4 framing uses proportion-preserving cropping.",
+  "finalAtlasReview": {
+    "source": "vvc-final-atlas.pdf",
+    "page": 1,
+    "method": "Extracted colored district vector paths from published final atlas; affine geographic alignment through full-footprint Web Mercator and PDF path bounds.",
+    "districtComparisons": [
+      {
+        "district": "1",
+        "pdfPolygon": 0,
+        "iou": 0.9999998357997631
+      },
+      {
+        "district": "2",
+        "pdfPolygon": 1,
+        "iou": 0.9999993237831399
+      },
+      {
+        "district": "3",
+        "pdfPolygon": 2,
+        "iou": 0.9999996520730059
+      },
+      {
+        "district": "4",
+        "pdfPolygon": 3,
+        "iou": 0.9999993990967402
+      },
+      {
+        "district": "5",
+        "pdfPolygon": 4,
+        "iou": 0.9999997850934353
+      }
+    ],
+    "disputedAddresses": [
+      {
+        "address": "7160 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7136 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7175 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7225 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7183 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7092 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7112 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7204 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7186 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7106 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7172 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7124 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7148 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7226 Danbury Ave",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7149 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7211 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7167 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7155 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7087 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7129 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7111 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7191 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7199 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      },
+      {
+        "address": "7069 Amanda Way",
+        "rpDistrict": "3",
+        "oldWebMapDistrict": "4",
+        "finalAtlasDistricts": [
+          "3"
+        ]
+      }
+    ]
+  },
+  "olderMapDiscrepancies": [
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-787536",
+      "label": "7160 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29838854279994,
+      "lat": 34.381057964005926,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-789671",
+      "label": "7136 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29889994516417,
+      "lat": 34.38067382791396,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-814184",
+      "label": "7175 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29946057349862,
+      "lat": 34.381117980154116,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-813945",
+      "label": "7225 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29851139975136,
+      "lat": 34.38211578028238,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-814636",
+      "label": "7183 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29920341807426,
+      "lat": 34.38125836953868,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-221783",
+      "label": "7092 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.299988081721,
+      "lat": 34.38005153795511,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-221819",
+      "label": "7112 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29945451689551,
+      "lat": 34.38038079722689,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-221959",
+      "label": "7204 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29791985935604,
+      "lat": 34.381858724529366,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-221996",
+      "label": "7186 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29802414311125,
+      "lat": 34.38156439798483,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-221798",
+      "label": "7106 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29975009146033,
+      "lat": 34.380206662262715,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-221936",
+      "label": "7172 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29818015398911,
+      "lat": 34.38131555755672,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-329565",
+      "label": "7124 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29922415739496,
+      "lat": 34.38055023837481,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-329803",
+      "label": "7148 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29863900221976,
+      "lat": 34.38083905665989,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-448676",
+      "label": "7226 Danbury Ave",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29791121493363,
+      "lat": 34.38214536584707,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-448879",
+      "label": "7149 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.3002363950832,
+      "lat": 34.38062007265568,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-448667",
+      "label": "7211 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29860646291505,
+      "lat": 34.38187462508175,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-449120",
+      "label": "7167 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29971253999935,
+      "lat": 34.38094861490779,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-449117",
+      "label": "7155 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29998903575171,
+      "lat": 34.38079396994636,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-449089",
+      "label": "7087 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.30066907027859,
+      "lat": 34.379894009774866,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-449104",
+      "label": "7129 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.3005142494059,
+      "lat": 34.380394817167115,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-449097",
+      "label": "7111 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.30066263652975,
+      "lat": 34.380185136822554,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-477390",
+      "label": "7191 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29893178044108,
+      "lat": 34.38142831079661,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-477394",
+      "label": "7199 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.29874859511584,
+      "lat": 34.38162556502568,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    },
+    {
+      "id": "victor-valley-community-college-district-sanbernardino-477376",
+      "label": "7069 Amanda Way",
+      "city": "Hesperia",
+      "zip": "92345",
+      "lon": -117.30056750569368,
+      "lat": 34.379660038821534,
+      "district": "3",
+      "sourceCounty": "San Bernardino",
+      "publishedDistrict": "4"
+    }
+  ],
+  "addressSourceUrls": [
+    "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
+    "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+  ]
+}

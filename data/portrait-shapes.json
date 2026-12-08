@@ -486,5 +486,13 @@
   "victorville": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "victor-valley-community-college-district": {
+    "ratio": 0.75,
+    "imageCount": 5
+  },
+  "san-bernardino-community-college-district": {
+    "ratio": 1.00072,
+    "imageCount": 7
   }
 }

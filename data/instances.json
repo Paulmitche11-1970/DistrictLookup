@@ -2735,5 +2735,51 @@
     "previewDirectory": "/design-previews/victorville",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "victor-valley-community-college-district",
+    "name": "Victor Valley Community College District",
+    "shortName": "Victor Valley College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/victor-valley-community-college-district",
+    "bounds": [
+      -117.705195,
+      34.195366,
+      -116.392924,
+      34.832526
+    ],
+    "logo": "/branding/agencies/victor-valley-community-college-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "10019 Yucca Rd",
+    "addressNote": "Search addresses within Victor Valley College boundaries.",
+    "previewDirectory": "/design-previews/victor-valley-community-college-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "san-bernardino-community-college-district",
+    "name": "San Bernardino Community College District",
+    "shortName": "San Bernardino CCD",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/san-bernardino-community-college-district",
+    "bounds": [
+      -117.56921799999998,
+      33.963575999999996,
+      -116.59653899999998,
+      34.393369
+    ],
+    "logo": "/branding/agencies/san-bernardino-community-college-district-20261208.webp",
+    "addressMode": "local",
+    "sampleAddress": "10001 Larch Ave",
+    "addressNote": "Search addresses within San Bernardino CCD boundaries.",
+    "previewDirectory": "/design-previews/san-bernardino-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]
