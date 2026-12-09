@@ -1446,5 +1446,27 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "City logo pending; initials fallback"
+  },
+  {
+    "id": "clovis",
+    "name": "City of Clovis",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.clovisca.gov/",
+    "logo": "/branding/agencies/clovis-20261209.png",
+    "logoSource": "https://www.clovisca.gov/",
+    "logoNote": "Official city wordmark and seal"
+  },
+  {
+    "id": "fresno",
+    "name": "City of Fresno",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fresno.gov/",
+    "logo": "/branding/agencies/fresno-20261209.svg",
+    "logoSource": "https://www.fresno.gov/",
+    "logoNote": "Official city wordmark and seal"
   }
 ]

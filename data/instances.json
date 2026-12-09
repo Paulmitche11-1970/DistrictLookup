@@ -3011,5 +3011,51 @@
     "previewDirectory": "/design-previews/kingsburg",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "clovis",
+    "name": "City of Clovis",
+    "shortName": "Clovis",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/clovis",
+    "bounds": [
+      -119.74342335643671,
+      36.77234841491285,
+      -119.6021200888205,
+      36.95891716958012
+    ],
+    "logo": "/branding/agencies/clovis-20261209.png",
+    "addressMode": "local",
+    "sampleAddress": "10 Shaw Ave",
+    "addressNote": "Search addresses within Clovis boundaries.",
+    "previewDirectory": "/design-previews/clovis",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "fresno",
+    "name": "City of Fresno",
+    "shortName": "Fresno",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/fresno",
+    "bounds": [
+      -119.94440633467501,
+      36.652685372853405,
+      -119.64052725039299,
+      36.9209869707637
+    ],
+    "logo": "/branding/agencies/fresno-20261209.svg",
+    "addressMode": "local",
+    "sampleAddress": "10 E University Ave",
+    "addressNote": "Search addresses within Fresno boundaries.",
+    "previewDirectory": "/design-previews/fresno",
+    "districtCount": 7,
+    "officialCount": 8
   }
 ]

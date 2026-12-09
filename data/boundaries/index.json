@@ -12,7 +12,7 @@
   "summary": {
     "Cities": {
       "imported-needs-review": 8,
-      "imported": 59,
+      "imported": 61,
       "needs-source-review": 6
     },
     "Counties": {
@@ -9021,6 +9021,103 @@
         "3": 1,
         "4": 1,
         "5": 1
+      }
+    },
+    {
+      "id": "clovis",
+      "name": "City of Clovis",
+      "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "sourceCrs": "EPSG:4326",
+      "districtField": "CD_CITYCNCLDIST",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Fresno County current election geometry compared to the current Clovis GIS and agency-linked adopted Map 502 Renumbered, Ordinance 25-02 adopted March 10, 2025. All 42,960 retained address points agree across all three maps. Twenty-nine exterior/annexation-fringe points outside the adopted map are withheld; no active points are assigned to different districts by the three sources. Five valid county polygons retained; only sub-0.25 m2 reprojection overlaps normalized. Current city GIS has a 76.46 m2 narrow seam overlap and exterior annexation differences; it is a comparison source, not substituted wholesale.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "9bd207ffc5c1d6140acf9c5352fd6312dad061f95223a96e7866aebcdff829d7",
+      "compressedBytes": 95607,
+      "bounds": [
+        -119.7334233564367,
+        36.782348414912846,
+        -119.6121200888205,
+        36.94891716958012
+      ],
+      "warnings": [
+        "Approve public launch and review the short biographies and published contact information.",
+        "Lookup covers 42,960 verified active parcel addresses. Twenty-nine annexation-fringe addresses outside the adopted 2025 map, cross-boundary parcels, and ambiguous duplicate addresses are withheld pending verification.",
+        "Districts 2 and 3 first elect district representatives in November 2028; Lynne Ashbeck and Vong Mouanoutoua represent all residents at large until then."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 3,
+        "5": 1
+      }
+    },
+    {
+      "id": "fresno",
+      "name": "City of Fresno",
+      "source": "https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/Council_Districts_GIS_Hub/FeatureServer/20",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/Council_Districts_GIS_Hub/FeatureServer/20",
+      "sourceCrs": "EPSG:4326",
+      "districtField": "DistrictNumber",
+      "sourceRecords": 7,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current City of Fresno council GIS from the city-linked council locator (webmap d0f0e264c06b4240a15c5fe69ce3f9fb), visually cross-checked against Council2026.pdf. Seven districts. District 5 original Esri JSON has two clockwise city shells and two counterclockwise county exclusions; reconstructing those rings fixes the malformed GeoJSON conversion while preserving both exclusions and the small city island. Only a 0.644 m2 reprojection seam normalized. All 242,007 retained city address points agree with their published CouncilDistrict attribute and the county election copy; fifty conflicting records and nine outside points withheld. Earlier ibgDyuD2DLBge82s city service is obsolete and was not used.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 8,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "mapSha256": "9e362d26e853aab418d21f84340409638baede3542bd1b8e3deb4588248ba85b",
+      "compressedBytes": 117853,
+      "bounds": [
+        -119.934406334675,
+        36.6626853728534,
+        -119.650527250393,
+        36.9109869707637
+      ],
+      "warnings": [
+        "Incoming District 1, 3, 5 and 7 terms start January 5, 2027, not January 1. Obtain agency approval before public launch.",
+        "Confirm incoming council president/vice-president appointments and preferred office contacts. Published district-office inboxes are used instead of outgoing members’ personal addresses.",
+        "Naindeep Singh, Joaquin Arambula and Ariana Martínez Lott have interim portraits from their own campaign websites; replace with agency-approved official portraits when available.",
+        "Fifty conflicting edge/address-attribute records, nine points outside the selected map, address ranges, and ambiguous duplicates are withheld. Review address coverage with city GIS before public launch."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 2,
+        "6": 1,
+        "7": 1
       }
     }
   ]

@@ -1,0 +1,889 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.fresno.gov/citycouncil/",
+  "rosterTargetDate": "2027-01-05",
+  "rosterNote": "Final county November 30 results confirm Naindeep Singh (1), Joaquin Arambula (3), Ariana Martinez Lott (7). Brandon Vang (5) won a majority in June. Continuing Districts 2, 4, 6 and Mayor Dyer were elected in 2024. The official 2026 candidate handbook sets incoming terms January 5, 2027 through January 6, 2031. Leadership titles await 2027 selection. Amy Aller replaced Todd Stermer as clerk; appointment approved June 18, 2026, effective June 15.",
+  "profileSources": [
+    {
+      "name": "Naindeep Singh",
+      "url": "https://www.naindeepsingh.com/about"
+    },
+    {
+      "name": "Mike Karbassi",
+      "url": "https://www.fresno.gov/citycouncil/district-2/"
+    },
+    {
+      "name": "Joaquin Arambula",
+      "url": "https://www.drjoaquinarambula.com/"
+    },
+    {
+      "name": "Tyler Maxwell",
+      "url": "https://www.fresno.gov/citycouncil/district-4/"
+    },
+    {
+      "name": "Brandon Vang",
+      "url": "https://www.fresno.gov/citycouncil/district-5/"
+    },
+    {
+      "name": "Nick Richardson",
+      "url": "https://www.fresno.gov/citycouncil/district-6/"
+    },
+    {
+      "name": "Ariana Martínez Lott",
+      "url": "https://ariana4fresno.com/about/"
+    },
+    {
+      "name": "Jerry Dyer",
+      "url": "https://www.fresno.gov/mayor/"
+    }
+  ],
+  "contactSource": "https://agendas.fresno.gov/en/meetings/cmqbbg1u7u8xcpe4bjc36ms9z",
+  "supplementalRosterSources": [
+    "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-JUNE-2-2026-CONSOLIDATED-STATEWIDE-PRIMARY-ELECTION",
+    "https://www.fresno.gov/wp-content/uploads/2025/10/2026-Candidate-Handbook-10w1070.pdf",
+    "https://www.fresno.gov/cityclerk/election-information/",
+    "https://agendas.fresno.gov/en/meetings/cmqbbg1u7u8xcpe4bjc36ms9z",
+    "https://www.fresno.gov/mayor/",
+    "https://www.fresno.gov/wp-content/uploads/2026/05/FY-2027-City-of-Fresno-Proposed-Budget-Web.pdf",
+    "https://fresno.legistar.com/LegislationDetail.aspx?GUID=3A309B85-2941-4FCD-90D8-B9B54AC7FA69&ID=5349404&Options=&Search=",
+    "https://agendas.fresno.gov/en/accessibility"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION",
+  "selectedBoundarySource": "https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/Council_Districts_GIS_Hub/FeatureServer/20",
+  "agencyComparisonSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+  "boundaryPage": "https://www.fresno.gov/planning/gis-mapping/",
+  "boundaryReview": "Current City of Fresno council GIS from the city-linked council locator (webmap d0f0e264c06b4240a15c5fe69ce3f9fb), visually cross-checked against Council2026.pdf. Seven districts. District 5 original Esri JSON has two clockwise city shells and two counterclockwise county exclusions; reconstructing those rings fixes the malformed GeoJSON conversion while preserving both exclusions and the small city island. Only a 0.644 m2 reprojection seam normalized. All 242,007 retained city address points agree with their published CouncilDistrict attribute and the county election copy; fifty conflicting records and nine outside points withheld. Earlier ibgDyuD2DLBge82s city service is obsolete and was not used.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionSliversNormalized": [
+      {
+        "district": "6",
+        "squareMeters": 0.6433829135379809
+      }
+    ],
+    "district5SourceRingAudit": {
+      "source": "Original Esri JSON, not its malformed GeoJSON conversion",
+      "clockwiseExteriors": 2,
+      "counterclockwiseExclusions": 2,
+      "preservedExclusionSquareMeters": [
+        169084.13627077435,
+        4919367.487188357
+      ],
+      "preservedIslandSquareMeters": 7250.567204233696,
+      "esriReconstructionVsLineworkDifferenceSquareMeters": 0.0
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/Addresses_GIS_Hub/FeatureServer/7",
+    "sourceCount": 245422,
+    "acceptedCount": 242007,
+    "byDistrict": {
+      "6": 39790,
+      "3": 34949,
+      "1": 33187,
+      "5": 27800,
+      "4": 34946,
+      "7": 32514,
+      "2": 38821
+    },
+    "byCity": {
+      "Fresno": 242006,
+      "Clovis": 1
+    },
+    "exclusions": {
+      "addressRange": 2312,
+      "mapOrAttributeDisagreement": 50,
+      "missingAddressOrCoordinate": 894,
+      "outsideSelectedMap": 9,
+      "deduplicated": 117,
+      "distantOrCrossDistrictDuplicate": 33
+    },
+    "samples": [
+      {
+        "id": "fresno-city-98775",
+        "label": "10 E University Ave",
+        "city": "Fresno",
+        "zip": "93704",
+        "lon": -119.81280664857276,
+        "lat": 36.76652344428069,
+        "district": "1"
+      },
+      {
+        "id": "fresno-city-387982",
+        "label": "1003 W Browning Ave T/S",
+        "city": "Fresno",
+        "zip": "93704",
+        "lon": -119.8086237581117,
+        "lat": 36.819142888550395,
+        "district": "2"
+      },
+      {
+        "id": "fresno-city-5",
+        "label": "10 E Byrd Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.8131391715407,
+        "lat": 36.70927695518435,
+        "district": "3"
+      },
+      {
+        "id": "fresno-city-7346",
+        "label": "100 E Barstow Ave L/S",
+        "city": "Fresno",
+        "zip": "93710",
+        "lon": -119.78878395823305,
+        "lat": 36.81586485928914,
+        "district": "4"
+      },
+      {
+        "id": "fresno-city-183069",
+        "label": "10 N Burgan Ave",
+        "city": "Fresno",
+        "zip": "93727",
+        "lon": -119.67752944676448,
+        "lat": 36.73712841987143,
+        "district": "5"
+      },
+      {
+        "id": "fresno-city-33900",
+        "label": "1 E River Park Pl E",
+        "city": "Fresno",
+        "zip": "93720",
+        "lon": -119.78522985612811,
+        "lat": 36.85817586599624,
+        "district": "6"
+      },
+      {
+        "id": "fresno-city-7365",
+        "label": "1000 N First St L/S",
+        "city": "Fresno",
+        "zip": "93701",
+        "lon": -119.77253991153941,
+        "lat": 36.756567426730065,
+        "district": "7"
+      }
+    ],
+    "sha256": "fb16279065ddd7339cb426c804be932fa2c33bc581094105100c6f8011da52e0",
+    "method": "City of Fresno public address points marked CURRENT and InsideCity=city. Every retained point agrees with the current city locator boundary, the published CouncilDistrict address attribute, and the county election geometry. Ranges, missing street data, map disagreements, and ambiguous duplicates withheld. No owner or private mailing data requested."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-city-1901",
+      "label": "1121 E Bullard Ave L/S",
+      "city": "Fresno",
+      "zip": "93710",
+      "lon": -119.77076432282492,
+      "lat": 36.823055340794475,
+      "district": "6",
+      "cityAttribute": "6",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-2137",
+      "label": "1255 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93704",
+      "lon": -119.79559757325185,
+      "lat": 36.765003128840235,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-161297",
+      "label": "7695 N Van Ness Blvd",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.84388427675493,
+      "lat": 36.8594168615837,
+      "district": "2",
+      "cityAttribute": "2",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-184989",
+      "label": "435010 # None Assigned 02U",
+      "city": "Fresno",
+      "zip": "93704",
+      "lon": -119.80529244955648,
+      "lat": 36.78311267709452,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "1"
+    },
+    {
+      "id": "fresno-city-198757",
+      "label": "458 E Bullard Ave L/S",
+      "city": "Fresno",
+      "zip": "93710",
+      "lon": -119.77998231819983,
+      "lat": 36.82298643658634,
+      "district": "6",
+      "cityAttribute": "4",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-199411",
+      "label": "1789 W Clinton Ave L/S",
+      "city": "Fresno",
+      "zip": "93705",
+      "lon": -119.83203395895372,
+      "lat": 36.77196361263454,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "3"
+    },
+    {
+      "id": "fresno-city-203547",
+      "label": "2764 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.84286027794599,
+      "lat": 36.808273092006466,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-2148",
+      "label": "1203 E Bullard Ave L/S",
+      "city": "Fresno",
+      "zip": "93710",
+      "lon": -119.76799501743602,
+      "lat": 36.823062792407626,
+      "district": "6",
+      "cityAttribute": "6",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-249859",
+      "label": "1350 S Fowler Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.68213118695098,
+      "lat": 36.716821501419005,
+      "district": "5",
+      "cityAttribute": "5",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-257447",
+      "label": "4925 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.73043035584855,
+      "lat": 36.76516747972276,
+      "district": "4",
+      "cityAttribute": "4",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-258125",
+      "label": "5053 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.72518083193692,
+      "lat": 36.765189604638834,
+      "district": "4",
+      "cityAttribute": "4",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-258182",
+      "label": "6469 W Ashlan Ave L/S",
+      "city": "Fresno",
+      "zip": "93723",
+      "lon": -119.90691411590232,
+      "lat": 36.79342276223476,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-264263",
+      "label": "3599 E Jensen Ave L/S",
+      "city": "Fresno",
+      "zip": "93725",
+      "lon": -119.76336829943875,
+      "lat": 36.7071133592623,
+      "district": "5",
+      "cityAttribute": "5",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-273043",
+      "label": "6499 E Olive Ave T/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.6732460330056,
+      "lat": 36.75737715764677,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-274776",
+      "label": "3100 N Locan Ave T/S",
+      "city": "Fresno",
+      "zip": "93737",
+      "lon": -119.65496733585185,
+      "lat": 36.7816299792838,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-375184",
+      "label": "5411 E Mckinley Ave S/C",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.70879313443945,
+      "lat": 36.765034193795856,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-389196",
+      "label": "3134 E Ventura St L/S",
+      "city": "Fresno",
+      "zip": "93702",
+      "lon": -119.77166282824871,
+      "lat": 36.73587852843477,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-389213",
+      "label": "3233 E Ventura St L/S",
+      "city": "Fresno",
+      "zip": "93702",
+      "lon": -119.77032728883192,
+      "lat": 36.73588042787566,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-389230",
+      "label": "3456 E Ventura St L/S",
+      "city": "Fresno",
+      "zip": "93702",
+      "lon": -119.7670857590396,
+      "lat": 36.735874022509854,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-389503",
+      "label": "4752 E Kings Canyon Rd L/S",
+      "city": "Fresno",
+      "zip": "93702",
+      "lon": -119.73874502709026,
+      "lat": 36.735920149620405,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-389786",
+      "label": "4959 E Kings Canyon Rd L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.72934126337287,
+      "lat": 36.73592212190141,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-390038",
+      "label": "5115 E Kings Canyon Rd L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.72513128580721,
+      "lat": 36.73590422757938,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-390039",
+      "label": "5141 E Kings Canyon Rd L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.71995986576508,
+      "lat": 36.73588917891119,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-390363",
+      "label": "5661 E Belmont Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.69722807322327,
+      "lat": 36.75048787196294,
+      "district": "5",
+      "cityAttribute": "5",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-390364",
+      "label": "5749 E Belmont Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.69350351394168,
+      "lat": 36.75048811314127,
+      "district": "5",
+      "cityAttribute": "5",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-390365",
+      "label": "5831 E Belmont Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.68981728094793,
+      "lat": 36.75046655730741,
+      "district": "5",
+      "cityAttribute": "5",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-390367",
+      "label": "5949 E Belmont Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.68423767127499,
+      "lat": 36.75044621971693,
+      "district": "5",
+      "cityAttribute": "5",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-390997",
+      "label": "2188 N Fowler Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.6821629547097,
+      "lat": 36.76775262516362,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-402796",
+      "label": "238 N Clovis Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.70008984251848,
+      "lat": 36.74566703540146,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-402797",
+      "label": "354 N Clovis Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.70012041268302,
+      "lat": 36.747814211299655,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "5"
+    },
+    {
+      "id": "fresno-city-3811",
+      "label": "2604 N Clovis Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.70023887648787,
+      "lat": 36.773968672544974,
+      "district": "4",
+      "cityAttribute": "4",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-4891",
+      "label": "3623 N First St P",
+      "city": "Fresno",
+      "zip": "93726",
+      "lon": -119.7724983970729,
+      "lat": 36.78365804105365,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-4913",
+      "label": "3645 N First St P",
+      "city": "Fresno",
+      "zip": "93726",
+      "lon": -119.77247740644479,
+      "lat": 36.78439602169031,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-57419",
+      "label": "2350 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.8340790051643,
+      "lat": 36.80826239449522,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-6226",
+      "label": "5117 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.72263754110611,
+      "lat": 36.765137346171215,
+      "district": "4",
+      "cityAttribute": "4",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-7198",
+      "label": "5665 E Shields Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.69719786912745,
+      "lat": 36.779409285448224,
+      "district": "4",
+      "cityAttribute": "4",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-7202",
+      "label": "5860 E Shields Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.68960137760342,
+      "lat": 36.77939318647776,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-7210",
+      "label": "5489 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.70355110897316,
+      "lat": 36.7651335708789,
+      "district": "4",
+      "cityAttribute": "4",
+      "countyDistrict": "7"
+    },
+    {
+      "id": "fresno-city-7404",
+      "label": "2800 N First St L/S",
+      "city": "Fresno",
+      "zip": "93703",
+      "lon": -119.77256983212672,
+      "lat": 36.77688383279117,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-7682",
+      "label": "2445 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.8364184744373,
+      "lat": 36.808303630819914,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-8032",
+      "label": "4314 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.86941679322439,
+      "lat": 36.80825304379568,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-8173",
+      "label": "3496 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.85563044368992,
+      "lat": 36.80826642964207,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-8174",
+      "label": "3727 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.86005687664895,
+      "lat": 36.8082747666858,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-8431",
+      "label": "169 E Bullard Ave L/S",
+      "city": "Fresno",
+      "zip": "93710",
+      "lon": -119.78645459558948,
+      "lat": 36.82295001048536,
+      "district": "6",
+      "cityAttribute": "4",
+      "countyDistrict": "6"
+    },
+    {
+      "id": "fresno-city-8434",
+      "label": "4236 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.867272256187,
+      "lat": 36.80825635957288,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-8435",
+      "label": "4408 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.87310185997458,
+      "lat": 36.80825739523053,
+      "district": "1",
+      "cityAttribute": "1",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-city-8649",
+      "label": "333 E Bullard Ave L/S",
+      "city": "Fresno",
+      "zip": "93710",
+      "lon": -119.7830800399845,
+      "lat": 36.82297343653404,
+      "district": "6",
+      "cityAttribute": "6",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-city-103594",
+      "label": "3815 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93703",
+      "lon": -119.76060835897083,
+      "lat": 36.76506117424334,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-103666",
+      "label": "4103 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93703",
+      "lon": -119.75594496843848,
+      "lat": 36.765115731828,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": ""
+    },
+    {
+      "id": "fresno-city-103671",
+      "label": "4013 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93703",
+      "lon": -119.75752463046024,
+      "lat": 36.76511395798566,
+      "district": "7",
+      "cityAttribute": "7",
+      "countyDistrict": ""
+    }
+  ],
+  "boundaryComparison": {
+    "valid": {
+      "2": true,
+      "7": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "1": true,
+      "3": true
+    },
+    "overlaps": [
+      {
+        "districts": [
+          "2",
+          "6"
+        ],
+        "squareMeters": 0.6433829135379241
+      }
+    ],
+    "byDistrict": {
+      "2": {
+        "iou": 0.9768192995090663,
+        "deltaM2": 1143934.6874043169
+      },
+      "7": {
+        "iou": 0.9926576869498541,
+        "deltaM2": 245204.33134530767
+      },
+      "4": {
+        "iou": 0.996463495920606,
+        "deltaM2": 140512.9949538698
+      },
+      "5": {
+        "iou": 0.9939068891436688,
+        "deltaM2": 193594.8015428982
+      },
+      "6": {
+        "iou": 0.993101217461754,
+        "deltaM2": 316585.60687426856
+      },
+      "1": {
+        "iou": 0.996013343781442,
+        "deltaM2": 139200.85614809892
+      },
+      "3": {
+        "iou": 0.996163084213794,
+        "deltaM2": 269545.2477208232
+      }
+    }
+  },
+  "assets": [
+    {
+      "agency": "fresno",
+      "id": "naindeep-singh",
+      "path": "/portraits/fresno/naindeep-singh-20261209.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/694f383c8fdb17733c275a24/27645aaa-3eab-4e19-af1f-a2e78c79ef24/DSC09043.jpg",
+      "source": "https://www.naindeepsingh.com/about",
+      "sourceSize": [
+        1157,
+        1157
+      ],
+      "interimCampaignPortrait": true
+    },
+    {
+      "agency": "fresno",
+      "id": "mike-karbassi",
+      "path": "/portraits/fresno/mike-karbassi-20261209.webp",
+      "url": "https://www.fresno.gov/wp-content/uploads/2026/03/karbassi-hs.jpg",
+      "source": "https://www.fresno.gov/citycouncil/district-2/",
+      "sourceSize": [
+        500,
+        520
+      ],
+      "interimCampaignPortrait": false
+    },
+    {
+      "agency": "fresno",
+      "id": "joaquin-arambula",
+      "path": "/portraits/fresno/joaquin-arambula-20261209.webp",
+      "url": "https://static.wixstatic.com/media/898d4a_125054f2d1c94ee4b326cbf0012fa5d9~mv2.jpg/v1/fill/w_980,h_630,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Joaquin%20-%20City%20Scape%20Blue%202026.jpg",
+      "source": "https://www.drjoaquinarambula.com/",
+      "sourceSize": [
+        980,
+        630
+      ],
+      "interimCampaignPortrait": true
+    },
+    {
+      "agency": "fresno",
+      "id": "tyler-maxwell",
+      "path": "/portraits/fresno/tyler-maxwell-20261209.webp",
+      "url": "https://www.fresno.gov/wp-content/uploads/2025/03/tylerM-500x454-1.jpg",
+      "source": "https://www.fresno.gov/citycouncil/district-4/",
+      "sourceSize": [
+        500,
+        454
+      ],
+      "interimCampaignPortrait": false
+    },
+    {
+      "agency": "fresno",
+      "id": "brandon-vang",
+      "path": "/portraits/fresno/brandon-vang-20261209.webp",
+      "url": "https://www.fresno.gov/wp-content/uploads/2025/07/3D0A3107-10w859-scaled-e1753203297859-768x878.jpg",
+      "source": "https://www.fresno.gov/citycouncil/district-5/",
+      "sourceSize": [
+        768,
+        878
+      ],
+      "interimCampaignPortrait": false
+    },
+    {
+      "agency": "fresno",
+      "id": "nick-richardson",
+      "path": "/portraits/fresno/nick-richardson-20261209.webp",
+      "url": "https://www.fresno.gov/wp-content/uploads/2025/02/nick-richardson-d6.jpg",
+      "source": "https://www.fresno.gov/citycouncil/district-6/",
+      "sourceSize": [
+        529,
+        423
+      ],
+      "interimCampaignPortrait": false
+    },
+    {
+      "agency": "fresno",
+      "id": "ariana-martinez-lott",
+      "path": "/portraits/fresno/ariana-martinez-lott-20261209.webp",
+      "url": "https://ariana4fresno.com/wp-content/themes/ariana4fresno/assets/images/ariana-portrait.jpg",
+      "source": "https://ariana4fresno.com/about/",
+      "sourceSize": [
+        933,
+        1400
+      ],
+      "interimCampaignPortrait": true
+    },
+    {
+      "agency": "fresno",
+      "id": "jerry-dyer",
+      "path": "/portraits/fresno/jerry-dyer-20261209.webp",
+      "url": "https://www.fresno.gov/wp-content/uploads/2025/04/Mayor-Dyer-2-10w603-1.jpg",
+      "source": "https://www.fresno.gov/mayor/",
+      "sourceSize": [
+        700,
+        700
+      ],
+      "interimCampaignPortrait": false
+    },
+    {
+      "agency": "fresno",
+      "id": "logo",
+      "path": "/branding/agencies/fresno-20261209.svg",
+      "url": "https://www.fresno.gov/wp-content/uploads/2023/06/fresno-logo-wb.svg",
+      "source": "https://www.fresno.gov/",
+      "sourceSize": [
+        496.7,
+        133.2
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Incoming District 1, 3, 5 and 7 terms start January 5, 2027, not January 1. Obtain agency approval before public launch.",
+    "Confirm incoming council president/vice-president appointments and preferred office contacts. Published district-office inboxes are used instead of outgoing members’ personal addresses.",
+    "Naindeep Singh, Joaquin Arambula and Ariana Martínez Lott have interim portraits from their own campaign websites; replace with agency-approved official portraits when available.",
+    "Fifty conflicting edge/address-attribute records, nine points outside the selected map, address ranges, and ambiguous duplicates are withheld. Review address coverage with city GIS before public launch."
+  ],
+  "portraitCredit": "Official city portraits for continuing officials and mayor. Incoming Districts 1, 3 and 7 use interim portraits from their own campaign websites, with sources recorded per asset."
+}

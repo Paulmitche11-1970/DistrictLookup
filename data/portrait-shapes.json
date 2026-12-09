@@ -534,5 +534,13 @@
   "kingsburg": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "clovis": {
+    "ratio": 0.71354,
+    "imageCount": 5
+  },
+  "fresno": {
+    "ratio": 1,
+    "imageCount": 8
   }
 }

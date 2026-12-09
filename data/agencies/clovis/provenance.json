@@ -1,0 +1,657 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.clovisca.gov/government/city_council/index.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "December 7, 2026 official city announcement confirms Mason Magsig (1), Matt Basgall (4, mayor), and Drew Bessinger (5, mayor pro tem) sworn in. Lynne Ashbeck and Vong Mouanoutoua continue at large until the 2028 district elections. Profile pages specify December term-end months; the announcement describes the 2028 election month as November. No district representative is invented for 2 or 3.",
+  "profileSources": [
+    {
+      "name": "Mason Magsig",
+      "url": "https://www.clovisca.gov/business_detail_T3_R19.php"
+    },
+    {
+      "name": "Matt Basgall",
+      "url": "https://www.clovisca.gov/business_detail_T3_R21.php"
+    },
+    {
+      "name": "Drew Bessinger",
+      "url": "https://www.clovisca.gov/business_detail_T3_R22.php"
+    },
+    {
+      "name": "Lynne Ashbeck",
+      "url": "https://www.clovisca.gov/business_detail_T3_R20.php"
+    },
+    {
+      "name": "Vong Mouanoutoua",
+      "url": "https://www.clovisca.gov/business_detail_T3_R18.php"
+    }
+  ],
+  "contactSource": "https://www.clovisca.gov/government/clerk/index.php",
+  "supplementalRosterSources": [
+    "https://www.clovisca.gov/news_detail_T5_R339.php",
+    "https://www.clovisca.gov/government/clerk/districts.php"
+  ],
+  "electionSource": "https://www.clovisca.gov/news_detail_T5_R339.php",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+  "agencyComparisonSource": "https://gisportal.cityofclovis.com/cloviswebgis/rest/services/AdmCou/ClovisCouncilDistrictsC001/FeatureServer/4",
+  "boundaryPage": "https://www.clovisca.gov/government/clerk/districts.php",
+  "boundaryReview": "Fresno County current election geometry compared to the current Clovis GIS and agency-linked adopted Map 502 Renumbered, Ordinance 25-02 adopted March 10, 2025. All 42,960 retained address points agree across all three maps. Twenty-nine exterior/annexation-fringe points outside the adopted map are withheld; no active points are assigned to different districts by the three sources. Five valid county polygons retained; only sub-0.25 m2 reprojection overlaps normalized. Current city GIS has a 76.46 m2 narrow seam overlap and exterior annexation differences; it is a comparison source, not substituted wholesale.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionSliversNormalized": [
+      {
+        "district": "2",
+        "squareMeters": 0.12163826601295864
+      },
+      {
+        "district": "3",
+        "squareMeters": 0.04824747432336843
+      },
+      {
+        "district": "4",
+        "squareMeters": 0.14147294942358052
+      },
+      {
+        "district": "5",
+        "squareMeters": 0.02848791508395787
+      }
+    ]
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "sourceCount": 59062,
+    "acceptedCount": 42960,
+    "byDistrict": {
+      "5": 9142,
+      "1": 8362,
+      "2": 8715,
+      "3": 8676,
+      "4": 8065
+    },
+    "byCity": {
+      "Clovis": 42386,
+      "Fresno": 574
+    },
+    "exclusions": {
+      "outsideSelectedMap": 9804,
+      "missingStreetOrCoordinate": 4066,
+      "parcelCrossesDistrictEdge": 258,
+      "notActive": 652,
+      "mapDisagreement": 29,
+      "unconfirmedPostalLocality": 11,
+      "deduplicated": 275,
+      "distantOrCrossDistrictDuplicate": 1007
+    },
+    "samples": [
+      {
+        "id": "fresno-parcel-362584",
+        "label": "10 Shaw Ave",
+        "city": "Clovis",
+        "zip": "93612",
+        "lon": -119.70862466,
+        "lat": 36.80790589,
+        "district": "1"
+      },
+      {
+        "id": "fresno-parcel-347491",
+        "label": "100 Fowler Ave",
+        "city": "Clovis",
+        "zip": "93611",
+        "lon": -119.6840158,
+        "lat": 36.82892452,
+        "district": "2"
+      },
+      {
+        "id": "fresno-parcel-401723",
+        "label": "1000 Marengo Ave",
+        "city": "Clovis",
+        "zip": "93619",
+        "lon": -119.64403001,
+        "lat": 36.81823009,
+        "district": "3"
+      },
+      {
+        "id": "fresno-parcel-418053",
+        "label": "1001 N Douglas Ave",
+        "city": "Clovis",
+        "zip": "93611",
+        "lon": -119.67545588,
+        "lat": 36.84861225,
+        "district": "4"
+      },
+      {
+        "id": "fresno-parcel-348212",
+        "label": "1 N Clovis Ave",
+        "city": "Clovis",
+        "zip": "93612",
+        "lon": -119.69969758,
+        "lat": 36.83057432,
+        "district": "5"
+      }
+    ],
+    "sha256": "e4d69547edc716432f0c42e806d095a5683968c81b0e986560b30dbbc139eac2",
+    "method": "Public active Fresno County parcel situs addresses and county-published parcel points; no owner or mailing fields. Every accepted point agrees in the county election layer, current City of Clovis council GIS, and adopted 502 Renumbered map. Exterior/annexation fringes and any conflicting assignment are withheld, as are cross-district parcels and distant duplicates. Parcel points are not rooftop locations. Address coverage is partial where situs records lack an address."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-parcel-405779",
+      "label": "4165 E Perrin Rd",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.7080628,
+      "lat": 36.87343323,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405799",
+      "label": "4777 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.6969368,
+      "lat": 36.88031386,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405776",
+      "label": "9450 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70995675,
+      "lat": 36.87276506,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-406377",
+      "label": "9464 N Stanford Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.68739274,
+      "lat": 36.87199088,
+      "district": "4",
+      "comparisonDistricts": {
+        "official": "4",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405747",
+      "label": "3731 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.71445345,
+      "lat": 36.88040252,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405788",
+      "label": "4294 E Perrin Rd",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70602692,
+      "lat": 36.87478791,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405742",
+      "label": "9863 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.71162515,
+      "lat": 36.87964698,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405782",
+      "label": "9260 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70881495,
+      "lat": 36.8707357,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405805",
+      "label": "9090 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70874231,
+      "lat": 36.86801196,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405774",
+      "label": "9472 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.71053524,
+      "lat": 36.87342047,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405791",
+      "label": "4607 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69980561,
+      "lat": 36.88032663,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405794",
+      "label": "4721 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69850626,
+      "lat": 36.8803205,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405803",
+      "label": "9485 N Sunnyside Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69654197,
+      "lat": 36.87449426,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-406401",
+      "label": "5230 E Shepherd Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69076039,
+      "lat": 36.8684526,
+      "district": "4",
+      "comparisonDistricts": {
+        "official": "4",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405777",
+      "label": "9452 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70995675,
+      "lat": 36.87276506,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405797",
+      "label": "4801 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69594822,
+      "lat": 36.88030937,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405810",
+      "label": "4206 E Shepherd Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70768579,
+      "lat": 36.86714436,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405787",
+      "label": "4274 E Perrin Rd",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70602692,
+      "lat": 36.87478791,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405806",
+      "label": "4058 E Shepherd Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70933477,
+      "lat": 36.86715075,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405809",
+      "label": "4172 E Shepherd Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70768579,
+      "lat": 36.86714436,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405778",
+      "label": "9434 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70995313,
+      "lat": 36.87231025,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405775",
+      "label": "4105 E Perrin Rd",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70946256,
+      "lat": 36.87340995,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405804",
+      "label": "9146 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70878491,
+      "lat": 36.86937001,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405813",
+      "label": "4026 E Shepherd Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.71036047,
+      "lat": 36.86718413,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405790",
+      "label": "4505 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70110926,
+      "lat": 36.87937077,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405781",
+      "label": "9328 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70883623,
+      "lat": 36.87163393,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405793",
+      "label": "4655 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69915594,
+      "lat": 36.88032357,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405816",
+      "label": "9160 N Minnewawa Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.70437027,
+      "lat": 36.87126464,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    },
+    {
+      "id": "fresno-parcel-405796",
+      "label": "4747 E Behymer Ave",
+      "city": "Clovis",
+      "zip": "93619",
+      "lon": -119.69789164,
+      "lat": 36.88031791,
+      "district": "5",
+      "comparisonDistricts": {
+        "official": "5",
+        "adopted": ""
+      }
+    }
+  ],
+  "boundaryComparison": {
+    "cityValid": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true
+    },
+    "countyValid": {
+      "2": true,
+      "3": true,
+      "5": true,
+      "1": true,
+      "4": true
+    },
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 2.823537346925741e-08
+      },
+      {
+        "districts": [
+          "1",
+          "5"
+        ],
+        "squareMeters": 5.799601409016696e-05
+      },
+      {
+        "districts": [
+          "4",
+          "5"
+        ],
+        "squareMeters": 76.46113276801043
+      }
+    ],
+    "byDistrict": {
+      "1": {
+        "iou": 0.9955750765485755,
+        "deltaM2": 36374.90563448391
+      },
+      "2": {
+        "iou": 0.9976216615293955,
+        "deltaM2": 30524.636120404946
+      },
+      "3": {
+        "iou": 0.9951166041501571,
+        "deltaM2": 68142.9158258574
+      },
+      "4": {
+        "iou": 0.983161608403379,
+        "deltaM2": 311250.89656472596
+      },
+      "5": {
+        "iou": 0.9965256646257289,
+        "deltaM2": 69524.97803509558
+      }
+    },
+    "adoptedMap": "https://www.arcgis.com/sharing/rest/content/items/462c5b228b504e02938a15f2e443d647/data",
+    "adoptedLayer": "502_Renumbered (Council's Selected Map)",
+    "addressAgreementCount": 42960,
+    "disputedDistrictAssignmentCount": 0,
+    "exteriorFringeWithheldCount": 29,
+    "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+    "selectionReason": "Fresno County current election geometry compared to the current Clovis GIS and agency-linked adopted Map 502 Renumbered, Ordinance 25-02 adopted March 10, 2025. All 42,960 retained address points agree across all three maps. Twenty-nine exterior/annexation-fringe points outside the adopted map are withheld; no active points are assigned to different districts by the three sources. Five valid county polygons retained; only sub-0.25 m2 reprojection overlaps normalized. Current city GIS has a 76.46 m2 narrow seam overlap and exterior annexation differences; it is a comparison source, not substituted wholesale."
+  },
+  "assets": [
+    {
+      "agency": "clovis",
+      "id": "mason-magsig",
+      "path": "/portraits/clovis/mason-magsig-20261209.webp",
+      "url": "https://www.clovisca.gov/bus-directory/Government/City%20Council/Council_Portrait_under_1MB.jpg",
+      "source": "https://www.clovisca.gov/business_detail_T3_R19.php",
+      "sourceSize": [
+        1094,
+        1437
+      ]
+    },
+    {
+      "agency": "clovis",
+      "id": "matt-basgall",
+      "path": "/portraits/clovis/matt-basgall-20261209.webp",
+      "url": "https://www.clovisca.gov/bus-directory/Government/City%20Council/Councilmember%20Matt%20Basgall%202025_Photo.png",
+      "source": "https://www.clovisca.gov/business_detail_T3_R21.php",
+      "sourceSize": [
+        1462,
+        2048
+      ]
+    },
+    {
+      "agency": "clovis",
+      "id": "drew-bessinger",
+      "path": "/portraits/clovis/drew-bessinger-20261209.webp",
+      "url": "https://www.clovisca.gov/bus-directory/Government/City%20Council/Councilmember%20Drew%20Bessinger%202025_Photo.png",
+      "source": "https://www.clovisca.gov/business_detail_T3_R22.php",
+      "sourceSize": [
+        1462,
+        2048
+      ]
+    },
+    {
+      "agency": "clovis",
+      "id": "lynne-ashbeck",
+      "path": "/portraits/clovis/lynne-ashbeck-20261209.webp",
+      "url": "https://www.clovisca.gov/bus-directory/Government/City%20Council/Councilmember%20Lynne%20Ashbeck%202025_Photo.png",
+      "source": "https://www.clovisca.gov/business_detail_T3_R20.php",
+      "sourceSize": [
+        1462,
+        2048
+      ]
+    },
+    {
+      "agency": "clovis",
+      "id": "vong-mouanoutoua",
+      "path": "/portraits/clovis/vong-mouanoutoua-20261209.webp",
+      "url": "https://www.clovisca.gov/bus-directory/Government/City%20Council/Mayor%20Vong%20Mouanoutoua%202025_Photo.png",
+      "source": "https://www.clovisca.gov/business_detail_T3_R18.php",
+      "sourceSize": [
+        1462,
+        2048
+      ]
+    },
+    {
+      "agency": "clovis",
+      "id": "logo",
+      "path": "/branding/agencies/clovis-20261209.png",
+      "url": "https://www.clovisca.gov/_assets_/images/logo.png",
+      "source": "https://www.clovisca.gov/",
+      "sourceSize": [
+        436,
+        508
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Approve public launch and review the short biographies and published contact information.",
+    "Lookup covers 42,960 verified active parcel addresses. Twenty-nine annexation-fringe addresses outside the adopted 2025 map, cross-boundary parcels, and ambiguous duplicate addresses are withheld pending verification.",
+    "Districts 2 and 3 first elect district representatives in November 2028; Lynne Ashbeck and Vong Mouanoutoua represent all residents at large until then."
+  ],
+  "portraitCredit": "Official City of Clovis council photographs and logo; role titles verified against the December 7, 2026 council announcement."
+}
