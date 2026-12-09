@@ -1,0 +1,36 @@
+{
+  "slug": "kingsburg",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "David M. Silva",
+    "Laura North",
+    "Brandon Pursell",
+    "Staci Smith",
+    "Vince Palomar"
+  ],
+  "addressCount": 4194,
+  "pending": [
+    "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+    "Replace the short district introductions with agency-approved biographies if desired.",
+    "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines.",
+    "Ten county parcel addresses outside the agency-linked 2022 map are withheld pending annexation verification.",
+    "Five official headshots and the city logo could not be downloaded because the city server timed out; labeled photo placeholders are shown."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

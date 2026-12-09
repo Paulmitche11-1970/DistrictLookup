@@ -526,5 +526,13 @@
   "folsom": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "coalinga": {
+    "ratio": 0.71429,
+    "imageCount": 5
+  },
+  "kingsburg": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

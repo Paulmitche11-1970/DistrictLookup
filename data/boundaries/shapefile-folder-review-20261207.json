@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 131,
+      "Preview verified — incoming roster": 133,
       "Prepared geometry — adoption review": 41,
       "Hold — incomplete/source review": 8,
       "Candidate files — source review": 8,
@@ -27,8 +27,6 @@
       "Hold — reconcile adopted map and county coverage": 1,
       "Prepared geometry — adoption comparison pending": 2,
       "Prepared geometry — transition roster pending": 1,
-      "Prepared geometry — election term review pending": 1,
-      "Prepared geometry — roster and adoption review pending": 1,
       "Hold — invalid county geometry and overlaps": 1,
       "Hold — overlapping county geometry": 1
     },
@@ -4324,27 +4322,31 @@
       "id": "coalinga",
       "name": "City of Coalinga",
       "category": "Cities",
-      "stage": "Prepared geometry — election term review pending",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
-      "mapConfirmed": false,
-      "preview": false,
-      "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
-      "issues": "County GIS has five valid nonoverlapping council areas. Final results list Roger Schindler (1), Jeremy Lowder (2, short term), Nathan Vosburg (3), Abel Arroyo (5). Verify term lengths and continuing seats against official election calls and seating records, then adopted-map and address checks.",
-      "nextStep": "Confirm current adopted election boundaries, prepare incoming roster and address lookup, then test all layouts and editor.",
-      "rpProjectFiles": "Not established — public county GIS source"
+      "mapConfirmed": true,
+      "preview": true,
+      "selectedSource": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+      "issues": "Confirm mayor and mayor pro tem appointments for the incoming council before public launch. Replace the short district introductions with agency-approved biographies if desired. Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
+      "rpProjectFiles": "Not established — public county GIS source",
+      "instanceId": "coalinga",
+      "url": "https://wheresmydistrict.com/preview/coalinga"
     },
     {
       "id": "kingsburg",
       "name": "City of Kingsburg",
       "category": "Cities",
-      "stage": "Prepared geometry — roster and adoption review pending",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
-      "mapConfirmed": false,
-      "preview": false,
+      "mapConfirmed": true,
+      "preview": true,
       "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
-      "issues": "County GIS has five valid nonoverlapping council areas. November final results show Vince Palomar winning District 5. Obtain uncontested appointment records and verify the complete incoming council, current adopted map, address index, photos and contact staff.",
-      "nextStep": "Confirm current adopted election boundaries, prepare incoming roster and address lookup, then test all layouts and editor.",
-      "rpProjectFiles": "Not established — public county GIS source"
+      "issues": "Confirm mayor and mayor pro tem appointments for the incoming council before public launch. Replace the short district introductions with agency-approved biographies if desired. Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines. Ten county parcel addresses outside the agency-linked 2022 map are withheld pending annexation verification. Five official headshots and the city logo could not be downloaded because the city server timed out; labeled photo placeholders are shown.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
+      "rpProjectFiles": "Not established — public county GIS source",
+      "instanceId": "kingsburg",
+      "url": "https://wheresmydistrict.com/preview/kingsburg"
     },
     {
       "id": "fresno",

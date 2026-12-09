@@ -1,0 +1,389 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Fresno County final November 2026 election results plus current city council directory. Incoming 2027 roster; councilmember titles used pending reorganization. Districts 1 and 4 appointed in lieu of uncontested elections (August 19, 2026 staff report / resolutions 2026-031 and 032, appointment corroborated by October 8 reporting); District 5 Palomar won election; Districts 2 and 3 continue.",
+  "profileSources": [
+    {
+      "name": "David M. Silva",
+      "url": "https://www.cityofkingsburg-ca.gov/156/City-Council"
+    },
+    {
+      "name": "Laura North",
+      "url": "https://www.cityofkingsburg-ca.gov/156/City-Council"
+    },
+    {
+      "name": "Brandon Pursell",
+      "url": "https://www.cityofkingsburg-ca.gov/156/City-Council"
+    },
+    {
+      "name": "Staci Smith",
+      "url": "https://www.cityofkingsburg-ca.gov/156/City-Council"
+    },
+    {
+      "name": "Vince Palomar",
+      "url": "https://www.cityofkingsburg-ca.gov/156/City-Council"
+    }
+  ],
+  "contactSource": "https://www.cityofkingsburg-ca.gov/150/City-Clerk",
+  "supplementalRosterSources": [
+    "https://www.cityofkingsburg-ca.gov/AgendaCenter/ViewFile/Agenda/_08192026-1064",
+    "https://midvalleytimes.com/article/news/2026/10/08/kingsburg-district-5-has-choice-between-2-for-city-council/"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/524cc300b30e456b98dd67386cb16383/data",
+  "boundaryPage": "https://www.cityofkingsburg-ca.gov/415/2022-Redistricting-of-Council-Districts",
+  "boundaryReview": "Current Fresno County election layer compared with the agency-linked 2022-2030 NDC Map 202 (March 16, 2022, Resolution 2022-021). All 4,194 accepted address points agree; 10 county addresses outside the older city map are withheld, with no different-district assignments among active addresses. County layer retained for its valid topology; only <0.02 m2 reprojection slivers normalized. NDC webmap has rounded/generalized edge overlaps totaling 1,758 m2. Annexation fringe withheld pending agency verification.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionSliversNormalized": [
+      {
+        "district": "3",
+        "squareMeters": 0.001433179159809713
+      },
+      {
+        "district": "4",
+        "squareMeters": 0.009973447119846723
+      },
+      {
+        "district": "5",
+        "squareMeters": 0.006409940877894246
+      }
+    ],
+    "method": "Only overlapping reprojection slivers smaller than 0.02 m2 assigned to the lower district number. County geometry otherwise unchanged."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "sourceCount": 5043,
+    "acceptedCount": 4194,
+    "byDistrict": {
+      "1": 800,
+      "5": 729,
+      "2": 762,
+      "4": 979,
+      "3": 924
+    },
+    "byCity": {
+      "Kingsburg": 4194
+    },
+    "exclusions": {
+      "missingStreetOrCoordinate": 441,
+      "outsideSelectedMap": 304,
+      "parcelCrossesDistrictEdge": 34,
+      "notActive": 59,
+      "mapDisagreement": 10,
+      "deduplicated": 1
+    },
+    "samples": [
+      {
+        "id": "fresno-parcel-148342",
+        "label": "100 Orange St",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.56822912,
+        "lat": 36.51449304,
+        "district": "1"
+      },
+      {
+        "id": "fresno-parcel-146656",
+        "label": "1000 Howard St",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.55658291,
+        "lat": 36.52990606,
+        "district": "2"
+      },
+      {
+        "id": "fresno-parcel-147210",
+        "label": "1010 18Th Ave",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.54739636,
+        "lat": 36.51001663,
+        "district": "3"
+      },
+      {
+        "id": "fresno-parcel-145729",
+        "label": "1000 Windsor Dr",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.55665253,
+        "lat": 36.52234316,
+        "district": "4"
+      },
+      {
+        "id": "fresno-parcel-147464",
+        "label": "1000 10Th Ave",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.55656261,
+        "lat": 36.50974543,
+        "district": "5"
+      }
+    ],
+    "sha256": "cd7151d069cc8856924b38ff355b1a0972a4a6614f8e0cbdd69818b1dbf0e4fe",
+    "method": "Fresno County public parcel situs addresses, active street addresses only. Uses the county published parcel latitude/longitude; this is parcel placement, not rooftop geocoding. Owner names and mailing addresses were not requested. Every included point agrees between the current agency-linked election map and Fresno County election-district layer. Parcels spanning district lines, disputed map assignments, and distant/cross-district duplicates are withheld. Address coverage is partial where county situs records lack an address."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-parcel-144122",
+      "label": "11652 E Kamm Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.58101465,
+      "lat": 36.53324598,
+      "district": "1",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-144145",
+      "label": "13538 S Mendocino Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.55017056,
+      "lat": 36.53692692,
+      "district": "2",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-146492",
+      "label": "2365 10Th Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.55722803,
+      "lat": 36.52289995,
+      "district": "1",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-145225",
+      "label": "14281 S Academy Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.55806986,
+      "lat": 36.52833265,
+      "district": "2",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-144146",
+      "label": "13665 S Mendocino Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.55017056,
+      "lat": 36.53692692,
+      "district": "2",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-145311",
+      "label": "2421 10Th Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.55744686,
+      "lat": 36.52315702,
+      "district": "1",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-145294",
+      "label": "12237 E Stroud Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.56941325,
+      "lat": 36.52302925,
+      "district": "1",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-144121",
+      "label": "11570 E Kamm Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.58204827,
+      "lat": 36.53309829,
+      "district": "1",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-144150",
+      "label": "13539 S Mendocino Ave",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.54867638,
+      "lat": 36.53863359,
+      "district": "2",
+      "comparisonDistrict": ""
+    },
+    {
+      "id": "fresno-parcel-144153",
+      "label": "13491 S Mendocino",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.55021709,
+      "lat": 36.53919862,
+      "district": "2",
+      "comparisonDistrict": ""
+    }
+  ],
+  "boundaryComparison": {
+    "byDistrict": {
+      "2": {
+        "iou": 0.8618559463512515,
+        "deltaM2": 227356.81271489104
+      },
+      "5": {
+        "iou": 0.9479189153126287,
+        "deltaM2": 61735.63968203595
+      },
+      "4": {
+        "iou": 0.9680921888701123,
+        "deltaM2": 46493.57882189903
+      },
+      "3": {
+        "iou": 0.9662606417165295,
+        "deltaM2": 59770.0776121255
+      },
+      "1": {
+        "iou": 0.9107844536243274,
+        "deltaM2": 371347.9489657878
+      }
+    },
+    "internalDisagreements": [
+      {
+        "city": "2",
+        "county": "3",
+        "squareMeters": 849.554
+      },
+      {
+        "city": "5",
+        "county": "4",
+        "squareMeters": 13398.133
+      },
+      {
+        "city": "5",
+        "county": "1",
+        "squareMeters": 2585.07
+      },
+      {
+        "city": "5",
+        "county": "3",
+        "squareMeters": 16376.483
+      },
+      {
+        "city": "4",
+        "county": "2",
+        "squareMeters": 8991.471
+      },
+      {
+        "city": "4",
+        "county": "5",
+        "squareMeters": 6803.705
+      },
+      {
+        "city": "4",
+        "county": "1",
+        "squareMeters": 7731.776
+      },
+      {
+        "city": "4",
+        "county": "3",
+        "squareMeters": 4.067
+      },
+      {
+        "city": "3",
+        "county": "2",
+        "squareMeters": 1703.654
+      },
+      {
+        "city": "3",
+        "county": "4",
+        "squareMeters": 7556.166
+      },
+      {
+        "city": "1",
+        "county": "5",
+        "squareMeters": 2978.047
+      },
+      {
+        "city": "1",
+        "county": "4",
+        "squareMeters": 520.353
+      }
+    ],
+    "officialOverlaps": [
+      {
+        "districts": [
+          "2",
+          "4"
+        ],
+        "squareMeters": 41.69087637918313
+      },
+      {
+        "districts": [
+          "4",
+          "5"
+        ],
+        "squareMeters": 582.9894634501427
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 800.8444889990847
+      },
+      {
+        "districts": [
+          "1",
+          "4"
+        ],
+        "squareMeters": 332.4720737556396
+      }
+    ]
+  },
+  "assets": [],
+  "publicLaunchChecks": [
+    "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+    "Replace the short district introductions with agency-approved biographies if desired.",
+    "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines.",
+    "Ten county parcel addresses outside the agency-linked 2022 map are withheld pending annexation verification.",
+    "Five official headshots and the city logo could not be downloaded because the city server timed out; labeled photo placeholders are shown."
+  ],
+  "portraitCredit": "Official city council photographs, where available. Missing portraits use the labeled Photo needed avatar. Councilmember titles avoid assuming future mayor/pro-tem appointments.",
+  "missingPhotoSources": [
+    {
+      "name": "David M. Silva",
+      "url": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=2459",
+      "source": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+      "reason": "Official image identified; city server timed out. Retry download or request approved portrait."
+    },
+    {
+      "name": "Laura North",
+      "url": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=1990",
+      "source": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+      "reason": "Official image identified; city server timed out. Retry download or request approved portrait."
+    },
+    {
+      "name": "Brandon Pursell",
+      "url": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=1992",
+      "source": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+      "reason": "Official image identified; city server timed out. Retry download or request approved portrait."
+    },
+    {
+      "name": "Staci Smith",
+      "url": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=2458",
+      "source": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+      "reason": "Official image identified; city server timed out. Retry download or request approved portrait."
+    },
+    {
+      "name": "Vince Palomar",
+      "url": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=1991",
+      "source": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+      "reason": "Official image identified; city server timed out. Retry download or request approved portrait."
+    }
+  ]
+}

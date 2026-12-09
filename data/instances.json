@@ -2965,5 +2965,51 @@
     "previewDirectory": "/design-previews/folsom",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "coalinga",
+    "name": "City of Coalinga",
+    "shortName": "Coalinga",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/coalinga",
+    "bounds": [
+      -120.385642723949,
+      36.105366944740005,
+      -120.225694700718,
+      36.190175945728996
+    ],
+    "logo": "/branding/agencies/coalinga-20261209.png",
+    "addressMode": "local",
+    "sampleAddress": "100 Cambridge Ave",
+    "addressNote": "Search addresses within Coalinga boundaries.",
+    "previewDirectory": "/design-previews/coalinga",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "kingsburg",
+    "name": "City of Kingsburg",
+    "shortName": "Kingsburg",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/kingsburg",
+    "bounds": [
+      -119.60652487651814,
+      36.4933516118574,
+      -119.52847872458953,
+      36.55705999898367
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "100 Orange St",
+    "addressNote": "Search addresses within Kingsburg boundaries.",
+    "previewDirectory": "/design-previews/kingsburg",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1424,5 +1424,27 @@
     "logo": "/branding/agencies/folsom-20261209.webp",
     "logoSource": "https://nextdoor.com/agency-detail/ca/folsom/city-of-folsom/",
     "logoNote": "Official city wordmark and seal"
+  },
+  {
+    "id": "coalinga",
+    "name": "City of Coalinga",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.coalinga.com/",
+    "logo": "/branding/agencies/coalinga-20261209.png",
+    "logoSource": "https://www.coalinga.com/",
+    "logoNote": "Official city wordmark and seal"
+  },
+  {
+    "id": "kingsburg",
+    "name": "City of Kingsburg",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofkingsburg-ca.gov/",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "City logo pending; initials fallback"
   }
 ]

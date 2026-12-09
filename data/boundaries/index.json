@@ -12,7 +12,7 @@
   "summary": {
     "Cities": {
       "imported-needs-review": 8,
-      "imported": 57,
+      "imported": 59,
       "needs-source-review": 6
     },
     "Counties": {
@@ -8928,6 +8928,100 @@
       "mapAvailable": true,
       "shapefile": "Council_Districts (official city GIS)",
       "state": "CA"
+    },
+    {
+      "id": "coalinga",
+      "name": "City of Coalinga",
+      "source": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+      "sourceCrs": "EPSG:4326",
+      "districtField": "DISTRICT",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current city-owned council layer linked from the city Council Districts and 2026 election pages. Resolution 4076 adopted April 7, 2022. Five valid, non-overlapping districts. All 3,747 accepted address points agree with the county election copy; exterior and road-edge geometry differ. City layer is retained unchanged.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "60879cf17de62eb7bc07625982b9b8ed975fb3974a86e0f48381b212a46076a6",
+      "compressedBytes": 11255,
+      "bounds": [
+        -120.375642723949,
+        36.11536694474,
+        -120.235694700718,
+        36.180175945729
+      ],
+      "warnings": [
+        "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+        "Replace the short district introductions with agency-approved biographies if desired.",
+        "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 4
+      }
+    },
+    {
+      "id": "kingsburg",
+      "name": "City of Kingsburg",
+      "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "sourceCrs": "EPSG:4326",
+      "districtField": "CD_CITYCNCLDIST",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Fresno County election layer compared with the agency-linked 2022-2030 NDC Map 202 (March 16, 2022, Resolution 2022-021). All 4,194 accepted address points agree; 10 county addresses outside the older city map are withheld, with no different-district assignments among active addresses. County layer retained for its valid topology; only <0.02 m2 reprojection slivers normalized. NDC webmap has rounded/generalized edge overlaps totaling 1,758 m2. Annexation fringe withheld pending agency verification.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "b8252cfcaab08373efe75ef0386ad213939e04f92335eb651416bf58866619a4",
+      "compressedBytes": 12840,
+      "bounds": [
+        -119.59652487651813,
+        36.5033516118574,
+        -119.53847872458954,
+        36.54705999898367
+      ],
+      "warnings": [
+        "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+        "Replace the short district introductions with agency-approved biographies if desired.",
+        "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines.",
+        "Ten county parcel addresses outside the agency-linked 2022 map are withheld pending annexation verification.",
+        "Five official headshots and the city logo could not be downloaded because the city server timed out; labeled photo placeholders are shown."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

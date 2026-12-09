@@ -1,0 +1,285 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.coalinga.com/233/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Fresno County final November 2026 election results plus current city council directory. Incoming 2027 roster; councilmember titles used pending reorganization. District 2 has the two-year term; Districts 1, 3 and 5 have four-year terms per current city election page. District 4 continues through 2028.",
+  "profileSources": [
+    {
+      "name": "Roger Schindler",
+      "url": "https://www.coalinga.com/233/City-Council"
+    },
+    {
+      "name": "Jeremy Lowder",
+      "url": "https://www.coalinga.com/233/City-Council"
+    },
+    {
+      "name": "Nathan Vosburg",
+      "url": "https://www.coalinga.com/233/City-Council"
+    },
+    {
+      "name": "Jose Manny Ramirez",
+      "url": "https://www.coalinga.com/233/City-Council"
+    },
+    {
+      "name": "Abel Arroyo",
+      "url": "https://www.coalinga.com/233/City-Council"
+    }
+  ],
+  "contactSource": "https://www.coalinga.com/233/City-Council",
+  "supplementalRosterSources": [
+    "https://www.coalinga.com/498/City-Council-Elections"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION",
+  "selectedBoundarySource": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+  "agencyComparisonSource": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+  "boundaryPage": "https://www.coalinga.com/335/Council-Districts",
+  "boundaryReview": "Current city-owned council layer linked from the city Council Districts and 2026 election pages. Resolution 4076 adopted April 7, 2022. Five valid, non-overlapping districts. All 3,747 accepted address points agree with the county election copy; exterior and road-edge geometry differ. City layer is retained unchanged.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "sourceCount": 4820,
+    "acceptedCount": 3747,
+    "byDistrict": {
+      "1": 977,
+      "4": 796,
+      "2": 971,
+      "5": 338,
+      "3": 665
+    },
+    "byCity": {
+      "Coalinga": 3747
+    },
+    "exclusions": {
+      "missingStreetOrCoordinate": 901,
+      "parcelCrossesDistrictEdge": 107,
+      "outsideSelectedMap": 59,
+      "notActive": 5,
+      "deduplicated": 1
+    },
+    "samples": [
+      {
+        "id": "fresno-parcel-34256",
+        "label": "100 Cambridge Ave",
+        "city": "Coalinga",
+        "zip": "93210",
+        "lon": -120.3549779,
+        "lat": 36.15128971,
+        "district": "1"
+      },
+      {
+        "id": "fresno-parcel-40385",
+        "label": "100 S Coalinga St",
+        "city": "Coalinga",
+        "zip": "93210",
+        "lon": -120.36878015,
+        "lat": 36.13628077,
+        "district": "2"
+      },
+      {
+        "id": "fresno-parcel-41145",
+        "label": "101  Arabian St",
+        "city": "Coalinga",
+        "zip": "93210",
+        "lon": -120.36252635,
+        "lat": 36.1318184,
+        "district": "3"
+      },
+      {
+        "id": "fresno-parcel-35726",
+        "label": "100 E Walnut Ave",
+        "city": "Coalinga",
+        "zip": "93210",
+        "lon": -120.35371073,
+        "lat": 36.14846448,
+        "district": "4"
+      },
+      {
+        "id": "fresno-parcel-35767",
+        "label": "1000 Folsom St",
+        "city": "Coalinga",
+        "zip": "93210",
+        "lon": -120.3506814,
+        "lat": 36.15017381,
+        "district": "5"
+      }
+    ],
+    "sha256": "98adf21d1984d719b5e754016d98c4f2181a3d1234bcad03043e07546857113d",
+    "method": "Fresno County public parcel situs addresses, active street addresses only. Uses the county published parcel latitude/longitude; this is parcel placement, not rooftop geocoding. Owner names and mailing addresses were not requested. Every included point agrees between the current agency-linked election map and Fresno County election-district layer. Parcels spanning district lines, disputed map assignments, and distant/cross-district duplicates are withheld. Address coverage is partial where county situs records lack an address."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "byDistrict": {
+      "1": {
+        "iou": 0.9585316564270343,
+        "deltaM2": 185088.5186322752
+      },
+      "2": {
+        "iou": 0.9707742529981234,
+        "deltaM2": 34456.9468320505
+      },
+      "3": {
+        "iou": 0.9666944372721362,
+        "deltaM2": 96196.52442998422
+      },
+      "4": {
+        "iou": 0.9792393029310947,
+        "deltaM2": 40198.95760619338
+      },
+      "5": {
+        "iou": 0.9271866991426044,
+        "deltaM2": 557486.143705161
+      }
+    },
+    "internalDisagreements": [
+      {
+        "city": "1",
+        "county": "2",
+        "squareMeters": 9266.751
+      },
+      {
+        "city": "1",
+        "county": "4",
+        "squareMeters": 744.438
+      },
+      {
+        "city": "2",
+        "county": "3",
+        "squareMeters": 11861.005
+      },
+      {
+        "city": "2",
+        "county": "1",
+        "squareMeters": 2278.3
+      },
+      {
+        "city": "2",
+        "county": "4",
+        "squareMeters": 50.492
+      },
+      {
+        "city": "3",
+        "county": "2",
+        "squareMeters": 772.408
+      },
+      {
+        "city": "3",
+        "county": "4",
+        "squareMeters": 176.85
+      },
+      {
+        "city": "3",
+        "county": "5",
+        "squareMeters": 287.923
+      },
+      {
+        "city": "4",
+        "county": "3",
+        "squareMeters": 4004.153
+      },
+      {
+        "city": "4",
+        "county": "1",
+        "squareMeters": 5358.727
+      },
+      {
+        "city": "4",
+        "county": "2",
+        "squareMeters": 7691.899
+      },
+      {
+        "city": "4",
+        "county": "5",
+        "squareMeters": 7828.416
+      },
+      {
+        "city": "5",
+        "county": "1",
+        "squareMeters": 8084.191
+      },
+      {
+        "city": "5",
+        "county": "4",
+        "squareMeters": 14343.959
+      }
+    ],
+    "officialOverlaps": []
+  },
+  "assets": [
+    {
+      "agency": "coalinga",
+      "id": "roger-schindler",
+      "path": "/portraits/coalinga/roger-schindler-20261209.webp",
+      "url": "https://www.coalinga.com/ImageRepository/Document?documentID=2786",
+      "source": "https://www.coalinga.com/233/City-Council",
+      "sourceSize": [
+        360,
+        504
+      ]
+    },
+    {
+      "agency": "coalinga",
+      "id": "jeremy-lowder",
+      "path": "/portraits/coalinga/jeremy-lowder-20261209.webp",
+      "url": "https://www.coalinga.com/ImageRepository/Document?documentID=2780",
+      "source": "https://www.coalinga.com/233/City-Council",
+      "sourceSize": [
+        360,
+        504
+      ]
+    },
+    {
+      "agency": "coalinga",
+      "id": "nathan-vosburg",
+      "path": "/portraits/coalinga/nathan-vosburg-20261209.webp",
+      "url": "https://www.coalinga.com/ImageRepository/Document?documentID=2781",
+      "source": "https://www.coalinga.com/233/City-Council",
+      "sourceSize": [
+        360,
+        504
+      ]
+    },
+    {
+      "agency": "coalinga",
+      "id": "jose-manny-ramirez",
+      "path": "/portraits/coalinga/jose-manny-ramirez-20261209.webp",
+      "url": "https://www.coalinga.com/ImageRepository/Document?documentID=2782",
+      "source": "https://www.coalinga.com/233/City-Council",
+      "sourceSize": [
+        360,
+        504
+      ]
+    },
+    {
+      "agency": "coalinga",
+      "id": "abel-arroyo",
+      "path": "/portraits/coalinga/abel-arroyo-20261209.webp",
+      "url": "https://www.coalinga.com/ImageRepository/Document?documentID=2785",
+      "source": "https://www.coalinga.com/233/City-Council",
+      "sourceSize": [
+        360,
+        504
+      ]
+    },
+    {
+      "agency": "coalinga",
+      "id": "logo",
+      "path": "/branding/agencies/coalinga-20261209.png",
+      "url": "https://www.coalinga.com/ImageRepository/Document?documentID=2568",
+      "source": "https://www.coalinga.com/",
+      "sourceSize": [
+        900,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+    "Replace the short district introductions with agency-approved biographies if desired.",
+    "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines."
+  ],
+  "portraitCredit": "Official city council photographs, where available. Missing portraits use the labeled Photo needed avatar. Councilmember titles avoid assuming future mayor/pro-tem appointments."
+}

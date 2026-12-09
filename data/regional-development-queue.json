@@ -5703,6 +5703,78 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "coalinga",
+      "name": "City of Coalinga",
+      "category": "Cities",
+      "sourceFile": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+      "sourceUrl": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/coalinga",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services5.arcgis.com/vHqEEjP5zUpYwtVC/arcgis/rest/services/Voter Districts - (View)/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+        "Replace the short district introductions with agency-approved biographies if desired.",
+        "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines."
+      ],
+      "nextSteps": [
+        "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+        "Replace the short district introductions with agency-approved biographies if desired.",
+        "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "kingsburg",
+      "name": "City of Kingsburg",
+      "category": "Cities",
+      "sourceFile": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "sourceUrl": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/kingsburg",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+        "Replace the short district introductions with agency-approved biographies if desired.",
+        "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines.",
+        "Ten county parcel addresses outside the agency-linked 2022 map are withheld pending annexation verification.",
+        "Five official headshots and the city logo could not be downloaded because the city server timed out; labeled photo placeholders are shown."
+      ],
+      "nextSteps": [
+        "Confirm mayor and mayor pro tem appointments for the incoming council before public launch.",
+        "Replace the short district introductions with agency-approved biographies if desired.",
+        "Approve the public launch and confirm address coverage; lookup uses county parcel situs points and withholds parcels crossing district lines.",
+        "Ten county parcel addresses outside the agency-linked 2022 map are withheld pending annexation verification.",
+        "Five official headshots and the city logo could not be downloaded because the city server timed out; labeled photo placeholders are shown."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

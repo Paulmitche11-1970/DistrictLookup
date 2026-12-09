@@ -137,6 +137,8 @@ const prefixes: Record<string, string> = {
   'sacramento': 'SACRAMENTO',
   'elk-grove': 'ELKGROVE',
   'folsom': 'FOLSOM',
+  'coalinga': 'COALINGA',
+  'kingsburg': 'KINGSBURG',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
