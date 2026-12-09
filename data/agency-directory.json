@@ -177,15 +177,15 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "Elk Grove",
+    "name": "City of Elk Grove",
     "type": "cities",
     "website": "https://elkgrove.gov/",
     "state": "CA",
     "id": "elk-grove",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "",
-    "logoNote": "HTTPError"
+    "status": "in-progress",
+    "logo": "/branding/agencies/elk-grove-20261209.svg",
+    "logoSource": "https://elkgrove.gov/",
+    "logoNote": "Official city wordmark and seal"
   },
   {
     "name": "Petaluma",
@@ -1402,5 +1402,27 @@
     "status": "in-progress",
     "website": "https://www.acoe.org/",
     "logo": "/branding/agencies/alameda-county-board-of-education-20261208.webp"
+  },
+  {
+    "id": "sacramento",
+    "name": "City of Sacramento",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofsacramento.gov/",
+    "logo": "/branding/agencies/logo-20261209.webp",
+    "logoSource": "https://www.cityofsacramento.gov/",
+    "logoNote": "Official city wordmark and seal"
+  },
+  {
+    "id": "folsom",
+    "name": "City of Folsom",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.folsom.ca.us/",
+    "logo": "/branding/agencies/folsom-20261209.webp",
+    "logoSource": "https://nextdoor.com/agency-detail/ca/folsom/city-of-folsom/",
+    "logoNote": "Official city wordmark and seal"
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "slug": "folsom",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Mike Kozlowski",
+    "Justin Raithel",
+    "Sarah Aquino",
+    "Barbara Leary",
+    "Anna Rohrbough"
+  ],
+  "addressCount": 39487,
+  "pending": [
+    "Provide approved council headshots where labeled Photo needed avatars appear; the city photo server denied automated retrieval.",
+    "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

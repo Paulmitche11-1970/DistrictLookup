@@ -1,0 +1,28 @@
+{
+  "slug": "sacramento",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 8,
+  "officialCount": 9,
+  "portraitCount": 9,
+  "missingPortraits": [],
+  "addressCount": 152988,
+  "pending": [
+    "Confirm 2027 vice mayor and mayor pro tem designations after council reorganization.",
+    "Review city-published map coverage, particularly District 1 exterior differences from the county copy. Fifty-two parcels whose assignments/coverage differed and 649 invalid or boundary-crossing parcels are withheld from search.",
+    "Approve city logo, short biographies, portrait crops and parcel-based address placements before public launch. Apartment units and newly built addresses may be missing."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -1,0 +1,324 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.cityofsacramento.gov/mayor-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster. County elected-officials roster records the June 2, 2026 reelection of Kaplan, Talamantes, Maple and Jennings. Dickinson, Pluckebaum, Guerra, Vang and Mayor McCarty continue their 2024 terms. Guerra lost his county supervisor race. Vang led in Sacramento County alone but lost the districtwide congressional race to Matsui; she remains on council. Annual vice mayor and mayor pro tem titles await 2027 selection; councilmember title used until confirmed.",
+  "profileSources": [
+    {
+      "name": "Lisa Kaplan",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-1/biography-of-councilmember-kaplan"
+    },
+    {
+      "name": "Roger Dickinson",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-2/biography"
+    },
+    {
+      "name": "Karina Talamantes",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-3/biography-of-councilmember-talamantes"
+    },
+    {
+      "name": "Phil Pluckebaum",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-4/About"
+    },
+    {
+      "name": "Caity Maple",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-5/about-caity-maple"
+    },
+    {
+      "name": "Eric Guerra",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-6/biography"
+    },
+    {
+      "name": "Rick Jennings II",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-7/Biography"
+    },
+    {
+      "name": "Mai Vang",
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-8/biography"
+    },
+    {
+      "name": "Kevin McCarty",
+      "url": "https://www.cityofsacramento.gov/mayor-council/mayor/biography-of-mayor-mccarty"
+    }
+  ],
+  "contactSource": "https://www.cityofsacramento.gov/city-government/executive-team",
+  "supplementalRosterSources": [
+    "https://elections.saccounty.gov/us/en/list-of-elected-officials/list-of-elected-officials--cities.html",
+    "https://apnews.com/article/9306dd0fd0604c4295cf9325e8cbfa9a"
+  ],
+  "electionSource": "https://eresults.saccounty.gov/",
+  "selectedBoundarySource": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.cityofsacramento.gov/mayor-council/Find-Your-District",
+  "boundaryReview": "Use the city-owned published council layer, whose metadata expressly identifies the December 16, 2021 adopted boundaries. Eight valid areas; one 0.008-square-meter precision sliver normalized. County copy differs most at District 1 exterior (~1.815 square km); conflicting parcels withheld, current city layer takes precedence.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "quantizationSliversResolved": [
+      [
+        "5",
+        "8",
+        0.007730089530867698
+      ]
+    ],
+    "method": "City-published district geometry; sub-square-meter precision slivers assigned to lower district number."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://services1.arcgis.com/5NARefyPVtAeuJPU/arcgis/rest/services/Parcels/FeatureServer/0",
+      "fields": "OBJECTID,STREET_NBR,STREET_NAM,CITY,ZIP,PRCL_TYPE",
+      "records": 501371,
+      "checkedAt": "2026-12-07",
+      "method": "Public situs address fields only; no owner fields"
+    },
+    "acceptedCount": 152988,
+    "byDistrict": {
+      "8": 17779,
+      "2": 15939,
+      "1": 22325,
+      "6": 19697,
+      "3": 15949,
+      "7": 24218,
+      "5": 18127,
+      "4": 18954
+    },
+    "exclusions": {
+      "invalidOrCrossingParcel": 649,
+      "invalidLabel": 5573,
+      "countyCityMapDisagreement": 52,
+      "deduplicated": 632,
+      "conflictingDuplicate": 417
+    },
+    "method": "Public county situs addresses only; complete valid parcels must fall inside one city district and agree with the county district copy. Parcel interior points provide markers. Conflicting/distant duplicate addresses withheld. No owner or voter fields.",
+    "samples": [
+      {
+        "label": "6301 E Levee Rd",
+        "city": "Rio Linda",
+        "zip": "95673",
+        "lon": -121.4897854,
+        "lat": 38.6816179,
+        "district": "1",
+        "id": "e5b55604cc00656003b4"
+      },
+      {
+        "label": "1701 Alta Arden Expy",
+        "city": "North Sacramento",
+        "zip": "95815",
+        "lon": -121.4201772,
+        "lat": 38.5981216,
+        "district": "2",
+        "id": "ad6d8c0868bdc9844f3d"
+      },
+      {
+        "label": "1 Adrian Ct",
+        "city": "Sacramento",
+        "zip": "95833",
+        "lon": -121.4996988,
+        "lat": 38.6243516,
+        "district": "3",
+        "id": "ca303822b1c480687e7b"
+      },
+      {
+        "label": "1 Fischbacher St",
+        "city": "Sacramento",
+        "zip": "95816",
+        "lon": -121.4580844,
+        "lat": 38.5820491,
+        "district": "4",
+        "id": "101b73d46a57cb7f26cc"
+      },
+      {
+        "label": "1 Anacapa Ct",
+        "city": "Sacramento",
+        "zip": "95823",
+        "lon": -121.4289874,
+        "lat": 38.4792893,
+        "district": "5",
+        "id": "437c39d407b267b2a4e9"
+      },
+      {
+        "label": "1 Adelphi Ct",
+        "city": "Sacramento",
+        "zip": "95825",
+        "lon": -121.4102692,
+        "lat": 38.5667987,
+        "district": "6",
+        "id": "69be5132148e20552350"
+      },
+      {
+        "label": "1 Alstan Ct",
+        "city": "Sacramento",
+        "zip": "95831",
+        "lon": -121.5523175,
+        "lat": 38.4933371,
+        "district": "7",
+        "id": "cf228b90dfb71b71b443"
+      },
+      {
+        "label": "1 Jeresa Ct",
+        "city": "Elk Grove",
+        "zip": "95758",
+        "lon": -121.440039,
+        "lat": 38.4420156,
+        "district": "8",
+        "id": "18cdc5f15bb844da7f34"
+      }
+    ],
+    "sha256": "b87a09201c750d40f0e1222a1c5ff2e9532d9e9ca4d8d4d2d13ce463c185932e"
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "7": {
+      "iou": 0.9999567700763,
+      "deltaM2": 1466.5945154698518
+    },
+    "1": {
+      "iou": 0.9489947067251958,
+      "deltaM2": 1815133.3029985945
+    },
+    "3": {
+      "iou": 0.9999675618422605,
+      "deltaM2": 875.982932946261
+    },
+    "2": {
+      "iou": 0.9996915717989465,
+      "deltaM2": 12729.119127466693
+    },
+    "4": {
+      "iou": 0.9999999743322717,
+      "deltaM2": 0.7390709576387874
+    },
+    "6": {
+      "iou": 0.9996807651584048,
+      "deltaM2": 13930.90753038089
+    },
+    "8": {
+      "iou": 0.9999999622076675,
+      "deltaM2": 1.0108553412753514
+    },
+    "5": {
+      "iou": 0.9999976878038696,
+      "deltaM2": 59.025979204603466
+    }
+  },
+  "assets": [
+    {
+      "agency": "sacramento",
+      "id": "lisa-kaplan",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-1/Kaplan%20blue%20dress%20mid.jpg/_jcr_content/renditions/cq5dam.web.621.932.jpeg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-1/biography-of-councilmember-kaplan",
+      "path": "/portraits/sacramento/lisa-kaplan-20261209.webp",
+      "sourceSize": [
+        621,
+        774
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "roger-dickinson",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-2/Dickinson_Full.png/_jcr_content/renditions/cq5dam.web.621.932.jpeg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-2/biography",
+      "path": "/portraits/sacramento/roger-dickinson-20261209.webp",
+      "sourceSize": [
+        621,
+        637
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "karina-talamantes",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-3/hero/Talamantes.jpg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-3/biography-of-councilmember-talamantes",
+      "path": "/portraits/sacramento/karina-talamantes-20261209.webp",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "phil-pluckebaum",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-4/pluckebaum_full.jpg/_jcr_content/renditions/cq5dam.web.621.932.jpeg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-4/About",
+      "path": "/portraits/sacramento/phil-pluckebaum-20261209.webp",
+      "sourceSize": [
+        621,
+        678
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "caity-maple",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-5/Maple10.JPEG/_jcr_content/renditions/cq5dam.web.621.932.jpeg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-5/about-caity-maple",
+      "path": "/portraits/sacramento/caity-maple-20261209.webp",
+      "sourceSize": [
+        621,
+        793
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "eric-guerra",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-6/CMGuerra.jpg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-6/biography",
+      "path": "/portraits/sacramento/eric-guerra-20261209.webp",
+      "sourceSize": [
+        350,
+        366
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "rick-jennings",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-7/hero/jennings1x1.png/_jcr_content/renditions/cq5dam.web.621.932.jpeg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-7/Biography",
+      "path": "/portraits/sacramento/rick-jennings-20261209.webp",
+      "sourceSize": [
+        621,
+        621
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "mai-vang",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/district-8/hero/Vang.jpg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/district-8/biography",
+      "path": "/portraits/sacramento/mai-vang-20261209.webp",
+      "sourceSize": [
+        500,
+        500
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "kevin-mccarty",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/mayor-council/mayor/McCartyFeatureImage.png/_jcr_content/renditions/cq5dam.web.1500.1500.jpeg",
+      "source": "https://www.cityofsacramento.gov/mayor-council/mayor/biography-of-mayor-mccarty",
+      "path": "/portraits/sacramento/kevin-mccarty-20261209.webp",
+      "sourceSize": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "agency": "sacramento",
+      "id": "logo",
+      "url": "https://www.cityofsacramento.gov/content/dam/portal/site-assets/header/logo.png",
+      "source": "https://www.cityofsacramento.gov/",
+      "path": "/branding/agencies/logo-20261209.webp",
+      "sourceSize": [
+        300,
+        73
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 vice mayor and mayor pro tem designations after council reorganization.",
+    "Review city-published map coverage, particularly District 1 exterior differences from the county copy. Fifty-two parcels whose assignments/coverage differed and 649 invalid or boundary-crossing parcels are withheld from search.",
+    "Approve city logo, short biographies, portrait crops and parcel-based address placements before public launch. Apartment units and newly built addresses may be missing."
+  ],
+  "portraitCredit": "Nine portraits and city logo from official Sacramento pages; square display preserves source proportions.",
+  "adoptionRecord": "Sacramento City Council adopted district boundaries December 16, 2021; current city-published Council_Districts GIS."
+}

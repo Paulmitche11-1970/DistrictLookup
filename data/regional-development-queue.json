@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "agencies": [
     {
       "id": "aliso-viejo",
@@ -3366,20 +3366,25 @@
       "sourceCrs": "EPSG:2226",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm 2027 vice mayor and mayor pro tem designations after council reorganization.",
+        "Review city-published map coverage, particularly District 1 exterior differences from the county copy. Fifty-two parcels whose assignments/coverage differed and 649 invalid or boundary-crossing parcels are withheld from search.",
+        "Approve city logo, short biographies, portrait crops and parcel-based address placements before public launch. Apartment units and newly built addresses may be missing."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Confirm 2027 vice mayor and mayor pro tem designations after council reorganization.",
+        "Review city-published map coverage, particularly District 1 exterior differences from the county copy. Fifty-two parcels whose assignments/coverage differed and 649 invalid or boundary-crossing parcels are withheld from search.",
+        "Approve city logo, short biographies, portrait crops and parcel-based address placements before public launch. Apartment units and newly built addresses may be missing."
       ],
-      "existingBoundaryPreserved": true
+      "existingBoundaryPreserved": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/sacramento",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "el-cajon",
@@ -5632,6 +5637,69 @@
         "Supply city email addresses for incoming Mayor Lionel Lopez Jr. and Councilmember Yesenia Flores; the city clerk contact is available in every result. Confirm the mayor pro tem after reorganization.",
         "Confirm current county map refinements relative to RP’s March 3, 2022 adopted Plan C. One address disagreement, 19 parcels crossing a district edge and two distant duplicate address records are withheld.",
         "Review parcel-based address placement and coverage. The index contains 2,658 active county situs addresses, not all apartment units or newly built addresses. Approve the preview before public launch."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "elk-grove",
+      "name": "City of Elk Grove",
+      "category": "Cities",
+      "sourceFile": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "sourceUrl": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/elk-grove",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Confirm the 2027 vice mayor selection and approve short biographies/portrait crops.",
+        "Review parcel-based search coverage and markers before public launch. Seventy-one invalid/boundary-crossing parcels, 35 city/county edge differences and conflicting duplicate labels are withheld."
+      ],
+      "nextSteps": [
+        "Confirm the 2027 vice mayor selection and approve short biographies/portrait crops.",
+        "Review parcel-based search coverage and markers before public launch. Seventy-one invalid/boundary-crossing parcels, 35 city/county edge differences and conflicting duplicate labels are withheld."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "folsom",
+      "name": "City of Folsom",
+      "category": "Cities",
+      "sourceFile": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "sourceUrl": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/folsom",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Provide approved council headshots where labeled Photo needed avatars appear; the city photo server denied automated retrieval.",
+        "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
+      ],
+      "nextSteps": [
+        "Provide approved council headshots where labeled Photo needed avatars appear; the city photo server denied automated retrieval.",
+        "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"

@@ -2896,5 +2896,74 @@
     "previewDirectory": "/design-previews/parlier",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "sacramento",
+    "name": "City of Sacramento",
+    "shortName": "Sacramento",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/sacramento",
+    "bounds": [
+      -121.586543667154,
+      38.427909103747204,
+      -121.35282204664199,
+      38.6956085610141
+    ],
+    "logo": "/branding/agencies/logo-20261209.webp",
+    "addressMode": "local",
+    "sampleAddress": "6301 E Levee Rd",
+    "addressNote": "Search addresses within Sacramento boundaries.",
+    "previewDirectory": "/design-previews/sacramento",
+    "districtCount": 8,
+    "officialCount": 9
+  },
+  {
+    "id": "elk-grove",
+    "name": "City of Elk Grove",
+    "shortName": "Elk Grove",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/elk-grove",
+    "bounds": [
+      -121.49765676269301,
+      38.3513717313474,
+      -121.25935545057999,
+      38.4627415672037
+    ],
+    "logo": "/branding/agencies/elk-grove-20261209.svg",
+    "addressMode": "local",
+    "sampleAddress": "10000 Bobbell Dr # B",
+    "addressNote": "Search addresses within Elk Grove boundaries.",
+    "previewDirectory": "/design-previews/elk-grove",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "folsom",
+    "name": "City of Folsom",
+    "shortName": "Folsom",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/folsom",
+    "bounds": [
+      -121.22015613309101,
+      38.6002021093673,
+      -121.06910211216899,
+      38.7278681200999
+    ],
+    "logo": "/branding/agencies/folsom-20261209.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Shady Oaks Dr",
+    "addressNote": "Search addresses within Folsom boundaries.",
+    "previewDirectory": "/design-previews/folsom",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

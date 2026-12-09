@@ -1,0 +1,166 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.folsom.ca.us/government/city-council-and-commissions/city-councilmembers",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Final Sacramento County results confirm Kozlowski (1), Aquino (3) and Rohrbough (5) re-elected in November 2026. Raithel (2) and Leary (4) continue their 2024 terms. December 7, 2026 council meeting reporting confirms Anna Rohrbough as mayor and Sarah Aquino as vice mayor for December 2026–December 2027; both remain district representatives. Term-end months use city election guidance (December) rather than the old directory’s November labels.",
+  "profileSources": [
+    {
+      "name": "Mike Kozlowski",
+      "url": "https://www.folsom.ca.us/government/city-council-and-commissions/district-1"
+    },
+    {
+      "name": "Justin Raithel",
+      "url": "https://www.folsom.ca.us/government/city-council-and-commissions/district-2"
+    },
+    {
+      "name": "Sarah Aquino",
+      "url": "https://www.folsom.ca.us/government/city-council-and-commissions/district-3"
+    },
+    {
+      "name": "Barbara Leary",
+      "url": "https://www.folsom.ca.us/government/city-council-and-commissions/district-4"
+    },
+    {
+      "name": "Anna Rohrbough",
+      "url": "https://www.folsom.ca.us/government/city-council-and-commissions/district-5"
+    }
+  ],
+  "contactSource": "https://www.folsom.ca.us/government/city-clerk-s-office/elections-2",
+  "supplementalRosterSources": [
+    "https://elections.saccounty.gov/us/en/list-of-elected-officials/list-of-elected-officials--cities.html",
+    "https://folsomtimes.com/rohrbough-named-folsom-mayor-aquino-vice-mayor-as-3-council-members-sworn-in/"
+  ],
+  "electionSource": "https://eresults.saccounty.gov/",
+  "selectedBoundarySource": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://www.arcgis.com/home/item.html?id=b8a6c1266ece40e9998de759e6da24c7",
+  "boundaryReview": "Current Folsom GIS Administrator city council webmap and city-owned feature layer supply five district polygons with named council representatives. Compare county copy: 99.85–99.92% area intersection/union, all accepted city address points agree. Three precision overlaps totaling 0.106 m2 normalized to lower district number. Boundaries match Preferred Map 2 district sequence in 2022 ordinance.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "quantizationSliversResolved": [
+      [
+        "2",
+        "4",
+        0.035460958352289074
+      ],
+      [
+        "2",
+        "5",
+        0.04055491730954003
+      ],
+      [
+        "1",
+        "2",
+        0.029705651025847914
+      ]
+    ],
+    "method": "City-published district geometry; sub-square-meter precision slivers assigned to lower district number."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://gis.folsom.ca.us/arcgisserver/rest/services/TrakitMap/Folsom_Addresses/FeatureServer/0",
+    "acceptedCount": 39487,
+    "byDistrict": {
+      "2": 6910,
+      "1": 7980,
+      "5": 6028,
+      "3": 11944,
+      "4": 6625
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "method": "Official Folsom address points linked in city council district webmap. Points must be strictly inside one current district and agree with county district copy; conflicting duplicate labels withheld. No owner fields.",
+    "samples": [
+      {
+        "id": "folsom-585429",
+        "label": "1 Shady Oaks Dr",
+        "city": "Folsom",
+        "zip": "95630",
+        "lon": -121.1717715,
+        "lat": 38.7023259,
+        "district": "1"
+      },
+      {
+        "id": "folsom-166516",
+        "label": "1 Natoma St",
+        "city": "Folsom",
+        "zip": "95630",
+        "lon": -121.1610484,
+        "lat": 38.681948,
+        "district": "2"
+      },
+      {
+        "id": "folsom-169339",
+        "label": "100 Allerton Ct",
+        "city": "Folsom",
+        "zip": "95630",
+        "lon": -121.1166283,
+        "lat": 38.6730044,
+        "district": "3"
+      },
+      {
+        "id": "folsom-178155",
+        "label": "100 Ashcat Way",
+        "city": "Folsom",
+        "zip": "95630",
+        "lon": -121.1779416,
+        "lat": 38.6491076,
+        "district": "4"
+      },
+      {
+        "id": "folsom-175418",
+        "label": "10 College Pkwy",
+        "city": "Folsom",
+        "zip": "95630",
+        "lon": -121.1270264,
+        "lat": 38.6628987,
+        "district": "5"
+      }
+    ],
+    "sha256": "76f7a9682c8eab012881e5021f8fda47cea94ca2bd1e2abd77c275daeb9eaa68"
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "2": {
+      "iou": 0.9985569619390245,
+      "deltaM2": 15023.0533153926
+    },
+    "1": {
+      "iou": 0.9992220385827197,
+      "deltaM2": 18254.481921392187
+    },
+    "3": {
+      "iou": 0.9991577473595514,
+      "deltaM2": 21535.13834887816
+    },
+    "4": {
+      "iou": 0.9989276030442519,
+      "deltaM2": 11528.24656699037
+    },
+    "5": {
+      "iou": 0.9989274652244579,
+      "deltaM2": 8509.211919770998
+    }
+  },
+  "assets": [
+    {
+      "agency": "folsom",
+      "id": "logo",
+      "url": "https://us1-photo.nextdoor.com/pages_avatar_photos/2e/e0/2ee0c9baf036b3d557240972dc251d2e.jpg",
+      "source": "https://nextdoor.com/agency-detail/ca/folsom/city-of-folsom/",
+      "path": "/branding/agencies/folsom-20261209.webp",
+      "sourceSize": [
+        542,
+        505
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Provide approved council headshots where labeled Photo needed avatars appear; the city photo server denied automated retrieval.",
+    "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
+  ],
+  "portraitCredit": "Missing portraits use labeled grayscale avatars; no guessed identities or photos.",
+  "adoptionRecord": "Folsom Ordinance 1324, Preferred Map 2, adopted March 22, 2022."
+}

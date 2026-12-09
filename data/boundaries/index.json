@@ -11,17 +11,16 @@
   ],
   "summary": {
     "Cities": {
-      "imported-needs-review": 46,
-      "imported": 16,
-      "needs-source-review": 7
+      "imported-needs-review": 8,
+      "imported": 57,
+      "needs-source-review": 6
     },
     "Counties": {
-      "imported": 8,
-      "imported-needs-review": 1
+      "imported": 9
     },
     "School districts": {
-      "imported": 9,
-      "imported-needs-review": 23,
+      "imported": 24,
+      "imported-needs-review": 8,
       "needs-source-review": 5
     },
     "County education boards": {
@@ -29,13 +28,13 @@
       "imported-needs-review": 3
     },
     "Community colleges": {
-      "imported-needs-review": 13,
-      "imported": 16,
+      "imported-needs-review": 6,
+      "imported": 23,
       "needs-source-review": 1
     },
     "Special districts": {
-      "imported": 23,
-      "imported-needs-review": 3
+      "imported": 25,
+      "imported-needs-review": 1
     }
   },
   "agencies": [
@@ -4408,20 +4407,52 @@
       "name": "City of Sacramento",
       "category": "Cities",
       "state": "CA",
-      "status": "needs-source-review",
-      "mapAvailable": false,
-      "source": "City of Sacramento/Final 2022 Lines/Council_Districts.shp",
-      "shapefile": "Council_Districts.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
-      "districts": [],
-      "districtField": "",
-      "sourceRecords": 0,
+      "status": "imported",
+      "mapAvailable": true,
+      "source": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "shapefile": "Council_Districts (official city GIS)",
+      "selectionNote": "Use the city-owned published council layer, whose metadata expressly identifies the December 16, 2021 adopted boundaries. Eight valid areas; one 0.008-square-meter precision sliver normalized. County copy differs most at District 1 exterior (~1.815 square km); conflicting parcels withheld, current city layer takes precedence.",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "districtField": "DISTNUM",
+      "sourceRecords": 8,
       "excludedRecords": 0,
       "warnings": [
-        "No unambiguous district-assignment field; inspect the source attributes."
+        "Confirm 2027 vice mayor and mayor pro tem designations after council reorganization.",
+        "Review city-published map coverage, particularly District 1 exterior differences from the county copy. Fifty-two parcels whose assignments/coverage differed and 649 invalid or boundary-crossing parcels are withheld from search.",
+        "Approve city logo, short biographies, portrait crops and parcel-based address placements before public launch. Apartment units and newly built addresses may be missing."
       ],
       "localRosterCount": 9,
-      "currentAdoptionVerified": false
+      "currentAdoptionVerified": true,
+      "previousSource": "City of Sacramento/Final 2022 Lines/Council_Districts.shp",
+      "sourceCrs": "EPSG:4326",
+      "mapSha256": "53989ac106005614bd0a457493e7f517e749eb0f0244a46be2bebca23796ffe4",
+      "compressedBytes": 84365,
+      "bounds": [
+        -121.576543667154,
+        38.4379091037472,
+        -121.362822046642,
+        38.6856085610141
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      }
     },
     {
       "id": "san-jose",
@@ -8809,6 +8840,94 @@
         -116.94037400489825,
         33.06638822424951
       ]
+    },
+    {
+      "id": "elk-grove",
+      "name": "City of Elk Grove",
+      "source": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "previousSource": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+      "sourceCrs": "EPSG:4326",
+      "districtField": "DIST_NUM",
+      "sourceRecords": 4,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current city council map links its own ArcGIS district layer. Four areas match the county copy to at least 99.99999% footprint intersection/union. April 13, 2022 Resolution 2022-077 adoption verified on city map page.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "mapSha256": "f83ac52f6e511031801cdfb8c724c46bc3941df3d8393539aa975925202a361a",
+      "compressedBytes": 23289,
+      "bounds": [
+        -121.487656762693,
+        38.3613717313474,
+        -121.26935545058,
+        38.4527415672037
+      ],
+      "warnings": [
+        "Confirm the 2027 vice mayor selection and approve short biographies/portrait crops.",
+        "Review parcel-based search coverage and markers before public launch. Seventy-one invalid/boundary-crossing parcels, 35 city/county edge differences and conflicting duplicate labels are withheld."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Council_Districts (official city GIS)",
+      "state": "CA"
+    },
+    {
+      "id": "folsom",
+      "name": "City of Folsom",
+      "source": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "previousSource": "https://services3.arcgis.com/dbR1kNGfhZN9zaNI/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "sourceCrs": "EPSG:4326",
+      "districtField": "DISTRICT",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Folsom GIS Administrator city council webmap and city-owned feature layer supply five district polygons with named council representatives. Compare county copy: 99.85–99.92% area intersection/union, all accepted city address points agree. Three precision overlaps totaling 0.106 m2 normalized to lower district number. Boundaries match Preferred Map 2 district sequence in 2022 ordinance.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "e753e16c3973dac40ab5e26bd5eb291d76057d72386d8f8a744fcb5177fcd32b",
+      "compressedBytes": 22324,
+      "bounds": [
+        -121.210156133091,
+        38.6102021093673,
+        -121.079102112169,
+        38.7178681200999
+      ],
+      "warnings": [
+        "Provide approved council headshots where labeled Photo needed avatars appear; the city photo server denied automated retrieval.",
+        "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Council_Districts (official city GIS)",
+      "state": "CA"
     }
   ]
 }

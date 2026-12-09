@@ -134,6 +134,9 @@ const prefixes: Record<string, string> = {
   'hayward-area-recreation-and-park-district': 'HARD',
   'alameda-county-board-of-education': 'ACOE',
   'parlier': 'PARLIER',
+  'sacramento': 'SACRAMENTO',
+  'elk-grove': 'ELKGROVE',
+  'folsom': 'FOLSOM',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

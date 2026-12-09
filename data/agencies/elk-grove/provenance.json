@@ -1,0 +1,198 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://elkgrove.gov/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming December 9, 2026 council. Final county results reelect Sergio Robles in District 4. August 20 special meeting appointed sole candidates Bobbie Singh-Allen to a two-year mayoral term and Rod Brewer to a four-year District 2 term starting December 9. Darren Suen and Kevin Spease continue 2024–2028 terms. Annual vice mayor selection not yet confirmed; ordinary councilmember titles are used.",
+  "profileSources": [
+    {
+      "name": "Darren Suen",
+      "url": "https://elkgrove.gov/city-council/district-1-darren-suen"
+    },
+    {
+      "name": "Rod Brewer",
+      "url": "https://elkgrove.gov/city-council/district-2-rod-brewer"
+    },
+    {
+      "name": "Kevin Spease",
+      "url": "https://elkgrove.gov/city-council/district-3-kevin-spease"
+    },
+    {
+      "name": "Sergio Robles",
+      "url": "https://elkgrove.gov/city-council/district-4-sergio-robles"
+    },
+    {
+      "name": "Bobbie Singh-Allen",
+      "url": "https://elkgrove.gov/city-council/mayor-bobbie-singh-allen"
+    }
+  ],
+  "contactSource": "https://elkgrove.gov/city-council/council-meetings",
+  "supplementalRosterSources": [
+    "https://elections.saccounty.gov/us/en/list-of-elected-officials/list-of-elected-officials--cities.html",
+    "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/council-meetings/attachments/2026/08-26-26-7-1.pdf",
+    "https://elkgrove.gov/city-council/council-district-map"
+  ],
+  "electionSource": "https://eresults.saccounty.gov/",
+  "selectedBoundarySource": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Council_Districts/FeatureServer/0",
+  "boundaryPage": "https://elkgrove.gov/city-council/council-district-map",
+  "boundaryReview": "Current city council map links its own ArcGIS district layer. Four areas match the county copy to at least 99.99999% footprint intersection/union. April 13, 2022 Resolution 2022-077 adoption verified on city map page.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "quantizationSliversResolved": [],
+    "method": "City-published district geometry; sub-square-meter precision slivers assigned to lower district number."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://services1.arcgis.com/5NARefyPVtAeuJPU/arcgis/rest/services/Parcels/FeatureServer/0",
+      "fields": "OBJECTID,STREET_NBR,STREET_NAM,CITY,ZIP,PRCL_TYPE",
+      "records": 501371,
+      "checkedAt": "2026-12-07",
+      "method": "Public situs address fields only; no owner fields"
+    },
+    "acceptedCount": 58506,
+    "byDistrict": {
+      "4": 12125,
+      "2": 18663,
+      "1": 14123,
+      "3": 13595
+    },
+    "exclusions": {
+      "invalidLabel": 2023,
+      "invalidOrCrossingParcel": 71,
+      "countyCityMapDisagreement": 35,
+      "deduplicated": 48,
+      "conflictingDuplicate": 146
+    },
+    "method": "Public county situs addresses only; complete valid parcels must fall inside one city district and agree with the county district copy. Parcel interior points provide markers. Conflicting/distant duplicate addresses withheld. No owner or voter fields.",
+    "samples": [
+      {
+        "label": "10000 Bobbell Dr # B",
+        "city": "Elk Grove",
+        "zip": "95757",
+        "lon": -121.4725602,
+        "lat": 38.3930295,
+        "district": "1",
+        "id": "7ced9d217fcdf3ce4f9c"
+      },
+      {
+        "label": "10000 Avocado Way",
+        "city": "Elk Grove",
+        "zip": "95757",
+        "lon": -121.3930075,
+        "lat": 38.3941413,
+        "district": "2",
+        "id": "bbb0871d7ad1c74a3b0b"
+      },
+      {
+        "label": "4901 Efthemia Way",
+        "city": "Elk Grove",
+        "zip": "95758",
+        "lon": -121.4467068,
+        "lat": 38.4287283,
+        "district": "3",
+        "id": "518194e4e368cfa4f150"
+      },
+      {
+        "label": "10000 Albacore Way",
+        "city": "Elk Grove",
+        "zip": "95757",
+        "lon": -121.40622,
+        "lat": 38.3949538,
+        "district": "4",
+        "id": "8dd434fd8215bc3c5801"
+      }
+    ],
+    "sha256": "db53b1544d592c3fe786e95ace4e1eed8cfffd3b733c5e3592c6f1fa58c7169a"
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "2": {
+      "iou": 0.9999999811105247,
+      "deltaM2": 1.100194254015007
+    },
+    "1": {
+      "iou": 0.9999999677166455,
+      "deltaM2": 0.5946844052591349
+    },
+    "4": {
+      "iou": 0.9999999695834186,
+      "deltaM2": 0.4646777539983781
+    },
+    "3": {
+      "iou": 0.999999972712419,
+      "deltaM2": 0.5100325411328651
+    }
+  },
+  "assets": [
+    {
+      "agency": "elk-grove",
+      "id": "darren-suen",
+      "url": "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/headshots/darren-suen.jpg",
+      "source": "https://elkgrove.gov/city-council",
+      "path": "/portraits/elk-grove/darren-suen-20261209.webp",
+      "sourceSize": [
+        250,
+        350
+      ]
+    },
+    {
+      "agency": "elk-grove",
+      "id": "rod-brewer",
+      "url": "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/headshots/rod-brewer.jpg",
+      "source": "https://elkgrove.gov/city-council",
+      "path": "/portraits/elk-grove/rod-brewer-20261209.webp",
+      "sourceSize": [
+        250,
+        350
+      ]
+    },
+    {
+      "agency": "elk-grove",
+      "id": "kevin-spease",
+      "url": "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/headshots/kevin-spease.jpg",
+      "source": "https://elkgrove.gov/city-council",
+      "path": "/portraits/elk-grove/kevin-spease-20261209.webp",
+      "sourceSize": [
+        250,
+        350
+      ]
+    },
+    {
+      "agency": "elk-grove",
+      "id": "sergio-robles",
+      "url": "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/headshots/sergio-robles.jpg",
+      "source": "https://elkgrove.gov/city-council",
+      "path": "/portraits/elk-grove/sergio-robles-20261209.webp",
+      "sourceSize": [
+        250,
+        350
+      ]
+    },
+    {
+      "agency": "elk-grove",
+      "id": "bobbie-singh-allen",
+      "url": "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/headshots/bobbie-singh-allen.jpg",
+      "source": "https://elkgrove.gov/city-council",
+      "path": "/portraits/elk-grove/bobbie-singh-allen-20261209.webp",
+      "sourceSize": [
+        250,
+        350
+      ]
+    },
+    {
+      "agency": "elk-grove",
+      "id": "logo",
+      "url": "https://elkgrove.gov/sites/default/files/elk-grove-logo.svg",
+      "source": "https://elkgrove.gov/",
+      "path": "/branding/agencies/elk-grove-20261209.svg"
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the 2027 vice mayor selection and approve short biographies/portrait crops.",
+    "Review parcel-based search coverage and markers before public launch. Seventy-one invalid/boundary-crossing parcels, 35 city/county edge differences and conflicting duplicate labels are withheld."
+  ],
+  "portraitCredit": "Five official council portraits and official Elk Grove logo, using one 3:4 portrait ratio.",
+  "adoptionRecord": "Elk Grove Resolution 2022-077, adopted April 13, 2022."
+}
