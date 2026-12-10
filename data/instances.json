@@ -3908,5 +3908,28 @@
     "previewDirectory": "/design-previews/briggs-elementary-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "clovis-unified-school-district",
+    "name": "Clovis Unified School District",
+    "shortName": "Clovis Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Governing Board",
+    "memberName": "board member",
+    "seedDirectory": "agencies/clovis-unified-school-district",
+    "bounds": [
+      -119.85067271299995,
+      36.725814043000064,
+      -119.39339364699997,
+      37.021992070000074
+    ],
+    "logo": "/branding/agencies/clovis-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 E River Park Pl E",
+    "addressNote": "Search addresses within Clovis Unified boundaries.",
+    "previewDirectory": "/design-previews/clovis-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

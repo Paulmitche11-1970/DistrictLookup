@@ -7683,6 +7683,142 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "clovis-unified-school-district",
+      "name": "Clovis Unified School District",
+      "category": "School districts",
+      "sourceFile": "https://gis.cusd.com/arcgis/rest/services/2024_2026_Boundary_Maps/MapServer/5",
+      "sourceUrl": "https://gis.cusd.com/arcgis/rest/services/2024_2026_Boundary_Maps/MapServer/5",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/clovis-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gis.cusd.com/arcgis/rest/services/2024_2026_Boundary_Maps/MapServer/5",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 board officer titles after the organizational meeting.",
+        "Current agency GIS and address assignments used. County comparison differs at 20 source address records (19 unique base addresses); one agency address differs from CDE exterior. Review recorded edge cases before public launch. No CA Official badge; strict state exterior test did not pass."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm annual 2027 board officer titles after the organizational meeting.",
+        "Current agency GIS and address assignments used. County comparison differs at 20 source address records (19 unique base addresses); one agency address differs from CDE exterior. Review recorded edge cases before public launch. No CA Official badge; strict state exterior test did not pass."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "goleta-west-sanitary-district",
+      "name": "Goleta West Sanitary District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "stage": "roster-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": true,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://goletawest.org/about/board-of-directors-and-staff",
+      "warnings": [
+        "Adopted five-area GIS and 5,553 addresses prepared. November 17 county board meeting confirms a Division 3 appointment, but the official written appointee name is not yet verified; do not use the ambiguous video-caption spelling or retain outgoing Eva Turenchalk. Other incoming four seats confirmed in December 1 election certificates. No official portraits found."
+      ],
+      "nextSteps": [
+        "Obtain the written Division 3 appointment or updated agency roster; use approved avatars until portraits arrive."
+      ]
+    },
+    {
+      "id": "nevada-irrigation-district",
+      "name": "Nevada Irrigation District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://www.nidwater.com/nid-division-map",
+      "warnings": [
+        "Current agency board page and December 9 oath agenda confirm Terence K. McAteer replacing Ricki Heck in Division 1; Bierwagen 2, Fowler 3, Stephens 4, Johansen 5. All five agency photos located. Current agency GIS differs materially from RP final plan, and native geometry has overlaps of 714.94, 158.85 and 109.17 square meters; largest overlap about eight meters wide. Preserve both Nevada and Placer portions."
+      ],
+      "nextSteps": [
+        "Resolve current GIS overlaps with authoritative source/address evidence; verify full two-county address coverage and annual officers."
+      ]
+    },
+    {
+      "id": "modesto-irrigation-district",
+      "name": "Modesto Irrigation District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://www.mid.org/about-us/board-meetings-and-governance/board-of-directors/",
+      "warnings": [
+        "Fresh agency page lists incoming Mike Moradian in Division 2 alongside Byrd, Frobose, Boer and Ott; five portrait sources available. Agency live Google map differs from RP 2012 geometry, especially Divisions 1 and 5. Current agency downloadable PDF still references 2012. Do not assume the array of live map coordinates encodes all multipolygon parts correctly."
+      ],
+      "nextSteps": [
+        "Confirm native current election GIS and incoming term dates before building; retain source comparison."
+      ]
+    },
+    {
+      "id": "sanger",
+      "name": "City of Sanger",
+      "category": "Cities",
+      "districtCount": 4,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://ci.sanger.ca.us/DocumentCenter/View/2866/City-of-Sanger-District-Map-2024-PDF?bidId=",
+      "warnings": [
+        "Retrieved current city December 2024 map, superseding the older 2022 webmap previously compared. Main city district shapes appear consistent with county GIS, but detached southern county District 2 territory is outside the PDF extent. Incoming Monique Reyna replaces Melendez in District 2; current site still shows outgoing roster."
+      ],
+      "nextSteps": [
+        "Confirm 2023–24 annexation amendments and detached southern area against adopted city plan; complete incoming photos and address audit."
+      ]
+    },
+    {
+      "id": "kerman",
+      "name": "City of Kerman",
+      "category": "Cities",
+      "districtCount": 4,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://cityofkerman.gov/DocumentCenter/View/2524",
+      "warnings": [
+        "Current city site and PDF recovered at cityofkerman.gov. PDF and county GIS need reconciliation around Districts 3/4 near Madera Avenue. Incoming Mayor Yazmine Enriquez, Area 1 Mayra Galvez and Area 3 Maria Berber Orozco are confirmed in registrar results; continuing Berdie Hall 2 and Raj Dhaliwal 4 portraits downloaded. Current city page has outgoing officials."
+      ],
+      "nextSteps": [
+        "Resolve district-map discrepancy, then complete incoming portraits and roster; December 9 organizational agenda located."
+      ]
+    },
+    {
+      "id": "fresno-unified-school-district",
+      "name": "Fresno Unified School District",
+      "category": "School districts",
+      "districtCount": 7,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://www.fresnounified.org/departments/board-of-education/about-the-board/trustee-area-map",
+      "warnings": [
+        "County trustee polygons found, all individually valid. Two overlaps of approximately 5–6 square meters have widths up to 1.9 meters and need address-level review. Agency current trustee PDFs and signed January 2022 redistricting resolution located. Incoming board changes in Areas 1, 3 and 4 require final registrar verification and new portraits."
+      ],
+      "nextSteps": [
+        "Compare county polygons with adopted map, audit overlap addresses and full school exterior, verify incoming roster, then build."
+      ]
     }
   ]
 }

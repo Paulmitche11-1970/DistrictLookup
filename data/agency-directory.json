@@ -1810,5 +1810,16 @@
     "logo": "/branding/agencies/briggs-elementary-school-district.webp",
     "logoSource": "https://cmsv2-assets.apptegy.net/uploads/18721/logo/20182/Briggs_School_District_CA_Logo.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "clovis-unified-school-district",
+    "name": "Clovis Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cusd.com/",
+    "logo": "/branding/agencies/clovis-unified-school-district.webp",
+    "logoSource": "https://files.smartsites.parentsquare.com/6245/_variants/contain-1440w/header_logo_img_jv5e4h.png",
+    "logoNote": "Official agency logo"
   }
 ]

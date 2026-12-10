@@ -1,0 +1,27 @@
+{
+  "slug": "clovis-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 113116,
+  "pending": [
+    "Agency approval before public launch; confirm annual 2027 board officer titles after the organizational meeting.",
+    "Current agency GIS and address assignments used. County comparison differs at 20 source address records (19 unique base addresses); one agency address differs from CDE exterior. Review recorded edge cases before public launch. No CA Official badge; strict state exterior test did not pass."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
