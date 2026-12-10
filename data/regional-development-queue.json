@@ -6287,6 +6287,360 @@
         "countyComparison": "siskiyou-county",
         "readyForLookup": false
       }
+    },
+    {
+      "id": "mt-san-jacinto-community-college-district",
+      "name": "Mt. San Jacinto Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Mt. San Jacinto CCD/Mt. San Jacinto Final Maps Packet/Final Plan from Plan B2.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "checkedAt": "2026-12-09",
+      "stage": "Hold — conflicting published trustee map",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "issues": "December 9: RP final map exactly matches the adopted February 10, 2022 B2 plan; the college-linked Power BI map disagrees materially (minimum district IoU 76.13%, up to 10.25 km). Both sources preserved; current election-map reconciliation required before address lookup. County final results confirm returning Area 3 Vicki Carpenter (40,050 votes). Area 4 Jhalister Corona is the sole qualified candidate on the August 13 county list; appointment/new term still needs confirmation. All five official portrait/bio pages located.",
+      "warnings": [
+        "December 9: RP final map exactly matches the adopted February 10, 2022 B2 plan; the college-linked Power BI map disagrees materially (minimum district IoU 76.13%, up to 10.25 km). Both sources preserved; current election-map reconciliation required before address lookup. County final results confirm returning Area 3 Vicki Carpenter (40,050 votes). Area 4 Jhalister Corona is the sole qualified candidate on the August 13 county list; appointment/new term still needs confirmation. All five official portrait/bio pages located."
+      ],
+      "boundaryReview": {
+        "source": "Mt. San Jacinto CCD/Mt. San Jacinto Final Maps Packet/Final Plan from Plan B2.shp",
+        "adoptedAt": "2022-02-10",
+        "adoptionRecord": "MSJC Board of Trustees Redistricting Approval.pdf in RP final packet; motion carries, five ayes, approving attached B2 maps.",
+        "officialAdoptionPage": "https://www.msjc.edu/news/documents/msjclinksfebruary2022.htm",
+        "sourceCrs": "EPSG:4269",
+        "byDistrict": [
+          {
+            "district": "1",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.9386090862812388,
+            "maxEdgeDifferenceM": 7702.875297549837,
+            "symmetricDifferenceKm2": 155.64119445561667
+          },
+          {
+            "district": "2",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.7612986434408608,
+            "maxEdgeDifferenceM": 10250.833976464408,
+            "symmetricDifferenceKm2": 136.14838470717615
+          },
+          {
+            "district": "3",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.7941614546470349,
+            "maxEdgeDifferenceM": 6343.656447926548,
+            "symmetricDifferenceKm2": 132.82111514972235
+          },
+          {
+            "district": "4",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.9294948697505819,
+            "maxEdgeDifferenceM": 2797.1703588877663,
+            "symmetricDifferenceKm2": 37.093332937966935
+          },
+          {
+            "district": "5",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.9072783541699045,
+            "maxEdgeDifferenceM": 3254.1920071062364,
+            "symmetricDifferenceKm2": 48.85222463650862
+          }
+        ],
+        "overlaps": [],
+        "comparisonType": "Quantized simplified TopoJSON downloaded by the public Power BI report linked by the college; 2024 refresh. Coarse geometry is corroborative, not an address-assignment substitute.",
+        "countyExtent": "Official 2025 audit describes the full college as within Riverside County. No county clipping performed.",
+        "historicalComparison": {
+          "2011": [
+            {
+              "district": "1",
+              "powerBIIoU": 0.9622543963813724,
+              "powerBIMaxM": 3491.435654108443,
+              "finalPlanIoU": 0.9738755327608185
+            },
+            {
+              "district": "2",
+              "powerBIIoU": 0.9274322131906962,
+              "powerBIMaxM": 2677.7528165281005,
+              "finalPlanIoU": 0.8078374910219219
+            },
+            {
+              "district": "3",
+              "powerBIIoU": 0.9011623189581401,
+              "powerBIMaxM": 2677.7528165281005,
+              "finalPlanIoU": 0.8576626340566099
+            },
+            {
+              "district": "4",
+              "powerBIIoU": 0.9372703280300301,
+              "powerBIMaxM": 1315.1268996996926,
+              "finalPlanIoU": 0.9856262263052586
+            },
+            {
+              "district": "5",
+              "powerBIIoU": 0.9311332163999881,
+              "powerBIMaxM": 2318.3044874408765,
+              "finalPlanIoU": 0.9641369743467024
+            }
+          ],
+          "draft-b2": [
+            {
+              "district": "1",
+              "powerBIIoU": 0.9386090862812388,
+              "powerBIMaxM": 7702.875297549837,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "2",
+              "powerBIIoU": 0.7612986434408608,
+              "powerBIMaxM": 10250.833976464408,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "3",
+              "powerBIIoU": 0.7941614546470349,
+              "powerBIMaxM": 6343.656447926548,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "4",
+              "powerBIIoU": 0.9294948697505819,
+              "powerBIMaxM": 2797.1703588877663,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "5",
+              "powerBIIoU": 0.9072783541699045,
+              "powerBIMaxM": 3254.1920071062364,
+              "finalPlanIoU": 1.0
+            }
+          ]
+        },
+        "conclusion": "Hold for reconciliation. All five RP final polygons exactly match the approved draft B2 shapefile, and the saved February 10, 2022 approval record confirms five ayes. However, the public Power BI report linked by the current college site differs materially: district IoU 76.13–93.86%, maximum edge displacement 10.25 km. It is closer to—but does not match—the 2011 lines. Do not describe this as a confirmed current-map match or import the coarse Power BI geometry."
+      },
+      "nextSteps": [
+        "Reconcile adopted B2 with the college-linked Power BI trustee zones or obtain a current registrar election layer.",
+        "Confirm Area 4 appointment and new board officers.",
+        "Build the address index and all four layouts after boundary reconciliation."
+      ]
+    },
+    {
+      "id": "claremont",
+      "name": "City of Claremont",
+      "category": "Cities",
+      "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+      "stage": "Hold — overlapping published district boundaries",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-09",
+      "issues": "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips.",
+      "warnings": [
+        "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips."
+      ],
+      "nextSteps": [
+        "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips."
+      ],
+      "boundaryReview": {
+        "source": "Candidate_Final_Plan_Packages/Final Plans to Analyze/Claremont/Adopted Map Shapefile.shp",
+        "sourceCrs": "EPSG:4269",
+        "adopted": "2022-03-22",
+        "plan": "203",
+        "adoptionPage": "https://www.claremontca.gov/Government/Elections",
+        "publicMap": "https://experience.arcgis.com/experience/7e135f565bea4f99a4b1be8a518f9b23",
+        "webmap": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+        "selectedPublishedLayer": "Adopted 2022-2030 Council Districts / Adopted Map 203 Shapefile",
+        "excludedPublishedLayers": [
+          "Old 2020 Council Districts Map",
+          "Colleges and Pilgrim Place",
+          "Village South"
+        ],
+        "overlaps": [
+          {
+            "a": "1",
+            "b": "2",
+            "areaM2": 3642.572397668382
+          },
+          {
+            "a": "1",
+            "b": "4",
+            "areaM2": 645.6286416082921
+          },
+          {
+            "a": "2",
+            "b": "3",
+            "areaM2": 3769.990482871967
+          }
+        ],
+        "archivedCandidateComparison": [
+          {
+            "district": "1",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.05000226770246719,
+            "maxEdgeDifferenceM": 6481.108612195133
+          },
+          {
+            "district": "2",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.009738870448139779,
+            "maxEdgeDifferenceM": 7333.6781271709815
+          },
+          {
+            "district": "3",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 3.633646178262608e-05,
+            "maxEdgeDifferenceM": 2852.1046100756466
+          },
+          {
+            "district": "4",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.007869644501122855,
+            "maxEdgeDifferenceM": 21011.593352389
+          },
+          {
+            "district": "5",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.0,
+            "maxEdgeDifferenceM": 7506.347146081706
+          }
+        ],
+        "selectedSource": "City-linked ArcGIS webmap f9f59d55e7e2433b8d9a1af9f079ec82: Adopted 2022-2030 Council Districts / Adopted Map 203 Shapefile",
+        "selectedSourceCrs": "EPSG:3857",
+        "archivedCandidateNote": "Local candidate Adopted Map Shapefile is not Map 203: district numbering and northern footprint differ materially. Rejected for lookup; no assumption of RP client relationship.",
+        "adoptedPdf": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/documents/map-203.pdf",
+        "pdfReview": "Visually checked March 22, 2022 adopted Map 203: northwestern District 1, northeastern 2, central 3, western 4, southern 5. All match the agency-linked active layer. Excludes old 2020 map and illustrative college/Village South layers.",
+        "readyForLookup": false,
+        "hold": "Published adopted map has three overlapping district pairs, totalling approximately 8,058 square metres. Obtain the original Map 203 shapefile or reconcile with the registrar before building a ready preview; do not arbitrarily assign overlap areas."
+      }
+    },
+    {
+      "id": "fresno-county-board-of-education",
+      "name": "Fresno County Board of Education",
+      "category": "County education boards",
+      "sourceFile": "Fresno County Board of Education/FRESNO COE FINAL FOLDER/FInal Plan Shapefile/Fresno COE FInal Shapefile.shp",
+      "stage": "Hold — cross-county boundary reconciliation",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-09",
+      "issues": "December 9: county candidate guide confirms cross-county trustee areas. Area 1 extends into Madera; Area 4 reaches Kings, Monterey, San Benito and Tulare. Preserve the full RP adopted footprint. Current Fresno GIS layer also contains Merced/Tulare records: filter D01–D05, not BOEDIST_2 alone. County-only versus RP polygons differ; reconcile full boundaries and 2026 Areas 1/4 appointments before a ready preview.",
+      "warnings": [
+        "December 9: county candidate guide confirms cross-county trustee areas. Area 1 extends into Madera; Area 4 reaches Kings, Monterey, San Benito and Tulare. Preserve the full RP adopted footprint. Current Fresno GIS layer also contains Merced/Tulare records: filter D01–D05, not BOEDIST_2 alone. County-only versus RP polygons differ; reconcile full boundaries and 2026 Areas 1/4 appointments before a ready preview."
+      ],
+      "nextSteps": [
+        "December 9: county candidate guide confirms cross-county trustee areas. Area 1 extends into Madera; Area 4 reaches Kings, Monterey, San Benito and Tulare. Preserve the full RP adopted footprint. Current Fresno GIS layer also contains Merced/Tulare records: filter D01–D05, not BOEDIST_2 alone. County-only versus RP polygons differ; reconcile full boundaries and 2026 Areas 1/4 appointments before a ready preview."
+      ],
+      "boundaryReview": {
+        "selectedSource": "Fresno County Board of Education/FRESNO COE FINAL FOLDER/FInal Plan Shapefile/Fresno COE FInal Shapefile.shp",
+        "countyLayer": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/6",
+        "countyBounds": [
+          -120.91942942085599,
+          35.908324873159664,
+          -118.36021801281049,
+          37.585874893376605
+        ],
+        "rpBounds": [
+          -120.76544,
+          35.90656,
+          -118.361088,
+          37.584896
+        ],
+        "districts": [
+          {
+            "district": "1",
+            "rpValid": true,
+            "countyValid": true,
+            "fullIoU": 0.9299547398054449,
+            "withinCountyIoU": 0.9969908333081937,
+            "withinCountyMaxM": 542.0131074435875,
+            "outsideCountyKm2": 211.0731825442709
+          },
+          {
+            "district": "2",
+            "rpValid": true,
+            "countyValid": true,
+            "fullIoU": 0.9829565896499214,
+            "withinCountyIoU": 0.9919986145972864,
+            "withinCountyMaxM": 1518.274155166528,
+            "outsideCountyKm2": 1.2660035059481083
+          },
+          {
+            "district": "3",
+            "rpValid": true,
+            "countyValid": true,
+            "fullIoU": 0.9963988603175439,
+            "withinCountyIoU": 0.9963988636347635,
+            "withinCountyMaxM": 139.33277734363475,
+            "outsideCountyKm2": 3.823300521299665e-07
+          },
+          {
+            "district": "4",
+            "rpValid": true,
+            "countyValid": true,
+            "fullIoU": 0.9391695296949705,
+            "withinCountyIoU": 0.9976737765966043,
+            "withinCountyMaxM": 22436.71592582904,
+            "outsideCountyKm2": 259.5734116500199
+          },
+          {
+            "district": "5",
+            "rpValid": true,
+            "countyValid": false,
+            "fullIoU": 0.9831634164071077,
+            "withinCountyIoU": 0.995589885924268,
+            "withinCountyMaxM": 6983.11597874102,
+            "outsideCountyKm2": 94.0822503628112
+          }
+        ]
+      }
+    },
+    {
+      "id": "los-angeles-county",
+      "name": "Los Angeles County",
+      "category": "Counties",
+      "sourceFile": "SEIU/Adopted Sup Maps/Final LA Map/Final_SD_12_15_21.shp",
+      "sourceUrl": "SEIU/Adopted Sup Maps/Final LA Map/Final_SD_12_15_21.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:2229",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/los-angeles-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "SEIU/Adopted Sup Maps/Final LA Map/Final_SD_12_15_21.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Confirm 2027 chair/vice-chair titles and term-end dates for the newly installed First and Third District terms. These two dates are intentionally blank; all five members are shown as Supervisor until annual leadership is confirmed. The current official county directory already lists María Elena Durazo in District 1.",
+        "Approve short factual biographies, official county portraits and district contact information before public launch.",
+        "2577197 accepted public address records cover the county, including Catalina Island. 46 additional source-map disagreements are withheld. Rural, missing-coordinate, duplicate or newly built addresses may require additions.",
+        "Original adopted December 15, 2021 Final_SD_12_15_21.shp from the SEIU reference folder, preserved without simplification or repair. It is valid and nonoverlapping, includes islands and offshore geography. Compared with the official county 2021/current GIS (99.13–99.98% area intersection/union by district). 46 accepted county address records disagree with the original adopted plan and are withheld; all published addresses agree with every source. A reference folder is not evidence of an RP client contract."
+      ],
+      "nextSteps": [
+        "Confirm 2027 chair/vice-chair titles and term-end dates for the newly installed First and Third District terms. These two dates are intentionally blank; all five members are shown as Supervisor until annual leadership is confirmed. The current official county directory already lists María Elena Durazo in District 1.",
+        "Approve short factual biographies, official county portraits and district contact information before public launch.",
+        "2577197 accepted public address records cover the county, including Catalina Island. 46 additional source-map disagreements are withheld. Rural, missing-coordinate, duplicate or newly built addresses may require additions.",
+        "Original adopted December 15, 2021 Final_SD_12_15_21.shp from the SEIU reference folder, preserved without simplification or repair. It is valid and nonoverlapping, includes islands and offshore geography. Compared with the official county 2021/current GIS (99.13–99.98% area intersection/union by district). 46 accepted county address records disagree with the original adopted plan and are withheld; all published addresses agree with every source. A reference folder is not evidence of an RP client contract."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

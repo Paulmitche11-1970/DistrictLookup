@@ -29,6 +29,14 @@ function withPostalCode(address: Address): Address {
     ...(postalCodes?.[address.id] ? { zip: postalCodes[address.id] } : {}),
   };
 }
+function addressSearchText(row: Address, agency: Content['agency']) {
+  const address = withPostalCode(row);
+  const stateCode = ({ California: 'CA', Arizona: 'AZ', 'New York': 'NY' } as Record<string, string>)[agency.state] || '';
+  return normalizeSearch([
+    address.label, address.city || agency.shortName, agency.state,
+    stateCode, address.zip || '', 'USA United States',
+  ].join(' '));
+}
 export function dataDir() {
   const base = process.env.DATA_DIR || path.join(process.cwd(), '.data');
   return currentAgencyId() === 'martinez'
@@ -50,7 +58,7 @@ export function database() {
     'PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON; PRAGMA busy_timeout=5000;',
   );
   conn.exec(
-    `CREATE TABLE IF NOT EXISTS app_state (id INTEGER PRIMARY KEY CHECK(id=1), draft TEXT NOT NULL, published TEXT NOT NULL, revision INTEGER NOT NULL DEFAULT 1, published_revision INTEGER NOT NULL DEFAULT 1, published_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS admins (id TEXT PRIMARY KEY,email TEXT NOT NULL UNIQUE,name TEXT NOT NULL,password TEXT NOT NULL,totp_secret TEXT,totp_active INTEGER NOT NULL DEFAULT 0,last_totp INTEGER NOT NULL DEFAULT -1,created_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY,admin_id TEXT NOT NULL REFERENCES admins(id),stage TEXT NOT NULL,expires_at INTEGER NOT NULL); CREATE INDEX IF NOT EXISTS sessions_admin ON sessions(admin_id); CREATE TABLE IF NOT EXISTS recovery_codes (hash TEXT PRIMARY KEY,admin_id TEXT NOT NULL REFERENCES admins(id)); CREATE TABLE IF NOT EXISTS rate_limits (key TEXT PRIMARY KEY,count INTEGER NOT NULL,expires_at INTEGER NOT NULL); CREATE TABLE IF NOT EXISTS audit (id INTEGER PRIMARY KEY,actor TEXT NOT NULL,action TEXT NOT NULL,detail TEXT NOT NULL,created_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS photos (id TEXT PRIMARY KEY,mime TEXT NOT NULL,created_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS addresses (id TEXT PRIMARY KEY,label TEXT NOT NULL,search TEXT NOT NULL,lon REAL NOT NULL,lat REAL NOT NULL); CREATE INDEX IF NOT EXISTS addresses_search ON addresses(search);`,
+    `CREATE TABLE IF NOT EXISTS app_state (id INTEGER PRIMARY KEY CHECK(id=1), draft TEXT NOT NULL, published TEXT NOT NULL, revision INTEGER NOT NULL DEFAULT 1, published_revision INTEGER NOT NULL DEFAULT 1, published_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS admins (id TEXT PRIMARY KEY,email TEXT NOT NULL UNIQUE,name TEXT NOT NULL,password TEXT NOT NULL,totp_secret TEXT,totp_active INTEGER NOT NULL DEFAULT 0,last_totp INTEGER NOT NULL DEFAULT -1,created_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY,admin_id TEXT NOT NULL REFERENCES admins(id),stage TEXT NOT NULL,expires_at INTEGER NOT NULL); CREATE INDEX IF NOT EXISTS sessions_admin ON sessions(admin_id); CREATE TABLE IF NOT EXISTS recovery_codes (hash TEXT PRIMARY KEY,admin_id TEXT NOT NULL REFERENCES admins(id)); CREATE TABLE IF NOT EXISTS rate_limits (key TEXT PRIMARY KEY,count INTEGER NOT NULL,expires_at INTEGER NOT NULL); CREATE TABLE IF NOT EXISTS audit (id INTEGER PRIMARY KEY,actor TEXT NOT NULL,action TEXT NOT NULL,detail TEXT NOT NULL,created_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS photos (id TEXT PRIMARY KEY,mime TEXT NOT NULL,created_at TEXT NOT NULL); CREATE TABLE IF NOT EXISTS addresses (id TEXT PRIMARY KEY,label TEXT NOT NULL,search TEXT NOT NULL,lon REAL NOT NULL,lat REAL NOT NULL);`,
   );
   const addressColumns = conn.prepare('PRAGMA table_info(addresses)').all() as {
     name: string;
@@ -67,11 +75,13 @@ export function database() {
       )
       .run(content, content, new Date().toISOString());
   }
+  conn.exec('CREATE TABLE IF NOT EXISTS app_migrations (id TEXT PRIMARY KEY)');
   if (
     !(
       conn.prepare('SELECT COUNT(*) AS n FROM addresses').get() as { n: number }
     ).n
   ) {
+    const content = JSON.parse((conn.prepare('SELECT draft FROM app_state WHERE id=1').get() as { draft: string }).draft) as Content;
     const compressed = path.join(seedDir, 'addresses.json.gz');
     const records = JSON.parse(
       existsSync(compressed)
@@ -87,19 +97,21 @@ export function database() {
         insert.run(
           a.id,
           a.label,
-          normalizeSearch(a.label),
+          addressSearchText(a, content.agency),
           a.lon,
           a.lat,
           a.city || null,
           a.zip || null,
         );
+      // Fresh imports already contain locality/ZIP search text. Avoid loading
+      // and rewriting millions of rows again in the legacy migration below.
+      conn.prepare('INSERT OR IGNORE INTO app_migrations(id) VALUES(?)').run('address-search-locality-v1');
       conn.exec('COMMIT');
     } catch (e) {
       conn.exec('ROLLBACK');
       throw e;
     }
   }
-  conn.exec('CREATE TABLE IF NOT EXISTS app_migrations (id TEXT PRIMARY KEY)');
   if (
     !conn
       .prepare('SELECT id FROM app_migrations WHERE id=?')
@@ -113,34 +125,16 @@ export function database() {
         }
       ).draft,
     ) as Content;
-    const stateName = content.agency.state;
-    const stateCode =
-      (
-        { California: 'CA', Arizona: 'AZ', 'New York': 'NY' } as Record<
-          string,
-          string
-        >
-      )[stateName] || '';
     const addresses = conn
       .prepare('SELECT id,label,lon,lat,city,zip FROM addresses')
-      .all() as Address[];
+      .iterate() as Iterable<Address>;
     const update = conn.prepare('UPDATE addresses SET search=? WHERE id=?');
     conn.exec('BEGIN');
     try {
       for (const row of addresses) {
-        const address = withPostalCode(row);
         update.run(
-          normalizeSearch(
-            [
-              address.label,
-              address.city || content.agency.shortName,
-              stateName,
-              stateCode,
-              address.zip || '',
-              'USA United States',
-            ].join(' '),
-          ),
-          address.id,
+          addressSearchText(row, content.agency),
+          row.id,
         );
       }
       conn
@@ -233,6 +227,7 @@ export function database() {
     }
   }
   backfillOfficialPortraits(conn, currentAgencyId());
+  conn.exec('CREATE INDEX IF NOT EXISTS addresses_search ON addresses(search)');
   refreshPreparedAddresses(conn, currentAgencyId(), seedDir, normalizeSearch);
   backfillOfficialBiographies(conn, currentAgencyId());
   backfillOfficialBiographies(conn, currentAgencyId(), 'client_preview_state');

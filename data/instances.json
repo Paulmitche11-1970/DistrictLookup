@@ -3264,5 +3264,28 @@
     "previewDirectory": "/design-previews/san-luis-obispo-county-board-of-education",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "los-angeles-county",
+    "name": "Los Angeles County",
+    "shortName": "Los Angeles County",
+    "kind": "county",
+    "districtLabel": "Supervisor District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/los-angeles-county",
+    "bounds": [
+      -118.95461969800003,
+      32.79790729205143,
+      -117.63636189545508,
+      34.833297030891885
+    ],
+    "logo": "/agency-logos/los-angeles-county.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Mountain Shadows Pl",
+    "addressNote": "Search addresses within Los Angeles County boundaries.",
+    "previewDirectory": "/design-previews/los-angeles-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

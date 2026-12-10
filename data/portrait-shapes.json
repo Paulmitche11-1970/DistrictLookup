@@ -578,5 +578,9 @@
   "san-luis-obispo-county-board-of-education": {
     "ratio": 0.99667,
     "imageCount": 5
+  },
+  "los-angeles-county": {
+    "ratio": 1.33136,
+    "imageCount": 5
   }
 }

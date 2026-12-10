@@ -150,6 +150,7 @@ const prefixes: Record<string, string> = {
   'riverside': 'RIVERSIDE',
   'san-diego-county': 'SDCOUNTY',
   'san-luis-obispo-county-board-of-education': 'SLOCOE',
+  'los-angeles-county': 'LACOUNTY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

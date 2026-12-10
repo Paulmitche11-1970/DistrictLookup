@@ -1,0 +1,29 @@
+{
+  "slug": "los-angeles-county",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 2577197,
+  "pending": [
+    "Confirm 2027 chair/vice-chair titles and term-end dates for the newly installed First and Third District terms. These two dates are intentionally blank; all five members are shown as Supervisor until annual leadership is confirmed. The current official county directory already lists María Elena Durazo in District 1.",
+    "Approve short factual biographies, official county portraits and district contact information before public launch.",
+    "2577197 accepted public address records cover the county, including Catalina Island. 46 additional source-map disagreements are withheld. Rural, missing-coordinate, duplicate or newly built addresses may require additions.",
+    "Original adopted December 15, 2021 Final_SD_12_15_21.shp from the SEIU reference folder, preserved without simplification or repair. It is valid and nonoverlapping, includes islands and offshore geography. Compared with the official county 2021/current GIS (99.13–99.98% area intersection/union by district). 46 accepted county address records disagree with the original adopted plan and are withheld; all published addresses agree with every source. A reference folder is not evidence of an RP client contract."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

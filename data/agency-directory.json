@@ -1513,5 +1513,16 @@
     "logo": "/agency-logos/san-luis-obispo-county-board-of-education.webp",
     "logoSource": "https://www.slocoe.org/wp-content/uploads/2015/08/vert_sm_trans.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "los-angeles-county",
+    "name": "Los Angeles County",
+    "type": "counties",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://lacounty.gov/",
+    "logo": "/agency-logos/los-angeles-county.webp",
+    "logoSource": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/bba601c3-2cc9-41aa-8419-d88bc5c4ea4c/Seal-of-los-angeles-county.png",
+    "logoNote": "Official agency logo"
   }
 ]

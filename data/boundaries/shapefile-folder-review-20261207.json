@@ -17,14 +17,18 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 143,
+      "Preview verified — incoming roster": 144,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — incomplete/source review": 8,
-      "Candidate files — source review": 7,
-      "Prepared geometry — adoption review": 32,
+      "Hold — overlapping published district boundaries": 1,
+      "Candidate files — source review": 5,
+      "Prepared geometry — adoption review": 29,
       "Hold — boundary and incoming-roster verification": 1,
       "Prepared geometry — roster confirmation": 1,
+      "Hold — cross-county boundary reconciliation": 1,
       "Hold — incoming roster succession": 1,
+      "Hold — conflicting published trustee map": 1,
+      "Confirmed boundaries — roster/address preparation": 1,
       "Hold — boundary reconciliation": 1,
       "Hold — conflicting election jurisdiction and service-area footprints": 1,
       "Hold — reconcile adopted map and county coverage": 1,
@@ -270,7 +274,7 @@
       "instanceId": "",
       "name": "City of Claremont",
       "category": "Cities",
-      "stage": "Candidate files — source review",
+      "stage": "Hold — overlapping published district boundaries",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Project/reference folder only",
@@ -282,8 +286,8 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Found under a project/support folder. This does not establish that the agency was an RP client; confirm adoption and current boundaries.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips.",
+      "nextStep": "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips.",
       "folders": "Final Plans to Analyze",
       "filePaths": "Candidate_Final_Plan_Packages/Final Plans to Analyze/Claremont/Adopted Map Shapefile.shp"
     },
@@ -1846,23 +1850,23 @@
     },
     {
       "id": "los-angeles-county",
-      "instanceId": "",
+      "instanceId": "los-angeles-county",
       "name": "Los Angeles County",
       "category": "Counties",
-      "stage": "Candidate files — source review",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "District 1, District 2, District 3, District 4, District 5",
       "rpProjectFiles": "Project/reference folder only",
       "candidateFiles": 2,
       "regionalFile": "",
-      "selectedSource": "",
+      "selectedSource": "SEIU/Adopted Sup Maps/Final LA Map/Final_SD_12_15_21.shp",
       "sourceModified": "2021-12-15; 2022-01-04",
-      "mapConfirmed": false,
-      "preview": false,
-      "url": "",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/los-angeles-county",
       "caOfficial": "Pending / not applicable",
-      "issues": "Found under a project/support folder. This does not establish that the agency was an RP client; confirm adoption and current boundaries. Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "Confirm 2027 chair/vice-chair titles and term-end dates for the newly installed First and Third District terms. These two dates are intentionally blank; all five members are shown as Supervisor until annual leadership is confirmed. The current official county directory already lists María Elena Durazo in District 1. Approve short factual biographies, official county portraits and district contact information before public launch. 2577197 accepted public address records cover the county, including Catalina Island. 46 additional source-map disagreements are withheld. Rural, missing-coordinate, duplicate or newly built addresses may require additions. Original adopted December 15, 2021 Final_SD_12_15_21.shp from the SEIU reference folder, preserved without simplification or repair. It is valid and nonoverlapping, includes islands and offshore geography. Compared with the official county 2021/current GIS (99.13–99.98% area intersection/union by district). 46 accepted county address records disagree with the original adopted plan and are withheld; all published addresses agree with every source. A reference folder is not evidence of an RP client contract.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
       "folders": "SEIU",
       "filePaths": "Candidate_Final_Plan_Packages/SEIU/Adopted Sup Maps/Final LA Map/Final_SD_12_15_21.shp\nCandidate_Final_Plan_Packages/SEIU/LA County BOS/FInal Maps/Final_Map_Pending_Formal_Resolution_(ESRI_Layer_View).shp"
     },
@@ -2966,7 +2970,7 @@
       "instanceId": "",
       "name": "Fresno County Board of Education",
       "category": "County education boards",
-      "stage": "Prepared geometry — adoption review",
+      "stage": "Hold — cross-county boundary reconciliation",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -2978,8 +2982,8 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "December 9: county candidate guide confirms cross-county trustee areas. Area 1 extends into Madera; Area 4 reaches Kings, Monterey, San Benito and Tulare. Preserve the full RP adopted footprint. Current Fresno GIS layer also contains Merced/Tulare records: filter D01–D05, not BOEDIST_2 alone. County-only versus RP polygons differ; reconcile full boundaries and 2026 Areas 1/4 appointments before a ready preview.",
+      "nextStep": "December 9: county candidate guide confirms cross-county trustee areas. Area 1 extends into Madera; Area 4 reaches Kings, Monterey, San Benito and Tulare. Preserve the full RP adopted footprint. Current Fresno GIS layer also contains Merced/Tulare records: filter D01–D05, not BOEDIST_2 alone. County-only versus RP polygons differ; reconcile full boundaries and 2026 Areas 1/4 appointments before a ready preview.",
       "folders": "Fresno County Board of Education",
       "filePaths": "Candidate_Final_Plan_Packages/Fresno County Board of Education/Final Map Shape/Fresno COE w BOS districts.shp\nCandidate_Final_Plan_Packages/Fresno County Board of Education/FInal Plan Shapefile/Fresno COE FInal Shapefile.shp\nCandidate_Final_Plan_Packages/Fresno County Board of Education/FRESNO COE FINAL FOLDER/FInal Plan Shapefile/Fresno COE FInal Shapefile.shp"
     },
@@ -3319,7 +3323,7 @@
       "instanceId": "",
       "name": "Mt. San Jacinto Community College District",
       "category": "Community colleges",
-      "stage": "Prepared geometry — adoption review",
+      "stage": "Hold — conflicting published trustee map",
       "districtCount": 5,
       "districtLabels": "1, 2, 3, 4, 5",
       "rpProjectFiles": "Yes — agency folder",
@@ -3331,10 +3335,140 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Current adoption, roster and address coverage still need checking.",
+      "issues": "December 9: RP final map exactly matches the adopted February 10, 2022 B2 plan; the college-linked Power BI map disagrees materially (minimum district IoU 76.13%, up to 10.25 km). Both sources preserved; current election-map reconciliation required before address lookup. County final results confirm returning Area 3 Vicki Carpenter (40,050 votes). Area 4 Jhalister Corona is the sole qualified candidate on the August 13 county list; appointment/new term still needs confirmation. All five official portrait/bio pages located.",
       "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
       "folders": "Mt. San Jacinto CCD",
-      "filePaths": "Candidate_Final_Plan_Packages/Mt. San Jacinto CCD/Mt. San Jacinto Final Maps Packet/Final Plan from Plan B2.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Mt. San Jacinto CCD/Mt. San Jacinto Final Maps Packet/Final Plan from Plan B2.shp",
+      "checkedAt": "2026-12-09",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "warnings": [
+        "December 9: RP final map exactly matches the adopted February 10, 2022 B2 plan; the college-linked Power BI map disagrees materially (minimum district IoU 76.13%, up to 10.25 km). Both sources preserved; current election-map reconciliation required before address lookup. County final results confirm returning Area 3 Vicki Carpenter (40,050 votes). Area 4 Jhalister Corona is the sole qualified candidate on the August 13 county list; appointment/new term still needs confirmation. All five official portrait/bio pages located."
+      ],
+      "boundaryReview": {
+        "source": "Mt. San Jacinto CCD/Mt. San Jacinto Final Maps Packet/Final Plan from Plan B2.shp",
+        "adoptedAt": "2022-02-10",
+        "adoptionRecord": "MSJC Board of Trustees Redistricting Approval.pdf in RP final packet; motion carries, five ayes, approving attached B2 maps.",
+        "officialAdoptionPage": "https://www.msjc.edu/news/documents/msjclinksfebruary2022.htm",
+        "sourceCrs": "EPSG:4269",
+        "byDistrict": [
+          {
+            "district": "1",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.9386090862812388,
+            "maxEdgeDifferenceM": 7702.875297549837,
+            "symmetricDifferenceKm2": 155.64119445561667
+          },
+          {
+            "district": "2",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.7612986434408608,
+            "maxEdgeDifferenceM": 10250.833976464408,
+            "symmetricDifferenceKm2": 136.14838470717615
+          },
+          {
+            "district": "3",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.7941614546470349,
+            "maxEdgeDifferenceM": 6343.656447926548,
+            "symmetricDifferenceKm2": 132.82111514972235
+          },
+          {
+            "district": "4",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.9294948697505819,
+            "maxEdgeDifferenceM": 2797.1703588877663,
+            "symmetricDifferenceKm2": 37.093332937966935
+          },
+          {
+            "district": "5",
+            "valid": true,
+            "publishedValid": true,
+            "iou": 0.9072783541699045,
+            "maxEdgeDifferenceM": 3254.1920071062364,
+            "symmetricDifferenceKm2": 48.85222463650862
+          }
+        ],
+        "overlaps": [],
+        "comparisonType": "Quantized simplified TopoJSON downloaded by the public Power BI report linked by the college; 2024 refresh. Coarse geometry is corroborative, not an address-assignment substitute.",
+        "countyExtent": "Official 2025 audit describes the full college as within Riverside County. No county clipping performed.",
+        "historicalComparison": {
+          "2011": [
+            {
+              "district": "1",
+              "powerBIIoU": 0.9622543963813724,
+              "powerBIMaxM": 3491.435654108443,
+              "finalPlanIoU": 0.9738755327608185
+            },
+            {
+              "district": "2",
+              "powerBIIoU": 0.9274322131906962,
+              "powerBIMaxM": 2677.7528165281005,
+              "finalPlanIoU": 0.8078374910219219
+            },
+            {
+              "district": "3",
+              "powerBIIoU": 0.9011623189581401,
+              "powerBIMaxM": 2677.7528165281005,
+              "finalPlanIoU": 0.8576626340566099
+            },
+            {
+              "district": "4",
+              "powerBIIoU": 0.9372703280300301,
+              "powerBIMaxM": 1315.1268996996926,
+              "finalPlanIoU": 0.9856262263052586
+            },
+            {
+              "district": "5",
+              "powerBIIoU": 0.9311332163999881,
+              "powerBIMaxM": 2318.3044874408765,
+              "finalPlanIoU": 0.9641369743467024
+            }
+          ],
+          "draft-b2": [
+            {
+              "district": "1",
+              "powerBIIoU": 0.9386090862812388,
+              "powerBIMaxM": 7702.875297549837,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "2",
+              "powerBIIoU": 0.7612986434408608,
+              "powerBIMaxM": 10250.833976464408,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "3",
+              "powerBIIoU": 0.7941614546470349,
+              "powerBIMaxM": 6343.656447926548,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "4",
+              "powerBIIoU": 0.9294948697505819,
+              "powerBIMaxM": 2797.1703588877663,
+              "finalPlanIoU": 1.0
+            },
+            {
+              "district": "5",
+              "powerBIIoU": 0.9072783541699045,
+              "powerBIMaxM": 3254.1920071062364,
+              "finalPlanIoU": 1.0
+            }
+          ]
+        },
+        "conclusion": "Hold for reconciliation. All five RP final polygons exactly match the approved draft B2 shapefile, and the saved February 10, 2022 approval record confirms five ayes. However, the public Power BI report linked by the current college site differs materially: district IoU 76.13–93.86%, maximum edge displacement 10.25 km. It is closer to—but does not match—the 2011 lines. Do not describe this as a confirmed current-map match or import the coarse Power BI geometry."
+      },
+      "nextSteps": [
+        "Reconcile adopted B2 with the college-linked Power BI trustee zones or obtain a current registrar election layer.",
+        "Confirm Area 4 appointment and new board officers.",
+        "Build the address index and all four layouts after boundary reconciliation."
+      ]
     },
     {
       "id": "napa-valley-community-college-district",

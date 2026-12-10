@@ -1,0 +1,2596 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://bos.lacounty.gov/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "The December 9, 2026 official county directory already shows incoming First District Supervisor María Elena Durazo and the other four supervisors. The same roster appears on the county government and Board contact pages. New term-end dates for Districts 1 and 3 and annual officer titles are withheld for confirmation; continuing Districts 2, 4 and 5 run to 2028.",
+  "profileSources": [
+    {
+      "name": "María Elena Durazo",
+      "url": "https://www.senate.ca.gov/system/files/2026-09/joint_handbook_2025-26_web.pdf"
+    },
+    {
+      "name": "Holly J. Mitchell",
+      "url": "https://file.lacounty.gov/SDSInter/lac/1082269_Holly_J_Mitchell_bio.pdf"
+    },
+    {
+      "name": "Lindsey P. Horvath",
+      "url": "https://www.metro.net/about/media-relations/l-a-county-supervisor-lindsey-p-horvath-becomes-l-a-metros-newest-board-member/"
+    },
+    {
+      "name": "Janice Hahn",
+      "url": "https://file.lacounty.gov/SDSInter/lac/1120283_SupervisorJaniceHahnBio.pdf"
+    },
+    {
+      "name": "Kathryn Barger",
+      "url": "https://www.lacounty.gov/wp-content/uploads/2025/04/10770_EO_AboutSD5SupBarger_2025.pdf"
+    }
+  ],
+  "contactSource": "https://bos.lacounty.gov/executive-office/about-us/board-contact-information/",
+  "supplementalRosterSources": [
+    "https://bos.lacounty.gov/executive-office/about-us/board-of-supervisors",
+    "https://bos.lacounty.gov/executive-office/about-us/board-contact-information/"
+  ],
+  "electionSource": "https://bos.lacounty.gov/",
+  "selectedBoundarySource": "SEIU/Adopted Sup Maps/Final LA Map/Final_SD_12_15_21.shp",
+  "agencyComparisonSource": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/MapServer/27",
+  "boundaryPage": "https://redistricting.lacounty.gov/final_map_and_submissions/",
+  "boundaryReview": "Original adopted December 15, 2021 Final_SD_12_15_21.shp from the SEIU reference folder, preserved without simplification or repair. It is valid and nonoverlapping, includes islands and offshore geography. Compared with the official county 2021/current GIS (99.13–99.98% area intersection/union by district). 46 accepted county address records disagree with the original adopted plan and are withheld; all published addresses agree with every source. A reference folder is not evidence of an RP client contract.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "vertices": 38172,
+    "method": "Original adopted plan; projection only. No simplification, repair or arbitrarily assigned overlaps."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 2693360,
+    "acceptedCount": 2577197,
+    "byDistrict": {
+      "4": 552709,
+      "2": 475280,
+      "1": 449522,
+      "5": 610971,
+      "3": 488715
+    },
+    "byCity": {
+      "Long Beach": 183319,
+      "Palos Verdes Peninsula": 10095,
+      "Avalon": 1293,
+      "Rancho Palos Verdes": 14426,
+      "Carson": 26137,
+      "Manhattan Beach": 15608,
+      "South El Monte": 8179,
+      "La Canada Flintridge": 7231,
+      "Beverly Hills": 23814,
+      "Torrance": 45954,
+      "Pomona": 31536,
+      "Duarte": 7246,
+      "Marina Del Rey": 4074,
+      "Los Angeles": 532351,
+      "Monterey Park": 16998,
+      "Monrovia": 11138,
+      "Westlake Village": 3865,
+      "Altadena": 14231,
+      "Pasadena": 81656,
+      "Alhambra": 18999,
+      "Arcadia": 19966,
+      "Venice": 10280,
+      "Glendale": 70798,
+      "Claremont": 10436,
+      "Chatsworth": 11432,
+      "Sierra Madre": 3986,
+      "Lakewood": 28373,
+      "Santa Monica": 23533,
+      "Temple City": 9711,
+      "Gardena": 21888,
+      "Hermosa Beach": 10444,
+      "La Crescenta": 10684,
+      "Mt Baldy": 31,
+      "Burbank": 29100,
+      "Redondo Beach": 23015,
+      "Inglewood": 26087,
+      "Hawthorne": 15728,
+      "North Hollywood": 33171,
+      "Azusa": 13190,
+      "West Covina": 26305,
+      "San Marino": 4712,
+      "Compton": 27935,
+      "Pacific Palisades": 8635,
+      "Lancaster": 51412,
+      "Montebello": 12668,
+      "Calabasas": 9143,
+      "San Gabriel": 15755,
+      "Culver City": 23338,
+      "Diamond Bar": 15248,
+      "Wilmington": 11406,
+      "San Dimas": 9790,
+      "Malibu": 8174,
+      "La Puente": 24016,
+      "Covina": 21027,
+      "San Fernando": 12114,
+      "Cerritos": 18020,
+      "Walnut": 13517,
+      "Canoga Park": 14165,
+      "San Pedro": 23846,
+      "South Pasadena": 6664,
+      "Playa Del Rey": 2257,
+      "Glendora": 15549,
+      "El Segundo": 5054,
+      "Topanga": 2811,
+      "La Habra": 2162,
+      "Downey": 23145,
+      "Harbor City": 5763,
+      "La Verne": 9622,
+      "West Hollywood": 8423,
+      "Signal Hill": 3864,
+      "Palmdale": 47402,
+      "Whittier": 49160,
+      "Rosemead": 12974,
+      "Lawndale": 6800,
+      "Universal City": 256,
+      "Pacoima": 18793,
+      "Northridge": 14562,
+      "Tujunga": 8247,
+      "South Gate": 15488,
+      "Sunland": 7160,
+      "North Hills": 10894,
+      "Bellflower": 12646,
+      "Sylmar": 19192,
+      "Sun Valley": 11222,
+      "Lynwood": 10147,
+      "Santa Fe Springs": 5348,
+      "Littlerock": 4227,
+      "Santa Clarita": 22318,
+      "El Monte": 14282,
+      "Hacienda Heights": 17445,
+      "Baldwin Park": 14253,
+      "Rowland Heights": 12450,
+      "Irwindale": 827,
+      "Granada Hills": 16070,
+      "Porter Ranch": 12054,
+      "Acton": 2850,
+      "Norwalk": 22505,
+      "Studio City": 9240,
+      "Pearblossom": 763,
+      "Artesia": 4836,
+      "La Mirada": 14080,
+      "Valley Village": 6341,
+      "Van Nuys": 33402,
+      "Canyon Country": 26977,
+      "Hawaiian Gardens": 3167,
+      "Playa Vista": 880,
+      "Lake Hughes": 1240,
+      "Chino Hills": 36,
+      "Sherman Oaks": 14273,
+      "Mt Wilson": 5,
+      "Valyermo": 74,
+      "Paramount": 8021,
+      "Panorama City": 8443,
+      "Winnetka": 10322,
+      "Llano": 560,
+      "Agoura Hills": 9122,
+      "Encino": 12066,
+      "Newhall": 12370,
+      "Bell Gardens": 4096,
+      "Lomita": 5801,
+      "West Hills": 8092,
+      "Reseda": 16048,
+      "Tarzana": 7155,
+      "Montrose": 3049,
+      "Lebec": 117,
+      "Huntington Park": 10942,
+      "Woodland Hills": 20844,
+      "Castaic": 7737,
+      "Cypress": 32,
+      "Wrightwood": 119,
+      "Valencia": 27859,
+      "Stevenson Ranch": 9645,
+      "Verdugo City": 116,
+      "Pico Rivera": 14079,
+      "Maywood": 3280,
+      "Bell": 4067,
+      "Cudahy": 1701,
+      "La Palma": 84,
+      "Upland": 1
+    },
+    "exclusions": {
+      "missingGeometry": 1,
+      "invalidLabelOrCity": 78766,
+      "deduplicated": 10587,
+      "conflictingDuplicates": 2602,
+      "outsideOrDisputedMapAssignment": 22090
+    },
+    "samples": [
+      {
+        "id": "915e7350020cfa0e6deb",
+        "label": "10 Mountain Shadows Pl",
+        "city": "Pomona",
+        "zip": "91766",
+        "lon": -117.7678508,
+        "lat": 34.0208903,
+        "district": "1"
+      },
+      {
+        "id": "1d40b8b098642fd0b2fa",
+        "label": "1 Civic Plaza Dr Number 107",
+        "city": "Carson",
+        "zip": "90745",
+        "lon": -118.259033,
+        "lat": 33.833048,
+        "district": "2"
+      },
+      {
+        "id": "0b9f7e99376fdf6fec70",
+        "label": "10 S Beverly Ridge Ter",
+        "city": "Beverly Hills",
+        "zip": "90210",
+        "lon": -118.4074664,
+        "lat": 34.1137678,
+        "district": "3"
+      },
+      {
+        "id": "c7f18d5ce8cfa397ec75",
+        "label": "1 Lakewood Center Mall",
+        "city": "Lakewood",
+        "zip": "90712",
+        "lon": -118.1402353,
+        "lat": 33.8522581,
+        "district": "4"
+      },
+      {
+        "id": "8deac07ee66b796cce22",
+        "label": "1 S Fair Oaks Ave Number 102",
+        "city": "Pasadena",
+        "zip": "91105",
+        "lon": -118.1507034,
+        "lat": 34.1455682,
+        "district": "5"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "id": "53df39483243020c55dd",
+        "label": "1 Airport Rd",
+        "city": "Avalon",
+        "zip": "90704",
+        "lon": -118.414818,
+        "lat": 33.4032406,
+        "district": "4"
+      }
+    ],
+    "sha256": "765b2415e33be68ff8f20d13bc36ad02b8e1bb407910df0d3100cac032b2aedc",
+    "method": "Complete public county CAMS source, including island addresses. Every accepted rounded coordinate must lie unambiguously in the same supervisor district in the untouched December 15, 2021 adopted plan, the official county 2021 GIS layer and current GIS layer. Points outside any map, conflicting duplicate locations, missing coordinates and anomalous labels are withheld. No voter or property-owner information is used. The original adopted geometry is displayed without simplification or county-border clipping.",
+    "adoptedMapDisagreements": 46
+  },
+  "addressDisagreements": [
+    {
+      "label": "15508 Baker Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33201 Barber Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2457 Oakleaf Canyon Rd",
+      "city": "Walnut",
+      "zip": "91789",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "47031 170Th St W",
+      "city": "Lancaster",
+      "zip": "93536",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "27 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "19500 Windrose Dr",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "32203 Castaic Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7193 Pearblossom Hwy",
+      "city": "Littlerock",
+      "zip": "93543",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "34854 Petersen Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "430 N Kanan Rd",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14321 San Bruno Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12026 Darling Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4467 La Crescenta Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4554 Briggs Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1541 Kinneloa Mesa Rd",
+      "city": "Pasadena",
+      "zip": "91107",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21631 Saddle Peak Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4441 La Crescenta Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13500 Elizabeth Lake Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24200 S Main St",
+      "city": "Carson",
+      "zip": "90745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31044 Charlie Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "17350 Temple Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31094 San Martinez Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3811 Sierra Hwy",
+      "city": "Acton",
+      "zip": "93510",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "22 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6250 Juniper Crest Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14928 S Maple Ave",
+      "city": "Gardena",
+      "zip": "90248",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12646 Kagel Canyon Rd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1450 W Imperial Hwy",
+      "city": "Los Angeles",
+      "zip": "90047",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21629 Saddle Peak Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33665 Barber Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2059 E Carson Mesa Rd",
+      "city": "Palmdale",
+      "zip": "93550",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "22945 Coltrane Ave",
+      "city": "Newhall",
+      "zip": "91321",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35417 Anthony Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4643 Rosemont Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1345 Turnbull Canyon Rd",
+      "city": "Hacienda Heights",
+      "zip": "91745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11212 Elizabeth Lake Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18007 Point Conception Pl",
+      "city": "Cerritos",
+      "zip": "90703",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14024 S San Pedro St",
+      "city": "Los Angeles",
+      "zip": "90061",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1301 Storm Pkwy",
+      "city": "Torrance",
+      "zip": "90501",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33165 Escondido Dr",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "19021 E Sierra Madre Ave",
+      "city": "Glendora",
+      "zip": "91741",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31735 1St St",
+      "city": "Acton",
+      "zip": "93510",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3456 Glenmark Dr",
+      "city": "Hacienda Heights",
+      "zip": "91745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35245 Small Rd",
+      "city": "Palmdale",
+      "zip": "93550",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3620 E Avenue P",
+      "city": "Palmdale",
+      "zip": "93550",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "28101 Industry Dr",
+      "city": "Valencia",
+      "zip": "91355",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "30469 Sloan Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35220 Red Rover Mine Rd",
+      "city": "Acton",
+      "zip": "93510",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2972 Triunfo Canyon Rd",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21060 Winfield Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "434 S San Angelo Ave",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2988 E Ana St",
+      "city": "Compton",
+      "zip": "90221",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "30910 Sloan Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4110 Escondido Dr",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15329 San Ardo Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "200 Foothill Blvd",
+      "city": "La Canada Flintridge",
+      "zip": "91011",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1560 S Otterbein Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "30058 Briggs Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1720 Eagle Butte Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "239 Taos Rd",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "27510 The Old Rd",
+      "city": "Valencia",
+      "zip": "91355",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10933 Larch Ave",
+      "city": "Inglewood",
+      "zip": "90304",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12754 Murphys Ln",
+      "city": "Pearblossom",
+      "zip": "93553",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25643 Tapia Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "44219 165Th St E",
+      "city": "Lancaster",
+      "zip": "93535",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24U S Lotus Ave",
+      "city": "Pasadena",
+      "zip": "91107",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12650 Pallet Mesa Rd",
+      "city": "Pearblossom",
+      "zip": "93553",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "20632 S Main St",
+      "city": "Carson",
+      "zip": "90745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "804 E Compton Blvd",
+      "city": "Compton",
+      "zip": "90220",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "39023 Bouquet Canyon Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3328 N Raymond Ave",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11745 Sierra Hwy",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "20613 Callon Dr",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10113 Loch Lomond Dr",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25970 The Old Rd",
+      "city": "Stevenson Ranch",
+      "zip": "91381",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1551 W 121St St",
+      "city": "Los Angeles",
+      "zip": "90047",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "34511 Peaceful Valley Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14466 San Esteban Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "38826 Juniper Tree Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10263 Leona Ave",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6217 S La Brea Ave",
+      "city": "Los Angeles",
+      "zip": "90056",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3303 Huntington Dr",
+      "city": "Pasadena",
+      "zip": "91107",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "205 Vera Canyon Dr",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10660 Lost Valley Ranch Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3724 E 1St St",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14404 San Feliciano Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "23165 Red Rock Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "455 S Rall Ave",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31632 W Cuyama Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24579 Piuma Rd",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5980 Valley Sage Rd",
+      "city": "Acton",
+      "zip": "93510",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25202 Pine Canyon Rd",
+      "city": "Lake Hughes",
+      "zip": "93532",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24961 Pico Canyon Rd",
+      "city": "Stevenson Ranch",
+      "zip": "91381",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15309 San Ardo Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15321 San Ardo Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35249 Mulholland Hwy",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11020U W Avenue J",
+      "city": "Lancaster",
+      "zip": "93536",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1666 Las Virgenes Canyon Rd",
+      "city": "Calabasas",
+      "zip": "91302",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2130 Pacific Coast Hwy",
+      "city": "Lomita",
+      "zip": "90717",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35682 Red Rover Mine Rd",
+      "city": "Acton",
+      "zip": "93510",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15341 San Ardo Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11940 Sierra Hwy",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "28440 San Francisquito Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "115 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4620 Cesar E Chavez Ave",
+      "city": "Los Angeles",
+      "zip": "90022",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31807 Aliso Canyon Rd",
+      "city": "Palmdale",
+      "zip": "93550",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1515 Sierra Hwy",
+      "city": "Acton",
+      "zip": "93510",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "20367 Callon Dr",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21900 Saddle Peak Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13601 S Broadway",
+      "city": "Los Angeles",
+      "zip": "90061",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14410 San Feliciano Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "38963 Sierra Hwy",
+      "city": "Palmdale",
+      "zip": "93550",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2750 Pineridge Pl",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11860 Wilmington Ave",
+      "city": "Los Angeles",
+      "zip": "90059",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8363 E Avenue F",
+      "city": "Lancaster",
+      "zip": "93535",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4637 Manhattan Beach Blvd",
+      "city": "Lawndale",
+      "zip": "90260",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10107 Loch Lomond Dr",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10325 Loch Lomond Dr",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4110 Escondido Dr",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15315 San Ardo Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14439 Avalon Blvd",
+      "city": "Gardena",
+      "zip": "90248",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31007 San Martinez Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1555 W 110Th St",
+      "city": "Los Angeles",
+      "zip": "90047",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2642 Olive St",
+      "city": "Huntington Park",
+      "zip": "90255",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1407U Cold Canyon Rd",
+      "city": "Calabasas",
+      "zip": "91302",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "127 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8545 Norwalk Blvd",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3326 N Raymond Ave",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "32109 Beach Lake Ln",
+      "city": "Westlake Village",
+      "zip": "91361",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33040 Escondido Dr",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1670 Las Virgenes Canyon Rd",
+      "city": "Calabasas",
+      "zip": "91302",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2290 Country Club Dr",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "26759U Crenshaw Blvd",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12249 Lopez Canyon Rd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14454 San Esteban Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33231 Agua Dulce Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "29 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14930 Alondra Blvd",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2361 E 119Th St",
+      "city": "Los Angeles",
+      "zip": "90059",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3412 Winter St",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4930 Valleydale Ave",
+      "city": "Los Angeles",
+      "zip": "90043",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1 Quail Ridge Rd N",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "30617 The Old Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15110 S Broadway",
+      "city": "Gardena",
+      "zip": "90248",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10745 Victoria Ave",
+      "city": "Whittier",
+      "zip": "90604",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "26 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14522 San Esteban Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10755 Artesia Blvd",
+      "city": "Cerritos",
+      "zip": "90703",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "17201 Elizabeth Lake Rd",
+      "city": "Lake Hughes",
+      "zip": "93532",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13935 Telegraph Rd",
+      "city": "Whittier",
+      "zip": "90604",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16700 Lancaster Rd",
+      "city": "Lancaster",
+      "zip": "93536",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33130 Escondido Dr",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "29480 Lake Vista Dr",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14460 San Esteban Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "38844 Juniper Tree Rd",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31839 Lobo Canyon Rd",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3529 City Terrace Dr",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "28101 Industry Dr",
+      "city": "Valencia",
+      "zip": "91355",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31701 Ridge Route Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7427 S Alameda St",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8837 Miner St",
+      "city": "Los Angeles",
+      "zip": "90002",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13467 Davenport Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18020 S Santa Fe Ave",
+      "city": "Compton",
+      "zip": "90221",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16207 Sierra Pass Wy",
+      "city": "Hacienda Heights",
+      "zip": "91745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "27349 Old Chimney Rd",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4645 Rosemont Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "20808 E Via Verde",
+      "city": "Covina",
+      "zip": "91724",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "249 E Redondo Beach Blvd",
+      "city": "Gardena",
+      "zip": "90248",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3416 Winter St",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33110 Escondido Dr",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5909 Lillian St",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2977 Triunfo Canyon Rd",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2459 Oakleaf Canyon Rd",
+      "city": "Walnut",
+      "zip": "91789",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "32105 Beach Lake Ln",
+      "city": "Westlake Village",
+      "zip": "91361",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3505 Meisner St",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5237 Ramsdell Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14537 Leffingwell Rd",
+      "city": "Whittier",
+      "zip": "90604",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12200 Oxford Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2642 Olive St",
+      "city": "Huntington Park",
+      "zip": "90255",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1456 E Mendocino St",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3318 N Raymond Ave",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12381 Rush St",
+      "city": "South El Monte",
+      "zip": "91733",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "530 5Th Ave",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "133 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2973 Valmere Dr",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4740 E Olympic Blvd",
+      "city": "Los Angeles",
+      "zip": "90022",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33155 Escondido Dr",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5909 Lillian St",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12200 La Mirada Blvd",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11337 E Avenue E",
+      "city": "Lancaster",
+      "zip": "93535",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2642 Olive St",
+      "city": "Huntington Park",
+      "zip": "90255",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10319 Loch Lomond Dr",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "20100 S Figueroa St",
+      "city": "Carson",
+      "zip": "90745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15335 San Ardo Dr",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33257 Agua Dulce Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10700 Escondido Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "30130 Mulholland Hwy",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "22338 La Quilla Dr",
+      "city": "Chatsworth",
+      "zip": "91311",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "568 Mount Curve Ave",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "355 Vera Canyon Dr Number 4",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "826 Javelin St",
+      "city": "Torrance",
+      "zip": "90502",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "245 S San Angelo Ave",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "28190 San Martinez Grande Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14923 Sierra Hwy",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1104 N Eastern Ave",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "23 Seaview Dr S",
+      "city": "Palos Verdes Peninsula",
+      "zip": "90274",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "34855 Petersen Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3000 Glen Ave",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "17000 Elizabeth Lake Rd",
+      "city": "Lake Hughes",
+      "zip": "93532",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15204 S Broadway",
+      "city": "Gardena",
+      "zip": "90248",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2621 Foothill Blvd",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "121 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "40545 90Th St W",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1428 W Imperial Hwy",
+      "city": "Los Angeles",
+      "zip": "90047",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7351 Norwalk Blvd",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9060 Yucca Hills Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4922 E San Marcus St",
+      "city": "Compton",
+      "zip": "90221",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12104 Juniper Hills Rd",
+      "city": "Littlerock",
+      "zip": "93543",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3400 Cornell Rd",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "30617 The Old Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3529 City Terrace Dr",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "121 Old Topanga Canyon Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31000 Hasley Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1039 W 110Th St",
+      "city": "Los Angeles",
+      "zip": "90044",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11001 S Inglewood Ave",
+      "city": "Inglewood",
+      "zip": "90304",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "28801 Hasley Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35363 82Nd St E",
+      "city": "Littlerock",
+      "zip": "93543",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4441 La Crescenta Ave",
+      "city": "La Crescenta",
+      "zip": "91214",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13800 Biola Ave",
+      "city": "La Mirada",
+      "zip": "90639",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16455 Wedgeworth Dr",
+      "city": "Hacienda Heights",
+      "zip": "91745",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13932 Valley Blvd",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14048 Valley Blvd",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15201 Saddleback Rd",
+      "city": "Canyon Country",
+      "zip": "91387",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "723 E Woodbury Rd",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "41655 55Th St W",
+      "city": "Lancaster",
+      "zip": "93536",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "47005 80Th St W",
+      "city": "Lancaster",
+      "zip": "93536",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "29323 Hasley Canyon Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "33100 Mulholland Hwy",
+      "city": "Malibu",
+      "zip": "90265",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "27710 The Old Rd",
+      "city": "Valencia",
+      "zip": "91355",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "19009 S Laurel Park Rd",
+      "city": "Compton",
+      "zip": "90220",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35900 Anthony Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21042 E Arrow Hwy",
+      "city": "Covina",
+      "zip": "91724",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24975 Mulholland Hwy",
+      "city": "Calabasas",
+      "zip": "91302",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "21300 E Via Verde St",
+      "city": "Covina",
+      "zip": "91724",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "22929 W Avenue D",
+      "city": "Lancaster",
+      "zip": "93536",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24866 E Avenue P",
+      "city": "Palmdale",
+      "zip": "93591",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4700 Risinghill Rd",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4543 Crown Ave",
+      "city": "La Canada Flintridge",
+      "zip": "91011",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11427 See Dr",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "34854 Petersen Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1320 N Eastern Ave",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "340 W 131St St",
+      "city": "Los Angeles",
+      "zip": "90061",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "32505 Agua Dulce Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2333 E El Segundo Blvd",
+      "city": "Compton",
+      "zip": "90222",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "925 Fairway Dr",
+      "city": "Walnut",
+      "zip": "91789",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1615 E 85Th St",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1043 Greenleaf Canyon Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "440 Saint Katherine Dr",
+      "city": "La Canada Flintridge",
+      "zip": "91011",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6500 Hooper Ave",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2325 E El Segundo Blvd",
+      "city": "Compton",
+      "zip": "90222",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2601 E Victoria St",
+      "city": "Compton",
+      "zip": "90220",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1085 Alta Pine Dr",
+      "city": "Altadena",
+      "zip": "91001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11462 Slauson Ave",
+      "city": "Whittier",
+      "zip": "90606",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "40203 107Th St W",
+      "city": "Palmdale",
+      "zip": "93551",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "17250 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "38200 Lake Hughes Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14780 Elizabeth Lake Rd",
+      "city": "Lake Hughes",
+      "zip": "93532",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "32303 Angeles Forest Hwy",
+      "city": "Palmdale",
+      "zip": "93550",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10237 Mina Ave",
+      "city": "Whittier",
+      "zip": "90605",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12936 Valley Blvd",
+      "city": "La Puente",
+      "zip": "91746",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "29310 The Old Rd",
+      "city": "Castaic",
+      "zip": "91384",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "715 W 220Th St",
+      "city": "Torrance",
+      "zip": "90502",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1450U E 59Th St",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3130 Triunfo Canyon Rd",
+      "city": "Agoura Hills",
+      "zip": "91301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "17250 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10621 S Inglewood Ave",
+      "city": "Inglewood",
+      "zip": "90304",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10614 S Inglewood Ave",
+      "city": "Inglewood",
+      "zip": "90304",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13069 Thoroughbred Wy",
+      "city": "Whittier",
+      "zip": "90601",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "26876 Pine Canyon Rd",
+      "city": "Lake Hughes",
+      "zip": "93532",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4929 E San Mateo St",
+      "city": "Compton",
+      "zip": "90221",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13675 Davenport Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11013 Hawthorne Blvd",
+      "city": "Inglewood",
+      "zip": "90304",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11005 Hawthorne Blvd",
+      "city": "Inglewood",
+      "zip": "90304",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8935 S Alameda St",
+      "city": "Los Angeles",
+      "zip": "90002",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12203 Santa Gertrudes Ave",
+      "city": "La Mirada",
+      "zip": "90638",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "653 Old Topanga Canyon Rd",
+      "city": "Topanga",
+      "zip": "90290",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11035 Darling Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "29902 Bouquet Canyon Rd",
+      "city": "Santa Clarita",
+      "zip": "91390",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "29413 Dakotah Ct",
+      "city": "Canyon Country",
+      "zip": "91387",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14780 Elizabeth Lake Rd",
+      "city": "Lake Hughes",
+      "zip": "93532",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "139 S Bonnie Beach Pl",
+      "city": "Los Angeles",
+      "zip": "90063",
+      "reason": "Conflicting duplicate location"
+    }
+  ],
+  "boundaryComparison": {
+    "source": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\SEIU\\Adopted Sup Maps\\Final LA Map\\Final_SD_12_15_21.shp",
+    "byDistrict": [
+      {
+        "district": "1",
+        "iouPercent": 99.87856517422038,
+        "differenceKm2": 0.8451375975381155
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.70105892058918,
+        "differenceKm2": 1.377093041907107
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.88976027753156,
+        "differenceKm2": 1.2754324845066367
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.1274076494628,
+        "differenceKm2": 9.739687883784407
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.9846035219796,
+        "differenceKm2": 1.1106649064844492
+      }
+    ],
+    "localOverlaps": [],
+    "decision": "Retain the original adopted December 15, 2021 plan from the SEIU project files. County 2021/current GIS is compared independently; addresses that disagree are withheld, not reassigned.",
+    "addressDisagreements": 46,
+    "authoritativeComparisonLayers": [
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/MapServer/26",
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/MapServer/27"
+    ]
+  },
+  "assets": [
+    {
+      "agency": "los-angeles-county",
+      "id": "logo",
+      "path": "/agency-logos/los-angeles-county.webp",
+      "source": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/bba601c3-2cc9-41aa-8419-d88bc5c4ea4c/Seal-of-los-angeles-county.png",
+      "sourcePage": "https://bos.lacounty.gov/",
+      "sourceSize": [
+        480,
+        480
+      ]
+    },
+    {
+      "agency": "los-angeles-county",
+      "id": "maria-elena-durazo",
+      "path": "/portraits/los-angeles-county/maria-elena-durazo.webp",
+      "source": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/eb6bad73-c609-431e-98ef-98e004249669/SupervisorMED2026.png",
+      "sourcePage": "https://bos.lacounty.gov/",
+      "sourceSize": [
+        450,
+        338
+      ]
+    },
+    {
+      "agency": "los-angeles-county",
+      "id": "holly-mitchell",
+      "path": "/portraits/los-angeles-county/holly-mitchell.webp",
+      "source": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/b89c22f5-0d42-40d9-84c7-7ec107d8086c/485567%20HJM.05%20copy.png",
+      "sourcePage": "https://bos.lacounty.gov/",
+      "sourceSize": [
+        450,
+        338
+      ]
+    },
+    {
+      "agency": "los-angeles-county",
+      "id": "lindsey-horvath",
+      "path": "/portraits/los-angeles-county/lindsey-horvath.webp",
+      "source": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/655aa6ee-4a77-493f-ba35-94fdd18ff4f9/Supervisor%20Lindsey%20P%20Horvath_450w.png",
+      "sourcePage": "https://bos.lacounty.gov/",
+      "sourceSize": [
+        450,
+        338
+      ]
+    },
+    {
+      "agency": "los-angeles-county",
+      "id": "janice-hahn",
+      "path": "/portraits/los-angeles-county/janice-hahn.webp",
+      "source": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/14908d3a-6581-45b8-928f-9ec179690d28/Supervisor%20Janice%20Hahn%20-%20transparent%20background_v2.png",
+      "sourcePage": "https://bos.lacounty.gov/",
+      "sourceSize": [
+        4456,
+        4587
+      ]
+    },
+    {
+      "agency": "los-angeles-county",
+      "id": "kathryn-barger",
+      "path": "/portraits/los-angeles-county/kathryn-barger.webp",
+      "source": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/34e411fc-99a3-4b45-8eb4-3516da2ddf57/kathryn-barger.png",
+      "sourcePage": "https://bos.lacounty.gov/",
+      "sourceSize": [
+        450,
+        338
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 chair/vice-chair titles and term-end dates for the newly installed First and Third District terms. These two dates are intentionally blank; all five members are shown as Supervisor until annual leadership is confirmed. The current official county directory already lists María Elena Durazo in District 1.",
+    "Approve short factual biographies, official county portraits and district contact information before public launch.",
+    "2577197 accepted public address records cover the county, including Catalina Island. 46 additional source-map disagreements are withheld. Rural, missing-coordinate, duplicate or newly built addresses may require additions.",
+    "Original adopted December 15, 2021 Final_SD_12_15_21.shp from the SEIU reference folder, preserved without simplification or repair. It is valid and nonoverlapping, includes islands and offshore geography. Compared with the official county 2021/current GIS (99.13–99.98% area intersection/union by district). 46 accepted county address records disagree with the original adopted plan and are withheld; all published addresses agree with every source. A reference folder is not evidence of an RP client contract."
+  ],
+  "portraitCredit": "All five supervisor photographs and the county seal come from the official Board of Supervisors website.",
+  "adoptedPlanDisagreements": [
+    {
+      "label": "23515 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2984877,
+      "lat": 33.8114809,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "17828U S Susana Rd",
+      "city": "Compton",
+      "zip": "90221",
+      "lon": -118.2060255,
+      "lat": 33.8698226,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23425 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2984548,
+      "lat": 33.8122526,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23605 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2985212,
+      "lat": 33.8107947,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23525 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.298505,
+      "lat": 33.8110817,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23505 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.298511,
+      "lat": 33.8117459,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23615 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2985318,
+      "lat": 33.810604,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23625 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2985486,
+      "lat": 33.8103154,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23435 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2984975,
+      "lat": 33.8118822,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "23635 Normandie Ave",
+      "city": "Harbor City",
+      "zip": "90710",
+      "lon": -118.2985817,
+      "lat": 33.8101066,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "2970U Workman Mill Rd",
+      "city": "Hacienda Heights",
+      "zip": "91745",
+      "lon": -118.0166451,
+      "lat": 34.0163969,
+      "countyDistrict": "1",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "3301 Workman Mill Rd",
+      "city": "Whittier",
+      "zip": "90601",
+      "lon": -118.0361798,
+      "lat": 34.0225909,
+      "countyDistrict": "1",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "11375 Matteson Ave Unit 50",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4199912,
+      "lat": 34.0087263,
+      "countyDistrict": "3",
+      "adoptedDistrict": "2"
+    },
+    {
+      "label": "4707 Ivy St",
+      "city": "Pico Rivera",
+      "zip": "90660",
+      "lon": -118.0954282,
+      "lat": 34.0092512,
+      "countyDistrict": "4",
+      "adoptedDistrict": "1"
+    },
+    {
+      "label": "907U Goodrich Blvd",
+      "city": "Los Angeles",
+      "zip": "90022",
+      "lon": -118.1538785,
+      "lat": 34.0194068,
+      "countyDistrict": "4",
+      "adoptedDistrict": "1"
+    },
+    {
+      "label": "4759 Round Top Dr",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "lon": -118.2279927,
+      "lat": 34.1358784,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "4661 Ivy St",
+      "city": "Pico Rivera",
+      "zip": "90660",
+      "lon": -118.0953396,
+      "lat": 34.0095062,
+      "countyDistrict": "4",
+      "adoptedDistrict": "1"
+    },
+    {
+      "label": "19500 S Western Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "lon": -118.309154,
+      "lat": 33.8535084,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "19200 S Western Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "lon": -118.3091794,
+      "lat": 33.8575512,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "19600 S Western Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "lon": -118.3091657,
+      "lat": 33.8531903,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "19270 S Western Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "lon": -118.3091851,
+      "lat": 33.8573309,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "19260 S Western Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "lon": -118.309178,
+      "lat": 33.8574214,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "5420 N San Fernando Rd",
+      "city": "Los Angeles",
+      "zip": "90039",
+      "lon": -118.274682,
+      "lat": 34.1508953,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "5430 N San Fernando Rd",
+      "city": "Los Angeles",
+      "zip": "90039",
+      "lon": -118.2750169,
+      "lat": 34.1515446,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "5400 N San Fernando Rd",
+      "city": "Los Angeles",
+      "zip": "90039",
+      "lon": -118.2743103,
+      "lat": 34.1502472,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "19000 S Western Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "lon": -118.3091534,
+      "lat": 33.8578429,
+      "countyDistrict": "2",
+      "adoptedDistrict": "4"
+    },
+    {
+      "label": "5410 N San Fernando Rd",
+      "city": "Los Angeles",
+      "zip": "90039",
+      "lon": -118.2744617,
+      "lat": 34.1504665,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "5440 N San Fernando Rd",
+      "city": "Los Angeles",
+      "zip": "90039",
+      "lon": -118.2753922,
+      "lat": 34.1522949,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "2930 Colorado Blvd",
+      "city": "Los Angeles",
+      "zip": "90041",
+      "lon": -118.2287825,
+      "lat": 34.1426019,
+      "countyDistrict": "1",
+      "adoptedDistrict": "5"
+    },
+    {
+      "label": "4902 Collis Ave",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "lon": -118.1779835,
+      "lat": 34.1014784,
+      "countyDistrict": "5",
+      "adoptedDistrict": "1"
+    },
+    {
+      "label": "71 Pinecrest Dr",
+      "city": "South Pasadena",
+      "zip": "91030",
+      "lon": -118.1780128,
+      "lat": 34.1074483,
+      "countyDistrict": "5",
+      "adoptedDistrict": "1"
+    },
+    {
+      "label": "3819 Main St",
+      "city": "Culver City",
+      "zip": "90232",
+      "lon": -118.3949254,
+      "lat": 34.024854,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 228",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.441066,
+      "lat": 33.994287,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 229",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4410405,
+      "lat": 33.994298,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 230",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4410072,
+      "lat": 33.9943204,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 226",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4411028,
+      "lat": 33.994269,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "3256 Sherbourne Dr",
+      "city": "Culver City",
+      "zip": "90232",
+      "lon": -118.382178,
+      "lat": 34.0307443,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 224",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4411298,
+      "lat": 33.9942535,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 218",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4412252,
+      "lat": 33.9942044,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 222",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4411615,
+      "lat": 33.994235,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "3243 Mcmanus Ave",
+      "city": "Culver City",
+      "zip": "90232",
+      "lon": -118.3799725,
+      "lat": 34.0313264,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "3268 Fay Ave",
+      "city": "Culver City",
+      "zip": "90232",
+      "lon": -118.3803514,
+      "lat": 34.0312264,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "3269 Fay Ave",
+      "city": "Culver City",
+      "zip": "90232",
+      "lon": -118.3808873,
+      "lat": 34.0310848,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 216",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.44129,
+      "lat": 33.9941704,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "13101 Washington Blvd Unit 416",
+      "city": "Los Angeles",
+      "zip": "90066",
+      "lon": -118.4412809,
+      "lat": 33.9941747,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    },
+    {
+      "label": "3244 Mcmanus Ave",
+      "city": "Culver City",
+      "zip": "90232",
+      "lon": -118.379438,
+      "lat": 34.0314676,
+      "countyDistrict": "2",
+      "adoptedDistrict": "3"
+    }
+  ]
+}
