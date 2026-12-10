@@ -145,7 +145,7 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "City of San José",
+    "name": "City of San JosÃ©",
     "type": "city",
     "website": "https://www.sanjoseca.gov",
     "state": "CA",
@@ -513,7 +513,7 @@
   },
   {
     "id": "san-jose-evergreen",
-    "name": "San José–Evergreen Community College District",
+    "name": "San JosÃ©â€“Evergreen Community College District",
     "type": "colleges",
     "state": "CA",
     "website": "https://sjeccd.edu",
@@ -578,7 +578,7 @@
   },
   {
     "id": "belmont-redwood-shores-school-district",
-    "name": "Belmont–Redwood Shores School District",
+    "name": "Belmontâ€“Redwood Shores School District",
     "type": "schools",
     "website": "https://www.brssd.org",
     "state": "CA",
@@ -983,7 +983,7 @@
   },
   {
     "id": "rio-hondo-community-college-district",
-    "name": "Río Hondo Community College District",
+    "name": "RÃ­o Hondo Community College District",
     "type": "colleges",
     "state": "CA",
     "status": "in-progress",
@@ -1028,7 +1028,7 @@
   },
   {
     "id": "foothill-de-anza-community-college-district",
-    "name": "Foothill–De Anza Community College District",
+    "name": "Foothillâ€“De Anza Community College District",
     "type": "college",
     "state": "CA",
     "status": "in-progress",
@@ -1073,7 +1073,7 @@
   },
   {
     "id": "grossmont-cuyamaca-community-college-district",
-    "name": "Grossmont–Cuyamaca Community College District",
+    "name": "Grossmontâ€“Cuyamaca Community College District",
     "type": "college",
     "state": "CA",
     "status": "in-progress",
@@ -1919,6 +1919,17 @@
     "website": "https://cityofexeter.ca.gov/",
     "logo": "/branding/agencies/exeter.webp",
     "logoSource": "https://cityofexeter.ca.gov/wp-content/uploads/2019/01/Logo-Motto-150.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "claremont",
+    "name": "City of Claremont",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.claremontca.gov",
+    "logo": "/branding/agencies/claremont.webp",
+    "logoSource": "https://www.claremontca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/de835c84-2f97-4c05-84bd-3a89ad50208e/v/167/logo.svg",
     "logoNote": "Official agency logo"
   }
 ]

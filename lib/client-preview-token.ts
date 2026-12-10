@@ -188,6 +188,7 @@ const prefixes: Record<string, string> = {
   'siskiyou-joint-community-college-district': 'SJCCD',
   'nevada-irrigation-district': 'NID',
   'exeter': 'EXETER',
+  'claremont': 'CLAREMONT',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -4138,5 +4138,28 @@
     "previewDirectory": "/design-previews/exeter",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "claremont",
+    "name": "City of Claremont",
+    "shortName": "Claremont",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/claremont",
+    "bounds": [
+      -117.76075421735617,
+      34.069485597810356,
+      -117.66772118475726,
+      34.17540084416297
+    ],
+    "logo": "/branding/agencies/claremont.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Indian Hill Blvd",
+    "addressNote": "Search addresses within Claremont boundaries.",
+    "previewDirectory": "/design-previews/claremont",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

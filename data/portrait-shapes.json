@@ -730,5 +730,9 @@
   "exeter": {
     "ratio": 0.66667,
     "imageCount": 4
+  },
+  "claremont": {
+    "ratio": 0.66519,
+    "imageCount": 5
   }
 }

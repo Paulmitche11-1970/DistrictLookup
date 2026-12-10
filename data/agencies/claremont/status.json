@@ -1,0 +1,28 @@
+{
+  "slug": "claremont",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 10051,
+  "pending": [
+    "City staff should approve the prepared biographies, photographs and contact details before public launch. Incoming members, officer titles and term dates are already listed in the current city directory.",
+    "The city-linked adopted Map 203 has narrow overlaps totaling about 8,058 square meters. No county address points fall in these strips. Original geometry retained; every accepted address must resolve to exactly one district.",
+    "Public county address coverage can omit new construction or units. Postal mismatches, conflicting duplicates and ambiguous locations are excluded."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

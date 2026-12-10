@@ -1,0 +1,317 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.claremontca.gov/Government/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official city council directory fetched December 9, 2026 lists Ed Reece (2), Jennifer Stark (3) and newly elected Anna Jacobsen (4) through November 2030, and continuing Corey Calaycay (1) and Sal Medina (5) through November 2028. Reece is Mayor and Medina Vice Mayor; both remain district representatives, not additional at-large seats.",
+  "profileSources": [
+    {
+      "name": "Corey Calaycay",
+      "url": "https://www.claremontca.gov/Government/City-Council"
+    },
+    {
+      "name": "Ed Reece",
+      "url": "https://www.claremontca.gov/Government/City-Council"
+    },
+    {
+      "name": "Jennifer Stark",
+      "url": "https://www.claremontca.gov/Government/City-Council"
+    },
+    {
+      "name": "Anna Jacobsen",
+      "url": "https://www.claremontca.gov/Government/City-Council"
+    },
+    {
+      "name": "Sal Medina",
+      "url": "https://www.claremontca.gov/Government/City-Council"
+    }
+  ],
+  "contactSource": "https://www.claremontca.gov/Government/Staff-and-Structure/Departments-and-Divisions/Administrative-Services/City-Clerks-Office",
+  "supplementalRosterSources": [
+    "https://www.claremontca.gov/files/assets/public/v/1/city-clerk/documents/city-council-agendas/2026/12-08-26-city-council-agenda-only.pdf"
+  ],
+  "electionSource": "https://www.claremontca.gov/Government/Elections/November-3-2026-General-Election",
+  "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+  "agencyComparisonSource": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/documents/map-203.pdf",
+  "boundaryPage": "https://www.claremontca.gov/Government/Elections",
+  "boundaryReview": "Visually checked March 22, 2022 adopted Map 203: northwestern District 1, northeastern 2, central 3, western 4, southern 5. All match the agency-linked active layer. Excludes old 2020 map and illustrative college/Village South layers. Original geometry retained unchanged. Three thin overlap strips total 8,058 square meters, with zero points from the full bounding-box county address source. All accepted address coordinates were rechecked for unique district containment. The older mismatched candidate file was rejected.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 3642.572397668382,
+        "areaPerimeterWidthEstimateM": 1.267988815021348,
+        "addressCount": 0,
+        "addressRecords": []
+      },
+      {
+        "districts": [
+          "1",
+          "4"
+        ],
+        "squareMeters": 645.6286416082921,
+        "areaPerimeterWidthEstimateM": 0.1580905373906226,
+        "addressCount": 0,
+        "addressRecords": []
+      },
+      {
+        "districts": [
+          "2",
+          "3"
+        ],
+        "squareMeters": 3769.990482871967,
+        "areaPerimeterWidthEstimateM": 1.0988440025136301,
+        "addressCount": 0,
+        "addressRecords": []
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "sourceGeometryChanged": false,
+    "countyAddressPointsAudited": 15178
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 15178,
+    "acceptedCount": 10051,
+    "byDistrict": {
+      "1": 2328,
+      "4": 2144,
+      "5": 1852,
+      "3": 1671,
+      "2": 2056
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguousBoundary": 5090,
+      "cityNameNeedsVerification": 1,
+      "invalidLabelOrAnomalousNumber": 1,
+      "deduplicated": 19,
+      "conflictingDuplicates": 16,
+      "roundingNotUnique": 0
+    },
+    "samples": [
+      {
+        "label": "1 Indian Hill Blvd",
+        "city": "Claremont",
+        "zip": "91711",
+        "lon": -117.7196008,
+        "lat": 34.0942524,
+        "district": "1",
+        "source": "la",
+        "id": "afcd9688b40171b1b58f"
+      },
+      {
+        "label": "1002 E Pomello Dr",
+        "city": "Claremont",
+        "zip": "91711",
+        "lon": -117.6983731,
+        "lat": 34.1356863,
+        "district": "2",
+        "source": "la",
+        "id": "57fb7cc88ae534a7c56a"
+      },
+      {
+        "label": "100 W Foothill Blvd",
+        "city": "Claremont",
+        "zip": "91711",
+        "lon": -117.7152523,
+        "lat": 34.1068145,
+        "district": "3",
+        "source": "la",
+        "id": "85db2f6f1f61dff96856"
+      },
+      {
+        "label": "100 Arlington Dr",
+        "city": "Claremont",
+        "zip": "91711",
+        "lon": -117.74827,
+        "lat": 34.1116081,
+        "district": "4",
+        "source": "la",
+        "id": "e77e497bf922b3329563"
+      },
+      {
+        "label": "100 S Indian Hill Blvd",
+        "city": "Claremont",
+        "zip": "91711",
+        "lon": -117.7188618,
+        "lat": 34.0929127,
+        "district": "5",
+        "source": "la",
+        "id": "7f364da5be3030991386"
+      }
+    ],
+    "sha256": "7954de39c5b75d13524bd2b51bf33d5b138c2cbb4bf5444214a47aca673e13bc",
+    "sourceCoverage": {
+      "cityBoundingBox": [
+        -117.75075421735616,
+        34.079485597810354,
+        -117.67772118475726,
+        34.165400844162974
+      ],
+      "currentCountyPointCount": 15178,
+      "refreshedAll": true
+    },
+    "method": "Fresh public LA County CAMS street-address points for the complete adopted Map 203 bounding box. Each accepted address is inside exactly one district of the city-linked 2022â€“2030 map. Postal-label mismatches, ambiguous boundary points, anomalous house numbers and conflicting duplicate locations are withheld. No voter or property-owner information. New construction and unmapped addresses can require additions."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "Candidate_Final_Plan_Packages/Final Plans to Analyze/Claremont/Adopted Map Shapefile.shp",
+    "sourceCrs": "EPSG:4269",
+    "adopted": "2022-03-22",
+    "plan": "203",
+    "adoptionPage": "https://www.claremontca.gov/Government/Elections",
+    "publicMap": "https://experience.arcgis.com/experience/7e135f565bea4f99a4b1be8a518f9b23",
+    "webmap": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+    "selectedPublishedLayer": "Adopted 2022-2030 Council Districts / Adopted Map 203 Shapefile",
+    "excludedPublishedLayers": [
+      "Old 2020 Council Districts Map",
+      "Colleges and Pilgrim Place",
+      "Village South"
+    ],
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 3642.572397668382,
+        "areaPerimeterWidthEstimateM": 1.267988815021348,
+        "addressCount": 0,
+        "addressRecords": []
+      },
+      {
+        "districts": [
+          "1",
+          "4"
+        ],
+        "squareMeters": 645.6286416082921,
+        "areaPerimeterWidthEstimateM": 0.1580905373906226,
+        "addressCount": 0,
+        "addressRecords": []
+      },
+      {
+        "districts": [
+          "2",
+          "3"
+        ],
+        "squareMeters": 3769.990482871967,
+        "areaPerimeterWidthEstimateM": 1.0988440025136301,
+        "addressCount": 0,
+        "addressRecords": []
+      }
+    ],
+    "archivedCandidateComparison": [
+      {
+        "district": "1",
+        "valid": true,
+        "publishedValid": true,
+        "iou": 0.05000226770246719,
+        "maxEdgeDifferenceM": 6481.108612195133
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "publishedValid": true,
+        "iou": 0.009738870448139779,
+        "maxEdgeDifferenceM": 7333.6781271709815
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "publishedValid": true,
+        "iou": 3.633646178262608e-05,
+        "maxEdgeDifferenceM": 2852.1046100756466
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "publishedValid": true,
+        "iou": 0.007869644501122855,
+        "maxEdgeDifferenceM": 21011.593352389
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "publishedValid": true,
+        "iou": 0.0,
+        "maxEdgeDifferenceM": 7506.347146081706
+      }
+    ],
+    "selectedSource": "City-linked ArcGIS webmap f9f59d55e7e2433b8d9a1af9f079ec82: Adopted 2022-2030 Council Districts / Adopted Map 203 Shapefile",
+    "selectedSourceCrs": "EPSG:3857",
+    "archivedCandidateNote": "Local candidate Adopted Map Shapefile is not Map 203: district numbering and northern footprint differ materially. Rejected for lookup; no assumption of RP client relationship.",
+    "adoptedPdf": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/documents/map-203.pdf",
+    "pdfReview": "Visually checked March 22, 2022 adopted Map 203: northwestern District 1, northeastern 2, central 3, western 4, southern 5. All match the agency-linked active layer. Excludes old 2020 map and illustrative college/Village South layers.",
+    "readyForLookup": true,
+    "overlapResolution": "No source addresses in overlap strips; all accepted points uniquely contained. Original adopted geometry is unchanged, not repaired or assigned by draw order."
+  },
+  "assets": [
+    {
+      "agency": "claremont",
+      "id": "corey-calaycay",
+      "path": "/portraits/claremont/corey-calaycay.webp",
+      "source": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/images/mayor-pro-tem-corey-calaycay.jpg",
+      "sourceSize": [
+        216,
+        302
+      ]
+    },
+    {
+      "agency": "claremont",
+      "id": "ed-reece",
+      "path": "/portraits/claremont/ed-reece.webp",
+      "source": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/images/councilmember-ed-reece.jpg",
+      "sourceSize": [
+        1024,
+        1539
+      ]
+    },
+    {
+      "agency": "claremont",
+      "id": "jennifer-stark",
+      "path": "/portraits/claremont/jennifer-stark.webp",
+      "source": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/images/councilmember-jennifer-stark.jpg",
+      "sourceSize": [
+        201,
+        302
+      ]
+    },
+    {
+      "agency": "claremont",
+      "id": "anna-jacobsen",
+      "path": "/portraits/claremont/anna-jacobsen.webp",
+      "source": "https://www.claremontca.gov/files/assets/public/v/1/city-managers-office/images/anna-jacobsen_square-headshot.jpg",
+      "sourceSize": [
+        4000,
+        4000
+      ]
+    },
+    {
+      "agency": "claremont",
+      "id": "sal-medina",
+      "path": "/portraits/claremont/sal-medina.webp",
+      "source": "https://www.claremontca.gov/files/assets/public/v/1/city-clerk/images/city-council/sal-portrait-2024.jpg",
+      "sourceSize": [
+        2025,
+        3044
+      ]
+    },
+    {
+      "agency": "claremont",
+      "id": "logo",
+      "path": "/branding/agencies/claremont.webp",
+      "source": "https://www.claremontca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/de835c84-2f97-4c05-84bd-3a89ad50208e/v/167/logo.svg"
+    }
+  ],
+  "publicLaunchChecks": [
+    "City staff should approve the prepared biographies, photographs and contact details before public launch. Incoming members, officer titles and term dates are already listed in the current city directory.",
+    "The city-linked adopted Map 203 has narrow overlaps totaling about 8,058 square meters. No county address points fall in these strips. Original geometry retained; every accepted address must resolve to exactly one district.",
+    "Public county address coverage can omit new construction or units. Postal mismatches, conflicting duplicates and ambiguous locations are excluded."
+  ],
+  "portraitCredit": "Five portraits and the city logo obtained from the official City of Claremont website."
+}

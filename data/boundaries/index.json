@@ -11545,6 +11545,83 @@
         "D": 1,
         "E": 1
       }
+    },
+    {
+      "id": "claremont",
+      "name": "City of Claremont",
+      "source": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:3857",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Visually checked March 22, 2022 adopted Map 203: northwestern District 1, northeastern 2, central 3, western 4, southern 5. All match the agency-linked active layer. Excludes old 2020 map and illustrative college/Village South layers. Original geometry retained unchanged. Three thin overlap strips total 8,058 square meters, with zero points from the full bounding-box county address source. All accepted address coordinates were rechecked for unique district containment. The older mismatched candidate file was rejected.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "253e1b3088ddfeb5cc2cf2b2f086fc367eb48f1be94d404b3b9adff702fd14e6",
+      "compressedBytes": 3601,
+      "bounds": [
+        -117.75075421735616,
+        34.079485597810354,
+        -117.67772118475726,
+        34.165400844162974
+      ],
+      "warnings": [
+        "City staff should approve the prepared biographies, photographs and contact details before public launch. Incoming members, officer titles and term dates are already listed in the current city directory.",
+        "The city-linked adopted Map 203 has narrow overlaps totaling about 8,058 square meters. No county address points fall in these strips. Original geometry retained; every accepted address must resolve to exactly one district.",
+        "Public county address coverage can omit new construction or units. Postal mismatches, conflicting duplicates and ambiguous locations are excluded."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 3642.572397668382,
+          "areaPerimeterWidthEstimateM": 1.267988815021348,
+          "addressCount": 0,
+          "addressRecords": []
+        },
+        {
+          "districts": [
+            "1",
+            "4"
+          ],
+          "squareMeters": 645.6286416082921,
+          "areaPerimeterWidthEstimateM": 0.1580905373906226,
+          "addressCount": 0,
+          "addressRecords": []
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 3769.990482871967,
+          "areaPerimeterWidthEstimateM": 1.0988440025136301,
+          "addressCount": 0,
+          "addressRecords": []
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

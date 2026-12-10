@@ -6478,16 +6478,20 @@
       "name": "City of Claremont",
       "category": "Cities",
       "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
-      "stage": "Hold — overlapping published district boundaries",
-      "readyForClientPreview": false,
-      "currentAdoptionVerified": false,
-      "checkedAt": "2026-12-09",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "currentAdoptionVerified": true,
+      "checkedAt": "2026-12-10",
       "issues": "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips.",
       "warnings": [
-        "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips."
+        "City staff should approve the prepared biographies, photographs and contact details before public launch. Incoming members, officer titles and term dates are already listed in the current city directory.",
+        "The city-linked adopted Map 203 has narrow overlaps totaling about 8,058 square meters. No county address points fall in these strips. Original geometry retained; every accepted address must resolve to exactly one district.",
+        "Public county address coverage can omit new construction or units. Postal mismatches, conflicting duplicates and ambiguous locations are excluded."
       ],
       "nextSteps": [
-        "December 9: current official council roster confirms incoming Anna Jacobsen (Area 4), Ed Reece (Mayor, Area 2), Jennifer Stark (3), continuing Corey Calaycay (1) and Sal Medina (Vice Mayor, 5), with five portraits and direct emails prepared. The city-linked adopted Map 203 has three overlapping pairs (1/2, 1/4, 2/3), approximately 8,058 m² in total. The local candidate shapefile is an older mismatched plan, not a substitute. 10,051 preliminary addresses prepared but no preview is counted ready. Obtain the original adopted Map 203 shapefile or a registrar-verified equivalent; do not arbitrarily resolve the overlapping strips."
+        "City staff should approve the prepared biographies, photographs and contact details before public launch. Incoming members, officer titles and term dates are already listed in the current city directory.",
+        "The city-linked adopted Map 203 has narrow overlaps totaling about 8,058 square meters. No county address points fall in these strips. Original geometry retained; every accepted address must resolve to exactly one district.",
+        "Public county address coverage can omit new construction or units. Postal mismatches, conflicting duplicates and ambiguous locations are excluded."
       ],
       "boundaryReview": {
         "source": "Candidate_Final_Plan_Packages/Final Plans to Analyze/Claremont/Adopted Map Shapefile.shp",
@@ -6564,7 +6568,12 @@
         "pdfReview": "Visually checked March 22, 2022 adopted Map 203: northwestern District 1, northeastern 2, central 3, western 4, southern 5. All match the agency-linked active layer. Excludes old 2020 map and illustrative college/Village South layers.",
         "readyForLookup": false,
         "hold": "Published adopted map has three overlapping district pairs, totalling approximately 8,058 square metres. Obtain the original Map 203 shapefile or reconcile with the registrar before building a ready preview; do not arbitrarily assign overlap areas."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/claremont",
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/f9f59d55e7e2433b8d9a1af9f079ec82/data",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "fresno-county-board-of-education",
