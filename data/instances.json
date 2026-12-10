@@ -3241,5 +3241,28 @@
     "previewDirectory": "/design-previews/san-diego-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "san-luis-obispo-county-board-of-education",
+    "name": "San Luis Obispo County Board of Education",
+    "shortName": "San Luis Obispo County Board of Education",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/san-luis-obispo-county-board-of-education",
+    "bounds": [
+      -121.664685,
+      34.887576,
+      -119.46255199999999,
+      36.151294
+    ],
+    "logo": "/agency-logos/san-luis-obispo-county-board-of-education.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Garcia Rd",
+    "addressNote": "Search addresses within San Luis Obispo County Board of Education boundaries.",
+    "previewDirectory": "/design-previews/san-luis-obispo-county-board-of-education",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

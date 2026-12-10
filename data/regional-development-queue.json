@@ -6163,6 +6163,130 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "san-luis-obispo-county-board-of-education",
+      "name": "San Luis Obispo County Board of Education",
+      "category": "School districts",
+      "sourceFile": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
+      "sourceUrl": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-luis-obispo-county-board-of-education",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Confirm the December 2026 installation, new term-end dates for Areas 2, 4 and 5, and 2027 board officer selections. The county’s official unopposed-candidate list and November 3 appointment attachment name the same three incumbent members; final appointment action/minutes were not retrievable. These term-end dates are left blank rather than carrying forward 2026 or guessing. All five are shown as Board Member until officer roles are confirmed.",
+        "Approve the full cross-county map, short factual biographies, shared Board contact and photographs before public launch. The agency-linked RP map includes approximately 1,099 square kilometres in Monterey County and exactly matches the selected final plan; county borders are not used to clip it.",
+        "141,251 public SLO/Monterey address points were rechecked against the BOE areas. The Monterey portion is included; rural addresses, new development and additional units may need additions.",
+        "No CA Official exterior star: the statewide school service-area file does not independently verify this County Board of Education election footprint. Request larger original board portraits if available."
+      ],
+      "nextSteps": [
+        "Confirm the December 2026 installation, new term-end dates for Areas 2, 4 and 5, and 2027 board officer selections. The county’s official unopposed-candidate list and November 3 appointment attachment name the same three incumbent members; final appointment action/minutes were not retrievable. These term-end dates are left blank rather than carrying forward 2026 or guessing. All five are shown as Board Member until officer roles are confirmed.",
+        "Approve the full cross-county map, short factual biographies, shared Board contact and photographs before public launch. The agency-linked RP map includes approximately 1,099 square kilometres in Monterey County and exactly matches the selected final plan; county borders are not used to clip it.",
+        "141,251 public SLO/Monterey address points were rechecked against the BOE areas. The Monterey portion is included; rural addresses, new development and additional units may need additions.",
+        "No CA Official exterior star: the statewide school service-area file does not independently verify this County Board of Education election footprint. Request larger original board portraits if available."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "siskiyou-joint-community-college-district",
+      "name": "Siskiyou Joint Community College District",
+      "category": "Community college districts",
+      "sourceFile": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "checkedAt": "2026-12-09",
+      "stage": "Confirmed boundaries — roster/address preparation",
+      "currentAdoptionVerified": true,
+      "readyForClientPreview": false,
+      "issues": "December 9: all seven assigned RP Final Plan B3 trustee areas exactly match the map linked by the college. Valid, nonoverlapping RP geometry retains approximately 479.295 square kilometres outside Siskiyou County in Shasta County; do not clip to the home county. Certified Area 3 winner Dennis Roberts replaces Carol Cupp; verify uncontested Areas 1/2/4/7 and any short-term Area 4 appointment before sending.",
+      "nextSteps": [
+        "Verify incoming unopposed appointments and Area 4 term.",
+        "Prepare public addresses across both Siskiyou and Shasta counties.",
+        "Assemble portraits, biographies and layout/editor checks."
+      ],
+      "warnings": [
+        "December 9: all seven assigned RP Final Plan B3 trustee areas exactly match the map linked by the college. Valid, nonoverlapping RP geometry retains approximately 479.295 square kilometres outside Siskiyou County in Shasta County; do not clip to the home county. Certified Area 3 winner Dennis Roberts replaces Carol Cupp; verify uncontested Areas 1/2/4/7 and any short-term Area 4 appointment before sending."
+      ],
+      "boundaryReview": {
+        "source": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
+        "agencyLinkedWebmap": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Siskiyou-CCD-Draft-Plan-B3.html",
+        "byDistrict": [
+          {
+            "district": "1",
+            "valid": true,
+            "webValid": false,
+            "iou": 0.9999999999999597,
+            "hausdorffM": 8.383721963612692e-09
+          },
+          {
+            "district": "2",
+            "valid": true,
+            "webValid": true,
+            "iou": 0.9999999999997169,
+            "hausdorffM": 7.76832429338095e-09
+          },
+          {
+            "district": "3",
+            "valid": true,
+            "webValid": true,
+            "iou": 0.9999999999998295,
+            "hausdorffM": 7.452626679054774e-09
+          },
+          {
+            "district": "4",
+            "valid": true,
+            "webValid": true,
+            "iou": 0.9999999999990214,
+            "hausdorffM": 5.833848114296239e-09
+          },
+          {
+            "district": "5",
+            "valid": true,
+            "webValid": true,
+            "iou": 1.0,
+            "hausdorffM": 8.383721963612692e-09
+          },
+          {
+            "district": "6",
+            "valid": true,
+            "webValid": true,
+            "iou": 0.9999999999999521,
+            "hausdorffM": 8.373258514048172e-09
+          },
+          {
+            "district": "7",
+            "valid": true,
+            "webValid": true,
+            "iou": 0.9999999999999636,
+            "hausdorffM": 8.385136306923398e-09
+          }
+        ],
+        "overlaps": [],
+        "outsideHomeCountyKm2": 479.2946815556268,
+        "sourceBlankFeatures": 1,
+        "countyComparison": "siskiyou-county",
+        "readyForLookup": false
+      }
     }
   ]
 }

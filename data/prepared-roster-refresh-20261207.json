@@ -9731,5 +9731,257 @@
         "logo": "/branding/agencies/novato-fire-protection-district.png"
       }
     }
+  },
+  "san-marcos": {
+    "before": {
+      "officials": [
+        {
+          "id": "sharon-jenkins",
+          "name": "Sharon Jenkins",
+          "district": null,
+          "title": "Mayor",
+          "termEnd": "2030",
+          "email": "",
+          "bio": "Sharon Jenkins is a longtime San Marcos resident and real estate broker. Her public service includes the City Council, the San Marcos Unified School District board and regional transportation and emergency-dispatch boards. She is a graduate of San Marcos High School, Palomar College and San Diego State University.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1
+          },
+          "photo": "/portraits/san-marcos/sharon-jenkins.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "maria-nunez",
+          "name": "María Nuñez",
+          "district": "1",
+          "title": "Councilmember",
+          "termEnd": "2030",
+          "email": "mnunez@sanmarcosca.gov",
+          "bio": "María Nuñez is an attorney and small-business owner who joined the San Marcos City Council in 2018. She attended Palomar College, California State University San Marcos and California Western School of Law. Her community involvement includes legal associations, scholarships and mentorship.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1.2
+          },
+          "photo": "/portraits/san-marcos/maria-nunez.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "justin-matsushita",
+          "name": "Dr. Justin Matsushita",
+          "district": "2",
+          "title": "Councilmember",
+          "termEnd": "2030",
+          "email": "",
+          "bio": "Justin Matsushita is a lifelong San Marcos resident and fire-service leader. He holds a doctorate in fire and emergency management administration from Oklahoma State University and a master’s in public administration from San Diego State University. His public service includes wildfire preparedness and the city’s Measure Q oversight committee.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.08,
+            "zoom": 1
+          },
+          "photo": "/portraits/san-marcos/justin-matsushita.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "danielle-leblang",
+          "name": "Danielle LeBlang",
+          "district": "3",
+          "title": "Councilmember",
+          "termEnd": "2028",
+          "email": "dleblang@sanmarcosca.gov",
+          "bio": "Danielle LeBlang is a former litigation attorney and community volunteer. She graduated from Illinois State University and earned her law degree at John Marshall Law School. Her local involvement includes school parent organizations, the Boys & Girls Club and teaching dance to children with developmental disabilities.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1.2
+          },
+          "photo": "/portraits/san-marcos/danielle-leblang.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "ed-musgrove",
+          "name": "Ed Musgrove",
+          "district": "4",
+          "title": "Councilmember",
+          "termEnd": "2028",
+          "email": "emusgrove@sanmarcosca.gov",
+          "bio": "Ed Musgrove served in the U.S. Army and the San Diego Sheriff’s Department before entering consulting. His experience includes emergency management, transit and city traffic and planning commissions. He holds degrees in business management and organizational leadership and graduated from the FBI National Academy.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1.2
+          },
+          "photo": "/portraits/san-marcos/ed-musgrove.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        }
+      ],
+      "dataReviewedAt": "2026-12-07"
+    },
+    "after": {
+      "officials": [
+        {
+          "id": "sharon-jenkins",
+          "name": "Sharon Jenkins",
+          "district": null,
+          "title": "Mayor",
+          "termEnd": "2030",
+          "email": "sjenkins@sanmarcosca.gov",
+          "bio": "Sharon Jenkins is a longtime San Marcos resident and real estate broker. Her public service includes the City Council, the San Marcos Unified School District board and regional transportation and emergency-dispatch boards. She is a graduate of San Marcos High School, Palomar College and San Diego State University.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.08,
+            "zoom": 1
+          },
+          "photo": "/portraits/san-marcos/sharon-jenkins-official-20261209.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "maria-nunez",
+          "name": "María Nuñez",
+          "district": "1",
+          "title": "Councilmember",
+          "termEnd": "2030",
+          "email": "mnunez@sanmarcosca.gov",
+          "bio": "María Nuñez is an attorney and small-business owner who joined the San Marcos City Council in 2018. She attended Palomar College, California State University San Marcos and California Western School of Law. Her community involvement includes legal associations, scholarships and mentorship.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1.2
+          },
+          "photo": "/portraits/san-marcos/maria-nunez.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "justin-matsushita",
+          "name": "Dr. Justin Matsushita",
+          "district": "2",
+          "title": "Councilmember",
+          "termEnd": "2030",
+          "email": "jmatsushita@sanmarcosca.gov",
+          "bio": "Justin Matsushita is a lifelong San Marcos resident and fire-service leader. He holds a doctorate in fire and emergency management administration from Oklahoma State University and a master’s in public administration from San Diego State University. His public service includes wildfire preparedness and the city’s Measure Q oversight committee.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.08,
+            "zoom": 1
+          },
+          "photo": "/portraits/san-marcos/justin-matsushita-official-20261209.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "danielle-leblang",
+          "name": "Danielle LeBlang",
+          "district": "3",
+          "title": "Councilmember",
+          "termEnd": "2028",
+          "email": "dleblang@sanmarcosca.gov",
+          "bio": "Danielle LeBlang is a former litigation attorney and community volunteer. She graduated from Illinois State University and earned her law degree at John Marshall Law School. Her local involvement includes school parent organizations, the Boys & Girls Club and teaching dance to children with developmental disabilities.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1.2
+          },
+          "photo": "/portraits/san-marcos/danielle-leblang.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        },
+        {
+          "id": "ed-musgrove",
+          "name": "Ed Musgrove",
+          "district": "4",
+          "title": "Councilmember",
+          "termEnd": "2028",
+          "email": "emusgrove@sanmarcosca.gov",
+          "bio": "Ed Musgrove served in the U.S. Army and the San Diego Sheriff’s Department before entering consulting. His experience includes emergency management, transit and city traffic and planning commissions. He holds degrees in business management and organizational leadership and graduated from the FBI National Academy.",
+          "bioFormat": "text",
+          "phone": "(760) 744-1050",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photoCrop": {
+            "x": 0.5,
+            "y": 0.1,
+            "zoom": 1.2
+          },
+          "photo": "/portraits/san-marcos/ed-musgrove.webp",
+          "phoneLabel": "Council office",
+          "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
+          "staffEmail": "cityclerk@sanmarcosca.gov",
+          "staffPhone": "(760) 744-1050 ext. 3105"
+        }
+      ],
+      "dataReviewedAt": "2026-12-09"
+    }
   }
 }

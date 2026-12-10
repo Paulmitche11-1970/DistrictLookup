@@ -1,0 +1,29 @@
+{
+  "slug": "san-luis-obispo-county-board-of-education",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 141251,
+  "pending": [
+    "Confirm the December 2026 installation, new term-end dates for Areas 2, 4 and 5, and 2027 board officer selections. The county’s official unopposed-candidate list and November 3 appointment attachment name the same three incumbent members; final appointment action/minutes were not retrievable. These term-end dates are left blank rather than carrying forward 2026 or guessing. All five are shown as Board Member until officer roles are confirmed.",
+    "Approve the full cross-county map, short factual biographies, shared Board contact and photographs before public launch. The agency-linked RP map includes approximately 1,099 square kilometres in Monterey County and exactly matches the selected final plan; county borders are not used to clip it.",
+    "141,251 public SLO/Monterey address points were rechecked against the BOE areas. The Monterey portion is included; rural addresses, new development and additional units may need additions.",
+    "No CA Official exterior star: the statewide school service-area file does not independently verify this County Board of Education election footprint. Request larger original board portraits if available."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

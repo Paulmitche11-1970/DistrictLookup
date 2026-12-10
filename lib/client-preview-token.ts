@@ -149,6 +149,7 @@ const prefixes: Record<string, string> = {
   'oakland-unified-school-district': 'OUSD',
   'riverside': 'RIVERSIDE',
   'san-diego-county': 'SDCOUNTY',
+  'san-luis-obispo-county-board-of-education': 'SLOCOE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -1502,5 +1502,16 @@
     "logo": "/branding/agencies/san-diego-county.webp",
     "logoSource": "https://www.sandiegocounty.gov/",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "san-luis-obispo-county-board-of-education",
+    "name": "San Luis Obispo County Board of Education",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.slocoe.org/",
+    "logo": "/agency-logos/san-luis-obispo-county-board-of-education.webp",
+    "logoSource": "https://www.slocoe.org/wp-content/uploads/2015/08/vert_sm_trans.png",
+    "logoNote": "Official agency logo"
   }
 ]

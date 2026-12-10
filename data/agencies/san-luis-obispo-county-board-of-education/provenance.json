@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.slocoe.org/about/county-board-of-education/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "All five names match the current official county-board directory. The Clerk-Recorder unopposed list and November 3, 2026 appointment attachment identify Kathryn Madonna (Area 2), Juan Olivarria (Area 4) and Scott Knuckles (Area 5) as returning appointees in lieu of election. No final appointment minutes were retrievable; new term-end dates and officer titles are withheld pending confirmation. Areas 1 and 3 continue to 2028. The County Superintendent is secretary to the board, not an additional residential trustee seat.",
+  "profileSources": [
+    {
+      "name": "Diane A. Ward",
+      "url": "https://www.slocoe.org/about/county-board-of-education/"
+    },
+    {
+      "name": "Kathryn Madonna",
+      "url": "https://www.slocoe.org/about/county-board-of-education/"
+    },
+    {
+      "name": "Joel Peterson",
+      "url": "https://www.slocoe.org/about/county-board-of-education/"
+    },
+    {
+      "name": "Juan Olivarria",
+      "url": "https://www.slocoe.org/about/county-board-of-education/"
+    },
+    {
+      "name": "Scott Knuckles",
+      "url": "https://www.slocoe.org/about/county-board-of-education/"
+    }
+  ],
+  "contactSource": "https://www.slocoe.org/divisions/administration/",
+  "supplementalRosterSources": [
+    "https://agenda.slocounty.ca.gov/iip/sanluisobispo/file/getfile/182110",
+    "https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/elections-and-voting/elections-conducted-by-county-of-san-luis-obispo/november-3%2C-2026%2C-general-election"
+  ],
+  "electionSource": "https://agenda.slocounty.ca.gov/iip/sanluisobispo/file/getfile/182116",
+  "selectedBoundarySource": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/02/SLO-BOE-Final-Plan.html",
+  "boundaryPage": "https://www.slocoe.org/about/county-board-of-education/",
+  "boundaryReview": "Selected RP final plan exactly matches all five trustee areas in the interactive map currently linked by SLOCOE. All assigned geometries valid and nonoverlapping; one unassigned source record excluded. Full cross-county exterior retained, including Monterey. No CA Official exterior claim.",
+  "topology": {
+    "overlaps": [],
+    "valid": true,
+    "districts": 5
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "sources": {
+      "slo": "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0",
+      "monterey": "https://maps.co.monterey.ca.us/server/rest/services/Parcel_Report/Parcel_Report/MapServer/1"
+    },
+    "method": "Reuse public SLO and Monterey address points already screened for valid labels and duplicates; remap each point into exactly one SLO County BOE trustee area. Full exterior is identical to the confirmed Cuesta footprint. No owner or voter records.",
+    "sourceAcceptedCount": 141251,
+    "acceptedCount": 141251,
+    "byDistrict": {
+      "4": 24718,
+      "3": 33246,
+      "5": 29056,
+      "1": 27250,
+      "2": 26981
+    },
+    "bySource": {
+      "slo": 140915,
+      "monterey": 336
+    },
+    "inheritedExclusions": {
+      "inactiveOrUnverified": 227,
+      "invalidLabel": 9,
+      "deduplicated": 613,
+      "conflictingDuplicate": 1047
+    },
+    "exclusions": {
+      "ambiguousBOEArea": 0
+    },
+    "sha256": "f8cd1ef7404d226613649a44e964444989265cdb3525186b4a5ccfb75bc988d3",
+    "samples": [
+      {
+        "label": "1000 Garcia Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.7149218,
+        "lat": 35.5239788,
+        "district": "1",
+        "source": "slo",
+        "id": "5bf081a7c02dbceda3e2"
+      },
+      {
+        "label": "10515 Toro Creek Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.7501515,
+        "lat": 35.4582831,
+        "district": "2",
+        "source": "slo",
+        "id": "68782a890b19f12d81a1"
+      },
+      {
+        "label": "100 E Ormonde Rd",
+        "city": "Arroyo Grande",
+        "zip": "93420",
+        "lon": -120.5943626,
+        "lat": 35.1680396,
+        "district": "3",
+        "source": "slo",
+        "id": "a444cde2dbfef2c2665a"
+      },
+      {
+        "label": "100 Barnett St",
+        "city": "Arroyo Grande",
+        "zip": "93420",
+        "lon": -120.5859977,
+        "lat": 35.1208603,
+        "district": "4",
+        "source": "slo",
+        "id": "caa3b4139a7f68824f9d"
+      },
+      {
+        "label": "1 High School Hill Rd",
+        "city": "Atascadero",
+        "zip": "93422",
+        "lon": -120.6711079,
+        "lat": 35.4840785,
+        "district": "5",
+        "source": "slo",
+        "id": "cfc12deab0a25b49231d"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "27 Pacific Valley Center",
+        "city": "Big Sur",
+        "zip": "93920",
+        "lon": -121.4723581,
+        "lat": 35.9431812,
+        "district": "2",
+        "source": "monterey",
+        "id": "607dcaf8199aa46361d4"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
+    "agencyLinkedWebmap": "https://redistrictingpartners.com/wp-content/uploads/2022/02/SLO-BOE-Final-Plan.html",
+    "byDistrict": [
+      {
+        "district": "1",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999999377,
+        "hausdorffM": 7.450580600393275e-09
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999998795,
+        "hausdorffM": 8.193852545119718e-09
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999997898,
+        "hausdorffM": 6.985298255462542e-09
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999998879,
+        "hausdorffM": 7.450586148036883e-09
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999999327,
+        "hausdorffM": 7.450580600393275e-09
+      }
+    ],
+    "overlaps": [],
+    "outsideHomeCountyKm2": 1099.1177322169237,
+    "sourceBlankFeatures": 1,
+    "countyComparison": "san-luis-obispo-county",
+    "readyForLookup": false
+  },
+  "assets": [
+    {
+      "agency": "san-luis-obispo-county-board-of-education",
+      "id": "logo",
+      "path": "/agency-logos/san-luis-obispo-county-board-of-education.webp",
+      "source": "https://www.slocoe.org/wp-content/uploads/2015/08/vert_sm_trans.png",
+      "sourcePage": "https://www.slocoe.org/about/county-board-of-education/",
+      "sourceSize": [
+        256,
+        180
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-board-of-education",
+      "id": "diane-ward",
+      "path": "/portraits/san-luis-obispo-county-board-of-education/diane-ward.webp",
+      "source": "https://www.slocoe.org/wp-content/uploads/2025/02/Diane-Ward.jpg",
+      "sourcePage": "https://www.slocoe.org/about/county-board-of-education/",
+      "sourceSize": [
+        120,
+        120
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-board-of-education",
+      "id": "kathryn-madonna",
+      "path": "/portraits/san-luis-obispo-county-board-of-education/kathryn-madonna.webp",
+      "source": "https://www.slocoe.org/wp-content/uploads/2025/02/Kathryn-Madonna.jpg",
+      "sourcePage": "https://www.slocoe.org/about/county-board-of-education/",
+      "sourceSize": [
+        119,
+        120
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-board-of-education",
+      "id": "joel-peterson",
+      "path": "/portraits/san-luis-obispo-county-board-of-education/joel-peterson.webp",
+      "source": "https://www.slocoe.org/wp-content/uploads/2025/02/Joel-Peterson.jpg",
+      "sourcePage": "https://www.slocoe.org/about/county-board-of-education/",
+      "sourceSize": [
+        119,
+        120
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-board-of-education",
+      "id": "juan-olivarria",
+      "path": "/portraits/san-luis-obispo-county-board-of-education/juan-olivarria.webp",
+      "source": "https://www.slocoe.org/wp-content/uploads/2025/03/joliverria.jpg",
+      "sourcePage": "https://www.slocoe.org/about/county-board-of-education/",
+      "sourceSize": [
+        120,
+        120
+      ]
+    },
+    {
+      "agency": "san-luis-obispo-county-board-of-education",
+      "id": "scott-knuckles",
+      "path": "/portraits/san-luis-obispo-county-board-of-education/scott-knuckles.webp",
+      "source": "https://www.slocoe.org/wp-content/uploads/2025/02/Scott-Knuckles.jpg",
+      "sourcePage": "https://www.slocoe.org/about/county-board-of-education/",
+      "sourceSize": [
+        120,
+        120
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the December 2026 installation, new term-end dates for Areas 2, 4 and 5, and 2027 board officer selections. The county’s official unopposed-candidate list and November 3 appointment attachment name the same three incumbent members; final appointment action/minutes were not retrievable. These term-end dates are left blank rather than carrying forward 2026 or guessing. All five are shown as Board Member until officer roles are confirmed.",
+    "Approve the full cross-county map, short factual biographies, shared Board contact and photographs before public launch. The agency-linked RP map includes approximately 1,099 square kilometres in Monterey County and exactly matches the selected final plan; county borders are not used to clip it.",
+    "141,251 public SLO/Monterey address points were rechecked against the BOE areas. The Monterey portion is included; rural addresses, new development and additional units may need additions.",
+    "No CA Official exterior star: the statewide school service-area file does not independently verify this County Board of Education election footprint. Request larger original board portraits if available."
+  ],
+  "portraitCredit": "All five portraits and the agency logo were obtained from the official SLOCOE website; small source portraits may benefit from larger originals."
+}

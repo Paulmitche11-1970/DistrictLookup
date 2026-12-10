@@ -900,11 +900,11 @@
       "id": "san-luis-obispo-county-board-of-education",
       "name": "San Luis Obispo County Board of Education",
       "category": "County education boards",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
       "source": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
       "shapefile": "SLO BOE Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Selected RP final plan exactly matches all five trustee areas in the interactive map currently linked by SLOCOE. All assigned geometries valid and nonoverlapping; one unassigned source record excluded. Full cross-county exterior retained, including Monterey. No CA Official exterior claim.",
       "districts": [
         "1",
         "2",
@@ -916,11 +916,13 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup."
+        "Confirm the December 2026 installation, new term-end dates for Areas 2, 4 and 5, and 2027 board officer selections. The county’s official unopposed-candidate list and November 3 appointment attachment name the same three incumbent members; final appointment action/minutes were not retrievable. These term-end dates are left blank rather than carrying forward 2026 or guessing. All five are shown as Board Member until officer roles are confirmed.",
+        "Approve the full cross-county map, short factual biographies, shared Board contact and photographs before public launch. The agency-linked RP map includes approximately 1,099 square kilometres in Monterey County and exactly matches the selected final plan; county borders are not used to clip it.",
+        "141,251 public SLO/Monterey address points were rechecked against the BOE areas. The Monterey portion is included; rural addresses, new development and additional units may need additions.",
+        "No CA Official exterior star: the statewide school service-area file does not independently verify this County Board of Education election footprint. Request larger original board portraits if available."
       ],
-      "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.654685,
@@ -936,8 +938,10 @@
         "5": 1
       },
       "overlaps": [],
-      "mapSha256": "7aafc3e8b74d8543a5362909de0ed948dc4d371780518ebf8ca97c09f3ebf64a",
-      "compressedBytes": 236600
+      "mapSha256": "b708e62a4a80d471dbd59306db861a5d91db0b2caca09fa86b5ae5103c021dcc",
+      "compressedBytes": 235534,
+      "previousSource": "San Luis Obispo BOE/SLO BOE Final Plan.shp",
+      "outputCrs": "EPSG:4326"
     },
     {
       "id": "ventura-county-board-of-education",
@@ -7453,7 +7457,7 @@
         "stateCounty": "Los Angeles",
         "cdsCode": "19642120000000",
         "stateDistrictType": "Unified",
-        "overlapPercent": 0.00006081,
+        "overlapPercent": 6.081e-05,
         "maxBoundarySeparationMeters": 9053.597,
         "symmetricDifferenceSquareMeters": 39325957.037,
         "differenceBeyondToleranceSquareMeters": 39323730.435,

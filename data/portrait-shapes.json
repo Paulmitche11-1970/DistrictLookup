@@ -574,5 +574,9 @@
   "san-diego-county": {
     "ratio": 1.77778,
     "imageCount": 4
+  },
+  "san-luis-obispo-county-board-of-education": {
+    "ratio": 0.99667,
+    "imageCount": 5
   }
 }
