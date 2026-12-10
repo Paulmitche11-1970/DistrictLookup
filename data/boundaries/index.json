@@ -7780,11 +7780,11 @@
       "name": "Los Alamitos Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "OC Unified_School_Subdistrict.zip",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Five valid county Registrar trustee areas. OCDE documents completed 2022 redistricting, Resolution 021-2022-08. The district-linked 2019/2020 Green 4 viewer is superseded and differs substantially in Area 5; retain it as provenance, not current lookup geometry. Preserve full county-source polygons and validate address containment against the statewide school exterior.",
       "districts": [
         "1",
         "2",
@@ -7796,11 +7796,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: Los Angeles County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval before public launch; confirm the December 15 organizational meeting and officer titles.",
+        "Provide an approved portrait and public email for incoming Anne Mulhearn; a labeled photo-needed avatar and the district office contact are supplied.",
+        "The district website still links a 2019/2020 viewer. The selected county trustee shapefile reflects later boundaries; OCDE records completion of redistricting under Resolution 021-2022-08. Ask the agency to update its old map link and review this current county map before launch.",
+        "The Registrar exterior does not meet the strict CDE comparison threshold, so no CA Official star is shown. Address records outside either footprint are withheld pending agency review. 39 public address records are withheld; 26,444 are available for testing. Full mapped county-edge geometry is preserved."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7838,7 +7840,8 @@
         "currentMapSha256": "d1d8c8b811b9636c1b861f3d790c408ab17d72f63fe52ce667fc1a38393e29fd",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "OC Unified_School_Subdistrict.zip"
     },
     {
       "id": "newport-mesa-unified-school-district",

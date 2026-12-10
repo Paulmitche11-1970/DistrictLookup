@@ -3471,5 +3471,28 @@
     "previewDirectory": "/design-previews/chula-vista",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "los-alamitos-unified-school-district",
+    "name": "Los Alamitos Unified School District",
+    "shortName": "Los Alamitos Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/los-alamitos-unified-school-district",
+    "bounds": [
+      -118.12976522499999,
+      33.71307082200007,
+      -118.03144552499997,
+      33.82963924100006
+    ],
+    "logo": "/branding/agencies/los-alamitos-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "10010 Bloomfield Ave",
+    "addressNote": "Search addresses within Los Alamitos Unified boundaries.",
+    "previewDirectory": "/design-previews/los-alamitos-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

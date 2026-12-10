@@ -1,0 +1,487 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.losal.org/board-of-education",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster. The district November 17 report explicitly names Anne Mulhearn as incoming Trustee Area 1, to be sworn in December 15. Diana Hill returns unopposed in Area 3, supported by the closed-filing report and current district board listing. Forehan (2), Pardasani (4) and Bragman (5) were sworn in to four-year terms in December 2024. Neutral Board Member titles pending December 2026 organization.",
+  "profileSources": [
+    {
+      "name": "Anne Mulhearn",
+      "url": "https://resources.finalsite.net/images/v1795210883/losalorg/xjzi0usrma0v1ykzsrik/111726BoardHighlights.pdf"
+    },
+    {
+      "name": "Chris Forehan",
+      "url": "https://resources.finalsite.net/images/v1736548892/losalorg/qy2oxsnyjprbzlvw8ad7/121724BoardHighlights4.pdf"
+    },
+    {
+      "name": "Diana D. Hill",
+      "url": "https://www.losal.org/board-of-education"
+    },
+    {
+      "name": "Farnaz Pardasani",
+      "url": "https://resources.finalsite.net/images/v1736548892/losalorg/qy2oxsnyjprbzlvw8ad7/121724BoardHighlights4.pdf"
+    },
+    {
+      "name": "Matt Bragman",
+      "url": "https://resources.finalsite.net/images/v1736548892/losalorg/qy2oxsnyjprbzlvw8ad7/121724BoardHighlights4.pdf"
+    }
+  ],
+  "contactSource": "https://www.losal.org/departments/superintendent",
+  "supplementalRosterSources": [
+    "https://resources.finalsite.net/images/v1795210883/losalorg/xjzi0usrma0v1ykzsrik/111726BoardHighlights.pdf",
+    "https://resources.finalsite.net/images/v1736548892/losalorg/qy2oxsnyjprbzlvw8ad7/121724BoardHighlights4.pdf",
+    "https://losalledger.org/november-2026-final-field-four-seats-off-ballot",
+    "https://www.losal.org/board-of-education"
+  ],
+  "electionSource": "https://resources.finalsite.net/images/v1795210883/losalorg/xjzi0usrma0v1ykzsrik/111726BoardHighlights.pdf",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "agencyComparisonSource": "https://ocvote.gov/bin/maps/shapefiles/",
+  "boundaryPage": "https://www.losal.org/board-of-education/trustee-voting-areas/trustee-voting-area-maps",
+  "boundaryReview": "Five valid county Registrar trustee areas. OCDE documents completed 2022 redistricting, Resolution 021-2022-08. The district-linked 2019/2020 Green 4 viewer is superseded and differs substantially in Area 5; retain it as provenance, not current lookup geometry. Preserve full county-source polygons and validate address containment against the statewide school exterior.",
+  "topology": {
+    "overlaps": [],
+    "valid": true,
+    "overlapRemovedM2": 0,
+    "method": "Remove only shared-edge numerical overlaps below 2 square meters per feature and within 5cm of its boundary. No address in these slivers may be assigned."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 26444,
+    "byDistrict": {
+      "1": 5275,
+      "4": 5220,
+      "2": 4763,
+      "3": 4841,
+      "5": 6345
+    },
+    "exclusions": {
+      "invalidLabel": 5,
+      "stateExteriorDisagreement": 39,
+      "deduplicated": 0
+    },
+    "sha256": "0abced6e0bfa65e4e917c19ead23c8fe95898e62503a403986decbb49df7d89d",
+    "samples": [
+      {
+        "label": "10010 Bloomfield Ave",
+        "city": "Cypress",
+        "zip": "90630",
+        "lon": -118.0628293,
+        "lat": 33.8170009,
+        "district": "1",
+        "id": "d3da58721cae32d09ad1"
+      },
+      {
+        "label": "10011 Kaylor Ave",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0662786,
+        "lat": 33.8169531,
+        "district": "2",
+        "id": "96e0cb101776c57ce02b"
+      },
+      {
+        "label": "11200 Lexington Dr",
+        "city": "Los Alamitos",
+        "zip": "90720",
+        "lon": -118.0545051,
+        "lat": 33.7989586,
+        "district": "3",
+        "id": "4bc9cf9c5e791c835655"
+      },
+      {
+        "label": "15922 Pacific Coast Hwy",
+        "city": "Huntington Beach",
+        "zip": "92649",
+        "lon": -118.0823173,
+        "lat": 33.7279809,
+        "district": "4",
+        "id": "af6b8cd6ccd68f8636be"
+      },
+      {
+        "label": "1 Cottonwood Ln",
+        "city": "Seal Beach",
+        "zip": "90740",
+        "lon": -118.1110311,
+        "lat": 33.7473967,
+        "district": "5",
+        "id": "22b4d386bebcaaca3525"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "4241 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0587973,
+      "lat": 33.8171707,
+      "district": "1"
+    },
+    {
+      "label": "4747 Katella Ave 102",
+      "city": "Cypress",
+      "lon": -118.0505657,
+      "lat": 33.8035796,
+      "district": "1"
+    },
+    {
+      "label": "4608 Amarillo Ct",
+      "city": "Cypress",
+      "lon": -118.0505132,
+      "lat": 33.8058402,
+      "district": "1"
+    },
+    {
+      "label": "4616 Estrella Ct",
+      "city": "Cypress",
+      "lon": -118.0505168,
+      "lat": 33.8051317,
+      "district": "1"
+    },
+    {
+      "label": "10910 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0502709,
+      "lat": 33.8039799,
+      "district": "1"
+    },
+    {
+      "label": "10909 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0505325,
+      "lat": 33.8039787,
+      "district": "1"
+    },
+    {
+      "label": "10904 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0502662,
+      "lat": 33.804338,
+      "district": "1"
+    },
+    {
+      "label": "4636 Luna Ct",
+      "city": "Cypress",
+      "lon": -118.0505176,
+      "lat": 33.8047305,
+      "district": "1"
+    },
+    {
+      "label": "4601 Azul Ct",
+      "city": "Cypress",
+      "lon": -118.0505131,
+      "lat": 33.8064933,
+      "district": "1"
+    },
+    {
+      "label": "4640 Luna Ct",
+      "city": "Cypress",
+      "lon": -118.0503259,
+      "lat": 33.8047282,
+      "district": "1"
+    },
+    {
+      "label": "10907 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.050535,
+      "lat": 33.8041005,
+      "district": "1"
+    },
+    {
+      "label": "10903 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0505367,
+      "lat": 33.8043316,
+      "district": "1"
+    },
+    {
+      "label": "4747 Katella Ave 100",
+      "city": "Cypress",
+      "lon": -118.0505636,
+      "lat": 33.8037241,
+      "district": "1"
+    },
+    {
+      "label": "4652 Flora Park Way",
+      "city": "Cypress",
+      "lon": -118.0502658,
+      "lat": 33.8044675,
+      "district": "1"
+    },
+    {
+      "label": "4615 Estrella Ct",
+      "city": "Cypress",
+      "lon": -118.0505153,
+      "lat": 33.8053527,
+      "district": "1"
+    },
+    {
+      "label": "4239 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0587974,
+      "lat": 33.8172339,
+      "district": "1"
+    },
+    {
+      "label": "4235 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0587969,
+      "lat": 33.8173614,
+      "district": "1"
+    },
+    {
+      "label": "4604 Azul Ct",
+      "city": "Cypress",
+      "lon": -118.0505093,
+      "lat": 33.8062415,
+      "district": "1"
+    },
+    {
+      "label": "4639 Luna Ct",
+      "city": "Cypress",
+      "lon": -118.0503244,
+      "lat": 33.8049491,
+      "district": "1"
+    },
+    {
+      "label": "4635 Luna Ct",
+      "city": "Cypress",
+      "lon": -118.050519,
+      "lat": 33.8049463,
+      "district": "1"
+    },
+    {
+      "label": "4606 Azul Ct",
+      "city": "Cypress",
+      "lon": -118.0503178,
+      "lat": 33.8062443,
+      "district": "1"
+    },
+    {
+      "label": "10908 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0502733,
+      "lat": 33.8040942,
+      "district": "1"
+    },
+    {
+      "label": "4755 Katella Ave 100",
+      "city": "Cypress",
+      "lon": -118.0504214,
+      "lat": 33.8033326,
+      "district": "1"
+    },
+    {
+      "label": "4755 Katella Ave 101",
+      "city": "Cypress",
+      "lon": -118.0502989,
+      "lat": 33.803336,
+      "district": "1"
+    },
+    {
+      "label": "4755 Katella Ave 102",
+      "city": "Cypress",
+      "lon": -118.0501926,
+      "lat": 33.8033293,
+      "district": "1"
+    },
+    {
+      "label": "4747 Katella Ave 103",
+      "city": "Cypress",
+      "lon": -118.0505675,
+      "lat": 33.8035067,
+      "district": "1"
+    },
+    {
+      "label": "4609 Amarillo Ct",
+      "city": "Cypress",
+      "lon": -118.0503207,
+      "lat": 33.8060919,
+      "district": "1"
+    },
+    {
+      "label": "4619 Estrella Ct",
+      "city": "Cypress",
+      "lon": -118.0503206,
+      "lat": 33.8053529,
+      "district": "1"
+    },
+    {
+      "label": "4243 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0587979,
+      "lat": 33.8171075,
+      "district": "1"
+    },
+    {
+      "label": "4237 Larwin Ave",
+      "city": "Cypress",
+      "lon": -118.0587982,
+      "lat": 33.8172911,
+      "district": "1"
+    },
+    {
+      "label": "4190 Elizabeth Ct",
+      "city": "Cypress",
+      "lon": -118.0588313,
+      "lat": 33.8154468,
+      "district": "1"
+    },
+    {
+      "label": "4603 Azul Ct",
+      "city": "Cypress",
+      "lon": -118.0503094,
+      "lat": 33.8064903,
+      "district": "1"
+    },
+    {
+      "label": "10906 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0502695,
+      "lat": 33.8042059,
+      "district": "1"
+    },
+    {
+      "label": "4607 Amarillo Ct",
+      "city": "Cypress",
+      "lon": -118.0505093,
+      "lat": 33.8060942,
+      "district": "1"
+    },
+    {
+      "label": "4610 Amarillo Ct",
+      "city": "Cypress",
+      "lon": -118.0503246,
+      "lat": 33.8058404,
+      "district": "1"
+    },
+    {
+      "label": "4648 Flora Park Way",
+      "city": "Cypress",
+      "lon": -118.0505332,
+      "lat": 33.8044561,
+      "district": "1"
+    },
+    {
+      "label": "10905 Cielo Ct",
+      "city": "Cypress",
+      "lon": -118.0505344,
+      "lat": 33.8042199,
+      "district": "1"
+    },
+    {
+      "label": "4620 Estrella Ct",
+      "city": "Cypress",
+      "lon": -118.0503251,
+      "lat": 33.8051294,
+      "district": "1"
+    },
+    {
+      "label": "4747 Katella Ave 101",
+      "city": "Cypress",
+      "lon": -118.0505623,
+      "lat": 33.8036595,
+      "district": "1"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedSource": "Orange County Registrar 2026 trustee districts",
+    "agencySource": "https://www.arcgis.com/sharing/rest/content/items/e1d903f5325f4eefb57e1cfeb79abd45/data?f=json",
+    "agencyLayer": "Board-Selected Green 4 map",
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 0.9308512155524858,
+        "differenceM2": 244361.72373032963,
+        "hausdorffM": 210.58737703868132
+      },
+      {
+        "district": "5",
+        "iou": 0.512052525550483,
+        "differenceM2": 4478611.718411364,
+        "hausdorffM": 2935.5479651709793
+      },
+      {
+        "district": "4",
+        "iou": 0.9084551436564077,
+        "differenceM2": 2145387.913816669,
+        "hausdorffM": 868.8341666512074
+      },
+      {
+        "district": "3",
+        "iou": 0.9813156341832134,
+        "differenceM2": 167980.27030840234,
+        "hausdorffM": 248.86349896620723
+      },
+      {
+        "district": "2",
+        "iou": 0.9642847109447469,
+        "differenceM2": 180244.029474613,
+        "hausdorffM": 583.592264619738
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "los-alamitos-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/los-alamitos-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1792086286/losalorg/sbgsapdhwnrbx5l6ot0f/Circular_LosAl_Unified_logo.png",
+      "sourceSize": [
+        834,
+        896
+      ]
+    },
+    {
+      "agency": "los-alamitos-unified-school-district",
+      "id": "chris-forehan",
+      "path": "/portraits/los-alamitos-unified-school-district/chris-forehan.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1784656450/losalorg/iwpvky06hbdrnaysi2qv/ChrisForehan2026newwebsitepic.png",
+      "sourceSize": [
+        512,
+        640
+      ]
+    },
+    {
+      "agency": "los-alamitos-unified-school-district",
+      "id": "diana-hill",
+      "path": "/portraits/los-alamitos-unified-school-district/diana-hill.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1692897972/losalorg/jd3w6os3fhmm26afnuc3/diana-headshot2023.jpg",
+      "sourceSize": [
+        1280,
+        1280
+      ]
+    },
+    {
+      "agency": "los-alamitos-unified-school-district",
+      "id": "farnaz-pardasani",
+      "path": "/portraits/los-alamitos-unified-school-district/farnaz-pardasani.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_6/v1734459507/losalorg/vrku7amlt0af7vaispnz/FarnazHeadshot-2_blue3.png",
+      "sourceSize": [
+        2200,
+        2818
+      ]
+    },
+    {
+      "agency": "los-alamitos-unified-school-district",
+      "id": "matt-bragman",
+      "path": "/portraits/los-alamitos-unified-school-district/matt-bragman.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1795031736/losalorg/yudmu5gkppse14s7dgyz/BE55673A-3CA0-42C4-9EC3-CEEDC9AE83B8.jpg",
+      "sourceSize": [
+        1061,
+        1288
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm the December 15 organizational meeting and officer titles.",
+    "Provide an approved portrait and public email for incoming Anne Mulhearn; a labeled photo-needed avatar and the district office contact are supplied.",
+    "The district website still links a 2019/2020 viewer. The selected county trustee shapefile reflects later boundaries; OCDE records completion of redistricting under Resolution 021-2022-08. Ask the agency to update its old map link and review this current county map before launch.",
+    "The Registrar exterior does not meet the strict CDE comparison threshold, so no CA Official star is shown. Address records outside either footprint are withheld pending agency review. 39 public address records are withheld; 26,444 are available for testing. Full mapped county-edge geometry is preserved."
+  ],
+  "portraitCredit": "Four portraits and the district logo are sourced from Los Alamitos Unified. Anne Mulhearn uses a labeled photo-needed avatar pending an approved portrait. Biographies use short verified introductions; the agency can expand them in the editor."
+}

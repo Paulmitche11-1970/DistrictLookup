@@ -159,6 +159,7 @@ const prefixes: Record<string, string> = {
   'napa-county-board-of-education': 'NCOE',
   'napa-valley-community-college-district': 'NVC',
   'chula-vista': 'CHULA',
+  'los-alamitos-unified-school-district': 'LOSALUSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

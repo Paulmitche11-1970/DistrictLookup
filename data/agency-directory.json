@@ -1601,5 +1601,16 @@
     "logo": "/branding/agencies/chula-vista.webp",
     "logoSource": "https://cvgis.maps.arcgis.com/sharing/rest/content/items/1c8196b3864b45bfb1f7850f597e89b2/data",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "los-alamitos-unified-school-district",
+    "name": "Los Alamitos Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.losal.org/",
+    "logo": "/branding/agencies/los-alamitos-unified-school-district.webp",
+    "logoSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1792086286/losalorg/sbgsapdhwnrbx5l6ot0f/Circular_LosAl_Unified_logo.png",
+    "logoNote": "Official agency logo"
   }
 ]

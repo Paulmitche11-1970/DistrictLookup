@@ -2797,19 +2797,20 @@
         }
       },
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: Los Angeles County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval before public launch; confirm the December 15 organizational meeting and officer titles.",
+        "Provide an approved portrait and public email for incoming Anne Mulhearn; a labeled photo-needed avatar and the district office contact are supplied.",
+        "The district website still links a 2019/2020 viewer. The selected county trustee shapefile reflects later boundaries; OCDE records completion of redistricting under Resolution 021-2022-08. Ask the agency to update its old map link and review this current county map before launch.",
+        "The Registrar exterior does not meet the strict CDE comparison threshold, so no CA Official star is shown. Address records outside either footprint are withheld pending agency review. 39 public address records are withheld; 26,444 are available for testing. Full mapped county-edge geometry is preserved."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Agency approval before public launch; confirm the December 15 organizational meeting and officer titles.",
+        "Provide an approved portrait and public email for incoming Anne Mulhearn; a labeled photo-needed avatar and the district office contact are supplied.",
+        "The district website still links a 2019/2020 viewer. The selected county trustee shapefile reflects later boundaries; OCDE records completion of redistricting under Resolution 021-2022-08. Ask the agency to update its old map link and review this current county map before launch.",
+        "The Registrar exterior does not meet the strict CDE comparison threshold, so no CA Official star is shown. Address records outside either footprint are withheld pending agency review. 39 public address records are withheld; 26,444 are available for testing. Full mapped county-edge geometry is preserved."
       ],
       "schoolExteriorReview": {
         "id": "los-alamitos-unified-school-district",
@@ -2831,7 +2832,12 @@
         "currentMapSha256": "d1d8c8b811b9636c1b861f3d790c408ab17d72f63fe52ce667fc1a38393e29fd",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/los-alamitos-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "newport-mesa-unified-school-district",
@@ -2955,19 +2961,16 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.528 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Trustees reside in seven areas but are elected districtwide; all seven represent every resident. Current single-district-representative model must be extended before this agency can be presented correctly.",
+        "Incoming winners in Areas 1, 4, 5 and 7 are Andrea Yamasaki, Sara Pelly, Kris Erickson and Stephen Glass. Continuing Area 3 member is Ana Martinez Goodlander (formerly Ana Page). Confirm updated titles and term lengths with agency.",
+        "CDE exterior comparison remains below the CA Official threshold; no star."
       ],
-      "stage": "boundaries-prepared",
+      "stage": "representation-model-review",
       "readyForClientPreview": false,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Support residence-area districts with districtwide representation, then complete boundary/roster/address and four-layout review."
       ],
       "schoolExteriorReview": {
         "id": "orange-unified-school-district",
@@ -2989,7 +2992,11 @@
         "currentMapSha256": "71dd57aa09775235c88ee92757f8d88f9fc469a67969c61c9a9e7766953f8296",
         "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "reviewSources": [
+        "https://www.orangeusd.org/departments/board-of-education/",
+        "https://ocvote.gov/results"
+      ]
     },
     {
       "id": "placentia-yorba-linda-unified-school-district",
@@ -3861,19 +3868,19 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
-        "District polygons overlap; resolve before import."
+        "Current city-linked GIS election layer effective April 8, 2024 contains overlapping council polygons: Districts 1/5 about 239 square meters; 7/9 about 121 square meters. Resolve against an adopted non-overlapping source.",
+        "Incoming November 2026 winners confirmed for Districts 2, 4, 6 and 8. District 5 succession remains unresolved because Marni von Wilpert was elected to Congress for January 2027. Do not display her as a continuing city councilmember for the marketing period."
       ],
-      "stage": "boundary-review",
+      "stage": "boundary-and-roster-review",
       "readyForClientPreview": false,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Resolve native polygon overlaps and confirm District 5 vacancy/succession before creating a January 2027 preview."
+      ],
+      "reviewSources": [
+        "https://webmaps.sandiego.gov/arcgis/rest/services/Planning/PLN_LongRangePlanning/MapServer/4",
+        "https://www.sdvote.com/"
       ]
     },
     {
@@ -6867,6 +6874,27 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "imperial-irrigation-district",
+      "name": "Imperial Irrigation District",
+      "category": "Special districts",
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "publicLaunchApproved": false,
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "RP parcel-reconciled final plan and agency Political_Divisions_2026 service both contain overlapping director areas. Areas 2/5 overlap about 3,759 square meters and 3/5 about 3,751 square meters. Preserve both sources; do not assign shared land arbitrarily.",
+        "Incoming roster verified: Alex Cardenas, JB Hamby, Gina Dockstader, Lewis Pacheco and Karin Eugenio. December 4, 2026 seating agenda confirms returning Directors 1, 3 and 5. Annual board leadership still requires confirmation.",
+        "Election district covers the Imperial water service territory, not the larger electric service area in Coachella."
+      ],
+      "nextSteps": [
+        "Obtain a non-overlapping adopted election layer or official clarification of shared strips; then prepare addresses and preview."
+      ],
+      "reviewSources": [
+        "https://services.arcgis.com/3cDaASn8aoVfZbmy/arcgis/rest/services/Political_Divisions_2026/FeatureServer/0",
+        "https://imperialid.granicus.com/GeneratedAgendaViewer.php?clip_id=1945&view_id=9"
+      ]
     }
   ]
 }
