@@ -1,0 +1,28 @@
+{
+  "slug": "lompoc-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 15284,
+  "pending": [
+    "Confirm officer titles after the December 11 annual reorganization. Review the short factual trustee introductions and add fuller biographies through the editor.",
+    "RP final election polygons exactly match the current agency-linked adopted webmap. CDE exterior differs by 2.25% of combined area, mainly rural edges: five Santa Rosa Road addresses are withheld, and seven Jalama / San Julian Road source points in the CDE-only fringe remain unassigned. Obtain district confirmation before public launch; no CA Official badge.",
+    "15,284 street addresses are accepted. Distant or cross-district duplicate source records are excluded. Review rural-edge exceptions and approve contacts, portraits and presentation before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

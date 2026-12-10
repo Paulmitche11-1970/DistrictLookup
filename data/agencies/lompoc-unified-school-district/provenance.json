@@ -1,0 +1,242 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.lusd.org/board",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "December 11, 2026 published agenda item 6 identifies Erika Floyd and Brenda Villa as elected to four-year terms. This preview targets the incoming board after their scheduled oath. Continuing Areas 1, 2 and 5 are listed by LUSD through 2028. Officer assignments await December 11 reorganization; all five use Board Member until verified. Erika Floyd email uses the official mailto destination .org, correcting the visible page typo .ord.",
+  "profileSources": [
+    {
+      "name": "Tracy Phillips",
+      "url": "https://www.lusd.org/board"
+    },
+    {
+      "name": "Mitch Torina",
+      "url": "https://www.lusd.org/board"
+    },
+    {
+      "name": "Erika Floyd",
+      "url": "https://lompocusd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&id=146"
+    },
+    {
+      "name": "Brenda Villa",
+      "url": "https://lompocusd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&id=146"
+    },
+    {
+      "name": "LeAnne Woolever",
+      "url": "https://www.lusd.org/board"
+    }
+  ],
+  "contactSource": "https://lusd.org/superintendents-message",
+  "supplementalRosterSources": [
+    "https://lompocusd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&id=146",
+    "https://www.lusd.org/board",
+    "https://www.lusd.org/meet-the-board"
+  ],
+  "electionSource": "https://lompocusd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&id=146",
+  "selectedBoundarySource": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Lompoc-USD-Plan-B-Cities-Atlas.html",
+  "boundaryPage": "https://www.lusd.org/board",
+  "boundaryReview": "The RP final five trustee polygons match the currently agency-linked adopted Plan B webmap to numerical precision (99.9999999998% or better per-area overlap), with no invalid polygons or overlaps. Full map retained without clipping. Independent CDE exterior review found five ambiguous Santa Rosa Road addresses, withheld, and seven Jalama/San Julian Road CDE-only points left unassigned. No CA Official badge; district confirmation of those rural edges is required before public launch.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0,
+    "method": "Original RP final polygons; per-area coordinate equality to current agency-linked webmap verified. No repair or clipping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0",
+    "sourceItem": "8f91c915bdcb46dcb9b606b4a8fce893",
+    "sourceOwner": "GWiz_COSB_ent",
+    "sourceCount": 22692,
+    "acceptedCount": 15284,
+    "byDistrict": {
+      "1": 2873,
+      "5": 4033,
+      "3": 2023,
+      "2": 3142,
+      "4": 3213
+    },
+    "byCity": {
+      "Hollister Ranch": 1,
+      "Lompoc": 10797,
+      "Mission Hills": 1267,
+      "Santa Barbara Unincorporated": 510,
+      "Vandenberg Afb": 4,
+      "Vandenberg Village": 2705
+    },
+    "exclusions": {
+      "deduplicated": 4551,
+      "distantOrCrossDistrictDuplicate": 1880,
+      "outsideCdeBeyond5m": 5
+    },
+    "samples": [
+      {
+        "id": "sb-1541755",
+        "label": "4 Hollister Ranch Rd",
+        "city": "Hollister Ranch",
+        "zip": "93117",
+        "lon": -120.40999273997608,
+        "lat": 34.49267418682029,
+        "district": "1"
+      },
+      {
+        "id": "sb-1579658",
+        "label": "10 Palm Dr",
+        "city": "Lompoc",
+        "zip": "93436",
+        "lon": -120.45610384706171,
+        "lat": 34.65357124149514,
+        "district": "2"
+      },
+      {
+        "id": "sb-1593721",
+        "label": "1 Village Circle Dr",
+        "city": "Lompoc",
+        "zip": "93436",
+        "lon": -120.47103515307329,
+        "lat": 34.64062014126869,
+        "district": "3"
+      },
+      {
+        "id": "sb-1551460",
+        "label": "100 Civic Center Plz",
+        "city": "Lompoc",
+        "zip": "93436",
+        "lon": -120.45233463210545,
+        "lat": 34.637910200753524,
+        "district": "4"
+      },
+      {
+        "id": "sb-1453592",
+        "label": "1 Oxford Dr",
+        "city": "Lompoc",
+        "zip": "93436",
+        "lon": -120.4519052561386,
+        "lat": 34.630843922705424,
+        "district": "5"
+      }
+    ],
+    "sha256": "f7ff10d9007326bc2edb255a704de4b8bcf8521bab24469f70c88ef3e93fa5e8",
+    "method": "Santa Barbara County official address points within exactly one district. All accepted addresses agree in the RP final shapefile and agency-linked adopted webmap. Published addressLine1 retained; inconsistent unit-range fields not synthesized into addresses. Distant or cross-district duplicates excluded. The complete agency-linked election plan is within Santa Barbara County; no county-edge clipping. Addresses more than five meters beyond the independent CDE exterior are additionally withheld pending agency confirmation; the adopted election map itself remains unchanged.",
+    "stateExteriorReview": {
+      "checkedAt": "2026-12-10",
+      "stateFile": "DistrictAreas2526",
+      "stateDistrictName": "Lompoc Unified",
+      "overlapPercent": 97.74801520141976,
+      "maxBoundarySeparationMeters": 2359.338474819542,
+      "differenceSquareMeters": 17667721.98099056,
+      "acceptedBefore": 15289,
+      "acceptedAfter": 15284,
+      "addressesOutsideStateBeyond5m": 5,
+      "sourceAddressesInsideStateOutsideElectionMap": 7,
+      "CAOfficial": false
+    }
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "comparison": [
+      {
+        "district": "1",
+        "valid": true,
+        "iouPercent": 99.99999999998423,
+        "hausdorffMeters": 3.3760443329811096e-09
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "iouPercent": 99.99999999994101,
+        "hausdorffMeters": 2.7152485655831642e-09
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "iouPercent": 99.9999999998682,
+        "hausdorffMeters": 2.444721758365631e-09
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "iouPercent": 99.99999999990051,
+        "hausdorffMeters": 2.5076627764545864e-09
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "iouPercent": 99.99999999998123,
+        "hausdorffMeters": 3.3760443329811096e-09
+      }
+    ],
+    "stateExteriorReview": {
+      "checkedAt": "2026-12-10",
+      "stateFile": "DistrictAreas2526",
+      "stateDistrictName": "Lompoc Unified",
+      "overlapPercent": 97.74801520141976,
+      "maxBoundarySeparationMeters": 2359.338474819542,
+      "differenceSquareMeters": 17667721.98099056,
+      "acceptedBefore": 15289,
+      "acceptedAfter": 15284,
+      "addressesOutsideStateBeyond5m": 5,
+      "sourceAddressesInsideStateOutsideElectionMap": 7,
+      "CAOfficial": false
+    },
+    "currentAgencyMapConfirmed": true
+  },
+  "assets": [
+    {
+      "agency": "lompoc-unified-school-district",
+      "id": "logo",
+      "source": "https://files.smartsites.parentsquare.com/7555/_variants/contain-1440w/header_logo_img_jjoocf.jpeg",
+      "path": "/branding/agencies/lompoc-unified-school-district.webp",
+      "width": 246,
+      "height": 172
+    },
+    {
+      "agency": "lompoc-unified-school-district",
+      "id": "tracy-phillips",
+      "source": "https://files.smartsites.parentsquare.com/7555/_variants/contain-2048w/Tracy%20Phillips-Headshot.jpg",
+      "path": "/portraits/lompoc-unified-school-district/tracy-phillips.webp",
+      "width": 712,
+      "height": 1000
+    },
+    {
+      "agency": "lompoc-unified-school-district",
+      "id": "mitch-torina",
+      "source": "https://files.smartsites.parentsquare.com/7555/_variants/contain-2048w/Mitch%20Torina-Headshot.jpg",
+      "path": "/portraits/lompoc-unified-school-district/mitch-torina.webp",
+      "width": 768,
+      "height": 1000
+    },
+    {
+      "agency": "lompoc-unified-school-district",
+      "id": "erika-floyd",
+      "source": "https://files.smartsites.parentsquare.com/7555/_variants/contain-2048w/Erika%20Floyd%20-%20Shirley%20Edwards_1787780727.jpeg",
+      "path": "/portraits/lompoc-unified-school-district/erika-floyd.webp",
+      "width": 750,
+      "height": 1000
+    },
+    {
+      "agency": "lompoc-unified-school-district",
+      "id": "leanne-woolever",
+      "source": "https://files.smartsites.parentsquare.com/7555/_variants/contain-2048w/LeAnne%20Woolever-Headshot.jpg",
+      "path": "/portraits/lompoc-unified-school-district/leanne-woolever.webp",
+      "width": 781,
+      "height": 1000
+    },
+    {
+      "agency": "lompoc-unified-school-district",
+      "id": "brenda-villa",
+      "source": "https://files.smartsites.parentsquare.com/7555/_variants/contain-2048w/Brenda%20Villa-Headshot%20%281%29.jpeg",
+      "path": "/portraits/lompoc-unified-school-district/brenda-villa.webp",
+      "width": 742,
+      "height": 1000
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm officer titles after the December 11 annual reorganization. Review the short factual trustee introductions and add fuller biographies through the editor.",
+    "RP final election polygons exactly match the current agency-linked adopted webmap. CDE exterior differs by 2.25% of combined area, mainly rural edges: five Santa Rosa Road addresses are withheld, and seven Jalama / San Julian Road source points in the CDE-only fringe remain unassigned. Obtain district confirmation before public launch; no CA Official badge.",
+    "15,284 street addresses are accepted. Distant or cross-district duplicate source records are excluded. Review rural-edge exceptions and approve contacts, portraits and presentation before public launch."
+  ],
+  "portraitCredit": "All five trustee portraits and the district logo come from the official LUSD website."
+}

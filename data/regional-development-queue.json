@@ -8160,6 +8160,40 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "lompoc-unified-school-district",
+      "name": "Lompoc Unified School District",
+      "category": "School districts",
+      "sourceFile": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp",
+      "sourceUrl": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/lompoc-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Confirm officer titles after the December 11 annual reorganization. Review the short factual trustee introductions and add fuller biographies through the editor.",
+        "RP final election polygons exactly match the current agency-linked adopted webmap. CDE exterior differs by 2.25% of combined area, mainly rural edges: five Santa Rosa Road addresses are withheld, and seven Jalama / San Julian Road source points in the CDE-only fringe remain unassigned. Obtain district confirmation before public launch; no CA Official badge.",
+        "15,284 street addresses are accepted. Distant or cross-district duplicate source records are excluded. Review rural-edge exceptions and approve contacts, portraits and presentation before public launch."
+      ],
+      "nextSteps": [
+        "Confirm officer titles after the December 11 annual reorganization. Review the short factual trustee introductions and add fuller biographies through the editor.",
+        "RP final election polygons exactly match the current agency-linked adopted webmap. CDE exterior differs by 2.25% of combined area, mainly rural edges: five Santa Rosa Road addresses are withheld, and seven Jalama / San Julian Road source points in the CDE-only fringe remain unassigned. Obtain district confirmation before public launch; no CA Official badge.",
+        "15,284 street addresses are accepted. Distant or cross-district duplicate source records are excluded. Review rural-edge exceptions and approve contacts, portraits and presentation before public launch."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

@@ -1975,5 +1975,16 @@
     "logo": "/branding/agencies/camrosa-water.webp",
     "logoSource": "https://www.camrosa.com/wp-content/uploads/2017/01/logo_camrosa.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "lompoc-unified-school-district",
+    "name": "Lompoc Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lusd.org/",
+    "logo": "/branding/agencies/lompoc-unified-school-district.webp",
+    "logoSource": "https://files.smartsites.parentsquare.com/7555/_variants/contain-1440w/header_logo_img_jjoocf.jpeg",
+    "logoNote": "Official agency logo"
   }
 ]

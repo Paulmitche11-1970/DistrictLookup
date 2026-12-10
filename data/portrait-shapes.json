@@ -750,5 +750,9 @@
   "camrosa-water": {
     "ratio": 0.86957,
     "imageCount": 5
+  },
+  "lompoc-unified-school-district": {
+    "ratio": 0.759,
+    "imageCount": 5
   }
 }

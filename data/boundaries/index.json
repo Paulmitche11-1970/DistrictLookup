@@ -309,7 +309,7 @@
       "mapAvailable": true,
       "source": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp",
       "shapefile": "Lompoc USD Final Plan.shp",
-      "selectionNote": "December 8: all five stored RP final areas match the current agency-linked Plan B webmap (minimum IoU 99.9999999998%). Incoming roster and CDE exterior review remain pending.",
+      "selectionNote": "The RP final five trustee polygons match the currently agency-linked adopted Plan B webmap to numerical precision (99.9999999998% or better per-area overlap), with no invalid polygons or overlaps. Full map retained without clipping. Independent CDE exterior review found five ambiguous Santa Rosa Road addresses, withheld, and seven Jalama/San Julian Road CDE-only points left unassigned. No CA Official badge; district confirmation of those rural edges is required before public launch.",
       "districts": [
         "1",
         "2",
@@ -321,14 +321,13 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Confirm the incoming 2026 Area 3 and Area 4 appointment records before assigning new terms. Current site lists Erika Floyd and Brenda Villa through 2026; certified county contested-results report does not list these seats.",
-        "Reconcile the school exterior with CDE: stored service-area comparison is 97.75% overlap with up to 2,359 m separation. Agency-linked adopted election map matches the RP final map, but CA Official badge is not available.",
-        "Confirm board officer titles after annual reorganization; current About and Meet the Board pages disagree on clerk/vice president.",
-        "Complete four-layout/editor/production QA after roster and exterior review."
+        "Confirm officer titles after the December 11 annual reorganization. Review the short factual trustee introductions and add fuller biographies through the editor.",
+        "RP final election polygons exactly match the current agency-linked adopted webmap. CDE exterior differs by 2.25% of combined area, mainly rural edges: five Santa Rosa Road addresses are withheld, and seven Jalama / San Julian Road source points in the CDE-only fringe remain unassigned. Obtain district confirmation before public launch; no CA Official badge.",
+        "15,284 street addresses are accepted. Distant or cross-district duplicate source records are excluded. Review rural-edge exceptions and approve contacts, portraits and presentation before public launch."
       ],
       "localRosterCount": 5,
       "currentAdoptionVerified": true,
-      "sourceCrs": "EPSG:4269",
+      "sourceCrs": "EPSG:4326",
       "bounds": [
         -120.653439,
         34.441539,
@@ -365,7 +364,8 @@
         "currentMapSha256": "358345123c5679ab1851bc2caa9589db03c8652ecb907cce09bc204c7cc5efcd",
         "stateBoundaryUpdateNote": "SY 2019-20 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "Lompoc Unified SD/Lompoc Final Submission/Lompoc USD Final Plan.shp"
     },
     {
       "id": "new-haven-unified-school-district",

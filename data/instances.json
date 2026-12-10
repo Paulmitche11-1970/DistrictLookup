@@ -4253,5 +4253,28 @@
     "previewDirectory": "/design-previews/camrosa-water",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "lompoc-unified-school-district",
+    "name": "Lompoc Unified School District",
+    "shortName": "Lompoc Unified School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/lompoc-unified-school-district",
+    "bounds": [
+      -120.66343900000001,
+      34.431539,
+      -120.23381499999999,
+      34.790057999999995
+    ],
+    "logo": "/branding/agencies/lompoc-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "4 Hollister Ranch Rd",
+    "addressNote": "Search addresses within Lompoc Unified School District boundaries.",
+    "previewDirectory": "/design-previews/lompoc-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]
