@@ -39,7 +39,7 @@
     "https://resources.finalsite.net/images/v1757369172/orangeusdorg/gifnmrz9hygr8pwtj9ko/TermofOffice2024-2028_1.pdf"
   ],
   "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
-  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/Unified_School_Subdistrict.zip",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
   "agencyComparisonSource": "https://www.orangeusd.org/uploaded/District/Departments/Board_of_Education/TrusteeAreasMap201411.pdf",
   "boundaryPage": "https://www.orangeusd.org/departments/board-of-education",
   "boundaryReview": "Selected Orange County Unified_School_Subdistrict election polygons retained unchanged, visually compared with the seven-area November 24, 2014 map currently linked by Orange Unified. Internal boundaries and district numbers corroborated. Bylaw 9110 requires residence in an area but districtwide voting. The state CDE exterior differs from the election map, so no CA Official badge is claimed; four outside-CDE address records are withheld. Cross-county review includes Riverside address data; the one overlapping record is an unassigned parcel without a valid street address and is excluded. No overlaps in selected county polygons.",

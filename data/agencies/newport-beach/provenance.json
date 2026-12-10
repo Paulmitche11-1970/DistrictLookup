@@ -42,7 +42,7 @@
     "https://www.cdmchamber.com/city-services-elected-officials/"
   ],
   "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
-  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/City/City_Subdistrict.zip",
   "agencyComparisonSource": "https://nbgis.newportbeachca.gov/gispub/MapCatalog/pdf_maps/council_districts_11X17.pdf",
   "boundaryPage": "https://www.newportbeachca.gov/trending/community-issues/city-council-redistricting/council-redistricting-2021-2022-tentative-schedule",
   "boundaryReview": "Selected Orange County City_Subdistrict election polygons, retained unchanged. Seven districts agree visually with Ordinance 2022-7 map effective April 21, 2022 and city-signed June 16, 2026 election transmittal. All 44,479 accepted public county address points have no conflicting assignment in the city parcel-display layer. The latter has invalid multipart geometry and incomplete road/water coverage, so it is not a replacement boundary. No overlaps in selected county polygons. Elections are citywide with district residence requirements.",
@@ -142,7 +142,7 @@
   "addressDisagreements": [],
   "boundaryComparison": {
     "checkedAt": "2026-12-10",
-    "selectedSource": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
+    "selectedSource": "https://ocvote.gov/bin/maps/shapefiles/zip/City/City_Subdistrict.zip",
     "comparisonSource": "https://nbgis.newportbeachca.gov/gispub/MapCatalog/pdf_maps/council_districts_11X17.pdf",
     "signedCertification": "https://ocvote.gov/fileadmin/user_upload/media/2026nbsp/Newport_Beach_11_3_2026_Trasmittal-of-the-election-info-and-district-map.pdf",
     "review": "Selected Orange County City_Subdistrict election polygons, retained unchanged. Seven districts agree visually with Ordinance 2022-7 map effective April 21, 2022 and city-signed June 16, 2026 election transmittal. All 44,479 accepted public county address points have no conflicting assignment in the city parcel-display layer. The latter has invalid multipart geometry and incomplete road/water coverage, so it is not a replacement boundary. No overlaps in selected county polygons. Elections are citywide with district residence requirements.",

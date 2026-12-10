@@ -5969,7 +5969,7 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/City/City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
       "selectionNote": "Selected Orange County City_Subdistrict election polygons, retained unchanged. Seven districts agree visually with Ordinance 2022-7 map effective April 21, 2022 and city-signed June 16, 2026 election transmittal. All 44,479 accepted public county address points have no conflicting assignment in the city parcel-display layer. The latter has invalid multipart geometry and incomplete road/water coverage, so it is not a replacement boundary. No overlaps in selected county polygons. Elections are citywide with district residence requirements.",
       "districts": [
@@ -7993,7 +7993,7 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "https://ocvote.gov/bin/maps/shapefiles/Unified_School_Subdistrict.zip",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
       "shapefile": "OC Unified_School_Subdistrict.zip",
       "selectionNote": "Selected Orange County Unified_School_Subdistrict election polygons retained unchanged, visually compared with the seven-area November 24, 2014 map currently linked by Orange Unified. Internal boundaries and district numbers corroborated. Bylaw 9110 requires residence in an area but districtwide voting. The state CDE exterior differs from the election map, so no CA Official badge is claimed; four outside-CDE address records are withheld. Cross-county review includes Riverside address data; the one overlapping record is an unassigned parcel without a valid street address and is excluded. No overlaps in selected county polygons.",
       "districts": [
