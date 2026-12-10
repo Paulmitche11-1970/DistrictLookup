@@ -754,5 +754,9 @@
   "lompoc-unified-school-district": {
     "ratio": 0.759,
     "imageCount": 5
+  },
+  "riverside-county-board-of-education": {
+    "ratio": 0.8,
+    "imageCount": 7
   }
 }

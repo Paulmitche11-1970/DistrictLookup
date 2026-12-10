@@ -861,11 +861,11 @@
       "id": "riverside-county-board-of-education",
       "name": "Riverside County Board of Education",
       "category": "County education boards",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Riverside BOE/FROM THE COUNTY SHAPES/Riverside COE Draft Plan 3 final adopted.shp",
+      "source": "RCOE current official trustee GIS + agency-hosted adopted Imperial County portion + Orange County Registrar Area 7 fragment",
       "shapefile": "Riverside COE Draft Plan 3 final adopted.shp",
-      "selectionNote": "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 7. Added 701,231.96 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch.",
+      "selectionNote": "Current RCOE published 2026 GIS retained for Riverside County, with a zero-area ring validity repair in Area 2 (less than one millionth of a square meter area change). Agency-hosted 2022 adopted Area 6 supplies the Imperial County portion, independently compared with the Coachella Valley Unified state exterior (99.971% overlap). Official Orange County election fragment is unioned into Area 7. No map territory is dropped at county lines. Tiny native overlaps and address disagreements are recorded; ambiguous address points are withheld pending agency review.",
       "districts": [
         "1",
         "2",
@@ -875,22 +875,22 @@
         "6",
         "7"
       ],
-      "districtField": "DISTRICT",
-      "sourceRecords": 8,
-      "excludedRecords": 1,
+      "districtField": "DistrictNa / DISTRICT / District",
+      "sourceRecords": 7,
+      "excludedRecords": 0,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup.",
-        "Full RP seven-area map retained and supplemented with the Orange County Registrar portion of Area 7. Added 701,231.96 square meters absent from the RP footprint. Original RP map and OC fragment retained separately for audit. Confirm current adoption before public launch."
+        "Agency review required before public launch, including the cross-county map and withheld addresses. Area 6 includes the adopted Imperial County portion; Area 7 includes the Orange County Registrar election fragment. No CA Official badge applies to a county education board.",
+        "The current agency map and older adopted plan disagree at a small number of address points; those points are withheld, as are 104 Imperial County source addresses beyond the independent school exterior. Confirm those exceptions with agency GIS before public launch.",
+        "Confirm preferred layout, short biographies, contact information and term years. The agency roster still shows old 2026 end years for Johnson and Romero; the July 2026 oaths and four-year renewals are documented in the August 14 Riverside Record report."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -117.676684,
-        33.247324,
-        -114.434949,
-        34.079884
+        -117.676547182962,
+        33.2473288876812,
+        -114.434799069014,
+        34.0800098224094
       ],
       "parts": {
         "1": 1,
@@ -898,12 +898,90 @@
         "3": 1,
         "4": 1,
         "5": 1,
-        "6": 1,
+        "6": 2,
         "7": 1
       },
-      "overlaps": [],
-      "mapSha256": "de9c05ca1f93d1f031135acc76b075433251c2ee412e1870331fd91a0bcd08a6",
-      "compressedBytes": 119914,
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 5.011656014018973
+        },
+        {
+          "districts": [
+            "1",
+            "3"
+          ],
+          "squareMeters": 0.1000106123413492
+        },
+        {
+          "districts": [
+            "1",
+            "4"
+          ],
+          "squareMeters": 0.22872080560857985
+        },
+        {
+          "districts": [
+            "1",
+            "7"
+          ],
+          "squareMeters": 0.0403278406208643
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 0.00242837869076783
+        },
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 0.020542319961995986
+        },
+        {
+          "districts": [
+            "3",
+            "5"
+          ],
+          "squareMeters": 0.11575044246034479
+        },
+        {
+          "districts": [
+            "4",
+            "5"
+          ],
+          "squareMeters": 0.20474588962760157
+        },
+        {
+          "districts": [
+            "4",
+            "6"
+          ],
+          "squareMeters": 1.0162096406226881
+        },
+        {
+          "districts": [
+            "4",
+            "7"
+          ],
+          "squareMeters": 0.08521058301675792
+        },
+        {
+          "districts": [
+            "5",
+            "6"
+          ],
+          "squareMeters": 0.04888862266655362
+        }
+      ],
+      "mapSha256": "3bc09c7cdfdc1bb428031859f5f71246bfaf27d935fa173cfe49a6900f7d15fe",
+      "compressedBytes": 507005,
       "supplementalSources": [
         {
           "source": "https://ocvote.gov/bin/maps/shapefiles/",
@@ -913,7 +991,8 @@
           "addedSquareMeters": 701231.958,
           "originalRpFile": "supplemental/riverside-county-board-of-education-original-rp.json.gz"
         }
-      ]
+      ],
+      "previousSource": "Riverside BOE/FROM THE COUNTY SHAPES/Riverside COE Draft Plan 3 final adopted.shp"
     },
     {
       "id": "san-luis-obispo-county-board-of-education",

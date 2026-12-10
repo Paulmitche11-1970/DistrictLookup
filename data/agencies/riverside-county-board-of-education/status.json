@@ -1,0 +1,28 @@
+{
+  "slug": "riverside-county-board-of-education",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 774562,
+  "pending": [
+    "Agency review required before public launch, including the cross-county map and withheld addresses. Area 6 includes the adopted Imperial County portion; Area 7 includes the Orange County Registrar election fragment. No CA Official badge applies to a county education board.",
+    "The current agency map and older adopted plan disagree at a small number of address points; those points are withheld, as are 104 Imperial County source addresses beyond the independent school exterior. Confirm those exceptions with agency GIS before public launch.",
+    "Confirm preferred layout, short biographies, contact information and term years. The agency roster still shows old 2026 end years for Johnson and Romero; the July 2026 oaths and four-year renewals are documented in the August 14 Riverside Record report."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

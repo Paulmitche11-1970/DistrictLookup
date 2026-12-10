@@ -1,0 +1,1528 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.rcoe.us/about-us/board-of-education/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Current official roster combined with the August 14, 2026 Riverside Record report of July oaths for re-elected Ben Johnson II and Elizabeth F. Romero and the August oath for Michael Martinez Scott. All three June 2026 seats use 2030 term years. Other four terms remain 2028. Johnson is President and Azpeitia-Sachs Vice President, confirmed by the current agency roster and July organizational meeting report. Term years only are shown; no unverified expiration month.",
+  "profileSources": [
+    {
+      "name": "Michael Martinez Scott, Ph.D.",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    },
+    {
+      "name": "Ben Johnson II",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    },
+    {
+      "name": "Jamie Azpeitia-Sachs",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    },
+    {
+      "name": "Bruce N. Dennis",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    },
+    {
+      "name": "Ray “Coach” Curtis",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    },
+    {
+      "name": "Elizabeth F. Romero",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    },
+    {
+      "name": "Jennifer Mejares Pham",
+      "url": "https://www.rcoe.us/about-us/board-of-education/"
+    }
+  ],
+  "contactSource": "https://www.rcoe.us/media/evkbub3f/may-6-2026-agenda.pdf",
+  "supplementalRosterSources": [
+    "https://www.rcoe.us/about-us/board-of-education/",
+    "https://riversiderecord.org/riverside-county-office-of-education-swears-in-newly-elected-returning-trustees/",
+    "https://voteinfo.net/june-2-2026-primary-election",
+    "https://www.rcoe.us/about-us/board-of-education/board-meeting-calendar/"
+  ],
+  "electionSource": "https://riversiderecord.org/riverside-county-office-of-education-swears-in-newly-elected-returning-trustees/",
+  "selectedBoundarySource": "RCOE current official trustee GIS + agency-hosted adopted Imperial County portion + Orange County Registrar Area 7 fragment",
+  "agencyComparisonSource": "https://rcoeossland.maps.arcgis.com/apps/instant/basic/index.html?appid=d426274150fc4de5ade1645442ea66d2",
+  "boundaryPage": "https://www.rcoe.us/about-us/board-of-education/",
+  "boundaryReview": "Current RCOE published 2026 GIS retained for Riverside County, with a zero-area ring validity repair in Area 2 (less than one millionth of a square meter area change). Agency-hosted 2022 adopted Area 6 supplies the Imperial County portion, independently compared with the Coachella Valley Unified state exterior (99.971% overlap). Official Orange County election fragment is unioned into Area 7. No map territory is dropped at county lines. Tiny native overlaps and address disagreements are recorded; ambiguous address points are withheld pending agency review.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "2",
+        "squareMeters": 5.011656014018973
+      },
+      {
+        "a": "1",
+        "b": "3",
+        "squareMeters": 0.1000106123413492
+      },
+      {
+        "a": "1",
+        "b": "4",
+        "squareMeters": 0.22872080560857985
+      },
+      {
+        "a": "1",
+        "b": "7",
+        "squareMeters": 0.0403278406208643
+      },
+      {
+        "a": "2",
+        "b": "3",
+        "squareMeters": 0.00242837869076783
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 0.020542319961995986
+      },
+      {
+        "a": "3",
+        "b": "5",
+        "squareMeters": 0.11575044246034479
+      },
+      {
+        "a": "4",
+        "b": "5",
+        "squareMeters": 0.20474588962760157
+      },
+      {
+        "a": "4",
+        "b": "6",
+        "squareMeters": 1.0162096406226881
+      },
+      {
+        "a": "4",
+        "b": "7",
+        "squareMeters": 0.08521058301675792
+      },
+      {
+        "a": "5",
+        "b": "6",
+        "squareMeters": 0.04888862266655362
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "method": "Current agency layer, zero-area ring repair in Area 2; union of adopted Imperial County portion into Area 6 and official OC fragment into Area 7. Tiny source overlaps retained and ambiguous addresses excluded."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/FeatureServer/8",
+      "sourceRecords": 1006870,
+      "sourceCounts": {
+        "Riverside County": 947002,
+        "Imperial County": 59866,
+        "Orange County": 2
+      },
+      "method": "Public situs address points from Riverside, Imperial and Orange counties. Each accepted address lies in exactly one composite election area. Current agency Riverside polygons are supplemented with the agency-hosted adopted Imperial portion and official Orange County election fragment. Duplicate conflicts, 2022/2026 assignment discrepancies, and Imperial state-exterior fringe points are withheld. No voter or owner records."
+    },
+    "acceptedCount": 774562,
+    "byDistrict": {
+      "6": 160520,
+      "1": 101931,
+      "7": 101903,
+      "5": 116196,
+      "4": 126291,
+      "3": 84614,
+      "2": 83107
+    },
+    "exclusions": {
+      "invalidLabel": 132051,
+      "outsideOrOverlap": 43401,
+      "oldCurrentDisagreement": 33,
+      "imperialCdeFringe": 104,
+      "deduplicated": 16526,
+      "conflictingDuplicate": 40297
+    },
+    "sha256": "de55fcb6b232f97a2b4f63dffeee7534bdba6439cf6133241c690e57ac787bde",
+    "samples": [
+      {
+        "label": "1 Bella Aliza",
+        "city": "Lake Elsinore",
+        "zip": "92532",
+        "lon": -117.28607268322382,
+        "lat": 33.6746863172111,
+        "district": "1",
+        "id": "8f303e41f239ead84940"
+      },
+      {
+        "label": "1 Monster Way",
+        "city": "Corona",
+        "zip": "92879",
+        "lon": -117.51318533925533,
+        "lat": 33.88665606503845,
+        "district": "2",
+        "id": "b7d4dc9e68441b3a492b"
+      },
+      {
+        "label": "1 Gilmore Rd",
+        "city": "Perris",
+        "zip": "92570",
+        "lon": -117.24420342190616,
+        "lat": 33.78645750284388,
+        "district": "3",
+        "id": "76f332d50b7cc4f8434b"
+      },
+      {
+        "label": "1 Ethanac Rd",
+        "city": "Menifee",
+        "zip": "92585",
+        "lon": -117.18772324509528,
+        "lat": 33.74413391796918,
+        "district": "4",
+        "id": "7a7c68ae0631927b8850"
+      },
+      {
+        "label": "1 Calle Abajo",
+        "city": "Palm Springs",
+        "zip": "92264",
+        "lon": -116.47698165518254,
+        "lat": 33.79405444321794,
+        "district": "5",
+        "id": "1f2c4a8e6de341eb81ab"
+      },
+      {
+        "label": "1 Acapulco Dr",
+        "city": "Palm Desert",
+        "zip": "92260",
+        "lon": -116.37212555346528,
+        "lat": 33.757371081984964,
+        "district": "6",
+        "id": "531e188b52faf4859b4d"
+      },
+      {
+        "label": "1 Better World Cir",
+        "city": "Temecula",
+        "zip": "92590",
+        "lon": -117.159322293966,
+        "lat": 33.49560248141358,
+        "district": "7",
+        "id": "17c0f2286efc2e730df3"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "33300 Ortega Hwy",
+        "city": "Unincorporated",
+        "zip": "92675",
+        "lon": -117.50887357955084,
+        "lat": 33.51509101509728,
+        "district": "7",
+        "id": "f2213a1cd2c0d0b5f29c"
+      },
+      {
+        "label": "100 Acapulco Ln",
+        "city": "Desert Shores",
+        "zip": "92274",
+        "lon": -116.03780734963168,
+        "lat": 33.39743800259931,
+        "district": "6",
+        "id": "0f1264c75a46c2b61f53"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "1190 N Palm Ave",
+      "city": "Hemet",
+      "zip": "92543",
+      "lon": -116.97838661998983,
+      "lat": 33.767049048469936,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "13761 Calle Cordiz St",
+      "city": "Lake Elsinore",
+      "zip": "92530",
+      "lon": -117.41876162043117,
+      "lat": 33.65154952345777,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "13700 Calle De Los Pinos",
+      "city": "Lake Elsinore",
+      "zip": "92530",
+      "lon": -117.41960695314478,
+      "lat": 33.650557427321885,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "13780 Calle De Los Pinos Rd",
+      "city": "Lake Elsinore",
+      "zip": "92530",
+      "lon": -117.41920316302969,
+      "lat": 33.65099457132629,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "514 E Hill St",
+      "city": "Lake Elsinore",
+      "zip": "92532",
+      "lon": -117.31963964996035,
+      "lat": 33.67480226252443,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "518 Granite St",
+      "city": "Lake Elsinore",
+      "zip": "92530",
+      "lon": -117.32067321718898,
+      "lat": 33.67532228284268,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "22051 Old Elsinore Rd",
+      "city": "Perris",
+      "zip": "92570",
+      "lon": -117.27551810810048,
+      "lat": 33.80055758888385,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "21950 Salter Rd",
+      "city": "Perris",
+      "zip": "92570",
+      "lon": -117.30995888745255,
+      "lat": 33.800395724960644,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16044 Sierra Heights Dr",
+      "city": "Riverside",
+      "zip": "92503",
+      "lon": -117.44002331507441,
+      "lat": 33.88697572371924,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16005 Regency Ranch Rd",
+      "city": "Riverside",
+      "zip": "92504",
+      "lon": -117.39853893871295,
+      "lat": 33.88693358390581,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16025 Constable Rd",
+      "city": "Riverside",
+      "zip": "92504",
+      "lon": -117.39798115336131,
+      "lat": 33.88686573692231,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16040 Whispering Spur Dr",
+      "city": "Riverside",
+      "zip": "92504",
+      "lon": -117.38766103727619,
+      "lat": 33.88694386581881,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16025 Perry Heights Dr",
+      "city": "Riverside",
+      "zip": "92504",
+      "lon": -117.38553321105451,
+      "lat": 33.88688538884465,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "20225 Gernert Rd",
+      "city": "Riverside",
+      "zip": "92507",
+      "lon": -117.30831058551836,
+      "lat": 33.959596714423114,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "10475 Killarney Dr",
+      "city": "Riverside",
+      "zip": "92503",
+      "lon": -117.45769694638354,
+      "lat": 33.90077462798783,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6715 Ground Ivy Ct",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61057752106312,
+      "lat": 33.96579086819893,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6759 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61063866844954,
+      "lat": 33.96410590816494,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6747 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61063288452708,
+      "lat": 33.96430692512421,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6795 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61060243556004,
+      "lat": 33.96350343898053,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6725 Ground Ivy Ct",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61065266365627,
+      "lat": 33.96556974522557,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6735 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61068056912387,
+      "lat": 33.96449991793464,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6723 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61058547658442,
+      "lat": 33.96470190690674,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6783 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61060558236161,
+      "lat": 33.96370435886934,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6868 Hellman Ave",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61077331384021,
+      "lat": 33.96243726556428,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6745 Ground Ivy Ct",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.6105831393453,
+      "lat": 33.965237066158494,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6771 Woodrush Way",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61062670730449,
+      "lat": 33.963912525961135,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "6735 Ground Ivy Ct",
+      "city": "Eastvale",
+      "zip": "92880",
+      "lon": -117.61059289479552,
+      "lat": 33.96540367761528,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "24075 Thousand Palms Canyon Rd",
+      "city": "Desert Hot Springs",
+      "zip": "92241",
+      "lon": -116.30334809730137,
+      "lat": 33.871370296681036,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16073 Capella St",
+      "city": "Riverside",
+      "zip": "92504",
+      "lon": -117.38407307061242,
+      "lat": 33.88698893298167,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "16045 Wispering Spur Dr",
+      "city": "Riverside",
+      "zip": "92504",
+      "lon": -117.3888263582329,
+      "lat": 33.886807822244094,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "22095 Amelia Rd",
+      "city": "Perris",
+      "zip": "92570",
+      "lon": -117.27763558408482,
+      "lat": 33.8005648649972,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "30322 Live Oak Canyon Rd",
+      "city": "Redlands",
+      "zip": "92373",
+      "lon": -117.1321445284972,
+      "lat": 34.003878737682946,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    },
+    {
+      "label": "11510 Mindora Dr",
+      "city": "Moreno Valley",
+      "zip": "92557",
+      "lon": -117.28684509528193,
+      "lat": 33.953553339139475,
+      "reason": "Adopted 2022 and current 2026 map disagree"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "crossCountyReview": {
+      "imperialSource": "Agency-hosted Riverside_COE_3__2022_final_adopted",
+      "imperialClip": "Existing verified Imperial County jurisdiction footprint",
+      "imperialCdeOverlapPercent": 99.97116204706751,
+      "imperialSourceAddressCount": 59970,
+      "imperialAccepted": 19921,
+      "imperialExceptions": [
+        {
+          "id": "imperial-65385",
+          "label": "1019 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94685325997798,
+          "lat": 33.25010998041479,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62895",
+          "label": "1020 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94661291129425,
+          "lat": 33.2497845122687,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63098",
+          "label": "1021 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94705420964256,
+          "lat": 33.24999854770086,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61347",
+          "label": "1022 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9472737246566,
+          "lat": 33.25067298117841,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64429",
+          "label": "1022 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94680948801565,
+          "lat": 33.24966889265012,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65029",
+          "label": "1024 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94747099900266,
+          "lat": 33.25055641996425,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62840",
+          "label": "1024 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94701923779878,
+          "lat": 33.24954590114748,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61334",
+          "label": "1025 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94726996853524,
+          "lat": 33.24987396184282,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63399",
+          "label": "1025 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94751022379407,
+          "lat": 33.25099679664138,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64991",
+          "label": "1026 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94768701017709,
+          "lat": 33.25043172219467,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65208",
+          "label": "1026 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94722900154794,
+          "lat": 33.24942521853947,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61328",
+          "label": "1027 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94748765149087,
+          "lat": 33.24974890962,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65313",
+          "label": "1028 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94744013846409,
+          "lat": 33.249303565104405,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64430",
+          "label": "1029 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94770754220906,
+          "lat": 33.24962265233166,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63251",
+          "label": "1029 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94771105553103,
+          "lat": 33.25088629763409,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61873",
+          "label": "1030 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94791344553279,
+          "lat": 33.25030228492208,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62816",
+          "label": "1030 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94765590632485,
+          "lat": 33.24918132207082,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62203",
+          "label": "1031 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94792576823077,
+          "lat": 33.2495012660121,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63363",
+          "label": "1031 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94792872520546,
+          "lat": 33.250761286095305,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62241",
+          "label": "1032 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9478791927792,
+          "lat": 33.24904825690809,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62425",
+          "label": "1034 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94815376327087,
+          "lat": 33.25016606246279,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62378",
+          "label": "1034 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94808706768778,
+          "lat": 33.24888363814568,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65675",
+          "label": "1035 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9481410261574,
+          "lat": 33.249376220263244,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65112",
+          "label": "1035 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94815516800956,
+          "lat": 33.25063076457897,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65126",
+          "label": "1036 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94839408728534,
+          "lat": 33.25003434527279,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62857",
+          "label": "1036 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94827030629688,
+          "lat": 33.24869183193083,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63108",
+          "label": "1037 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9483429443282,
+          "lat": 33.24922782413446,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63928",
+          "label": "1037 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94839930527627,
+          "lat": 33.250496509399575,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61332",
+          "label": "1038 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94861901545181,
+          "lat": 33.24990164165266,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63474",
+          "label": "1039 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94852761489184,
+          "lat": 33.249061831767136,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63468",
+          "label": "1040 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94883552990909,
+          "lat": 33.249747907942,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62092",
+          "label": "1040 Idle Wild Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94843115428004,
+          "lat": 33.24848759720206,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62377",
+          "label": "1041 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94869124118128,
+          "lat": 33.24888009239137,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61871",
+          "label": "1041 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94865139554014,
+          "lat": 33.25036112971651,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64187",
+          "label": "1042 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94903734929235,
+          "lat": 33.249578505697635,
+          "district": "4"
+        },
+        {
+          "id": "imperial-19676",
+          "label": "1042 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9497967589855,
+          "lat": 33.25021259595367,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62644",
+          "label": "1043 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9488826910299,
+          "lat": 33.2502237721608,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65673",
+          "label": "1044 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94922196591159,
+          "lat": 33.249394611922746,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61869",
+          "label": "1044 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94956919033682,
+          "lat": 33.25038454926183,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65125",
+          "label": "1045 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94909798999576,
+          "lat": 33.25007627290567,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63111",
+          "label": "1046 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94938760558121,
+          "lat": 33.24919788149546,
+          "district": "4"
+        },
+        {
+          "id": "imperial-60098",
+          "label": "1047 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94882705049113,
+          "lat": 33.2486804914298,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61815",
+          "label": "1047 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94930017163949,
+          "lat": 33.249914893411066,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61789",
+          "label": "1049 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94948845585124,
+          "lat": 33.24974023417668,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62538",
+          "label": "1050 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94997565919707,
+          "lat": 33.250042659755294,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62202",
+          "label": "1051 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94965797377262,
+          "lat": 33.24955731217807,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61910",
+          "label": "1052 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94954357653835,
+          "lat": 33.248981788991664,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64588",
+          "label": "1054 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94975713975384,
+          "lat": 33.2486162253409,
+          "district": "4"
+        },
+        {
+          "id": "imperial-60504",
+          "label": "1054 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95014179379791,
+          "lat": 33.24986109227182,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64331",
+          "label": "1055 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9498127640823,
+          "lat": 33.24936726346629,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65195",
+          "label": "1056 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94987289555735,
+          "lat": 33.248426143394624,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65377",
+          "label": "1058 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94999364651045,
+          "lat": 33.2482312818583,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62623",
+          "label": "1058 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95030488882519,
+          "lat": 33.249668473383615,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62817",
+          "label": "1059 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9499762107381,
+          "lat": 33.24915839838423,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61876",
+          "label": "1061 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95027258937077,
+          "lat": 33.248762337996915,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62381",
+          "label": "1062 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95011488974954,
+          "lat": 33.24803634384549,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65205",
+          "label": "1062 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95047515614247,
+          "lat": 33.24946325250789,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64592",
+          "label": "1063 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95045012734711,
+          "lat": 33.248531448390466,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65269",
+          "label": "1064 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95022695876105,
+          "lat": 33.24784411475187,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64256",
+          "label": "1065 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95058915703032,
+          "lat": 33.24835000239574,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65382",
+          "label": "1067 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95072327385321,
+          "lat": 33.248173446855816,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64240",
+          "label": "1068 Air Park Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95037374868402,
+          "lat": 33.247661070107085,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62382",
+          "label": "1069 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95088499605819,
+          "lat": 33.248018280767276,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62596",
+          "label": "1071 La Guardia Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95091259949014,
+          "lat": 33.24780496889981,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61878",
+          "label": "1660 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95099836465462,
+          "lat": 33.24876786159657,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62376",
+          "label": "1664 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95120735365015,
+          "lat": 33.248922206007585,
+          "district": "4"
+        },
+        {
+          "id": "imperial-60025",
+          "label": "1665 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9507467934942,
+          "lat": 33.249032026879476,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63478",
+          "label": "1666 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95139375528944,
+          "lat": 33.249088122037,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63114",
+          "label": "1667 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95092048594009,
+          "lat": 33.24916382927208,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63109",
+          "label": "1670 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95157383334593,
+          "lat": 33.249264524499225,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65314",
+          "label": "1671 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95108648224716,
+          "lat": 33.24931359969304,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65207",
+          "label": "1674 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95174814693743,
+          "lat": 33.249464025731726,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65206",
+          "label": "1675 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95125536983389,
+          "lat": 33.24947699499759,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62624",
+          "label": "1678 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95190358894978,
+          "lat": 33.249670823799754,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64186",
+          "label": "1679 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9514111222825,
+          "lat": 33.249655034286896,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61790",
+          "label": "1680 Sky Liner Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95078116232249,
+          "lat": 33.249706076971016,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61318",
+          "label": "1680 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95205542140461,
+          "lat": 33.24987579971036,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64249",
+          "label": "1681 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95155892665025,
+          "lat": 33.24985133141444,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63099",
+          "label": "1683 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95171285989933,
+          "lat": 33.250056286643954,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63025",
+          "label": "1684 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95220631015556,
+          "lat": 33.25008078939341,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61319",
+          "label": "1686 Sky Liner Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95058149189751,
+          "lat": 33.249882507745916,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64245",
+          "label": "1689 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95186587137998,
+          "lat": 33.250260488356986,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65127",
+          "label": "1690 Sky Liner Pl",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95042139032164,
+          "lat": 33.25009011932133,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64244",
+          "label": "1690 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95235496552232,
+          "lat": 33.250282245235475,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64559",
+          "label": "1691 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95201647140054,
+          "lat": 33.250461141363175,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62427",
+          "label": "1692 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95107088407768,
+          "lat": 33.25014297798594,
+          "district": "4"
+        },
+        {
+          "id": "imperial-62645",
+          "label": "1694 Sky Liner Pl",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95017910080993,
+          "lat": 33.250299047866804,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64242",
+          "label": "1694 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95122799511381,
+          "lat": 33.250356502062274,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64992",
+          "label": "1694 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95250094547234,
+          "lat": 33.25048012651102,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64558",
+          "label": "1695 Sky Liner Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9508140977835,
+          "lat": 33.25042039819411,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65113",
+          "label": "1695 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9521648237248,
+          "lat": 33.25065867707025,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65111",
+          "label": "1696 Air Vista Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94909023390542,
+          "lat": 33.250660028405264,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65114",
+          "label": "1696 Sky Liner Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95017874792805,
+          "lat": 33.250583082283626,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63791",
+          "label": "1696 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.951371765933,
+          "lat": 33.25054660592546,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64076",
+          "label": "1696 Starlite Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95264480716367,
+          "lat": 33.25067689526302,
+          "district": "4"
+        },
+        {
+          "id": "imperial-65115",
+          "label": "1697 Air Vista Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.949758099512,
+          "lat": 33.25061352951632,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63255",
+          "label": "1697 Pensacola Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94875230847059,
+          "lat": 33.25084281860939,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64077",
+          "label": "1697 Sky Liner Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95098138595965,
+          "lat": 33.25066519410081,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63254",
+          "label": "1698 Air Vista Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.94923421570867,
+          "lat": 33.25085718012305,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64600",
+          "label": "1698 Sky Liner Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95039434703011,
+          "lat": 33.25082534113631,
+          "district": "4"
+        },
+        {
+          "id": "imperial-61345",
+          "label": "1698 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95151519313865,
+          "lat": 33.25073726783379,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64601",
+          "label": "1699 Air Vista Ave",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.9499138065917,
+          "lat": 33.25081798811487,
+          "district": "4"
+        },
+        {
+          "id": "imperial-64599",
+          "label": "1699 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95231456798972,
+          "lat": 33.25085386523977,
+          "district": "4"
+        },
+        {
+          "id": "imperial-63250",
+          "label": "1700 Sky Way Dr",
+          "city": "Salton City",
+          "zip": "92274",
+          "lon": -115.95165983786833,
+          "lat": 33.25092826161202,
+          "district": "4"
+        }
+      ],
+      "orangeFragmentSquareMeters": 760985.4463714955,
+      "orangeCurrentMapCoveragePercent": 0.4169672575817446,
+      "internalSourceReviewComplete": true,
+      "publicLaunchApproved": false,
+      "review": "Current Riverside county portion retained from the agency published map. Supplemental Imperial and Orange portions come from official election polygons; independent exterior comparison and address tests recorded. Ambiguous addresses are withheld; agency review remains a public launch requirement."
+    },
+    "currentMap": "https://rcoeossland.maps.arcgis.com/apps/instant/basic/index.html?appid=d426274150fc4de5ade1645442ea66d2",
+    "adoptedMap": "https://services3.arcgis.com/LMon92jIKOMsU0TS/ArcGIS/rest/services/Riverside_COE_3__2022_final_adopted/FeatureServer/0",
+    "ocFragment": "OC Board_of_Education.zip: Riverside County Office of Education Trustee Area 7",
+    "oldCurrentAddressComparison": {
+      "same": 943456,
+      "old-only": 3456,
+      "district-mismatch": 73,
+      "new-only": 17
+    },
+    "CAOfficial": false
+  },
+  "assets": [
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "logo",
+      "source": "https://www.rcoe.us/media/bs1j1y1e/rcoe2020_colorlogo_horizontalwithname.png",
+      "path": "/branding/agencies/riverside-county-board-of-education.webp",
+      "width": 5726,
+      "height": 1187
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "michael-martinez-scott",
+      "source": "https://www.rcoe.us/media/em0bnlup/dr-michael-martinez-scott.png",
+      "path": "/portraits/riverside-county-board-of-education/michael-martinez-scott.webp",
+      "width": 240,
+      "height": 300
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "ben-johnson",
+      "source": "https://www.rcoe.us/media/ubcnovuj/ben-johnson.png",
+      "path": "/portraits/riverside-county-board-of-education/ben-johnson.webp",
+      "width": 240,
+      "height": 300
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "jamie-azpeitia-sachs",
+      "source": "https://www.rcoe.us/media/kvuhuc30/jaime-azpeitia-sachs.png",
+      "path": "/portraits/riverside-county-board-of-education/jamie-azpeitia-sachs.webp",
+      "width": 240,
+      "height": 300
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "bruce-dennis",
+      "source": "https://www.rcoe.us/media/fszbd1fi/bruce-dennis.png",
+      "path": "/portraits/riverside-county-board-of-education/bruce-dennis.webp",
+      "width": 240,
+      "height": 300
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "ray-curtis",
+      "source": "https://www.rcoe.us/media/zzkba22q/ray-coach-curtis.png",
+      "path": "/portraits/riverside-county-board-of-education/ray-curtis.webp",
+      "width": 240,
+      "height": 300
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "elizabeth-romero",
+      "source": "https://www.rcoe.us/media/rlocifdf/elizabeth-romero.png",
+      "path": "/portraits/riverside-county-board-of-education/elizabeth-romero.webp",
+      "width": 240,
+      "height": 300
+    },
+    {
+      "agency": "riverside-county-board-of-education",
+      "id": "jennifer-mejares-pham",
+      "source": "https://www.rcoe.us/media/bfxftctl/jennifer-mejares-pham.png",
+      "path": "/portraits/riverside-county-board-of-education/jennifer-mejares-pham.webp",
+      "width": 240,
+      "height": 300
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency review required before public launch, including the cross-county map and withheld addresses. Area 6 includes the adopted Imperial County portion; Area 7 includes the Orange County Registrar election fragment. No CA Official badge applies to a county education board.",
+    "The current agency map and older adopted plan disagree at a small number of address points; those points are withheld, as are 104 Imperial County source addresses beyond the independent school exterior. Confirm those exceptions with agency GIS before public launch.",
+    "Confirm preferred layout, short biographies, contact information and term years. The agency roster still shows old 2026 end years for Johnson and Romero; the July 2026 oaths and four-year renewals are documented in the August 14 Riverside Record report."
+  ],
+  "portraitCredit": "Seven trustee portraits and logo from the official Riverside County Office of Education website."
+}

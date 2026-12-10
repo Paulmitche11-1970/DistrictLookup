@@ -4276,5 +4276,28 @@
     "previewDirectory": "/design-previews/lompoc-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "riverside-county-board-of-education",
+    "name": "Riverside County Board of Education",
+    "shortName": "Riverside County Board of Education",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/riverside-county-board-of-education",
+    "bounds": [
+      -117.686547182962,
+      33.2373288876812,
+      -114.424799069014,
+      34.0900098224094
+    ],
+    "logo": "/branding/agencies/riverside-county-board-of-education.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Bella Aliza",
+    "addressNote": "Search addresses within Riverside County Board of Education boundaries.",
+    "previewDirectory": "/design-previews/riverside-county-board-of-education",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

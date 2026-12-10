@@ -1986,5 +1986,16 @@
     "logo": "/branding/agencies/lompoc-unified-school-district.webp",
     "logoSource": "https://files.smartsites.parentsquare.com/7555/_variants/contain-1440w/header_logo_img_jjoocf.jpeg",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "riverside-county-board-of-education",
+    "name": "Riverside County Board of Education",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.rcoe.us/",
+    "logo": "/branding/agencies/riverside-county-board-of-education.webp",
+    "logoSource": "https://www.rcoe.us/media/bs1j1y1e/rcoe2020_colorlogo_horizontalwithname.png",
+    "logoNote": "Official agency logo"
   }
 ]
