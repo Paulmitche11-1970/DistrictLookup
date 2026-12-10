@@ -1,0 +1,468 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.sbunified.org/board/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 3, 2026 county results confirm Jacqueline Inda Karlsen (Area 1, 6,844 votes) and Valerie Amparan (Area 4, 3,442 votes). Three continuing trustees have 2028 terms. January 2027 target; outgoing Escobedo and Munoz are replaced. Annual officer selection is scheduled December 15; use Board Member until confirmed. Student trustee is not a geographically elected seat and is not assigned an election district.",
+  "profileSources": [
+    {
+      "name": "Jacqueline “Inda” Karlsen",
+      "url": "https://www.sbcassessor.com/sampleballotandpollplacelookup/ballots/bt000025.pdf"
+    },
+    {
+      "name": "Dr. Sunita Beall",
+      "url": "https://www.sbunified.org/board/board-members"
+    },
+    {
+      "name": "William Banning",
+      "url": "https://www.sbunified.org/board/board-members"
+    },
+    {
+      "name": "Valerie Amparan",
+      "url": "https://www.valforsb.org/aboutme"
+    },
+    {
+      "name": "Celeste Kafri",
+      "url": "https://www.sbunified.org/board/board-members"
+    }
+  ],
+  "contactSource": "https://www.sbunified.org/about/contact-us",
+  "supplementalRosterSources": [
+    "https://www.sbunified.org/board/board-members",
+    "https://www.sbunified.org/board/trustee-map",
+    "https://www.sbcvote.com/Elections/results/2026nov03/results-1.htm",
+    "https://www.sbunified.org/board/board-governance-calendar"
+  ],
+  "electionSource": "https://www.sbcvote.com/Elections/results/2026nov03/results-1.htm",
+  "selectedBoundarySource": "Agency-linked adopted 2022 trustee-area Google My Maps KML",
+  "agencyComparisonSource": "https://www.google.com/maps/d/viewer?mid=1W9H2By0NL3kkRwyABxmzWNVv6mVCKxA",
+  "boundaryPage": "https://www.sbunified.org/board/trustee-map",
+  "boundaryReview": "Five valid polygons from the currently linked agency adopted trustee map, retained without reshaping. Full footprint checked against the state exterior; 97.1585% overlap, so no CA Official badge. Native source overlaps total less than 18 square meters and contain no county address points. Seven source address points beyond the state exterior and five state-only source points are recorded for agency review. Accepted addresses lie in exactly one trustee area; conflicting duplicate locations withheld.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "a": "2",
+        "b": "5",
+        "squareMeters": 15.64853540853958
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 1.9425902799229062
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "method": "Agency-linked adopted trustee KML retained without reshaping. Native overlaps total less than 18 square meters and contain no source address points."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0",
+    "sourceCount": 73407,
+    "acceptedCount": 48033,
+    "byDistrict": {
+      "4": 3539,
+      "2": 13150,
+      "3": 11356,
+      "1": 8958,
+      "5": 11030
+    },
+    "exclusions": {
+      "outsideCdeBeyond5m": 7,
+      "deduplicated": 21498,
+      "distantOrCrossDistrictDuplicate": 3220
+    },
+    "sha256": "f6f75689e3f72e88e61009230a9959edf3375bb5b69b6184b1c3fd80ae4c1914",
+    "samples": [
+      {
+        "id": "sb-1518735",
+        "label": "1 Garden St",
+        "city": "Santa Barbara",
+        "zip": "93101",
+        "lon": -119.68720218062774,
+        "lat": 34.414314514142546,
+        "district": "1"
+      },
+      {
+        "id": "sb-1521089",
+        "label": "1 Cedar Ln",
+        "city": "Santa Barbara",
+        "zip": "93108",
+        "lon": -119.66938570637134,
+        "lat": 34.432200398965975,
+        "district": "2"
+      },
+      {
+        "id": "sb-1488016",
+        "label": "1 Fellowship Cir",
+        "city": "Santa Barbara",
+        "zip": "93109",
+        "lon": -119.72519612841741,
+        "lat": 34.409454766890015,
+        "district": "3"
+      },
+      {
+        "id": "sb-1583416",
+        "label": "1 Adams Rd",
+        "city": "Santa Barbara",
+        "zip": "93117",
+        "lon": -119.84847152083444,
+        "lat": 34.43093409342042,
+        "district": "4"
+      },
+      {
+        "id": "sb-1549747",
+        "label": "1 N Los Carneros Rd",
+        "city": "Goleta",
+        "zip": "93117",
+        "lon": -119.85314043182963,
+        "lat": 34.43731339392814,
+        "district": "5"
+      }
+    ],
+    "stateExteriorReview": {
+      "source": "Current agency-linked Google My Maps adopted trustee areas",
+      "url": "https://www.sbunified.org/board/trustee-map",
+      "mapUrl": "https://www.google.com/maps/d/viewer?mid=1W9H2By0NL3kkRwyABxmzWNVv6mVCKxA",
+      "valid": true,
+      "districtCount": 5,
+      "overlaps": [
+        {
+          "a": "2",
+          "b": "5",
+          "squareMeters": 15.64853540853958
+        },
+        {
+          "a": "3",
+          "b": "4",
+          "squareMeters": 1.9425902799229062
+        }
+      ],
+      "stateMatches": [
+        {
+          "Year": "2025-26",
+          "FedID": "0601414",
+          "CDCode": "4276786",
+          "CDSCode": "42767860000000",
+          "CountyName": "Santa Barbara",
+          "DistrictNa": "Santa Barbara Unified",
+          "DistrictTy": "Unified",
+          "GradeLow": "PK",
+          "GradeHigh": "12",
+          "GradeLowCe": "KG",
+          "GradeHighC": "12",
+          "AssistStat": "Differentiated, Year 2",
+          "UpdateNote": "",
+          "EnrollTota": 13065,
+          "EnrollChar": 1351,
+          "EnrollNonC": 11714,
+          "AAcount": 77,
+          "AApct": 0.6,
+          "AIcount": 21,
+          "AIpct": 0.2,
+          "AScount": 295,
+          "ASpct": 2.3,
+          "FIcount": 48,
+          "FIpct": 0.4,
+          "HIcount": 7608,
+          "HIpct": 58.2,
+          "PIcount": 9,
+          "PIpct": 0.1,
+          "WHcount": 4124,
+          "WHpct": 31.6,
+          "MRcount": 547,
+          "MRpct": 4.2,
+          "NRcount": 336,
+          "NRpct": 2.6,
+          "ELcount": 1605,
+          "ELpct": 12.3,
+          "FOScount": 21,
+          "FOSpct": 0.2,
+          "HOMcount": 242,
+          "HOMpct": 1.9,
+          "MIGcount": 1,
+          "MIGpct": 0.0,
+          "SWDcount": 1872,
+          "SWDpct": 14.3,
+          "SEDcount": 7535,
+          "SEDpct": 57.7,
+          "DistrctAre": 135.922924324,
+          "LocaleCode": "13",
+          "LocaleDesc": "13 - City, Small"
+        }
+      ],
+      "stateOverlapPercent": 97.15851300465961,
+      "maxBoundarySeparationMeters": 2065.025289241441,
+      "bounds": [
+        -120.022991,
+        34.394724,
+        -119.590168,
+        34.525245
+      ],
+      "addressesOutsideStateBeyond5m": 7,
+      "sourceAddressesInsideStateOutsideElectionMap": 5,
+      "CAOfficial": false
+    },
+    "method": "County public address points within exactly one adopted trustee area. Points more than 5m beyond the independent CDE exterior are withheld; duplicate address conflicts excluded. No voter or owner records. No county-edge clipping."
+  },
+  "addressDisagreements": {
+    "outsideState": [
+      {
+        "id": "sb-1472176",
+        "label": "11560 Calle Real",
+        "city": "El Capitan",
+        "zip": "93117",
+        "lon": -120.02086520859963,
+        "lat": 34.47289914656868,
+        "district": "5"
+      },
+      {
+        "id": "sb-1483586",
+        "label": "11560 Calle Real",
+        "city": "El Capitan",
+        "zip": "93117",
+        "lon": -120.02086251782464,
+        "lat": 34.47302563726936,
+        "district": "5"
+      },
+      {
+        "id": "sb-1519955",
+        "label": "121 Harbor Wy",
+        "city": "Santa Barbara",
+        "zip": "93109",
+        "lon": -119.69236670577348,
+        "lat": 34.40468918486303,
+        "district": "1"
+      },
+      {
+        "id": "sb-1534066",
+        "label": "4800 E Camino Cielo",
+        "city": "Los Padres National Forest",
+        "zip": "93105",
+        "lon": -119.79322348374764,
+        "lat": 34.52307723578867,
+        "district": "5"
+      },
+      {
+        "id": "sb-1572800",
+        "label": "240 Stearns Wharf",
+        "city": "Santa Barbara",
+        "zip": "93101",
+        "lon": -119.68495665175938,
+        "lat": 34.40813752175643,
+        "district": "1"
+      },
+      {
+        "id": "sb-1456413",
+        "label": "123 Harbor Wy",
+        "city": "Santa Barbara",
+        "zip": "93109",
+        "lon": -119.69279144070649,
+        "lat": 34.40427745818833,
+        "district": "1"
+      },
+      {
+        "id": "sb-1596697",
+        "label": "362 Slough Rd",
+        "city": "Isv",
+        "zip": "93117",
+        "lon": -119.87865650766301,
+        "lat": 34.40747341179278,
+        "district": "4"
+      }
+    ],
+    "stateOnly": [
+      {
+        "id": "sb-1490594",
+        "label": "11560 Calle Real",
+        "city": "El Capitan",
+        "zip": "93117",
+        "lon": -120.01993887568138,
+        "lat": 34.47758111830214
+      },
+      {
+        "id": "sb-1504299",
+        "label": "11560 Calle Real",
+        "city": "El Capitan",
+        "zip": "93117",
+        "lon": -120.021333799684,
+        "lat": 34.471791507455855
+      },
+      {
+        "id": "sb-1451717",
+        "label": "11560 Calle Real",
+        "city": "El Capitan",
+        "zip": "93117",
+        "lon": -120.0213732072233,
+        "lat": 34.47149024466547
+      },
+      {
+        "id": "sb-1442686",
+        "label": "239 Ortega Ridge Rd",
+        "city": "Montecito",
+        "zip": "93108",
+        "lon": -119.60701872012349,
+        "lat": 34.42539566839293
+      },
+      {
+        "id": "sb-1567942",
+        "label": "11560 Calle Real",
+        "city": "El Capitan",
+        "zip": "93117",
+        "lon": -120.02035535479422,
+        "lat": 34.47717337784396
+      }
+    ]
+  },
+  "boundaryComparison": {
+    "source": "Current agency-linked Google My Maps adopted trustee areas",
+    "url": "https://www.sbunified.org/board/trustee-map",
+    "mapUrl": "https://www.google.com/maps/d/viewer?mid=1W9H2By0NL3kkRwyABxmzWNVv6mVCKxA",
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "a": "2",
+        "b": "5",
+        "squareMeters": 15.64853540853958
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 1.9425902799229062
+      }
+    ],
+    "stateMatches": [
+      {
+        "Year": "2025-26",
+        "FedID": "0601414",
+        "CDCode": "4276786",
+        "CDSCode": "42767860000000",
+        "CountyName": "Santa Barbara",
+        "DistrictNa": "Santa Barbara Unified",
+        "DistrictTy": "Unified",
+        "GradeLow": "PK",
+        "GradeHigh": "12",
+        "GradeLowCe": "KG",
+        "GradeHighC": "12",
+        "AssistStat": "Differentiated, Year 2",
+        "UpdateNote": "",
+        "EnrollTota": 13065,
+        "EnrollChar": 1351,
+        "EnrollNonC": 11714,
+        "AAcount": 77,
+        "AApct": 0.6,
+        "AIcount": 21,
+        "AIpct": 0.2,
+        "AScount": 295,
+        "ASpct": 2.3,
+        "FIcount": 48,
+        "FIpct": 0.4,
+        "HIcount": 7608,
+        "HIpct": 58.2,
+        "PIcount": 9,
+        "PIpct": 0.1,
+        "WHcount": 4124,
+        "WHpct": 31.6,
+        "MRcount": 547,
+        "MRpct": 4.2,
+        "NRcount": 336,
+        "NRpct": 2.6,
+        "ELcount": 1605,
+        "ELpct": 12.3,
+        "FOScount": 21,
+        "FOSpct": 0.2,
+        "HOMcount": 242,
+        "HOMpct": 1.9,
+        "MIGcount": 1,
+        "MIGpct": 0.0,
+        "SWDcount": 1872,
+        "SWDpct": 14.3,
+        "SEDcount": 7535,
+        "SEDpct": 57.7,
+        "DistrctAre": 135.922924324,
+        "LocaleCode": "13",
+        "LocaleDesc": "13 - City, Small"
+      }
+    ],
+    "stateOverlapPercent": 97.15851300465961,
+    "maxBoundarySeparationMeters": 2065.025289241441,
+    "bounds": [
+      -120.022991,
+      34.394724,
+      -119.590168,
+      34.525245
+    ],
+    "addressesOutsideStateBeyond5m": 7,
+    "sourceAddressesInsideStateOutsideElectionMap": 5,
+    "CAOfficial": false
+  },
+  "assets": [
+    {
+      "agency": "santa-barbara-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/santa-barbara-unified-school-district.webp",
+      "source": "https://www.sbunified.org/",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1690829091/sbunifiedorg/bqd8wdbp6fanjmltydkv/OnlyLogoBlue.png",
+      "width": 800,
+      "height": 799,
+      "interim": false
+    },
+    {
+      "agency": "santa-barbara-unified-school-district",
+      "id": "william-banning",
+      "path": "/portraits/santa-barbara-unified-school-district/william-banning.webp",
+      "source": "https://www.sbunified.org/board/board-members",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1674695988/sbunifiedorg/bniqzu07ztory29cfz8i/Williamcropped.jpg",
+      "width": 800,
+      "height": 1067,
+      "interim": false
+    },
+    {
+      "agency": "santa-barbara-unified-school-district",
+      "id": "sunita-beall",
+      "path": "/portraits/santa-barbara-unified-school-district/sunita-beall.webp",
+      "source": "https://www.sbunified.org/board/board-members",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1705624953/sbunifiedorg/slzaek39zxsjtq7aj1ra/SanitaBeall1.jpg",
+      "width": 800,
+      "height": 1200,
+      "interim": false
+    },
+    {
+      "agency": "santa-barbara-unified-school-district",
+      "id": "celeste-kafri",
+      "path": "/portraits/santa-barbara-unified-school-district/celeste-kafri.webp",
+      "source": "https://www.sbunified.org/board/board-members",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1737073216/sbunifiedorg/tsekvodzd1jy6wqhm9is/NewBoard2024-1.jpg",
+      "width": 800,
+      "height": 989,
+      "interim": false
+    },
+    {
+      "agency": "santa-barbara-unified-school-district",
+      "id": "jacqueline-inda-karlsen",
+      "path": "/portraits/santa-barbara-unified-school-district/jacqueline-inda-karlsen.webp",
+      "source": "https://ballotpedia.org/Jacqueline_Karlsen_(Santa_Barbara_Unified_School_District_school_board_Trustee_Area_1,_California,_candidate_2026)",
+      "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/pedia-picture_20260916_225130_55702_1.jpeg",
+      "width": 200,
+      "height": 300,
+      "interim": true
+    },
+    {
+      "agency": "santa-barbara-unified-school-district",
+      "id": "valerie-amparan",
+      "path": "/portraits/santa-barbara-unified-school-district/valerie-amparan.webp",
+      "source": "https://www.valforsb.org/",
+      "imageUrl": "https://static.wixstatic.com/media/f059c9_d36a3d9301e742619ca83ec1604496f9~mv2.jpg",
+      "width": 2667,
+      "height": 4000,
+      "interim": true
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm December 15 organizational officer titles and obtain agency approval before public launch. All five officials currently use Board Member titles so outgoing annual leadership roles are not carried into the January preview.",
+    "Obtain official district email addresses for incoming trustees Jacqueline “Inda” Karlsen and Valerie Amparan. Their direct email fields are blank; verified board-office contact details remain available. Confirm the two interim portraits supplied through the candidate profile/campaign site.",
+    "Review seven source address points beyond the CDE exterior and five CDE-only source points at coastal/rural edges. Ambiguous records and distant duplicate address locations are withheld. The agency-linked adopted trustee geometry remains intact; no CA Official badge."
+  ],
+  "portraitCredit": "Three portraits and agency logo from the official district website. Jacqueline Karlsen uses her candidate-supplied Ballotpedia profile portrait; Valerie Amparan uses her campaign-site portrait. Source URLs and interim status are recorded for agency approval."
+}

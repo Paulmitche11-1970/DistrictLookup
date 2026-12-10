@@ -1,0 +1,28 @@
+{
+  "slug": "santa-barbara-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 48033,
+  "pending": [
+    "Confirm December 15 organizational officer titles and obtain agency approval before public launch. All five officials currently use Board Member titles so outgoing annual leadership roles are not carried into the January preview.",
+    "Obtain official district email addresses for incoming trustees Jacqueline “Inda” Karlsen and Valerie Amparan. Their direct email fields are blank; verified board-office contact details remain available. Confirm the two interim portraits supplied through the candidate profile/campaign site.",
+    "Review seven source address points beyond the CDE exterior and five CDE-only source points at coastal/rural edges. Ambiguous records and distant duplicate address locations are withheld. The agency-linked adopted trustee geometry remains intact; no CA Official badge."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

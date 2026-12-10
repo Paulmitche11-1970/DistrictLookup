@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 188,
+      "Preview verified — incoming roster": 189,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -5205,6 +5205,21 @@
       "url": "https://wheresmydistrict.com/preview/exeter",
       "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/40a79cc598cc496899e55fc7215751e1/data?f=json",
       "issues": "Obtain Alexander Workman portrait, biography and official council email; labeled Photo needed avatar and City Clerk contact supplied. City detailed biography page still lists outgoing Jacob Johnson and old officer titles. This preview uses the updated main council page and December 8 election report; agency should approve copy before public launch. Adopted NDC map has thin sub-street-width overlap strips from its whole-meter coordinates; no source county address points fall in them. Geometry is retained unchanged and all accepted addresses resolve to exactly one district.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "santa-barbara-unified-school-district",
+      "name": "Santa Barbara Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "santa-barbara-unified-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/santa-barbara-unified-school-district",
+      "selectedSource": "Agency-linked adopted 2022 trustee-area Google My Maps KML",
+      "issues": "Confirm December 15 organizational officer titles and obtain agency approval before public launch. All five officials currently use Board Member titles so outgoing annual leadership roles are not carried into the January preview. Obtain official district email addresses for incoming trustees Jacqueline “Inda” Karlsen and Valerie Amparan. Their direct email fields are blank; verified board-office contact details remain available. Confirm the two interim portraits supplied through the candidate profile/campaign site. Review seven source address points beyond the CDE exterior and five CDE-only source points at coastal/rural edges. Ambiguous records and distant duplicate address locations are withheld. The agency-linked adopted trustee geometry remains intact; no CA Official badge.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

@@ -1997,5 +1997,16 @@
     "logo": "/branding/agencies/riverside-county-board-of-education.webp",
     "logoSource": "https://www.rcoe.us/media/bs1j1y1e/rcoe2020_colorlogo_horizontalwithname.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "santa-barbara-unified-school-district",
+    "name": "Santa Barbara Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.sbunified.org/",
+    "logo": "/branding/agencies/santa-barbara-unified-school-district.webp",
+    "logoSource": "https://www.sbunified.org/",
+    "logoNote": "Official agency logo"
   }
 ]

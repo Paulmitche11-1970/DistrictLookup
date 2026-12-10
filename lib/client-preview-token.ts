@@ -195,6 +195,7 @@ const prefixes: Record<string, string> = {
   'camrosa-water': 'CAMROSA',
   'lompoc-unified-school-district': 'LUSD',
   'riverside-county-board-of-education': 'RCOE',
+  'santa-barbara-unified-school-district': 'SBUSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

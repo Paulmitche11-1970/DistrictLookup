@@ -4299,5 +4299,28 @@
     "previewDirectory": "/design-previews/riverside-county-board-of-education",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "santa-barbara-unified-school-district",
+    "name": "Santa Barbara Unified School District",
+    "shortName": "Santa Barbara Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/santa-barbara-unified-school-district",
+    "bounds": [
+      -120.03299100000001,
+      34.384724,
+      -119.580168,
+      34.535244999999996
+    ],
+    "logo": "/branding/agencies/santa-barbara-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Garden St",
+    "addressNote": "Search addresses within Santa Barbara Unified boundaries.",
+    "previewDirectory": "/design-previews/santa-barbara-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

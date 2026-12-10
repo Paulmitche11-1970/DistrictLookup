@@ -758,5 +758,9 @@
   "riverside-county-board-of-education": {
     "ratio": 0.8,
     "imageCount": 7
+  },
+  "santa-barbara-unified-school-district": {
+    "ratio": 0.66674,
+    "imageCount": 5
   }
 }
