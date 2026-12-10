@@ -1876,5 +1876,16 @@
     "logo": "/branding/agencies/dinuba-unified-school-district.webp",
     "logoSource": "https://resources.finalsite.net/images/v1684313053/dinubak12caus/smkrczkuwj7qed7idweg/Dinuba_Unified_Logo_1_200x200.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "dinuba",
+    "name": "City of Dinuba",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.dinuba.org/",
+    "logo": "/branding/agencies/dinuba.webp",
+    "logoSource": "https://www.dinuba.org/images/logo.png",
+    "logoNote": "Official agency logo"
   }
 ]

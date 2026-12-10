@@ -7405,21 +7405,30 @@
       "id": "dinuba",
       "name": "City of Dinuba",
       "category": "Cities",
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
-      "currentAdoptionVerified": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "currentAdoptionVerified": true,
       "checkedAt": "2026-12-10",
       "sourceUrl": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
       "warnings": [
-        "Current city election layer has a 21.55 m² District 1/2 overlap. Preserve the source and obtain a clean adopted vector or agency explanation before import. November county certified results confirm incoming Reynosa (2), Prado (3), Rico (4); continuing Nerio-Guerrero (1), Launer (5). Do not reuse obsolete representative attributes in the map."
+        "Confirm rotating Mayor and Vice Mayor assignments and obtain agency approval before public launch. Current officer titles are not projected into the incoming roster.",
+        "Incoming Laura Rico portrait and official email needed. Four city-source portraits included; labeled generic placeholder used for Laura. Biographies can be supplied through the editor.",
+        "Current city-owned GIS matched to the city-published adopted Map 3. Original geometry preserved, including narrow source overlaps totaling 21.64 square meters with zero county address points in overlaps. All 7,289 accepted address points lie inside exactly one district. Conflicting duplicate records excluded."
       ],
       "nextSteps": [
-        "Resolve the documented map differences before building a client-ready preview."
+        "Confirm rotating Mayor and Vice Mayor assignments and obtain agency approval before public launch. Current officer titles are not projected into the incoming roster.",
+        "Incoming Laura Rico portrait and official email needed. Four city-source portraits included; labeled generic placeholder used for Laura. Biographies can be supplied through the editor.",
+        "Current city-owned GIS matched to the city-published adopted Map 3. Original geometry preserved, including narrow source overlaps totaling 21.64 square meters with zero county address points in overlaps. All 7,289 accepted address points lie inside exactly one district. Conflicting duplicate records excluded."
       ],
       "reviewSources": [
         "https://www.dinuba.org/government/redistricting-process",
         "https://www.dinuba.org/images/2022/Dinuba-Council-Map-2022.pdf"
-      ]
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/dinuba",
+      "selectedBoundarySource": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "conejo-recreation",

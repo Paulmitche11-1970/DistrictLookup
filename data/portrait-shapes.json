@@ -714,5 +714,9 @@
   "dinuba-unified-school-district": {
     "ratio": 0.66611,
     "imageCount": 3
+  },
+  "dinuba": {
+    "ratio": 1,
+    "imageCount": 4
   }
 }

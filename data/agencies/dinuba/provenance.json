@@ -1,0 +1,221 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.dinuba.org/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster. Final November 30 Tulare County results confirm Reynosa 2, Prado 3 and incoming Laura Rico 4. Nerio-Guerrero 1 and Launer 5 continue through 2028; Launer was appointed in lieu to the four-year term in September 2024. City current pages retain outgoing Kuldip Thusu 4 and a stale 2024 end date for Launer. Rotating Mayor/Vice Mayor titles require the next reorganization decision.",
+  "profileSources": [
+    {
+      "name": "Rachel Nerio-Guerrero",
+      "url": "https://www.dinuba.org/government/city-council/613-rachel-nerio-guerrero"
+    },
+    {
+      "name": "Maribel Reynosa",
+      "url": "https://www.dinuba.org/maribel-reynosa"
+    },
+    {
+      "name": "Benjamin Prado",
+      "url": "https://www.dinuba.org/benjamin-prado"
+    },
+    {
+      "name": "Laura Rico",
+      "url": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report"
+    },
+    {
+      "name": "Linda Launer",
+      "url": "https://www.dinuba.org/linda-launer"
+    }
+  ],
+  "contactSource": "https://www.dinuba.org/government/city-council/city-clerk",
+  "supplementalRosterSources": [
+    "https://dinuba.novusagenda.com/agendapublic/DisplayAgendaPDF.ashx?MinutesMeetingID=369",
+    "https://www.dinuba.org/government/city-council/613-rachel-nerio-guerrero",
+    "https://www.dinuba.org/linda-launer"
+  ],
+  "electionSource": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+  "selectedBoundarySource": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://www.dinuba.org/images/2022/Dinuba-Council-Map-2022.pdf",
+  "boundaryPage": "https://www.dinuba.org/government/redistricting-process",
+  "boundaryReview": "Selected current city-owned Council Districts feature layer, which powers the city-linked Council District Map application. District arrangement and street divisions match the adopted March 22, 2022 Map 3. Five valid polygons preserved without reshaping. Source overlap slivers total 21.64 square meters; none of 171,064 county address points intersects overlapping districts. Every accepted address is in exactly one council district.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 21.508057399742356
+      },
+      {
+        "districts": [
+          "1",
+          "3"
+        ],
+        "squareMeters": 0.013857014751036656
+      },
+      {
+        "districts": [
+          "2",
+          "3"
+        ],
+        "squareMeters": 0.014586845737727606
+      },
+      {
+        "districts": [
+          "2",
+          "4"
+        ],
+        "squareMeters": 0.013303674642770602
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 0.06730309060455929
+      },
+      {
+        "districts": [
+          "4",
+          "5"
+        ],
+        "squareMeters": 0.019861795700782923
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "sourceAddressPointsChecked": 171064,
+    "method": "Source geometry preserved unchanged. Total 21.68 square meters of narrow source overlap slivers; zero county address points intersect overlapping districts."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 7289,
+    "source": {
+      "url": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Site_Structure_Address_Points/FeatureServer/0",
+      "sourceRecords": 171064
+    },
+    "byDistrict": {
+      "2": 1451,
+      "3": 1466,
+      "4": 1425,
+      "5": 1765,
+      "1": 1182
+    },
+    "exclusions": {
+      "deduplicated": 28
+    },
+    "sha256": "7b67db38642bed341a9cb22424798cd26090b56fa8bdffb24b2146f16d5c896f",
+    "samples": [
+      {
+        "label": "1001 E Kamm Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3850882,
+        "lat": 36.5313991,
+        "district": "1",
+        "id": "f0801fb8082e6613a7b6"
+      },
+      {
+        "label": "100 N L St",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3901981,
+        "lat": 36.5411089,
+        "district": "2",
+        "id": "b27ed8cee1827b906ee5"
+      },
+      {
+        "label": "100 S Palm Dr",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3786359,
+        "lat": 36.5445415,
+        "district": "3",
+        "id": "a09e02035004b986d027"
+      },
+      {
+        "label": "1000 Bellis Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.4055412,
+        "lat": 36.5534285,
+        "district": "4",
+        "id": "698e9628eeb9141b9ffc"
+      },
+      {
+        "label": "1000 Heather Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.4022321,
+        "lat": 36.5545158,
+        "district": "5",
+        "id": "5dcd8cfaa3fb5f5921ce"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "selectedSource": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+    "comparisonSource": "https://www.dinuba.org/images/2022/Dinuba-Council-Map-2022.pdf",
+    "checkedAt": "2026-12-10",
+    "adoptedAt": "2022-03-22",
+    "method": "Current city-linked Council District Map application uses the selected city-owned GIS. District numbers, street divisions and overall layout matched to Map 3 adopted March 22, 2022. No geometry changes. Independent county digital comparison not claimed."
+  },
+  "assets": [
+    {
+      "agency": "dinuba",
+      "id": "logo",
+      "path": "/branding/agencies/dinuba.webp",
+      "source": "https://www.dinuba.org/images/logo.png",
+      "sourceSize": [
+        215,
+        77
+      ]
+    },
+    {
+      "agency": "dinuba",
+      "id": "rachel-nerio-guerrero",
+      "path": "/portraits/dinuba/rachel-nerio-guerrero.webp",
+      "source": "https://www.dinuba.org/images/council/Rachel-Nerio-Guerrero-intro.jpg",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "dinuba",
+      "id": "maribel-reynosa",
+      "path": "/portraits/dinuba/maribel-reynosa.webp",
+      "source": "https://www.dinuba.org/images/council/mreynosa-intro.jpg",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "dinuba",
+      "id": "benjamin-prado",
+      "path": "/portraits/dinuba/benjamin-prado.webp",
+      "source": "https://www.dinuba.org/images/council/benny-prado-intro.jpg",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "dinuba",
+      "id": "linda-launer",
+      "path": "/portraits/dinuba/linda-launer.webp",
+      "source": "https://www.dinuba.org/images/council/llauner-intro.jpg",
+      "sourceSize": [
+        400,
+        400
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm rotating Mayor and Vice Mayor assignments and obtain agency approval before public launch. Current officer titles are not projected into the incoming roster.",
+    "Incoming Laura Rico portrait and official email needed. Four city-source portraits included; labeled generic placeholder used for Laura. Biographies can be supplied through the editor.",
+    "Current city-owned GIS matched to the city-published adopted Map 3. Original geometry preserved, including narrow source overlaps totaling 21.64 square meters with zero county address points in overlaps. All 7,289 accepted address points lie inside exactly one district. Conflicting duplicate records excluded."
+  ],
+  "portraitCredit": "Four continuing councilmember portraits and city logo from official City of Dinuba pages. Incoming Laura Rico uses a labeled generic photo placeholder pending an approved portrait."
+}

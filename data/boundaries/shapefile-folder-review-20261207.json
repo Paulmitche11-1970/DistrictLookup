@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 177,
+      "Preview verified — incoming roster": 178,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -34,7 +34,7 @@
       "Hold — conflicting published trustee map": 1,
       "Hold — overlapping adopted source geometry": 1,
       "Confirmed boundaries — roster/address preparation": 1,
-      "Hold — boundary reconciliation": 5,
+      "Hold — boundary reconciliation": 4,
       "Hold — incoming appointment confirmation": 1,
       "Hold — boundary review": 1,
       "Hold — conflicting election jurisdiction and service-area footprints": 1,
@@ -4843,13 +4843,15 @@
       "name": "City of Dinuba",
       "category": "Cities",
       "districtCount": 5,
-      "stage": "Hold — boundary reconciliation",
-      "mapConfirmed": false,
-      "preview": false,
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
       "source": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
       "selectedSource": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
-      "issues": "Current city election layer has a 21.55 m² District 1/2 overlap. Preserve the source and obtain a clean adopted vector or agency explanation before import. November county certified results confirm incoming Reynosa (2), Prado (3), Rico (4); continuing Nerio-Guerrero (1), Launer (5). Do not reuse obsolete representative attributes in the map.",
-      "nextStep": "Resolve source differences; do not count as preview-ready."
+      "issues": "Confirm rotating Mayor and Vice Mayor assignments and obtain agency approval before public launch. Current officer titles are not projected into the incoming roster. Incoming Laura Rico portrait and official email needed. Four city-source portraits included; labeled generic placeholder used for Laura. Biographies can be supplied through the editor. Current city-owned GIS matched to the city-published adopted Map 3. Original geometry preserved, including narrow source overlaps totaling 21.64 square meters with zero county address points in overlaps. All 7,289 accepted address points lie inside exactly one district. Conflicting duplicate records excluded.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
+      "instanceId": "dinuba",
+      "url": "https://wheresmydistrict.com/preview/dinuba"
     },
     {
       "id": "tulare-county",

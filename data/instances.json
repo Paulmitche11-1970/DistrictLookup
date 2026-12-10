@@ -4046,5 +4046,28 @@
     "previewDirectory": "/design-previews/dinuba-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "dinuba",
+    "name": "City of Dinuba",
+    "shortName": "Dinuba",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/dinuba",
+    "bounds": [
+      -119.44961861262307,
+      36.51631778521758,
+      -119.35770961678632,
+      36.58135663596392
+    ],
+    "logo": "/branding/agencies/dinuba.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 E Kamm Ave",
+    "addressNote": "Search addresses within Dinuba boundaries.",
+    "previewDirectory": "/design-previews/dinuba",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

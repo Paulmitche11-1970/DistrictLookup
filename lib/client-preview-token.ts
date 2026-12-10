@@ -184,6 +184,7 @@ const prefixes: Record<string, string> = {
   'washington-unified-school-district-fresno': 'WUSDFresno',
   'fresno-unified-school-district': 'FRESNOUSD',
   'dinuba-unified-school-district': 'DINUBAUSD',
+  'dinuba': 'DINUBA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

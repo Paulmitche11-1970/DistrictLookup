@@ -11277,6 +11277,95 @@
         "currentMapSha256": "f3f7fdd5bc81e67be1222e97b7d4950250876a591d90f4a4de043e6badbc37d9",
         "reason": "Native registrar shapefile independently matched to agency adopted Green Map. Strict CDE exterior criterion not met; full geometry retained. No CA Official badge."
       }
+    },
+    {
+      "id": "dinuba",
+      "name": "City of Dinuba",
+      "source": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://services6.arcgis.com/AEktkJZn4D4r3skv/arcgis/rest/services/City_Council_Districts/FeatureServer/0",
+      "districtField": "DNumber",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Selected current city-owned Council Districts feature layer, which powers the city-linked Council District Map application. District arrangement and street divisions match the adopted March 22, 2022 Map 3. Five valid polygons preserved without reshaping. Source overlap slivers total 21.64 square meters; none of 171,064 county address points intersects overlapping districts. Every accepted address is in exactly one council district.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "55aa16da549805ddeff8d0e9ede0c9ba8f7809c5ba5949fd87d255f0fb8fe2e4",
+      "compressedBytes": 3672,
+      "bounds": [
+        -119.43961861262306,
+        36.52631778521758,
+        -119.36770961678633,
+        36.57135663596392
+      ],
+      "warnings": [
+        "Confirm rotating Mayor and Vice Mayor assignments and obtain agency approval before public launch. Current officer titles are not projected into the incoming roster.",
+        "Incoming Laura Rico portrait and official email needed. Four city-source portraits included; labeled generic placeholder used for Laura. Biographies can be supplied through the editor.",
+        "Current city-owned GIS matched to the city-published adopted Map 3. Original geometry preserved, including narrow source overlaps totaling 21.64 square meters with zero county address points in overlaps. All 7,289 accepted address points lie inside exactly one district. Conflicting duplicate records excluded."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 21.508057399742356
+        },
+        {
+          "districts": [
+            "1",
+            "3"
+          ],
+          "squareMeters": 0.013857014751036656
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 0.014586845737727606
+        },
+        {
+          "districts": [
+            "2",
+            "4"
+          ],
+          "squareMeters": 0.013303674642770602
+        },
+        {
+          "districts": [
+            "3",
+            "5"
+          ],
+          "squareMeters": 0.06730309060455929
+        },
+        {
+          "districts": [
+            "4",
+            "5"
+          ],
+          "squareMeters": 0.019861795700782923
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "slug": "dinuba",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Laura Rico"
+  ],
+  "addressCount": 7289,
+  "pending": [
+    "Confirm rotating Mayor and Vice Mayor assignments and obtain agency approval before public launch. Current officer titles are not projected into the incoming roster.",
+    "Incoming Laura Rico portrait and official email needed. Four city-source portraits included; labeled generic placeholder used for Laura. Biographies can be supplied through the editor.",
+    "Current city-owned GIS matched to the city-published adopted Map 3. Original geometry preserved, including narrow source overlaps totaling 21.64 square meters with zero county address points in overlaps. All 7,289 accepted address points lie inside exactly one district. Conflicting duplicate records excluded."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
