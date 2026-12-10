@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 176,
+      "Preview verified — incoming roster": 177,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -5173,6 +5173,21 @@
       "selectedSource": "https://www.parlierunified.org/apps/pages/index.jsp?pREC_ID=1445542&type=d&uREC_ID=1208197",
       "issues": "Five county areas prepared. Incoming Cid 1 and Oscar Laurel Izazaga 2 confirmed in final results; Sanchez 3 unopposed, Gonzales 4 and Mares 5 continue. 2,956 provisional addresses; 20 records differ from CDE exterior. County committee minutes confirm adoption April 21, 2022 but published Plans A-E do not establish the final current geometry conclusively. Four incumbent portraits found (three HEIC); new Izazaga photo still needed.",
       "nextStep": "Locate final adopted trustee plan and resolve exterior/address differences before marking preview ready."
+    },
+    {
+      "id": "dinuba-unified-school-district",
+      "name": "Dinuba Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "dinuba-unified-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/dinuba-unified-school-district",
+      "selectedSource": "https://www.ndcresearch.com/wp-content/uploads/2022/02/Dinuba-USD-Registrar-Files.zip",
+      "issues": "Confirm annual board officer titles and agency approval before public launch. Approved headshots and official email addresses needed for incoming Jarrod Mills and Felipe Martinez; generic labeled avatars are included. Biographies can be supplied in the editor. Full adopted Green Map and 9,066 searchable addresses retained across Tulare and Fresno counties, including 24 Fresno County addresses. Eleven county address points fall inside the agency-adopted map but outside the CDE exterior; retained and flagged for district review. No CA Official badge. Five conflicting duplicate address records excluded.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],
   "excluded": [

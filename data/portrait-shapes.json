@@ -710,5 +710,9 @@
   "fresno-unified-school-district": {
     "ratio": 0.66667,
     "imageCount": 6
+  },
+  "dinuba-unified-school-district": {
+    "ratio": 0.66611,
+    "imageCount": 3
   }
 }

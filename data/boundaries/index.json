@@ -11152,6 +11152,131 @@
         "currentMapSha256": "40830c780c0cadb6d9313f2a5f58fb0c2f142c52334197f478103ed79a6909b1",
         "reason": "County election geometry independently compared with signed adopted trustee plan and current agency map. Strict CDE exterior criterion not met; full geometry retained. No CA Official badge."
       }
+    },
+    {
+      "id": "dinuba-unified-school-district",
+      "name": "Dinuba Unified School District",
+      "source": "https://www.ndcresearch.com/wp-content/uploads/2022/02/Dinuba-USD-Registrar-Files.zip",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://www.ndcresearch.com/wp-content/uploads/2022/02/Dinuba-USD-Registrar-Files.zip",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Adopted Green Map native registrar shapefile, matched to the current agency-published Green Map adopted January 13, 2022. DISTRICT used for assignments. Five valid nonoverlapping areas retained unchanged. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Fresno County', 'areaM2': 5115786.780289396}, {'county': 'Tulare County', 'areaM2': 155446415.43144682}]",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "f3f7fdd5bc81e67be1222e97b7d4950250876a591d90f4a4de043e6badbc37d9",
+      "compressedBytes": 9587,
+      "bounds": [
+        -119.484809,
+        36.457937,
+        -119.294883,
+        36.58862
+      ],
+      "warnings": [
+        "Confirm annual board officer titles and agency approval before public launch.",
+        "Approved headshots and official email addresses needed for incoming Jarrod Mills and Felipe Martinez; generic labeled avatars are included. Biographies can be supplied in the editor.",
+        "Full adopted Green Map and 9,066 searchable addresses retained across Tulare and Fresno counties, including 24 Fresno County addresses. Eleven county address points fall inside the agency-adopted map but outside the CDE exterior; retained and flagged for district review. No CA Official badge. Five conflicting duplicate address records excluded."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "schoolExteriorReview": {
+        "id": "dinuba-unified-school-district",
+        "stateName": "Dinuba Unified",
+        "stateMetadata": {
+          "Year": "2025-26",
+          "FedID": "0600065",
+          "CDCode": "5475531",
+          "CDSCode": "54755310000000",
+          "CountyName": "Tulare",
+          "DistrictNa": "Dinuba Unified",
+          "DistrictTy": "Unified",
+          "GradeLow": "PK",
+          "GradeHigh": "12",
+          "GradeLowCe": "KG",
+          "GradeHighC": "12",
+          "AssistStat": "General",
+          "UpdateNote": "",
+          "EnrollTota": 6175,
+          "EnrollChar": 0,
+          "EnrollNonC": 6175,
+          "AAcount": 16,
+          "AApct": 0.3,
+          "AIcount": 21,
+          "AIpct": 0.3,
+          "AScount": 50,
+          "ASpct": 0.8,
+          "FIcount": 32,
+          "FIpct": 0.5,
+          "HIcount": 5732,
+          "HIpct": 92.8,
+          "PIcount": 4,
+          "PIpct": 0.1,
+          "WHcount": 318,
+          "WHpct": 5.1,
+          "MRcount": 2,
+          "MRpct": 0.0,
+          "NRcount": 0,
+          "NRpct": 0.0,
+          "ELcount": 1710,
+          "ELpct": 27.7,
+          "FOScount": 31,
+          "FOSpct": 0.5,
+          "HOMcount": 113,
+          "HOMpct": 1.8,
+          "MIGcount": 294,
+          "MIGpct": 4.8,
+          "SWDcount": 483,
+          "SWDpct": 7.8,
+          "SEDcount": 4807,
+          "SEDpct": 77.8,
+          "DistrctAre": 61.9931084942,
+          "LocaleCode": "32",
+          "LocaleDesc": "32 - Town, Distant"
+        },
+        "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+        "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+        "overlapPercent": 98.98236202470002,
+        "maxBoundarySeparationMeters": 817.4303418936033,
+        "differenceBeyondToleranceSquareMeters": 1585642.2748827543,
+        "verified": false,
+        "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+        "checkedAt": "2026-12-10",
+        "counties": [
+          {
+            "county": "Fresno County",
+            "areaM2": 5115786.780289396
+          },
+          {
+            "county": "Tulare County",
+            "areaM2": 155446415.43144682
+          }
+        ],
+        "name": "Dinuba Unified School District",
+        "status": "needs-review",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "currentMapSha256": "f3f7fdd5bc81e67be1222e97b7d4950250876a591d90f4a4de043e6badbc37d9",
+        "reason": "Native registrar shapefile independently matched to agency adopted Green Map. Strict CDE exterior criterion not met; full geometry retained. No CA Official badge."
+      }
     }
   ]
 }

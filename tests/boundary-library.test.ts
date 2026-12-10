@@ -30,7 +30,7 @@ void test('boundary files match the audited district IDs and carry only district
     new Set(boundaryAgencies.map((a) => a.id)).size,
     boundaryAgencies.length,
   );
-  assert.equal(boundaryAgencies.length, 212);
+  assert.equal(boundaryAgencies.length, 213);
   for (const agency of boundaryAgencies) {
     const map = await readBoundaryMap(agency.id);
     if (!agency.mapAvailable) {
@@ -77,7 +77,7 @@ void test('school boards stay separate from counties and existing water lookup i
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'schools').length,
-    54,
+    55,
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'colleges').length,

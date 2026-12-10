@@ -1,0 +1,370 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 outreach roster. Tulare County off-ballot list confirms Jarrod Mills 2, Felipe Martinez 3 and Miriam Cendejas 5 as sole qualified candidates. Fresno County final off-ballot list independently confirms Felipe Martinez 3. Sandra Kizirian 1 and Mary Villarreal 4 continue through 2028. Outgoing names remain on current district website. Annual officers are not projected.",
+  "profileSources": [
+    {
+      "name": "Sandra Kizirian",
+      "url": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members"
+    },
+    {
+      "name": "Jarrod Mills",
+      "url": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members"
+    },
+    {
+      "name": "Felipe Martinez",
+      "url": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members"
+    },
+    {
+      "name": "Mary Villarreal",
+      "url": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members"
+    },
+    {
+      "name": "Miriam Cendejas",
+      "url": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members"
+    }
+  ],
+  "contactSource": "https://www.dinuba.k12.ca.us/about-dusd/contact-information-dusd-directory",
+  "supplementalRosterSources": [
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+    "https://www.dinuba.k12.ca.us/about-dusd/our-board-members"
+  ],
+  "electionSource": "https://tc-web.widen.net/s/q9swsjgdbz/cfmcfmr001_contcanddataproof_not_on_ballot_08.13.26",
+  "selectedBoundarySource": "https://www.ndcresearch.com/wp-content/uploads/2022/02/Dinuba-USD-Registrar-Files.zip",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/v1781623790/dinubak12caus/yqbojkuiff4txk0kxl1n/BoardApprovedTrusteeAreaMap-ApprovedJanuary132022.pdf",
+  "boundaryPage": "https://www.dinuba.k12.ca.us/about-dusd/trustee-boundary-information",
+  "boundaryReview": "Adopted Green Map native registrar shapefile, matched to the current agency-published Green Map adopted January 13, 2022. DISTRICT used for assignments. Five valid nonoverlapping areas retained unchanged. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Fresno County', 'areaM2': 5115786.780289396}, {'county': 'Tulare County', 'areaM2': 155446415.43144682}]",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 9066,
+    "sourceRecords": 173038,
+    "sources": [
+      "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Site_Structure_Address_Points/FeatureServer/0",
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0"
+    ],
+    "exclusions": {
+      "invalidAddress": 312,
+      "adoptedOutsideCde": 11,
+      "deduplicated": 32,
+      "conflictingDuplicate": 5
+    },
+    "byDistrict": {
+      "5": 1698,
+      "4": 1810,
+      "2": 1842,
+      "1": 1752,
+      "3": 1964
+    },
+    "byCounty": {
+      "Tulare": 9042,
+      "Fresno": 24
+    },
+    "sha256": "0f960428464aed4c34a7150dab5e171684c902830a1a02f5b1121e5ade386394",
+    "samples": [
+      {
+        "label": "10002 Ave 400",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3494773,
+        "lat": 36.5167,
+        "district": "1",
+        "id": "01c0b8686a663f27225c"
+      },
+      {
+        "label": "1000 Bellis Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.4055412,
+        "lat": 36.5534285,
+        "district": "2",
+        "id": "dd50fc0aa638072dc242"
+      },
+      {
+        "label": "1001 E Davis Dr",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3852074,
+        "lat": 36.5566895,
+        "district": "3",
+        "id": "b302c3208002196a6348"
+      },
+      {
+        "label": "100 N Perry Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3841035,
+        "lat": 36.5454551,
+        "district": "4",
+        "id": "10748b0b24b751b479ba"
+      },
+      {
+        "label": "100 N L St",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3901981,
+        "lat": 36.5411089,
+        "district": "5",
+        "id": "2a344ca06bcb0036375d"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "1155 S 2Nd Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3805564,
+        "lat": 36.5362409,
+        "district": "5",
+        "id": "cca65651f0ad03f84a50"
+      },
+      {
+        "label": "26783 E Huntsman Ave",
+        "city": "Dinuba",
+        "zip": "93618",
+        "lon": -119.3072019,
+        "lat": 36.579034,
+        "district": "3",
+        "id": "003acfa8c76b755359c9"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "38614 Rd 40",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4841448,
+      "lat": 36.492466,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "4276 Ave 384",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4786794,
+      "lat": 36.488871,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "39618 Rd 48",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.466066,
+      "lat": 36.5106207,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "38790 Rd 40",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4840843,
+      "lat": 36.4952828,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "39620 Rd 48",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.466113,
+      "lat": 36.5106,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "39676 Rd 48",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4664127,
+      "lat": 36.5116149,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "38532 Rd 40",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4841784,
+      "lat": 36.4909355,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "39046 Rd 40",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4843226,
+      "lat": 36.5004292,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "39830 Rd 48",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4662835,
+      "lat": 36.5148333,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "39950 Rd 48",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4662752,
+      "lat": 36.5166386,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "4316 Ave 384",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.4776082,
+      "lat": 36.4891265,
+      "county": "Tulare",
+      "district": "1",
+      "reason": "Adopted trustee map only; outside CDE exterior plus five meters"
+    }
+  ],
+  "boundaryComparison": {
+    "id": "dinuba-unified-school-district",
+    "stateName": "Dinuba Unified",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0600065",
+      "CDCode": "5475531",
+      "CDSCode": "54755310000000",
+      "CountyName": "Tulare",
+      "DistrictNa": "Dinuba Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "General",
+      "UpdateNote": "",
+      "EnrollTota": 6175,
+      "EnrollChar": 0,
+      "EnrollNonC": 6175,
+      "AAcount": 16,
+      "AApct": 0.3,
+      "AIcount": 21,
+      "AIpct": 0.3,
+      "AScount": 50,
+      "ASpct": 0.8,
+      "FIcount": 32,
+      "FIpct": 0.5,
+      "HIcount": 5732,
+      "HIpct": 92.8,
+      "PIcount": 4,
+      "PIpct": 0.1,
+      "WHcount": 318,
+      "WHpct": 5.1,
+      "MRcount": 2,
+      "MRpct": 0.0,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 1710,
+      "ELpct": 27.7,
+      "FOScount": 31,
+      "FOSpct": 0.5,
+      "HOMcount": 113,
+      "HOMpct": 1.8,
+      "MIGcount": 294,
+      "MIGpct": 4.8,
+      "SWDcount": 483,
+      "SWDpct": 7.8,
+      "SEDcount": 4807,
+      "SEDpct": 77.8,
+      "DistrctAre": 61.9931084942,
+      "LocaleCode": "32",
+      "LocaleDesc": "32 - Town, Distant"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 98.98236202470002,
+    "maxBoundarySeparationMeters": 817.4303418936033,
+    "differenceBeyondToleranceSquareMeters": 1585642.2748827543,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Fresno County",
+        "areaM2": 5115786.780289396
+      },
+      {
+        "county": "Tulare County",
+        "areaM2": 155446415.43144682
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "dinuba-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/dinuba-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/v1684313053/dinubak12caus/smkrczkuwj7qed7idweg/Dinuba_Unified_Logo_1_200x200.png",
+      "sourceSize": [
+        163,
+        112
+      ]
+    },
+    {
+      "agency": "dinuba-unified-school-district",
+      "id": "sandra-kizirian",
+      "path": "/portraits/dinuba-unified-school-district/sandra-kizirian.webp",
+      "source": "https://resources.finalsite.net/images/v1696951604/dinubak12caus/ehwxnnbvykx35p3adkxe/BoardMemberPics-5.jpg",
+      "sourceSize": [
+        2000,
+        3008
+      ]
+    },
+    {
+      "agency": "dinuba-unified-school-district",
+      "id": "mary-villarreal",
+      "path": "/portraits/dinuba-unified-school-district/mary-villarreal.webp",
+      "source": "https://resources.finalsite.net/images/v1790194283/owxjxkaqoextvtjghltw/BoardMemberPics-3.jpg",
+      "sourceSize": [
+        1000,
+        1500
+      ]
+    },
+    {
+      "agency": "dinuba-unified-school-district",
+      "id": "miriam-cendejas",
+      "path": "/portraits/dinuba-unified-school-district/miriam-cendejas.webp",
+      "source": "https://resources.finalsite.net/images/v1790194257/idcw5daao9co6lykpn7d/BoardMemberPics-1.jpg",
+      "sourceSize": [
+        1000,
+        1500
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual board officer titles and agency approval before public launch.",
+    "Approved headshots and official email addresses needed for incoming Jarrod Mills and Felipe Martinez; generic labeled avatars are included. Biographies can be supplied in the editor.",
+    "Full adopted Green Map and 9,066 searchable addresses retained across Tulare and Fresno counties, including 24 Fresno County addresses. Eleven county address points fall inside the agency-adopted map but outside the CDE exterior; retained and flagged for district review. No CA Official badge. Five conflicting duplicate address records excluded."
+  ],
+  "portraitCredit": "Three continuing-member portraits and agency logo from the current district website. Jarrod Mills and Felipe Martinez use labeled generic placeholders pending approved portraits."
+}

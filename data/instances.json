@@ -4023,5 +4023,28 @@
     "previewDirectory": "/design-previews/fresno-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "dinuba-unified-school-district",
+    "name": "Dinuba Unified School District",
+    "shortName": "Dinuba Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/dinuba-unified-school-district",
+    "bounds": [
+      -119.494809,
+      36.447937,
+      -119.284883,
+      36.59862
+    ],
+    "logo": "/branding/agencies/dinuba-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "10002 Ave 400",
+    "addressNote": "Search addresses within Dinuba Unified boundaries.",
+    "previewDirectory": "/design-previews/dinuba-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

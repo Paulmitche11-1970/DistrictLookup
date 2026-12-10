@@ -1,0 +1,31 @@
+{
+  "slug": "dinuba-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 3,
+  "missingPortraits": [
+    "Jarrod Mills",
+    "Felipe Martinez"
+  ],
+  "addressCount": 9066,
+  "pending": [
+    "Confirm annual board officer titles and agency approval before public launch.",
+    "Approved headshots and official email addresses needed for incoming Jarrod Mills and Felipe Martinez; generic labeled avatars are included. Biographies can be supplied in the editor.",
+    "Full adopted Green Map and 9,066 searchable addresses retained across Tulare and Fresno counties, including 24 Fresno County addresses. Eleven county address points fall inside the agency-adopted map but outside the CDE exterior; retained and flagged for district review. No CA Official badge. Five conflicting duplicate address records excluded."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
