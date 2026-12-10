@@ -642,5 +642,69 @@
   "thousand-oaks": {
     "ratio": 1,
     "imageCount": 1
+  },
+  "calleguas-water": {
+    "ratio": 1,
+    "imageCount": 1
+  },
+  "pleasant-valley-recreation": {
+    "ratio": 0.66667,
+    "imageCount": 5
+  },
+  "rancho-simi-recreation": {
+    "ratio": 0.74411,
+    "imageCount": 5
+  },
+  "visalia": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "porterville": {
+    "ratio": 0.79976,
+    "imageCount": 4
+  },
+  "tulare-county": {
+    "ratio": 0.665,
+    "imageCount": 5
+  },
+  "tulare": {
+    "ratio": 1,
+    "imageCount": 1
+  },
+  "conejo-recreation": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "casitas-water": {
+    "ratio": 0.93066,
+    "imageCount": 3
+  },
+  "ojai-unified-school-district": {
+    "ratio": 0.66667,
+    "imageCount": 5
+  },
+  "hueneme-elementary-school-district": {
+    "ratio": 1.00211,
+    "imageCount": 5
+  },
+  "briggs-elementary-school-district": {
+    "ratio": 0.8,
+    "imageCount": 4
+  },
+  "clovis-unified-school-district": {
+    "ratio": 0.66667,
+    "imageCount": 7
+  },
+  "fowler-unified-school-district": {
+    "ratio": 1,
+    "imageCount": 5
+  },
+  "selma-unified-school-district": {
+    "ratio": 1.13744,
+    "imageCount": 2
+  },
+  "washington-unified-school-district-fresno": {
+    "ratio": 0.66738,
+    "imageCount": 7
   }
 }

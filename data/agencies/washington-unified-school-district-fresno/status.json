@@ -1,0 +1,28 @@
+{
+  "slug": "washington-unified-school-district-fresno",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 5868,
+  "pending": [
+    "Agency approval before public launch; confirm annual board officer titles.",
+    "Direct trustee emails and expanded biographies are not published on the current board page. Superintendent’s office contact is provided; agency can add details in its editor.",
+    "Agency-linked 2020 Census redistricting map used without clipping, with seven valid, nonoverlapping areas. Twenty source address records differ between county and agency maps and remain excluded for follow-up (four county-only and sixteen agency-only). CDE exterior differs around the northern neighborhoods: 183 accepted situs records are corroborated by both agency and county trustee maps. No CA Official badge."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

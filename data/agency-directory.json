@@ -1843,5 +1843,16 @@
     "logo": "/branding/agencies/selma-unified-school-district.webp",
     "logoSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1706703422/selmausdorg/ct6dofl4vycxthiahj67/SelmaUnifiedSchoolDistrictPrimaryLogoImage.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "washington-unified-school-district-fresno",
+    "name": "Washington Unified School District (Fresno)",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.washingtonunified.org/",
+    "logo": "/branding/agencies/washington-unified-school-district-fresno.webp",
+    "logoSource": "https://www.washingtonunified.org/wp-content/uploads/2020/05/42873-Washington-Unified_Refresh-logo_FINAL-no-background.png",
+    "logoNote": "Official agency logo"
   }
 ]

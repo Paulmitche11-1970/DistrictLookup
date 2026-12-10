@@ -7923,6 +7923,76 @@
       "nextSteps": [
         "Find adopted trustee map and resolve two parcel/address differences; verify complete cross-county exterior, then build incoming roster."
       ]
+    },
+    {
+      "id": "washington-unified-school-district-fresno",
+      "name": "Washington Unified School District (Fresno)",
+      "category": "School districts",
+      "sourceFile": "https://www.google.com/maps/d/kml?mid=1gXqB6RdmrehPhur4j9y7iY9ZZUz-rng&forcekml=1",
+      "sourceUrl": "https://www.google.com/maps/d/kml?mid=1gXqB6RdmrehPhur4j9y7iY9ZZUz-rng&forcekml=1",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/washington-unified-school-district-fresno",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.google.com/maps/d/kml?mid=1gXqB6RdmrehPhur4j9y7iY9ZZUz-rng&forcekml=1",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm annual board officer titles.",
+        "Direct trustee emails and expanded biographies are not published on the current board page. Superintendent’s office contact is provided; agency can add details in its editor.",
+        "Agency-linked 2020 Census redistricting map used without clipping, with seven valid, nonoverlapping areas. Twenty source address records differ between county and agency maps and remain excluded for follow-up (four county-only and sixteen agency-only). CDE exterior differs around the northern neighborhoods: 183 accepted situs records are corroborated by both agency and county trustee maps. No CA Official badge."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm annual board officer titles.",
+        "Direct trustee emails and expanded biographies are not published on the current board page. Superintendent’s office contact is provided; agency can add details in its editor.",
+        "Agency-linked 2020 Census redistricting map used without clipping, with seven valid, nonoverlapping areas. Twenty source address records differ between county and agency maps and remain excluded for follow-up (four county-only and sixteen agency-only). CDE exterior differs around the northern neighborhoods: 183 accepted situs records are corroborated by both agency and county trustee maps. No CA Official badge."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "sanger-unified-school-district",
+      "name": "Sanger Unified School District",
+      "category": "School districts",
+      "districtCount": 7,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://www.sanger.k12.ca.us/board/",
+      "warnings": [
+        "Seven county trustee areas prepared; incoming roster confirmed, including Filippi 2 and unopposed Solorio 6, Vasquez 7 and Yang 3 short term. 18,372 provisional addresses; 134 source records differ from CDE exterior. Historical redistricting page is now 404. One 3.48 square meter overlap requires review; need adopted final map to resolve exterior differences."
+      ],
+      "nextSteps": [
+        "Recover final adopted map and reconcile address differences; do not send provisional data."
+      ]
+    },
+    {
+      "id": "parlier-unified-school-district",
+      "name": "Parlier Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://www.parlierunified.org/apps/pages/index.jsp?pREC_ID=1445542&type=d&uREC_ID=1208197",
+      "warnings": [
+        "Five county areas prepared. Incoming Cid 1 and Oscar Laurel Izazaga 2 confirmed in final results; Sanchez 3 unopposed, Gonzales 4 and Mares 5 continue. 2,956 provisional addresses; 20 records differ from CDE exterior. County committee minutes confirm adoption April 21, 2022 but published Plans A-E do not establish the final current geometry conclusively. Four incumbent portraits found (three HEIC); new Izazaga photo still needed."
+      ],
+      "nextSteps": [
+        "Locate final adopted trustee plan and resolve exterior/address differences before marking preview ready."
+      ]
     }
   ]
 }

@@ -1,0 +1,2136 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.washingtonunified.org/district/board/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster: Darrell Carter Area 5 and Henry Hendrix Area 6 are the single qualified candidates on the final registrar off-ballot list. Steven Barra won Area 7, 253 to 172, in final November 30 results. Continuing Areas 1-4 and their area assignments are confirmed by the 2024 registrar candidate list and current agency board page. Do not confuse this seven-area Fresno district with the five-area West Sacramento agency. Annual officer titles are not projected.",
+  "profileSources": [
+    {
+      "name": "Terry Ruiz",
+      "url": "https://www.washingtonunified.org/district/board/"
+    },
+    {
+      "name": "Anna Kosmosky",
+      "url": "https://www.washingtonunified.org/district/board/"
+    },
+    {
+      "name": "Beatrice Pino",
+      "url": "https://www.washingtonunified.org/district/board/"
+    },
+    {
+      "name": "Eddie Ruiz",
+      "url": "https://www.washingtonunified.org/district/board/"
+    },
+    {
+      "name": "Darrell Carter",
+      "url": "https://www.washingtonunified.org/district/board/"
+    },
+    {
+      "name": "Henry Hendrix",
+      "url": "https://www.washingtonunified.org/district/board/"
+    },
+    {
+      "name": "Steve Barra",
+      "url": "https://www.washingtonunified.org/district/board/"
+    }
+  ],
+  "contactSource": "https://www.washingtonunified.org/wusddistrictstaffdirectory/",
+  "supplementalRosterSources": [
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+    "https://www2.fresnocountyca.gov/2850/post/2024Nov/CandidateList.pdf",
+    "https://www.washingtonunified.org/district/board/"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf",
+  "selectedBoundarySource": "https://www.google.com/maps/d/kml?mid=1gXqB6RdmrehPhur4j9y7iY9ZZUz-rng&forcekml=1",
+  "agencyComparisonSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+  "boundaryPage": "https://www.washingtonunified.org/district/board/",
+  "boundaryReview": "Selected the agency-linked Google My Maps 2020 Census redistricting export as the official agency source. Seven valid areas, no overlaps, no geometry edits. Compared all accepted county situs records with county election GIS: district assignments agree. Twenty source records (four county-only and sixteen agency-only) are excluded for explicit follow-up. Of the accepted points, 183 disagree with the CDE exterior but agree with both agency and county trustee maps; retained without moving coordinates. Full agency footprint, disconnected pieces and holes preserved. No CA Official badge.",
+  "topology": {
+    "valid": true,
+    "districtCount": 7,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 5868,
+    "sourceRecords": 339598,
+    "sources": [
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0"
+    ],
+    "exclusions": {
+      "agencyOnlyVsCde": 199,
+      "deduplicated": 1,
+      "conflictingLocationDuplicate": 2,
+      "agencyCountyUnresolved": 20
+    },
+    "byDistrict": {
+      "7": 874,
+      "3": 1220,
+      "6": 716,
+      "1": 790,
+      "4": 840,
+      "5": 607,
+      "2": 821
+    },
+    "sha256": "0c1fee371554bd78b7425d098f647793d4806fbd3fd7879800b5ee18ab4f919d",
+    "samples": [
+      {
+        "label": "10020 S Cherry Ave",
+        "city": "Fresno",
+        "zip": "93725",
+        "lon": -119.7795366,
+        "lat": 36.5889267,
+        "district": "1",
+        "id": "92a19f12de5d390233e8"
+      },
+      {
+        "label": "102 W Morton Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7927858,
+        "lat": 36.6454512,
+        "district": "2",
+        "id": "5eb7b920ea0b1b8ec806"
+      },
+      {
+        "label": "100 E Fantz Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7889401,
+        "lat": 36.652688,
+        "district": "3",
+        "id": "3552f23a5f4ac2d1c2bc"
+      },
+      {
+        "label": "10028 S Fruit Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.8167021,
+        "lat": 36.5887953,
+        "district": "4",
+        "id": "429d474cd87426addbab"
+      },
+      {
+        "label": "1004 E Samson Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7984993,
+        "lat": 36.6933857,
+        "district": "5",
+        "id": "9c4ed419bbc8506cac8d"
+      },
+      {
+        "label": "1002 E Tower Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7987624,
+        "lat": 36.7143615,
+        "district": "6",
+        "id": "d24a80fefcc4cef50f75"
+      },
+      {
+        "label": "10 E Byrd Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.8131083,
+        "lat": 36.7092757,
+        "district": "7",
+        "id": "0a66e898d31e8aa4b3ff"
+      }
+    ],
+    "agencyCountyComparison": "Every accepted address has the same trustee area in agency and county maps. Four county-only and sixteen agency-only source records excluded pending boundary/location review.",
+    "verifiedAddressCorrections": [
+      {
+        "label": "1160 E Church Ave 262",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7970146,
+        "lat": 36.7131409,
+        "district": "6",
+        "id": "6a5fbeb37a01c3874c69"
+      },
+      {
+        "label": "1151 E Drummond Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7965594,
+        "lat": 36.7061904,
+        "district": "6",
+        "id": "00183bfb482d769e03e2"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "1160 E Church Ave 262",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 134",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 194",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1151 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7965594,
+      "lat": 36.7061904,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 177",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 214",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 162",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 111",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 197",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 220",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2397 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7894745,
+      "lat": 36.7144034,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 137",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 154",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2384 S Holly Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7889033,
+      "lat": 36.7148322,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 131",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1121 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7971648,
+      "lat": 36.7061877,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2380 S Holly Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7888984,
+      "lat": 36.7149603,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 179",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 222",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2498 S Elm Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.791446,
+      "lat": 36.7107712,
+      "reason": "CDE exterior only; no agency trustee area"
+    },
+    {
+      "label": "1160 E Church Ave 174",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 257",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 114",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 240",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 140",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 166",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 266",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 183",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 249",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 123",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 117",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 119",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 269",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 143",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 243",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1849 E Church Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7888978,
+      "lat": 36.7143961,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 226",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 160",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 186",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 205",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 246",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 120",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 203",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 263",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 223",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 163",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 180",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 206",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 103",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 215",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 172",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2376 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7899856,
+      "lat": 36.7150104,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1243 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7955338,
+      "lat": 36.7061814,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2391 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7892999,
+      "lat": 36.7145279,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 106",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 232",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 192",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 132",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 149",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 252",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 209",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2390 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7900197,
+      "lat": 36.7145242,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1215 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7961557,
+      "lat": 36.7061918,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 109",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 229",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 126",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 235",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 152",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 169",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 189",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 212",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 195",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 129",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 272",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 255",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 146",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 155",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 198",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 139",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 264",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 138",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1111 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.797371,
+      "lat": 36.7061868,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 158",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 181",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 258",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 199",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 175",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 241",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 115",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2388 S Holly Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7889016,
+      "lat": 36.7146949,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 261",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 244",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 135",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 218",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 201",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 178",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 118",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 238",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2377 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7893478,
+      "lat": 36.7150095,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 221",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 112",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1141 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7967612,
+      "lat": 36.7061895,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 161",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 247",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 187",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 230",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 204",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 104",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 121",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 147",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 207",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 164",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 267",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 182",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 273",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 224",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 124",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 141",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2382 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7899753,
+      "lat": 36.714874,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 265",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2504 S Elm Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7914448,
+      "lat": 36.7103447,
+      "reason": "CDE exterior only; no agency trustee area"
+    },
+    {
+      "label": "1160 E Church Ave 167",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 250",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 184",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 270",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 101",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 122",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2398 S Holly Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7888978,
+      "lat": 36.7143961,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 127",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 227",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 144",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 210",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 170",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 245",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 110",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 213",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 153",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2396 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7898478,
+      "lat": 36.7144039,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 239",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1131 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.796963,
+      "lat": 36.7061886,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 190",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 196",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 113",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 256",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2490 S Elm Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.791446,
+      "lat": 36.7107712,
+      "reason": "CDE exterior only; no agency trustee area"
+    },
+    {
+      "label": "1160 E Church Ave 130",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 216",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 116",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 156",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1233 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7957511,
+      "lat": 36.7061822,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 173",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 259",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2387 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7893307,
+      "lat": 36.7147294,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 233",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 107",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 253",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 133",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 150",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 236",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 176",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 193",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1207 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7963577,
+      "lat": 36.7061912,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 159",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 242",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 142",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2394 S Holly Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7888998,
+      "lat": 36.7145576,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 225",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 108",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2386 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.789999,
+      "lat": 36.7147259,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1223 E Drummond Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7959533,
+      "lat": 36.7061882,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 125",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 228",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 251",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 168",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 234",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 185",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 254",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 102",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 128",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 211",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 145",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 271",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 231",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 171",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 188",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 136",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 219",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 105",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 248",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 208",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 148",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 191",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 268",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 165",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 202",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 200",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 260",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 157",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 151",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 217",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "2383 S Poppy Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7893551,
+      "lat": 36.7148729,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "1160 E Church Ave 237",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7970146,
+      "lat": 36.7131409,
+      "district": "6",
+      "reason": "Agency trustee map only; outside CDE exterior plus five meters"
+    }
+  ],
+  "boundaryComparison": {
+    "id": "washington-unified-school-district-fresno",
+    "stateName": "Washington Unified",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0601415",
+      "CDCode": "1076778",
+      "CDSCode": "10767780000000",
+      "CountyName": "Fresno",
+      "DistrictNa": "Washington Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 2569,
+      "EnrollChar": 298,
+      "EnrollNonC": 2271,
+      "AAcount": 166,
+      "AApct": 6.5,
+      "AIcount": 14,
+      "AIpct": 0.5,
+      "AScount": 192,
+      "ASpct": 7.5,
+      "FIcount": 1,
+      "FIpct": 0.0,
+      "HIcount": 2020,
+      "HIpct": 78.6,
+      "PIcount": 4,
+      "PIpct": 0.2,
+      "WHcount": 147,
+      "WHpct": 5.7,
+      "MRcount": 25,
+      "MRpct": 1.0,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 612,
+      "ELpct": 23.8,
+      "FOScount": 11,
+      "FOSpct": 0.4,
+      "HOMcount": 25,
+      "HOMpct": 1.0,
+      "MIGcount": 176,
+      "MIGpct": 6.9,
+      "SWDcount": 355,
+      "SWDpct": 13.8,
+      "SEDcount": 2425,
+      "SEDpct": 94.4,
+      "DistrctAre": 88.0797521236,
+      "LocaleCode": "41",
+      "LocaleDesc": "41 - Rural, Fringe"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 99.93830454840453,
+    "maxBoundarySeparationMeters": 200.2389182108082,
+    "differenceBeyondToleranceSquareMeters": 65109.87641605013,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Fresno County",
+        "areaM2": 228200835.81261244
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "logo",
+      "path": "/branding/agencies/washington-unified-school-district-fresno.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2020/05/42873-Washington-Unified_Refresh-logo_FINAL-no-background.png",
+      "sourceSize": [
+        2381,
+        755
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "terry-ruiz",
+      "path": "/portraits/washington-unified-school-district-fresno/terry-ruiz.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2022/08/Terry-Ruiz-scaled.jpg",
+      "sourceSize": [
+        1708,
+        2560
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "anna-kosmosky",
+      "path": "/portraits/washington-unified-school-district-fresno/anna-kosmosky.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2022/08/IMG_5770-vertical-scaled.jpg",
+      "sourceSize": [
+        1708,
+        2560
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "beatrice-pino",
+      "path": "/portraits/washington-unified-school-district-fresno/beatrice-pino.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2024/02/Beatrice-Pino-scaled-1-scaled.jpg",
+      "sourceSize": [
+        1706,
+        2560
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "eddie-ruiz",
+      "path": "/portraits/washington-unified-school-district-fresno/eddie-ruiz.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2022/08/Eddie-Ruiz-scaled.jpg",
+      "sourceSize": [
+        1708,
+        2560
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "darrell-carter",
+      "path": "/portraits/washington-unified-school-district-fresno/darrell-carter.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2022/08/Darrell-Carter-scaled.jpg",
+      "sourceSize": [
+        1708,
+        2560
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "henry-hendrix",
+      "path": "/portraits/washington-unified-school-district-fresno/henry-hendrix.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2022/08/Henry-Hendrix-scaled.jpg",
+      "sourceSize": [
+        1708,
+        2560
+      ]
+    },
+    {
+      "agency": "washington-unified-school-district-fresno",
+      "id": "steve-barra",
+      "path": "/portraits/washington-unified-school-district-fresno/steve-barra.webp",
+      "source": "https://www.washingtonunified.org/wp-content/uploads/2022/08/Steve-Barra-1-scaled.jpg",
+      "sourceSize": [
+        1708,
+        2560
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual board officer titles.",
+    "Direct trustee emails and expanded biographies are not published on the current board page. Superintendent’s office contact is provided; agency can add details in its editor.",
+    "Agency-linked 2020 Census redistricting map used without clipping, with seven valid, nonoverlapping areas. Twenty source address records differ between county and agency maps and remain excluded for follow-up (four county-only and sixteen agency-only). CDE exterior differs around the northern neighborhoods: 183 accepted situs records are corroborated by both agency and county trustee maps. No CA Official badge."
+  ],
+  "portraitCredit": "Seven named portraits and logo published on Washington Unified (Fresno) official website."
+}
