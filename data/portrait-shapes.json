@@ -590,5 +590,9 @@
   "capistrano-unified-school-district": {
     "ratio": 0.79933,
     "imageCount": 6
+  },
+  "san-bernardino-county": {
+    "ratio": 0.80211,
+    "imageCount": 5
   }
 }

@@ -3333,5 +3333,28 @@
     "previewDirectory": "/design-previews/capistrano-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "san-bernardino-county",
+    "name": "San Bernardino County",
+    "shortName": "San Bernardino County",
+    "kind": "county",
+    "districtLabel": "Supervisor District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/san-bernardino-county",
+    "bounds": [
+      -117.81255110644601,
+      33.8608956171155,
+      -114.121222474856,
+      35.8192412084098
+    ],
+    "logo": "/branding/agencies/san-bernardino-county.svg",
+    "addressMode": "local",
+    "sampleAddress": "10 Kemper Campbell Ranch St",
+    "addressNote": "Search addresses within San Bernardino County boundaries.",
+    "previewDirectory": "/design-previews/san-bernardino-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -12,15 +12,15 @@
   "summary": {
     "Cities": {
       "imported-needs-review": 6,
-      "imported": 63,
-      "needs-source-review": 6
+      "imported": 62,
+      "needs-source-review": 7
     },
     "Counties": {
-      "imported": 11
+      "imported": 12
     },
     "School districts": {
-      "imported": 25,
-      "imported-needs-review": 8,
+      "imported": 27,
+      "imported-needs-review": 6,
       "needs-source-review": 5
     },
     "County education boards": {
@@ -9344,6 +9344,54 @@
         "3": 1,
         "4": 3,
         "5": 1
+      },
+      "outputCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0
+    },
+    {
+      "id": "san-bernardino-county",
+      "name": "San Bernardino County",
+      "source": "https://services.arcgis.com/aA3snZwJfFkVyDuP/arcgis/rest/services/Supervisorial_Districts_2020_Census/FeatureServer/0",
+      "category": "Counties",
+      "mapAvailable": true,
+      "shapefile": "Supervisorial_Districts_2020_Census",
+      "state": "CA",
+      "previousSource": "https://services.arcgis.com/aA3snZwJfFkVyDuP/arcgis/rest/services/Supervisorial_Districts_2020_Census/FeatureServer/0",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "status": "imported",
+      "selectionNote": "County census GIS linked by current supervisor district pages; county Current GIS matches at >99.9999995% overlap. Make-valid only separates zero-area self-touching rings; measured area change <0.0002 m2 per district. Duplicate edge strips totaling <1 m2 removed from display map. Original source geometry retained and all address assignments checked against both sources and display.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "6ab279e74d4d05ca8d4fe6126ae5d35dacb16ea7222ef12fdaaa93bc520c86e6",
+      "compressedBytes": 321417,
+      "bounds": [
+        -117.802551106446,
+        33.8708956171155,
+        -114.131222474856,
+        35.8092412084098
+      ],
+      "warnings": [
+        "Confirm annual chair/vice-chair titles and the final launch date; all five officials use Supervisor. Incoming 2026 winners Armendarez and Hagman have 2030 term-end years; continuing Cook, Rowe and Baca have 2028.",
+        "Approve factual biography summaries, official portraits and constituent contact preferences. Direct emails are blank for Cook and Hagman because the current Registrar directory provides none; district phone numbers and board staff contact are available.",
+        "County public current situs address points are screened against both official GIS copies and the display map. Rural, newly built and unit-specific addresses may need additions. Conflicting locations and utility assets are excluded.",
+        "The two official GIS copies agree to rounding precision. Zero-area self-touching rings are normalized; less than one square metre of duplicate edge strips is removed from display geometry. Accepted addresses must agree in both source maps and the display map."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 3
       },
       "outputCrs": "EPSG:4326",
       "sourceRecords": 5,

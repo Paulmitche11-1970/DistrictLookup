@@ -1,0 +1,2439 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://main.sbcounty.gov/about-bos/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official June 2026 final results: Jesse Armendarez 44,432 (57.36%), Curt Hagman 40,339 (54.84%), both elected outright. Official December 2024 county swearing-in report confirms four-year continuing terms for Cook, Rowe and Baca. Annual officers not projected. Only term-end years displayed.",
+  "profileSources": [
+    {
+      "name": "Paul Cook",
+      "url": "https://bosd1.sbcounty.gov/about-col-paul-cook/"
+    },
+    {
+      "name": "Jesse Armendarez",
+      "url": "https://bosd2.sbcounty.gov/jesses-biography/"
+    },
+    {
+      "name": "Dawn Rowe",
+      "url": "https://bosd3.sbcounty.gov/bio/"
+    },
+    {
+      "name": "Curt Hagman",
+      "url": "https://bosd4.sbcounty.gov/curt-hagman-bio/"
+    },
+    {
+      "name": "Joe Baca, Jr.",
+      "url": "https://bosd5.sbcounty.gov/meet-joe/"
+    }
+  ],
+  "contactSource": "https://cob.sbcounty.gov/",
+  "supplementalRosterSources": [
+    "https://elections.sbcounty.gov/elected-officials-candidates/county/",
+    "https://main.sbcounty.gov/2024/12/19/supervisors-dawn-rowe-paul-cook-and-joe-baca-jr-sworn-in-for-second-terms/"
+  ],
+  "electionSource": "https://results.rov.sbcounty.gov/Results/20260602/",
+  "selectedBoundarySource": "https://services.arcgis.com/aA3snZwJfFkVyDuP/arcgis/rest/services/Supervisorial_Districts_2020_Census/FeatureServer/0",
+  "agencyComparisonSource": "https://services.arcgis.com/aA3snZwJfFkVyDuP/arcgis/rest/services/San_Bernardino_County_Supervisorial_Districts/FeatureServer/0",
+  "boundaryPage": "https://main.sbcounty.gov/redistricting/",
+  "boundaryReview": "County census GIS linked by current supervisor district pages; county Current GIS matches at >99.9999995% overlap. Make-valid only separates zero-area self-touching rings; measured area change <0.0002 m2 per district. Duplicate edge strips totaling <1 m2 removed from display map. Original source geometry retained and all address assignments checked against both sources and display.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionSliversNormalized": [
+      {
+        "district": "5",
+        "squareMeters": 0.9224518976970523
+      }
+    ],
+    "overlapRemovedM2": 0.9224518976970523
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
+    "sourceCount": 854422,
+    "acceptedCount": 849078,
+    "byDistrict": {
+      "1": 161510,
+      "3": 229220,
+      "2": 154908,
+      "4": 168668,
+      "5": 134772
+    },
+    "byCity": {
+      "Apple Valley": 34144,
+      "Twentynine Palms": 12738,
+      "Mt Baldy": 345,
+      "Lake Arrowhead": 9721,
+      "Angelus Oaks": 677,
+      "Big Bear Lake": 13255,
+      "Redlands": 34322,
+      "Fontana": 75043,
+      "Johnson Valley": 601,
+      "Fort Irwin": 2600,
+      "Needles": 4313,
+      "Running Springs": 3519,
+      "Rancho Cucamonga": 66907,
+      "Kelso": 13,
+      "Trona": 1340,
+      "Baker": 260,
+      "Big Bear City": 7888,
+      "Big River": 1568,
+      "Ontario": 69934,
+      "Chino Hills": 27115,
+      "Fawnskin": 1331,
+      "Barstow": 14997,
+      "Essex": 56,
+      "Parker Dam": 427,
+      "Earp": 1982,
+      "Newberry Springs": 1597,
+      "Loma Linda": 10158,
+      "Victorville": 52035,
+      "Upland": 33109,
+      "San Bernardino": 81092,
+      "Colton": 19385,
+      "Rialto": 31500,
+      "Ridgecrest": 163,
+      "Crestline": 6763,
+      "Wrightwood": 3242,
+      "Lucerne Valley": 3975,
+      "Hesperia": 35677,
+      "Montclair": 12078,
+      "Bloomington": 8695,
+      "Phelan": 7224,
+      "Oak Hills": 3735,
+      "Yucaipa": 22908,
+      "Morongo Valley": 2134,
+      "Highland": 19553,
+      "Landers": 2124,
+      "Pinon Hills": 2860,
+      "Amboy": 16,
+      "Adelanto": 11446,
+      "El Mirage": 85,
+      "Nipton": 72,
+      "Morongo": 147,
+      "Mentone": 3434,
+      "Helendale": 3898,
+      "Mountain Pass": 27,
+      "Yermo": 996,
+      "Twin Peaks": 1689,
+      "Yucca Valley": 14751,
+      "Joshua Tree": 7539,
+      "Cedar Glen": 1396,
+      "Cima": 36,
+      "New York Mountains": 4,
+      "Wonder Valley": 230,
+      "Oro Grande": 548,
+      "Baldy Mesa": 30,
+      "Blue Jay": 296,
+      "Cadiz": 6,
+      "Devore": 16,
+      "Sugarloaf": 3388,
+      "Cucamonga": 1,
+      "Skyforest": 739,
+      "Rimforest": 309,
+      "Summit Valley": 4,
+      "Pomona": 1096,
+      "Cedarpines Park": 952,
+      "Pioneertown": 715,
+      "Bryn Mawr": 87,
+      "Oak Glen": 198,
+      "Chino": 38309,
+      "Copper Mountain": 16,
+      "Etiwanda": 20,
+      "Rimrock": 24,
+      "Lake Williams": 1,
+      "Grand Terrace": 5128,
+      "Green Valley Lake": 1255,
+      "Havasu Lake": 718,
+      "Havasu Lake.": 2,
+      "Lytle Creek": 470,
+      "Havasu": 37,
+      "Jurupa Valley": 51,
+      "Riverside": 8,
+      "Cherry Valley": 5,
+      "Smiley Park": 2,
+      "Spring Valley Lake": 5,
+      "Deer Lodge Park": 3,
+      "Sunfair": 8,
+      "Red Mountain": 155,
+      "Hinkley": 838,
+      "Vidal": 20,
+      "Kramer Junction": 17,
+      "Cajon": 3,
+      "West Cajon Valley": 8,
+      "Fredalba": 5,
+      "Erwin Lake": 8,
+      "Flamingo Heights": 3,
+      "Lake Silverwood": 1,
+      "Corona": 4,
+      "Eastvale": 24,
+      "Homestead Valley": 1,
+      "Boron": 42,
+      "Baldwin Lake": 13,
+      "Heledale": 2,
+      "Forest Falls": 802,
+      "Muscoy": 16,
+      "Hodge": 2,
+      "Ludlow": 12,
+      "Valley Of Enchantment": 129,
+      "Arrowbear": 151,
+      "Arrowbear Lake": 902,
+      "Cederpines Park": 1,
+      "Lake Erwin": 5,
+      "Arrow Bear Pk": 10,
+      "Lenwood": 7,
+      "Arrow Bear Park": 3,
+      "San Moritz": 1,
+      "Arrow Bear Lake": 1,
+      "Yucca Mesa": 25,
+      "San Antonio Heights": 3,
+      "Strawberry Lodge": 2,
+      "Rim Forest": 14,
+      "Agua Fria": 14,
+      "Arrowhead Villas": 2,
+      "Sky Forest": 3,
+      "Daggett": 456,
+      "Desert Heights": 7,
+      "Patton": 1,
+      "Crafton": 1,
+      "Claremont": 5,
+      "Mtn Home Village": 1,
+      "Calimesa": 7,
+      "Green Valley Park": 1,
+      "Barstow Heights": 1,
+      "Sawpit Canyon": 1,
+      "Kinkley": 1,
+      "Harvard": 6,
+      "Barton Flats": 2,
+      "Vidal Junction": 1,
+      "Alta Loma": 10,
+      "Lanfair Valley": 2,
+      "Pinion Hills": 1,
+      "Pioneeertown": 1,
+      "Panorama Heights": 4,
+      "29 Palms": 2,
+      "Argus": 1,
+      "Mt. Baldy": 1
+    },
+    "exclusions": {
+      "missingGeometry": 0,
+      "deduplicated": 1232,
+      "invalidLabelOrCity": 1339,
+      "conflictingDuplicates": 192,
+      "outsideOrDisputedMapAssignment": 49,
+      "nonStreetAddress": 2399
+    },
+    "pointTypes": {
+      "None": 850024,
+      "ADU": 1291,
+      "Unit, Condo, Office or Suite": 3,
+      "JADU": 169,
+      "Other": 464,
+      "Building": 72,
+      "Mile Post": 2398,
+      "Utility Asset": 1
+    },
+    "samples": [
+      {
+        "id": "1db45ff04e0d79ee95bb",
+        "label": "10 Kemper Campbell Ranch St",
+        "city": "Victorville",
+        "zip": "92395",
+        "lon": -117.2904892,
+        "lat": 34.5256195,
+        "district": "1"
+      },
+      {
+        "id": "8226e9db87e9eda1e95a",
+        "label": "1 Barrett Canyon Rd",
+        "city": "Mt Baldy",
+        "zip": "91759",
+        "lon": -117.6628652,
+        "lat": 34.2184545,
+        "district": "2"
+      },
+      {
+        "id": "cfc227c1c67a539497b0",
+        "label": "1 Barton Flat Tract",
+        "city": "Angelus Oaks",
+        "zip": "92305",
+        "lon": -116.8876756,
+        "lat": 34.1668478,
+        "district": "3"
+      },
+      {
+        "id": "e1478a0ef514d86d38c8",
+        "label": "100 E Foothill Blvd",
+        "city": "Upland",
+        "zip": "91786",
+        "lon": -117.6492629,
+        "lat": 34.1065001,
+        "district": "4"
+      },
+      {
+        "id": "18929976d434de31f251",
+        "label": "100 Cloudland Truck Trl",
+        "city": "San Bernardino",
+        "zip": "92404",
+        "lon": -117.2869005,
+        "lat": 34.1976085,
+        "district": "5"
+      }
+    ],
+    "sha256": "c9d8b7d37d06d355640e7bf882bdbbd4fa9563310b90b4d403ba435116b50008",
+    "method": "Complete county public current situs points, excluding utility assets and mile posts. Each accepted point unambiguously matches the same district in both untouched official county GIS copies and the display map. Anomalous labels, disputed points and conflicting duplicates withheld; no voter/owner data. Original self-touching source rings are tested unchanged."
+  },
+  "addressDisagreements": [
+    {
+      "label": "519 Dart Canyon Rd",
+      "city": "Crestline",
+      "zip": "92325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "450 Dart Canyon Rd",
+      "city": "Crestline",
+      "zip": "92325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2046 N San Antonio Ave",
+      "city": "Upland",
+      "zip": "91784",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1111 Bailey Ave",
+      "city": "Needles",
+      "zip": "92363",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2630 N Linden Ave",
+      "city": "Rialto",
+      "zip": "92377",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12874 California St Unit Laundry",
+      "city": "Yucaipa",
+      "zip": "92399",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "34642 Yucaipa Blvd Unit 98",
+      "city": "Yucaipa",
+      "zip": "92399",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 84",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 37",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 34",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 29",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 36",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 33",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 30",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 86",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 90",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 40",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 81",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 89",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 27",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 26",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 82",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 80",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 85",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 83",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 31",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 35",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 32",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 87",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 38",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 88",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 335",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 327",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 331",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 322",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 328",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 320",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 336",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 321",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 333",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 324",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 303",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 311",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 309",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 301",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 302",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 315",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 310",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 312",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 317",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 319",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 318",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 330",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 329",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 305",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 304",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 325",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 334",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 308",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 316",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6155 N Palm Ave Unit Laundry",
+      "city": "San Bernardino",
+      "zip": "92407",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "451 Parker Dam Rd Unit Club House",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10675 Bryant St Unit Laundry",
+      "city": "Yucaipa",
+      "zip": "92399",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2160 W Rialto Ave Unit Laundry",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6601 Victoria Ave Unit Laundry",
+      "city": "Highland",
+      "zip": "92346",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2715 Parker Dam Rd Unit Rest Rooms",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2715 Parker Dam Rd Unit Rest Rooms",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1201 Parker Dam Rd Unit Rest Rooms",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1201 Parker Dam Rd Unit Rest Rooms",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3850 E Atlantic Ave Unit Recreation",
+      "city": "Highland",
+      "zip": "92346",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 104 Unit 104",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 101 Unit 101",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 103 Unit 103",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 110 Unit 110",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 108 Unit 108",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 201 Unit 201",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 207 Unit 207",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 101 Unit 101",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 102 Unit 102",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 210 Unit 210",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 109 Unit 109",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 203 Unit 203",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 110 Unit 110",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 108 Unit 108",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 104 Unit 104",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 106 Unit 106",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 208 Unit 208",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 103 Unit 103",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 104 Unit 104",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 106 Unit 106",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 107 Unit 107",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 208 Unit 208",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 202 Unit 202",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 201 Unit 201",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 101 Unit 101",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 203 Unit 203",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 204 Unit 204",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 209 Unit 209",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3401 Parker Dam Rd Bldg Storage Bl Unit",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3401 Parker Dam Rd Bldg Rest Rooms Unit",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3401 Parker Dam Rd Bldg Storage Bl Unit",
+      "city": "Earp",
+      "zip": "92242",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 204 Unit 204",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 103 Unit 103",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 108 Unit 108",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 205 Unit 205",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 201 Unit 201",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 101 Unit 101",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 202 Unit 202",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 108 Unit 108",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 201 Unit 201",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 103 Unit 103",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 205 Unit 205",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 208 Unit 208",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 208 Unit 208",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 106 Unit 106",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 101 Unit 101",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 203 Unit 203",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 201 Unit 201",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 204 Unit 204",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 105 Unit 105",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 107 Unit 107",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 102 Unit 102",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 109 Unit 109",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 105 Unit 105",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 207 Unit 207",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 102 Unit 102",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 203 Unit 203",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 106 Unit 106",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 203 Unit 203",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 105 Unit 105",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 104 Unit 104",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 204 Unit 204",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 204 Unit 204",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 105 Unit 105",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 110 Unit 110",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6831 Pioneertown Rd",
+      "city": "Yucca Valley",
+      "zip": "92284",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15577 Japatul Rd",
+      "city": "Apple Valley",
+      "zip": "92307",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "655 Sawpit Canyon Rd",
+      "city": "Cedarpines Park",
+      "zip": "92322",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "231 Dart Canyon Rd",
+      "city": "Crestline",
+      "zip": "92325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3520 Needles Hwy Unit 11",
+      "city": "Needles",
+      "zip": "92363",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3520 Needles Hwy Unit 10",
+      "city": "Needles",
+      "zip": "92363",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "22325 Ca-18 Unit 12",
+      "city": "Apple Valley",
+      "zip": "92307",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "250 N Linden Ave Unit 117",
+      "city": "Rialto",
+      "zip": "92376",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "22325 Ca-18 Unit 13",
+      "city": "Apple Valley",
+      "zip": "92307",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11837 Navajo Rd Unit Storage",
+      "city": "Apple Valley",
+      "zip": "92308",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "31701 Rim Of The World Dr Unit Rest Rooms",
+      "city": "Fawnskin",
+      "zip": "92333",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "200 S Linden Ave Unit Recreation",
+      "city": "Rialto",
+      "zip": "92376",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12951 Mesquite Rd Unit Auditorium",
+      "city": "Apple Valley",
+      "zip": "92308",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "250 N Linden Ave Unit Clubhouse",
+      "city": "Rialto",
+      "zip": "92376",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14901 Central Ave Unit Education",
+      "city": "Chino",
+      "zip": "91710",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13000 Mile High Ranch Rd",
+      "city": "Cherry Valley",
+      "zip": "92223",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7875 Mesa St",
+      "city": "Phelan",
+      "zip": "92371",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16242 Cajon Blvd",
+      "city": "San Bernardino",
+      "zip": "92407",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4150 Desert Heights Rd",
+      "city": "Twentynine Palms",
+      "zip": "92277",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4046 Indian Cove Rd",
+      "city": "Twentynine Palms",
+      "zip": "92277",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6137 Mariposa Ave",
+      "city": "Twentynine Palms",
+      "zip": "92277",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11824 Air Expy",
+      "city": "Adelanto",
+      "zip": "92301",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8401 Cottonwood Ave Unit 110",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12951 Mesquite Rd Unit Kitchen",
+      "city": "Apple Valley",
+      "zip": "92308",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24707 National Trails Hwy",
+      "city": "Oro Grande",
+      "zip": "92368",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1961 Ca-2",
+      "city": "Wrightwood",
+      "zip": "92397",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7723 Solano Rd",
+      "city": "Phelan",
+      "zip": "92371",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "955 S Lytle Creek Rd",
+      "city": "Lytle Creek",
+      "zip": "92358",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14650 Pipeline Ave",
+      "city": "Chino",
+      "zip": "91709",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13112 Smoke Tree Rd",
+      "city": "Victorville",
+      "zip": "92392",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16434 Village Dr",
+      "city": "Victorville",
+      "zip": "92394",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1428 Needles Hwy",
+      "city": "Needles",
+      "zip": "92363",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "39570 Glen Rd",
+      "city": "Yucaipa",
+      "zip": "92399",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 306",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 326",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 323",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 332",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16502 Casa Grande Ave Unit 307",
+      "city": "Fontana",
+      "zip": "92336",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 28",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "2851 S La Cadena Dr Unit 39",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "22325 Ca-18 Unit 11",
+      "city": "Apple Valley",
+      "zip": "92307",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 206 Unit 206",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 202 Unit 202",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 202 Unit 202",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 107 Unit 107",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "100 Marina Dr Unit Rest Rooms",
+      "city": "Needles",
+      "zip": "92363",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25942 Baseline St Bldg 102 Unit 102",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13850 Bryman Rd",
+      "city": "Oro Grande",
+      "zip": "92368",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "25060 Tenniel Rd",
+      "city": "Crestline",
+      "zip": "92325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "430 Dart Canyon Rd",
+      "city": "Crestline",
+      "zip": "92325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "51932 Campanula Rd",
+      "city": "Pioneertown",
+      "zip": "92268",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4950 Sunburst Ave",
+      "city": "Joshua Tree",
+      "zip": "92252",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "0 Wb 60 Btw I 15 Ichg / Milliken",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Sb 15 Btw Jurupa / State 60 Ichg",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Nb 15 Btw 60 Ichg / Jurupa",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Nb 215 Btw Riverside County / Iowa",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Wb 210 Btw Baseline / Monte Vista",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Wb 10 Btw Indian Hill / Towne",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Sb 71 Btw Rio Rancho / 60 Ichg (Laco)",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Eb 60 Btw 71 Ichg / Reservoir",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Eb 60 Btw Phillips Ranch / 71 Ichg (Laco)",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Wb 60 Btw 71 Ichg / Phillips Ranch",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Wb 60 Btw Reservoir / 71 Ichg (Laco)",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Nb 71 Btw 60 Fwy / Rio Rancho (Laco)",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Wb 60 Ichg To Nb 71",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Wb 60 Ichg To Sb 71",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Eb 60 Ichg To Sb 71",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Sb 71 Btw Co Line / 91",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Nb 71 Btw 91 / Co Line",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 71 / 91 Interchange South",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 71 / 91 Interchange North",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Nb 71 Btw 91 Ichg / Euclid-Butterfield",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "0 Sb 71 Btw Euclid-Butterfield / 91 Ichg",
+      "city": "",
+      "zip": "",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "3101 W Sunflower Ave",
+      "city": "Santa Ana",
+      "zip": "92799",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "14545 Hook Blvd",
+      "city": "Victorville",
+      "zip": "92394",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15421 E Gale Ave",
+      "city": "Industry",
+      "zip": "91715",
+      "reason": "Outside, ambiguous or different map assignment",
+      "sourceAssignments": [
+        "",
+        "",
+        ""
+      ],
+      "hitCounts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "31000 E Colton Ave",
+      "city": "Redlands",
+      "zip": "92374",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10900 Civic Center Dr",
+      "city": "Rancho Cucamonga",
+      "zip": "91730",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "32315 Hinkley Rd",
+      "city": "Barstow",
+      "zip": "92311",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "35398 Oak Glen Rd",
+      "city": "Yucaipa",
+      "zip": "92399",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2614 W 2Nd St",
+      "city": "San Bernardino",
+      "zip": "92410",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14295 Lynn Rd",
+      "city": "Apple Valley",
+      "zip": "92307",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12656 2Nd St",
+      "city": "Yucaipa",
+      "zip": "92399",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1010 E Hardt St",
+      "city": "San Bernardino",
+      "zip": "92408",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2250 W Renaissance Pkwy",
+      "city": "Rialto",
+      "zip": "",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "23242 Townsend Dr",
+      "city": "Grand Terrace",
+      "zip": "92313",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "200 E 30Th St Unit 260",
+      "city": "San Bernardino",
+      "zip": "92404",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "200 E 30Th St Unit 360",
+      "city": "San Bernardino",
+      "zip": "92404",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4245 S Magalon Privado",
+      "city": "Ontario",
+      "zip": "91761",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "24600 Arrowhead Springs Rd",
+      "city": "San Bernardino",
+      "zip": "92404",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16266 Bear Valley Rd",
+      "city": "Victorville",
+      "zip": "92395",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "408 Needles Hwy",
+      "city": "Needles",
+      "zip": "92363",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18422 Bear Valley Rd",
+      "city": "Victorville",
+      "zip": "92395",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18422 Bear Valley Rd",
+      "city": "Victorville",
+      "zip": "92395",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18422 Bear Valley Rd",
+      "city": "Victorville",
+      "zip": "92395",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18422 Bear Valley Rd",
+      "city": "Victorville",
+      "zip": "92395",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "62787 29 Palms Hwy",
+      "city": "Joshua Tree",
+      "zip": "92252",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9961 Sierra Ave",
+      "city": "Fontana",
+      "zip": "92335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1220 E Washington St",
+      "city": "Colton",
+      "zip": "92324",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "72611 Silver Ln",
+      "city": "Baker",
+      "zip": "92309",
+      "reason": "Conflicting duplicate location"
+    }
+  ],
+  "boundaryComparison": {
+    "validations": [
+      {
+        "source": "census",
+        "district": "2",
+        "originalValid": true,
+        "valid": true,
+        "originalAreaM2": 459700049.8448958,
+        "validAreaM2": 459700049.8448958,
+        "areaChangeM2": 0.0
+      },
+      {
+        "source": "census",
+        "district": "4",
+        "originalValid": true,
+        "valid": true,
+        "originalAreaM2": 364803363.52947026,
+        "validAreaM2": 364803363.52947026,
+        "areaChangeM2": 0.0
+      },
+      {
+        "source": "census",
+        "district": "1",
+        "originalValid": false,
+        "valid": true,
+        "originalAreaM2": 26009276865.731243,
+        "validAreaM2": 26009276865.731358,
+        "areaChangeM2": 0.00011444091796875
+      },
+      {
+        "source": "census",
+        "district": "3",
+        "originalValid": false,
+        "valid": true,
+        "originalAreaM2": 24899634751.256348,
+        "validAreaM2": 24899634751.256393,
+        "areaChangeM2": 4.57763671875e-05
+      },
+      {
+        "source": "census",
+        "district": "5",
+        "originalValid": true,
+        "valid": true,
+        "originalAreaM2": 347955794.0423514,
+        "validAreaM2": 347955794.0423514,
+        "areaChangeM2": 0.0
+      },
+      {
+        "source": "current",
+        "district": "5",
+        "originalValid": true,
+        "valid": true,
+        "originalAreaM2": 347955794.04235494,
+        "validAreaM2": 347955794.04235494,
+        "areaChangeM2": 0.0
+      },
+      {
+        "source": "current",
+        "district": "2",
+        "originalValid": true,
+        "valid": true,
+        "originalAreaM2": 459700049.86368686,
+        "validAreaM2": 459700049.86368686,
+        "areaChangeM2": 0.0
+      },
+      {
+        "source": "current",
+        "district": "4",
+        "originalValid": true,
+        "valid": true,
+        "originalAreaM2": 364803363.5429105,
+        "validAreaM2": 364803363.5429105,
+        "areaChangeM2": 0.0
+      },
+      {
+        "source": "current",
+        "district": "1",
+        "originalValid": false,
+        "valid": true,
+        "originalAreaM2": 26009276866.80416,
+        "validAreaM2": 26009276866.804264,
+        "areaChangeM2": 0.000102996826171875
+      },
+      {
+        "source": "current",
+        "district": "3",
+        "originalValid": false,
+        "valid": true,
+        "originalAreaM2": 24899634751.50341,
+        "validAreaM2": 24899634751.503403,
+        "areaChangeM2": -7.62939453125e-06
+      }
+    ],
+    "comparisons": [
+      {
+        "district": "2",
+        "iouPercent": 99.99999958132622,
+        "differenceM2": 1.9246428517378489
+      },
+      {
+        "district": "4",
+        "iouPercent": 99.99999956016396,
+        "differenceM2": 1.6045373047336302
+      },
+      {
+        "district": "1",
+        "iouPercent": 99.99999993984814,
+        "differenceM2": 15.645003015245058
+      },
+      {
+        "district": "3",
+        "iouPercent": 99.99999992607216,
+        "differenceM2": 18.407735176526042
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.99999999998747,
+        "differenceM2": 4.383171234880357e-05
+      }
+    ],
+    "overlaps": [
+      {
+        "districts": [
+          "2",
+          "5"
+        ],
+        "squareMeters": 0.20604712351948798
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 0.7164024496936544
+      }
+    ],
+    "displaySlivers": [
+      {
+        "district": "5",
+        "squareMeters": 0.9224518976970523
+      }
+    ],
+    "method": "County census GIS linked by current supervisor district pages; county Current GIS matches at >99.9999995% overlap. Make-valid only separates zero-area self-touching rings; measured area change <0.0002 m2 per district. Duplicate edge strips totaling <1 m2 removed from display map. Original source geometry retained and all address assignments checked against both sources and display."
+  },
+  "assets": [
+    {
+      "agency": "san-bernardino-county",
+      "id": "paul-cook",
+      "path": "/portraits/san-bernardino-county/paul-cook.webp",
+      "source": "https://bosd1.sbcounty.gov/wp-content/uploads/sites/103/2023/05/Cook.jpg",
+      "sourcePage": "https://bosd1.sbcounty.gov/about-col-paul-cook/",
+      "sourceSize": [
+        250,
+        313
+      ]
+    },
+    {
+      "agency": "san-bernardino-county",
+      "id": "jesse-armendarez",
+      "path": "/portraits/san-bernardino-county/jesse-armendarez.webp",
+      "source": "https://main.sbcounty.gov/wp-content/uploads/sites/80/2022/12/JesseArmandarez-819x1024.jpg",
+      "sourcePage": "https://bosd2.sbcounty.gov/jesses-biography/",
+      "sourceSize": [
+        819,
+        1024
+      ]
+    },
+    {
+      "agency": "san-bernardino-county",
+      "id": "dawn-rowe",
+      "path": "/portraits/san-bernardino-county/dawn-rowe.webp",
+      "source": "https://bosd3.sbcounty.gov/wp-content/uploads/sites/50/2023/01/RoweD-02-5x7-2-731x1024.jpg",
+      "sourcePage": "https://bosd3.sbcounty.gov/bio/",
+      "sourceSize": [
+        731,
+        1024
+      ]
+    },
+    {
+      "agency": "san-bernardino-county",
+      "id": "curt-hagman",
+      "path": "/portraits/san-bernardino-county/curt-hagman.webp",
+      "source": "https://bosd4.sbcounty.gov/wp-content/uploads/sites/102/2023/08/2023-Supervisor-Hagman-Portrait-Proof.-8x10-crop-819x1024.jpg",
+      "sourcePage": "https://bosd4.sbcounty.gov/curt-hagman-bio/",
+      "sourceSize": [
+        819,
+        1024
+      ]
+    },
+    {
+      "agency": "san-bernardino-county",
+      "id": "joe-baca",
+      "path": "/portraits/san-bernardino-county/joe-baca.webp",
+      "source": "https://bosd5.sbcounty.gov/wp-content/uploads/sites/108/2025/09/Supervisor-Baca-Jr_-Headshot_v3-829x1024.jpg",
+      "sourcePage": "https://bosd5.sbcounty.gov/meet-joe/",
+      "sourceSize": [
+        829,
+        1024
+      ]
+    },
+    {
+      "agency": "san-bernardino-county",
+      "id": "logo",
+      "path": "/branding/agencies/san-bernardino-county.svg",
+      "source": "https://main.sbcounty.gov/about-bos/",
+      "sourcePage": "https://main.sbcounty.gov/about-bos/",
+      "note": "County SVG wordmark on official blue background."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual chair/vice-chair titles and the final launch date; all five officials use Supervisor. Incoming 2026 winners Armendarez and Hagman have 2030 term-end years; continuing Cook, Rowe and Baca have 2028.",
+    "Approve factual biography summaries, official portraits and constituent contact preferences. Direct emails are blank for Cook and Hagman because the current Registrar directory provides none; district phone numbers and board staff contact are available.",
+    "County public current situs address points are screened against both official GIS copies and the display map. Rural, newly built and unit-specific addresses may need additions. Conflicting locations and utility assets are excluded.",
+    "The two official GIS copies agree to rounding precision. Zero-area self-touching rings are normalized; less than one square metre of duplicate edge strips is removed from display geometry. Accepted addresses must agree in both source maps and the display map."
+  ],
+  "portraitCredit": "All five portraits and the county wordmark come from official San Bernardino County websites."
+}

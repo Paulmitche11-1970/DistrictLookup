@@ -377,11 +377,11 @@
     "website": "https://main.sbcounty.gov/",
     "state": "CA",
     "id": "san-bernardino-county",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "https://main.sbcounty.gov/wp-content/uploads/sites/80/2022/08/ie-connect-logo.png",
+    "status": "in-progress",
+    "logo": "/branding/agencies/san-bernardino-county.svg",
+    "logoSource": "https://main.sbcounty.gov/about-bos/",
     "logoAlt": "Connect IE Logo",
-    "logoNote": "Downloaded candidate was not the agency brand; logo pending verification"
+    "logoNote": "Official agency logo"
   },
   {
     "name": "San Joaquin County",

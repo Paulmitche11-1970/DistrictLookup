@@ -153,6 +153,7 @@ const prefixes: Record<string, string> = {
   'los-angeles-county': 'LACOUNTY',
   'placentia-yorba-linda-unified-school-district': 'PYLUSD',
   'capistrano-unified-school-district': 'CAPOUSD',
+  'san-bernardino-county': 'SBCOUNTY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

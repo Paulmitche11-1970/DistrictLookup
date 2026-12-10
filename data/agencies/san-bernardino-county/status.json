@@ -1,0 +1,29 @@
+{
+  "slug": "san-bernardino-county",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 849078,
+  "pending": [
+    "Confirm annual chair/vice-chair titles and the final launch date; all five officials use Supervisor. Incoming 2026 winners Armendarez and Hagman have 2030 term-end years; continuing Cook, Rowe and Baca have 2028.",
+    "Approve factual biography summaries, official portraits and constituent contact preferences. Direct emails are blank for Cook and Hagman because the current Registrar directory provides none; district phone numbers and board staff contact are available.",
+    "County public current situs address points are screened against both official GIS copies and the display map. Rural, newly built and unit-specific addresses may need additions. Conflicting locations and utility assets are excluded.",
+    "The two official GIS copies agree to rounding precision. Zero-area self-touching rings are normalized; less than one square metre of duplicate edge strips is removed from display geometry. Accepted addresses must agree in both source maps and the display map."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
