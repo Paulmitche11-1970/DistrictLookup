@@ -810,5 +810,9 @@
   "duarte": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "lowell-joint-school-district": {
+    "ratio": 0.8,
+    "imageCount": 5
   }
 }

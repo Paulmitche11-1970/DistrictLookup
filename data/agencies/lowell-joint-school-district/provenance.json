@@ -1,0 +1,730 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://ljsd.org/99759_2",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board: Orange County final results verify Karen Shaw in Area 4 (1,429 to 486). Spotlight Schools reports that Christine Berg (2) and Anastasia Shackelford (5) retain their seats unopposed; the LA Registrar candidate list independently identifies Berg as the sole qualified Area 2 candidate. Their new four-year terms are recorded through 2030. District profiles establish continuing Woods (1) and Zegarra (3) terms through 2028 and confirm all five area assignments. Current annual officer roles are not carried into 2027 without the organizational meeting record; neutral Board Member titles are used. Agency confirmation of new terms and officer roles remains a public-launch check.",
+  "profileSources": [
+    {
+      "name": "Regina L. Woods",
+      "url": "https://ljsd.org/68043_3"
+    },
+    {
+      "name": "Christine J. Berg",
+      "url": "https://ljsd.org/68040_3"
+    },
+    {
+      "name": "Dr. Anthony A. Zegarra",
+      "url": "https://ljsd.org/68039_3"
+    },
+    {
+      "name": "Karen L. Shaw",
+      "url": "https://ljsd.org/68041_3"
+    },
+    {
+      "name": "Anastasia “Staci” M. Shackelford",
+      "url": "https://ljsd.org/67998_3"
+    }
+  ],
+  "contactSource": "https://www.ljsd.org/164541_3",
+  "supplementalRosterSources": [
+    "https://www.lavote.gov/Apps/CandidateList/Index?id=4348",
+    "https://ocvote.gov/fileadmin/user_upload/data/candlog/GEN2026/candlog.pdf",
+    "https://www.spotlightschools.com/preliminary-election-results-from-37-school-board-contests-in-orange-county/",
+    "https://ljsd.org/83175_4"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/9f62a78d4f794e758b72ec4c85e1ed5c/data",
+  "agencyComparisonSource": "https://files.smartsites.parentsquare.com/5713/adopted_map_2022.pdf",
+  "boundaryPage": "https://ljsd.org/99760_2",
+  "boundaryReview": "The current district website links the February 7, 2022 adopted NDC map, including all five trustee areas and the complete Los Angeles and Orange County territory. No area overlaps. The full exterior agrees 99.997888% with the supplied CDE 2025-26 file and differs by at most 0.055 meters, qualifying for the CA Official exterior badge. The earlier OC fragment omitted 19.626 square kilometers. All 14,239 accepted address points have exactly one adopted trustee area; no accepted point has a conflicting OC trustee assignment. Four OC-fragment-only points fall outside both adopted and state exteriors and remain withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": [
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+      "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0"
+    ],
+    "sourceCount": 1197573,
+    "sourceCounts": {
+      "la": 31903,
+      "oc": 1165670
+    },
+    "acceptedCount": 14239,
+    "byDistrict": {
+      "1": 3197,
+      "4": 3813,
+      "2": 2746,
+      "5": 2284,
+      "3": 2199
+    },
+    "byCountySource": {
+      "oc": 2443,
+      "la": 11796
+    },
+    "byPostalCity": {
+      "La Habra": 10123,
+      "Whittier": 4108,
+      "La Mirada": 7,
+      "Glendale": 1
+    },
+    "exclusions": {
+      "laOutsideOrAmbiguous": 20036,
+      "invalidLabel": 10,
+      "countyFragmentExteriorOnly": 4,
+      "ocOutsideOrAmbiguous": 12991,
+      "deduplicated": 1281,
+      "conflictingDuplicates": 44
+    },
+    "samples": [
+      {
+        "label": "100 El Portal Dr",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9622877,
+        "lat": 33.9320756,
+        "district": "1",
+        "source": "oc",
+        "id": "30b0f90b1dafe604ae3b"
+      },
+      {
+        "label": "1000 Encanada Dr",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9680284,
+        "lat": 33.9618142,
+        "district": "2",
+        "source": "la",
+        "id": "6d07e2af0ce6c0dec2ea"
+      },
+      {
+        "label": "10045 Bogardus Ave",
+        "city": "Whittier",
+        "zip": "90603",
+        "lon": -117.9844707,
+        "lat": 33.9459369,
+        "district": "3",
+        "source": "la",
+        "id": "a6c7959b214667eff87d"
+      },
+      {
+        "label": "100 S Mission St",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9695436,
+        "lat": 33.9316542,
+        "district": "4",
+        "source": "la",
+        "id": "0e5ffebdb38dfb76d507"
+      },
+      {
+        "label": "1001 Briercliff Dr",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9740461,
+        "lat": 33.9201139,
+        "district": "5",
+        "source": "oc",
+        "id": "af6cca7e728cd757404a"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "100 N El Portal Dr",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9621645,
+        "lat": 33.9320478,
+        "district": "1",
+        "source": "la",
+        "id": "a08661508f4e6a184f7d"
+      },
+      {
+        "label": "100 El Portal Dr",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9622877,
+        "lat": 33.9320756,
+        "district": "1",
+        "source": "oc",
+        "id": "30b0f90b1dafe604ae3b"
+      }
+    ],
+    "sha256": "da29a33bbf5f8e6e21f7b727a4fd75ba82fcb2fda3b06576ff09fea528d26eeb",
+    "method": "Full agency-adopted map, checked against CDE exterior. LA county CAMS and complete cached OC county public address points cover both counties. Addresses with ambiguous intersections, county trustee disagreements, invalid labels or conflicting duplicate locations are withheld. County sources contain no owner or voter information."
+  },
+  "addressDisagreements": [
+    {
+      "label": "581 S Black Walnut Way",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9636095,
+      "lat": 33.9270083,
+      "district": "",
+      "source": "la",
+      "countyDistrict": "4",
+      "reason": "County fragment includes point outside adopted map"
+    },
+    {
+      "label": "591 S Black Walnut Way",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9636097,
+      "lat": 33.9269367,
+      "district": "",
+      "source": "la",
+      "countyDistrict": "4",
+      "reason": "County fragment includes point outside adopted map"
+    },
+    {
+      "label": "1380 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9700538,
+      "lat": 33.9145059,
+      "district": "",
+      "source": "oc",
+      "countyDistrict": "4",
+      "reason": "County fragment includes point outside adopted map"
+    },
+    {
+      "label": "1390 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9706266,
+      "lat": 33.914021,
+      "district": "",
+      "source": "oc",
+      "countyDistrict": "4",
+      "reason": "County fragment includes point outside adopted map"
+    },
+    {
+      "label": "16564 Middleton Ave",
+      "city": "Whittier",
+      "zip": "90603",
+      "lon": -117.9788406,
+      "lat": 33.9373891,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "16564 Middleton Ave",
+      "city": "Whittier",
+      "zip": "90603",
+      "lon": -117.9771058,
+      "lat": 33.9382049,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1911 Tumin Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9380617,
+      "lat": 33.9585724,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1911 Tumin Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9372806,
+      "lat": 33.9581348,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1501 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9751616,
+      "lat": 33.9117722,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1501 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9735767,
+      "lat": 33.9122074,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Fullerton Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9242765,
+      "lat": 33.9518428,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Fullerton Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9254609,
+      "lat": 33.9516218,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "951 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9694255,
+      "lat": 33.9199182,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "951 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9680407,
+      "lat": 33.9209914,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1621 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9645551,
+      "lat": 33.9250465,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1621 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9637574,
+      "lat": 33.9247636,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1731 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9652027,
+      "lat": 33.9253216,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1731 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9668045,
+      "lat": 33.9251356,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1506 Las Palomas Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9669221,
+      "lat": 33.9533005,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1506 Las Palomas Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9678046,
+      "lat": 33.9536372,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2040 Ahuacate Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9453425,
+      "lat": 33.9629078,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2040 Ahuacate Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9459418,
+      "lat": 33.9640734,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1001 N Macy St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9710374,
+      "lat": 33.9410113,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1001 N Macy St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9708631,
+      "lat": 33.9451123,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1800 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9661211,
+      "lat": 33.9387276,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1800 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9653915,
+      "lat": 33.9394617,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "450 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9657042,
+      "lat": 33.928489,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "450 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.967569,
+      "lat": 33.9286969,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9253427,
+      "lat": 33.9524461,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.925967,
+      "lat": 33.9512522,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1820 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9668943,
+      "lat": 33.9387282,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1820 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9661711,
+      "lat": 33.9395263,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1225 Hacienda Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9652764,
+      "lat": 33.9461375,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1225 Hacienda Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9657396,
+      "lat": 33.9467746,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2101 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9692344,
+      "lat": 33.9188518,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2101 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9692099,
+      "lat": 33.9176041,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9721636,
+      "lat": 33.9140485,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9710279,
+      "lat": 33.9143962,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1770 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.965191,
+      "lat": 33.9314803,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1770 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9659772,
+      "lat": 33.9317083,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1950 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9675666,
+      "lat": 33.9387335,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1950 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.967132,
+      "lat": 33.9395757,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2052 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9688066,
+      "lat": 33.9308188,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2052 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9689494,
+      "lat": 33.9317094,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1201 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9693157,
+      "lat": 33.9163841,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1201 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9686211,
+      "lat": 33.9168802,
+      "district": "4",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1327 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9609897,
+      "lat": 33.9403317,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1327 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9611044,
+      "lat": 33.9394369,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://www.arcgis.com/sharing/rest/content/items/9f62a78d4f794e758b72ec4c85e1ed5c/data",
+    "adoptionPage": "https://ljsd.org/99760_2",
+    "adoptedDate": "2022-02-07",
+    "districtField": "DISTRICT",
+    "includesLosAngelesAndOrange": true,
+    "stateExterior": {
+      "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+      "name": "Lowell Joint",
+      "overlapPercent": 99.99788810209004,
+      "maxBoundarySeparationMeters": 0.0543173090813492,
+      "differenceBeyondToleranceSquareMeters": 0.0,
+      "verified": true
+    },
+    "method": "Full agency-linked adopted NDC map, including Orange and Los Angeles County territory. CDE 2025-26 exterior compared independently; internal boundaries retained from the adopted election plan.",
+    "recoveredBeyondOcFragmentSquareKm": 19.62603462937596
+  },
+  "assets": [
+    {
+      "agency": "lowell-joint-school-district",
+      "id": "woods",
+      "source": "https://files.smartsites.parentsquare.com/5713/_variants/contain-2048w/img_pd_002426_qixokl.jpg",
+      "path": "/portraits/lowell-joint-school-district/woods.webp",
+      "size": [
+        960,
+        1200
+      ]
+    },
+    {
+      "agency": "lowell-joint-school-district",
+      "id": "berg",
+      "source": "https://files.smartsites.parentsquare.com/5713/_variants/contain-2048w/img_pd_002138_fmjetl.jpg",
+      "path": "/portraits/lowell-joint-school-district/berg.webp",
+      "size": [
+        960,
+        1200
+      ]
+    },
+    {
+      "agency": "lowell-joint-school-district",
+      "id": "zegarra",
+      "source": "https://files.smartsites.parentsquare.com/5713/_variants/contain-2048w/img_pd_002012_lygzb2.jpg",
+      "path": "/portraits/lowell-joint-school-district/zegarra.webp",
+      "size": [
+        960,
+        1200
+      ]
+    },
+    {
+      "agency": "lowell-joint-school-district",
+      "id": "shaw",
+      "source": "https://files.smartsites.parentsquare.com/5713/_variants/contain-2048w/img_pd_002316_kspvua.jpg",
+      "path": "/portraits/lowell-joint-school-district/shaw.webp",
+      "size": [
+        960,
+        1200
+      ]
+    },
+    {
+      "agency": "lowell-joint-school-district",
+      "id": "shackelford",
+      "source": "https://files.smartsites.parentsquare.com/5713/_variants/contain-2048w/img_pd_001516_glooal.jpg",
+      "path": "/portraits/lowell-joint-school-district/shackelford.webp",
+      "size": [
+        960,
+        1200
+      ]
+    },
+    {
+      "agency": "lowell-joint-school-district",
+      "id": "logo",
+      "source": "https://files.smartsites.parentsquare.com/5713/favicon.ico",
+      "path": "/branding/agencies/lowell-joint-school-district.webp",
+      "size": [
+        300,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the 2027 board officer assignments and exact term-end dates before public launch. Area 2 and 5 uncontested continuations are supported by published local election reporting; obtain the district’s final appointment/organizational record for the launch file.",
+    "Four county-fragment address points fall outside both the agency-adopted map and CDE exterior and are withheld. Forty-four conflicting duplicate records and ten invalid address labels are also withheld; review the source-exception list with district staff.",
+    "Agency approval of biography summaries, staff contact, and the complete LA/Orange County address coverage before public launch."
+  ],
+  "portraitCredit": "Five official trustee portraits and the district logo downloaded from the current Lowell Joint website. Each portrait preserves its native 4:5 aspect ratio; local images visually inspected."
+}

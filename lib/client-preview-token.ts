@@ -208,6 +208,7 @@ const prefixes: Record<string, string> = {
   'monterey-park': 'MONTEREYPARK',
   'west-covina': 'WESTCOVINA',
   'duarte': 'DUARTE',
+  'lowell-joint-school-district': 'LOWELL',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

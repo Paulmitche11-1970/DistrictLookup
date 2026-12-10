@@ -1800,20 +1800,18 @@
         }
       },
       "warnings": [
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 19.103 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm the 2027 board officer assignments and exact term-end dates before public launch. Area 2 and 5 uncontested continuations are supported by published local election reporting; obtain the district’s final appointment/organizational record for the launch file.",
+        "Four county-fragment address points fall outside both the agency-adopted map and CDE exterior and are withheld. Forty-four conflicting duplicate records and ten invalid address labels are also withheld; review the source-exception list with district staff.",
+        "Agency approval of biography summaries, staff contact, and the complete LA/Orange County address coverage before public launch."
       ],
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Confirm the 2027 board officer assignments and exact term-end dates before public launch. Area 2 and 5 uncontested continuations are supported by published local election reporting; obtain the district’s final appointment/organizational record for the launch file.",
+        "Four county-fragment address points fall outside both the agency-adopted map and CDE exterior and are withheld. Forty-four conflicting duplicate records and ten invalid address labels are also withheld; review the source-exception list with district staff.",
+        "Agency approval of biography summaries, staff contact, and the complete LA/Orange County address coverage before public launch."
       ],
       "schoolExteriorReview": {
         "id": "lowell-joint-school-district",
@@ -1836,7 +1834,12 @@
         "currentMapSha256": null,
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/lowell-joint-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/9f62a78d4f794e758b72ec4c85e1ed5c/data",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "magnolia-school-district",

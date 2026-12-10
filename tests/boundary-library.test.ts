@@ -105,7 +105,6 @@ void test('county-clipped education files cannot replace full district maps', as
   for (const id of [
     'abc-unified-school-district',
     'rowland-unified-school-district',
-    'lowell-joint-school-district',
     'fullerton-joint-union-high-school-district',
     'north-orange-county-community-college-district',
   ]) {
@@ -154,4 +153,17 @@ void test('lettered and seven/nine-area maps have distinct colors without changi
     new Set(Array.from({ length: 9 }, (_, i) => colorFor(String(i + 1)))).size,
     9,
   );
+});
+
+void test('Lowell Joint uses its full adopted five-area map and retains addresses in both counties', async () => {
+  const id = 'lowell-joint-school-district';
+  const map = await readBoundaryMap(id);
+  assert.ok(map);
+  assert.deepEqual(map.features.map(f => f.properties.district).sort(), ['1', '2', '3', '4', '5']);
+  const audit = JSON.parse(readFileSync(`data/agencies/${id}/provenance.json`, 'utf8')).addressAudit;
+  const addresses: (Address & {source: string})[] = JSON.parse(gunzipSync(readFileSync(`data/agencies/${id}/addresses.json.gz`)).toString('utf8'));
+  assert.ok(audit.byCountySource.la > 10000);
+  assert.ok(audit.byCountySource.oc > 2000);
+  assert.equal(addresses.length, audit.acceptedCount);
+  for (const address of addresses) assert.equal(locate(map, address), address.district, address.id);
 });

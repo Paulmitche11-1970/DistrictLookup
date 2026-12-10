@@ -9,6 +9,6 @@ void test('CA Official confirms only a verified matching K-12 footprint and is i
   assert.equal(hasVerifiedSchoolExterior({...verified,mapSha256:'changed'}),false);
   assert.equal(hasVerifiedSchoolExterior({...verified,category:'County education boards'}),false);
   assert.equal(hasVerifiedSchoolExterior({...verified,mapAvailable:false}),false);
-  assert.equal(hasVerifiedSchoolExterior(boundaryFor('lowell-joint-school-district')!),false);
+  assert.equal(hasVerifiedSchoolExterior(boundaryFor('lowell-joint-school-district')!),true);
   assert.equal(hasVerifiedSchoolExterior(boundaryFor('belmont-redwood-shores-school-district')!),false);
 });

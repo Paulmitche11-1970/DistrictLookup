@@ -1,0 +1,28 @@
+{
+  "slug": "lowell-joint-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 14239,
+  "pending": [
+    "Confirm the 2027 board officer assignments and exact term-end dates before public launch. Area 2 and 5 uncontested continuations are supported by published local election reporting; obtain the district’s final appointment/organizational record for the launch file.",
+    "Four county-fragment address points fall outside both the agency-adopted map and CDE exterior and are withheld. Forty-four conflicting duplicate records and ten invalid address labels are also withheld; review the source-exception list with district staff.",
+    "Agency approval of biography summaries, staff contact, and the complete LA/Orange County address coverage before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

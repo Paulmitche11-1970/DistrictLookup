@@ -4598,5 +4598,28 @@
     "previewDirectory": "/design-previews/duarte",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "lowell-joint-school-district",
+    "name": "Lowell Joint School District",
+    "shortName": "Lowell Joint",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "board member",
+    "seedDirectory": "agencies/lowell-joint-school-district",
+    "bounds": [
+      -118.00454351073695,
+      33.89976651930818,
+      -117.90640445406308,
+      33.98646210767844
+    ],
+    "logo": "/branding/agencies/lowell-joint-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 El Portal Dr",
+    "addressNote": "Search addresses within Lowell Joint boundaries.",
+    "previewDirectory": "/design-previews/lowell-joint-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

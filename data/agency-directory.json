@@ -2140,5 +2140,16 @@
     "logo": "/branding/agencies/duarte.webp",
     "logoSource": "https://drawduarte.org/",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "lowell-joint-school-district",
+    "name": "Lowell Joint School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ljsd.org",
+    "logo": "/branding/agencies/lowell-joint-school-district.webp",
+    "logoSource": "https://files.smartsites.parentsquare.com/5713/favicon.ico",
+    "logoNote": "Official agency logo"
   }
 ]
