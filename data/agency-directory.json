@@ -1645,5 +1645,38 @@
     "logo": "/branding/agencies/moorpark.webp",
     "logoSource": "https://moorpark.granicus.com/MetaViewer.php?clip_id=3092&meta_id=242185&view_id=167#page=3",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "santa-paula",
+    "name": "City of Santa Paula",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://santapaula.gov/",
+    "logo": "/branding/agencies/santa-paula.webp",
+    "logoSource": "https://d3n9y02raazwpg.cloudfront.net/santa-paula/21b38af3-b7a7-11f1-a7dc-005056a89546-899b2800-873f-41d9-88bb-c21a579f54bd-1796340735.pdf#page=1",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "simi-valley",
+    "name": "City of Simi Valley",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.simivalley.org/",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "thousand-oaks",
+    "name": "City of Thousand Oaks",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.toaks.gov/",
+    "logo": "/branding/agencies/thousand-oaks.webp",
+    "logoSource": "https://toaks.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=8e2d175a-259f-470b-a909-3add3137c2dc#page=1",
+    "logoNote": "Official agency logo"
   }
 ]

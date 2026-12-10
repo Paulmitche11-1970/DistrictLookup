@@ -1,0 +1,213 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.simivalley.org/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster uses the certified 2026 winners: at-large Mayor Mike Judge and District 1 Joseph D. Ayala have two-year terms through 2028; Sam Cohen (2) and Ivana Christmann (4) have four-year terms through 2030. Elaine P. Litster (3) continues her 2024 four-year term through 2028. The 2026 resolution has a District 2 heading typo before the District 1 candidates; Section 9 and county certificate identify Ayala as District 1. Rotating Mayor Pro Tem title remains unconfirmed.",
+  "profileSources": [
+    {
+      "name": "Mike Judge",
+      "url": "https://www.simivalley.org/government/city-council/mayor-pro-tem-mike-judge"
+    },
+    {
+      "name": "Joseph D. Ayala",
+      "url": "https://www.simivalley.org/government/city-council/council-member-joseph-d-ayala"
+    },
+    {
+      "name": "Sam Cohen",
+      "url": "https://sam4simivalley.com/"
+    },
+    {
+      "name": "Elaine P. Litster",
+      "url": "https://simivalley.granicus.com/MetaViewer.php?clip_id=2896&meta_id=223025&view_id=5"
+    },
+    {
+      "name": "Ivana Christmann",
+      "url": "https://ivana4citycouncil.com/"
+    }
+  ],
+  "contactSource": "https://www.simivalley.org/departments/city-manager-s-office/city-clerk",
+  "supplementalRosterSources": [
+    "https://www.simivalley.org/government/city-council",
+    "https://simivalley.granicus.com/MetaViewer.php?view_id=5&event_id=1868&meta_id=246746",
+    "https://simivalley.granicus.com/MetaViewer.php?clip_id=2896&meta_id=223025&view_id=5"
+  ],
+  "electionSource": "https://simivalley.granicus.com/MetaViewer.php?view_id=5&event_id=1868&meta_id=246746",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/15",
+  "agencyComparisonSource": "https://services2.arcgis.com/veo8Y0Humcq1N811/ArcGIS/rest/services/Administrative_Boundaries/FeatureServer/3",
+  "boundaryPage": "https://simivalley.granicus.com/MetaViewer.php?view_id=5&clip_id=2684&meta_id=188424",
+  "boundaryReview": "Four valid, non-overlapping native county election districts. Compared against current City of Simi Valley Administrative Boundaries layer 3, with 99.94–99.98% district overlap and agreement for every accepted address. Ordinance 1334, February 14, 2022, retained Map 404b; the adopted PDF was inspected. Reject the older NDC webmap parcel-matched layer, which mislabels District 2 as c and conflicts with current city/county GIS. No geometry repair.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 47467,
+      "method": "County public address points queried over full city extent, accepted only when one current council district and the same adopted district contain the address. No owner or voter data."
+    },
+    "acceptedCount": 43501,
+    "byDistrict": {
+      "2": 11396,
+      "4": 10912,
+      "3": 9909,
+      "1": 11284
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguous": 3815,
+      "invalidLabel": 14,
+      "deduplicated": 106,
+      "conflictingDuplicate": 31
+    },
+    "sha256": "e5cca40df6ec1ad0f01bbadd8e9f9f4b8960e0689734c17a69cfda9916410e9f",
+    "samples": [
+      {
+        "label": "1654 Elliston Ct",
+        "city": "Simi Valley",
+        "zip": "93065",
+        "lon": -118.7663469,
+        "lat": 34.2888242,
+        "district": "1",
+        "id": "c1f67965690b282d977c"
+      },
+      {
+        "label": "1 Bonanza Ave",
+        "city": "Simi Valley",
+        "zip": "93063",
+        "lon": -118.6616093,
+        "lat": 34.2672595,
+        "district": "2",
+        "id": "3ee0faf395144004731d"
+      },
+      {
+        "label": "100 W Easy St",
+        "city": "Simi Valley",
+        "zip": "93065",
+        "lon": -118.801876,
+        "lat": 34.2784946,
+        "district": "3",
+        "id": "9b76b64f19d999fe0d31"
+      },
+      {
+        "label": "1 W Vista Hermosa St",
+        "city": "Simi Valley",
+        "zip": "93065",
+        "lon": -118.7995355,
+        "lat": 34.2597835,
+        "district": "4",
+        "id": "430d8a292b0d147411c9"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/15",
+    "comparisonSource": "https://services2.arcgis.com/veo8Y0Humcq1N811/ArcGIS/rest/services/Administrative_Boundaries/FeatureServer/3",
+    "comparison": {
+      "county": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "2",
+            "iou": 0.9993891934894261,
+            "differenceM2": 9135.314513400666
+          },
+          {
+            "district": "4",
+            "iou": 0.9998405224603394,
+            "differenceM2": 7701.0752895832475
+          },
+          {
+            "district": "3",
+            "iou": 0.9994588489265687,
+            "differenceM2": 9092.063255679981
+          },
+          {
+            "district": "1",
+            "iou": 0.9995174887609606,
+            "differenceM2": 14214.576407891655
+          }
+        ]
+      },
+      "adopted": {
+        "source": "Current City of Simi Valley GIS",
+        "overlaps": [
+          [
+            "2",
+            "3",
+            0.00133757406780313
+          ],
+          [
+            "1",
+            "2",
+            0.0023149769396390483
+          ],
+          [
+            "1",
+            "3",
+            0.20468248496277222
+          ],
+          [
+            "3",
+            "4",
+            0.34665029103214806
+          ]
+        ]
+      }
+    },
+    "method": "Four valid, non-overlapping native county election districts. Compared against current City of Simi Valley Administrative Boundaries layer 3, with 99.94–99.98% district overlap and agreement for every accepted address. Ordinance 1334, February 14, 2022, retained Map 404b; the adopted PDF was inspected. Reject the older NDC webmap parcel-matched layer, which mislabels District 2 as c and conflicts with current city/county GIS. No geometry repair."
+  },
+  "assets": [
+    {
+      "agency": "simi-valley",
+      "id": "mike-judge",
+      "path": "/portraits/simi-valley/mike-judge.webp",
+      "source": "https://judgementsv.com/wp-content/uploads/2022/09/mikeFlag.png",
+      "sourceSize": [
+        600,
+        449
+      ]
+    },
+    {
+      "agency": "simi-valley",
+      "id": "sam-cohen",
+      "path": "/portraits/simi-valley/sam-cohen.webp",
+      "source": "https://i0.wp.com/sam4simivalley.com/wp-content/uploads/2026/02/SamforSimi-3-1.jpg?fit=1600%2C2000&ssl=1",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "simi-valley",
+      "id": "elaine-litster",
+      "path": "/portraits/simi-valley/elaine-litster.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/545ac8dfe4b01dea9a24004d/1592932703969-18O8JQHC3MKYKWLHF5HE/200526-HeadShotatCAC1.jpg",
+      "sourceSize": [
+        667,
+        1000
+      ]
+    },
+    {
+      "agency": "simi-valley",
+      "id": "ivana-christmann",
+      "path": "/portraits/simi-valley/ivana-christmann.webp",
+      "source": "https://ivana4citycouncil.com/wp-content/uploads/2026/02/89b06a3a-8d71-4c55-9701-66ef50a63d05-848x1024.png",
+      "sourceSize": [
+        848,
+        1024
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm the incoming Mayor Pro Tem designation.",
+    "Request Joseph Ayala’s approved headshot and city logo; approve or replace four interim campaign portraits. Verify new city emails for Sam Cohen and Ivana Christmann; those direct email fields remain blank.",
+    "Thirty-one conflicting duplicate address records are withheld. Native county polygons are used and match all accepted address assignments in current city GIS. The older NDC planning viewer is rejected as a current geometry source."
+  ],
+  "portraitCredit": "Interim portraits for Mike Judge, Sam Cohen, Elaine Litster and Ivana Christmann come from their own campaign websites. Joseph Ayala uses a labeled Photo needed avatar. Official city logo unavailable; initials fallback."
+}

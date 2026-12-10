@@ -630,5 +630,17 @@
   "moorpark": {
     "ratio": 0.6773,
     "imageCount": 5
+  },
+  "santa-paula": {
+    "ratio": 0.8,
+    "imageCount": 0
+  },
+  "simi-valley": {
+    "ratio": 0.82813,
+    "imageCount": 4
+  },
+  "thousand-oaks": {
+    "ratio": 1,
+    "imageCount": 1
   }
 }

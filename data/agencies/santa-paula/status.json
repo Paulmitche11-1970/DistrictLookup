@@ -1,0 +1,34 @@
+{
+  "slug": "santa-paula",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Gabby Ornelas",
+    "Jenny Crosswhite",
+    "Pedro A. Chavez",
+    "Merisa M. Garcia",
+    "Leslie Cornejo"
+  ],
+  "addressCount": 6740,
+  "pending": [
+    "Agency approval before public launch; confirm December 8 Mayor/Vice-Mayor designations. All district members currently use Councilmember.",
+    "Request all five approved council portraits and Merisa Garcia’s city email. Short biographies can be expanded in the editor.",
+    "One address at 15320 W Telegraph Road is withheld pending confirmation of the District 5 exterior expansion; 29 conflicting duplicate records are also withheld. Current county election geometry retains the expanded city footprint; original adopted Map 119 predates the West Business Park annexation."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

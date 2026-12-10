@@ -1,0 +1,193 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://santapaula.gov/250/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster: Crosswhite (2), Chavez (3), Garcia (4) elected November 2026 for four years; Ornelas (1) and Cornejo (5) continue through December 2028. All five seats are now district-elected. The December 8 annual Mayor/Vice-Mayor selection is not yet confirmed; do not carry forward outgoing Juarez or stale leadership titles.",
+  "profileSources": [
+    {
+      "name": "Gabby Ornelas",
+      "url": "https://spcity.org/801/Gabby-Ornelas"
+    },
+    {
+      "name": "Jenny Crosswhite",
+      "url": "https://santapaula.gov/371/Jenny-Crosswhite"
+    },
+    {
+      "name": "Pedro A. Chavez",
+      "url": "https://spcity.org/370/Pedro-Chavez"
+    },
+    {
+      "name": "Merisa M. Garcia",
+      "url": "https://garcia4spcitycouncil.com/home"
+    },
+    {
+      "name": "Leslie Cornejo",
+      "url": "https://santapaula.gov/250/City-Council"
+    }
+  ],
+  "contactSource": "https://santapaula.gov/181/City-Clerk",
+  "supplementalRosterSources": [
+    "https://santapaula.gov/250/City-Council",
+    "https://d3n9y02raazwpg.cloudfront.net/santa-paula/21b38af3-b7a7-11f1-a7dc-005056a89546-899b2800-873f-41d9-88bb-c21a579f54bd-1796340735.pdf",
+    "https://spcity.org/801/Gabby-Ornelas",
+    "https://spcity.org/DocumentCenter/View/5909/Proposed-Budget-FY-2526-and-FY-2627"
+  ],
+  "electionSource": "https://d3n9y02raazwpg.cloudfront.net/santa-paula/21b38af3-b7a7-11f1-a7dc-005056a89546-899b2800-873f-41d9-88bb-c21a579f54bd-1796340735.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/14",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/a5c43e53c7dc49edbf3834b9c61c46e9/data?f=json",
+  "boundaryPage": "https://www.spcity.org/806/Draft-Maps",
+  "boundaryReview": "Five valid, non-overlapping native county election districts. Compared with adopted Map 119 (March 15, 2023). Internal address assignments agree; the current District 5 exterior includes the later West Business Park annexation, documented in the city FY2025/27 budget. One address outside the earlier plan is withheld. No polygons are reshaped.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 6972,
+      "method": "County public address points queried over full city extent, accepted only when one current council district and the same adopted district contain the address. No owner or voter data."
+    },
+    "acceptedCount": 6740,
+    "byDistrict": {
+      "5": 1535,
+      "2": 1855,
+      "3": 1326,
+      "4": 885,
+      "1": 1139
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguous": 129,
+      "invalidLabel": 47,
+      "adoptedCurrentAssignmentDifference": 1,
+      "deduplicated": 26,
+      "conflictingDuplicate": 29
+    },
+    "sha256": "a979846b09b10e3db8b8f217de92e93d7fd16e98f9133d4a453e15b4378d9e59",
+    "samples": [
+      {
+        "label": "1001 E Main St",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.059882,
+        "lat": 34.3543005,
+        "district": "1",
+        "id": "5e0d766e79a8881e25c6"
+      },
+      {
+        "label": "10 Palm Ct",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0721037,
+        "lat": 34.3558051,
+        "district": "2",
+        "id": "719df423665c651c985d"
+      },
+      {
+        "label": "100 E Santa Maria St",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0702405,
+        "lat": 34.342112,
+        "district": "3",
+        "id": "1fbc5a115e2f8c4504a3"
+      },
+      {
+        "label": "100 Ventura St Unit A",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0727252,
+        "lat": 34.3477719,
+        "district": "4",
+        "id": "22d9c441e5bb42757714"
+      },
+      {
+        "label": "10 Bahia Cir",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0838705,
+        "lat": 34.3461469,
+        "district": "5",
+        "id": "a21a1339edc56aa7df98"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "15320 W Telegraph Rd",
+      "city": "Santa Paula",
+      "zip": "93060",
+      "lon": -119.0934895,
+      "lat": 34.3334034,
+      "district": "5",
+      "reason": "Adopted/current map assignment difference"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/14",
+    "comparisonSource": "https://www.arcgis.com/sharing/rest/content/items/a5c43e53c7dc49edbf3834b9c61c46e9/data?f=json",
+    "comparison": {
+      "county": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "3",
+            "iou": 0.9985679543124483,
+            "differenceM2": 9661.123652630453,
+            "hausdorffM": 26.89420381573113
+          },
+          {
+            "district": "4",
+            "iou": 0.9999242771040651,
+            "differenceM2": 84.20940631409967,
+            "hausdorffM": 0.04868116886591381
+          },
+          {
+            "district": "2",
+            "iou": 0.9966707927950597,
+            "differenceM2": 10437.500724315225,
+            "hausdorffM": 25.703705035969097
+          },
+          {
+            "district": "5",
+            "iou": 0.8870289752817493,
+            "differenceM2": 269810.23155456304,
+            "hausdorffM": 504.9480303277216
+          },
+          {
+            "district": "1",
+            "iou": 0.9999392759485072,
+            "differenceM2": 99.2231443288915,
+            "hausdorffM": 0.050438737571466746
+          }
+        ]
+      },
+      "adopted": {
+        "overlaps": []
+      }
+    },
+    "method": "Five valid, non-overlapping native county election districts. Compared with adopted Map 119 (March 15, 2023). Internal address assignments agree; the current District 5 exterior includes the later West Business Park annexation, documented in the city FY2025/27 budget. One address outside the earlier plan is withheld. No polygons are reshaped."
+  },
+  "assets": [
+    {
+      "agency": "santa-paula",
+      "id": "logo",
+      "path": "/branding/agencies/santa-paula.webp",
+      "source": "https://d3n9y02raazwpg.cloudfront.net/santa-paula/21b38af3-b7a7-11f1-a7dc-005056a89546-899b2800-873f-41d9-88bb-c21a579f54bd-1796340735.pdf#page=1",
+      "sourceSize": [
+        286,
+        286
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm December 8 Mayor/Vice-Mayor designations. All district members currently use Councilmember.",
+    "Request all five approved council portraits and Merisa Garcia’s city email. Short biographies can be expanded in the editor.",
+    "One address at 15320 W Telegraph Road is withheld pending confirmation of the District 5 exterior expansion; 29 conflicting duplicate records are also withheld. Current county election geometry retains the expanded city footprint; original adopted Map 119 predates the West Business Park annexation."
+  ],
+  "portraitCredit": "Official city seal extracted from December 8 agenda. Five portraits remain unavailable and use labeled Photo needed avatars; no campaign sign is used as a headshot."
+}

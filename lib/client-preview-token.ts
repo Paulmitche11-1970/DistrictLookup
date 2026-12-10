@@ -163,6 +163,9 @@ const prefixes: Record<string, string> = {
   'ventura': 'VENTURA',
   'camarillo': 'CAMARILLO',
   'moorpark': 'MOORPARK',
+  'santa-paula': 'SANTAPAULA',
+  'simi-valley': 'SIMIVALLEY',
+  'thousand-oaks': 'THOUSANDOAKS',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

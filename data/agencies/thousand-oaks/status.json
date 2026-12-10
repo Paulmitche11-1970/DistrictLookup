@@ -1,0 +1,33 @@
+{
+  "slug": "thousand-oaks",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 1,
+  "missingPortraits": [
+    "Mikey Taylor",
+    "David Newman",
+    "Al Adam",
+    "C. Tie Gutierrez"
+  ],
+  "addressCount": 51883,
+  "pending": [
+    "Agency approval before public launch; confirm December 8 Mayor/Mayor Pro Tem selection.",
+    "Request approved portraits for Mikey Taylor, David Newman, Al Adam and C. Tie Gutierrez. Kyle Rohrbach has an interim TOArts portrait; confirm his new city email.",
+    "Thirty-one conflicting duplicate address records are withheld. All 51,883 accepted addresses agree between current county election polygons and adopted Map 106B."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

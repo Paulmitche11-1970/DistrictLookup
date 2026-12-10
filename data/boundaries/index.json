@@ -9565,6 +9565,142 @@
         "4": 1,
         "2": 1
       }
+    },
+    {
+      "id": "santa-paula",
+      "name": "City of Santa Paula",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/14",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/14",
+      "districtField": "district",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Five valid, non-overlapping native county election districts. Compared with adopted Map 119 (March 15, 2023). Internal address assignments agree; the current District 5 exterior includes the later West Business Park annexation, documented in the city FY2025/27 budget. One address outside the earlier plan is withheld. No polygons are reshaped.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "57e58e2b19324f7743f6ffd8d5c9b53b889f6f09e6b3ce61d3748a694903b054",
+      "compressedBytes": 17453,
+      "bounds": [
+        -119.0970894577541,
+        34.326934644515504,
+        -119.03541573438947,
+        34.38364184498707
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm December 8 Mayor/Vice-Mayor designations. All district members currently use Councilmember.",
+        "Request all five approved council portraits and Merisa Garcia’s city email. Short biographies can be expanded in the editor.",
+        "One address at 15320 W Telegraph Road is withheld pending confirmation of the District 5 exterior expansion; 29 conflicting duplicate records are also withheld. Current county election geometry retains the expanded city footprint; original adopted Map 119 predates the West Business Park annexation."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "simi-valley",
+      "name": "City of Simi Valley",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/15",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/15",
+      "districtField": "district",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 4,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Four valid, non-overlapping native county election districts. Compared against current City of Simi Valley Administrative Boundaries layer 3, with 99.94–99.98% district overlap and agreement for every accepted address. Ordinance 1334, February 14, 2022, retained Map 404b; the adopted PDF was inspected. Reject the older NDC webmap parcel-matched layer, which mislabels District 2 as c and conflicts with current city/county GIS. No geometry repair.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "mapSha256": "61eab0a6b6744b7b082228ae3f3d1a660fc0e35d447cf0b8e1f99f1fee8c28af",
+      "compressedBytes": 33554,
+      "bounds": [
+        -118.8311057890914,
+        34.20842014360289,
+        -118.63255873546481,
+        34.32264553824577
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm the incoming Mayor Pro Tem designation.",
+        "Request Joseph Ayala’s approved headshot and city logo; approve or replace four interim campaign portraits. Verify new city emails for Sam Cohen and Ivana Christmann; those direct email fields remain blank.",
+        "Thirty-one conflicting duplicate address records are withheld. Native county polygons are used and match all accepted address assignments in current city GIS. The older NDC planning viewer is rejected as a current geometry source."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "thousand-oaks",
+      "name": "City of Thousand Oaks",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/16",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/16",
+      "districtField": "district",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Five valid, non-overlapping native county election districts. Compared district-by-district against the city-linked adopted Map 106B (Ordinance 1715-NS, July 18, 2023); all accepted addresses agree. Preserve current full-city exterior; no geometry repair.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "6075c0f7f1b4ad414e9209bd9f114d857c9dcb916143dfe7de168260392b47e5",
+      "compressedBytes": 52662,
+      "bounds": [
+        -119.00166832258061,
+        34.1247818291273,
+        -118.77648628941263,
+        34.250783844142575
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm December 8 Mayor/Mayor Pro Tem selection.",
+        "Request approved portraits for Mikey Taylor, David Newman, Al Adam and C. Tie Gutierrez. Kyle Rohrbach has an interim TOArts portrait; confirm his new city email.",
+        "Thirty-one conflicting duplicate address records are withheld. All 51,883 accepted addresses agree between current county election polygons and adopted Map 106B."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 1
+      }
     }
   ]
 }

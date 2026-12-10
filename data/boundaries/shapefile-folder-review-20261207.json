@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 156,
+      "Preview verified — incoming roster": 159,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -4680,6 +4680,51 @@
       "url": "https://wheresmydistrict.com/preview/moorpark",
       "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
       "issues": "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives. Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor. Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "santa-paula",
+      "name": "City of Santa Paula",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Current city-linked council district GIS and official adoption release",
+      "instanceId": "santa-paula",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/santa-paula",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/14",
+      "issues": "Agency approval before public launch; confirm December 8 Mayor/Vice-Mayor designations. All district members currently use Councilmember. Request all five approved council portraits and Merisa Garcia’s city email. Short biographies can be expanded in the editor. One address at 15320 W Telegraph Road is withheld pending confirmation of the District 5 exterior expansion; 29 conflicting duplicate records are also withheld. Current county election geometry retains the expanded city footprint; original adopted Map 119 predates the West Business Park annexation.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "simi-valley",
+      "name": "City of Simi Valley",
+      "category": "Cities",
+      "districtCount": 4,
+      "source": "Current city-linked council district GIS and official adoption release",
+      "instanceId": "simi-valley",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/simi-valley",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/15",
+      "issues": "Agency approval before public launch; confirm the incoming Mayor Pro Tem designation. Request Joseph Ayala’s approved headshot and city logo; approve or replace four interim campaign portraits. Verify new city emails for Sam Cohen and Ivana Christmann; those direct email fields remain blank. Thirty-one conflicting duplicate address records are withheld. Native county polygons are used and match all accepted address assignments in current city GIS. The older NDC planning viewer is rejected as a current geometry source.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "thousand-oaks",
+      "name": "City of Thousand Oaks",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Current city-linked council district GIS and official adoption release",
+      "instanceId": "thousand-oaks",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/thousand-oaks",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/16",
+      "issues": "Agency approval before public launch; confirm December 8 Mayor/Mayor Pro Tem selection. Request approved portraits for Mikey Taylor, David Newman, Al Adam and C. Tie Gutierrez. Kyle Rohrbach has an interim TOArts portrait; confirm his new city email. Thirty-one conflicting duplicate address records are withheld. All 51,883 accepted addresses agree between current county election polygons and adopted Map 106B.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

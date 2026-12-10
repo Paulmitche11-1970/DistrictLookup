@@ -1,0 +1,30 @@
+{
+  "slug": "simi-valley",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Joseph D. Ayala"
+  ],
+  "addressCount": 43501,
+  "pending": [
+    "Agency approval before public launch; confirm the incoming Mayor Pro Tem designation.",
+    "Request Joseph Ayala’s approved headshot and city logo; approve or replace four interim campaign portraits. Verify new city emails for Sam Cohen and Ivana Christmann; those direct email fields remain blank.",
+    "Thirty-one conflicting duplicate address records are withheld. Native county polygons are used and match all accepted address assignments in current city GIS. The older NDC planning viewer is rejected as a current geometry source."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

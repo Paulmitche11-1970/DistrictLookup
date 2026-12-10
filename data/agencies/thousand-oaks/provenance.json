@@ -1,0 +1,192 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.toaks.gov/index.php?section=citycouncil",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 roster: Mikey Taylor (1), Kyle Rohrbach (2) and David Newman (3) elected November 2026 through December 2030. Al Adam (4) and C. Tie Gutierrez (5) continue through December 2028. All five seats are now district-elected. The annual Mayor/Mayor Pro Tem selection is not yet confirmed; do not carry forward stale website leadership titles or outgoing Bob Engler.",
+  "profileSources": [
+    {
+      "name": "Mikey Taylor",
+      "url": "https://www.toaks.gov/index.php?section=citycouncil"
+    },
+    {
+      "name": "Kyle Rohrbach",
+      "url": "https://toarts.org/about/"
+    },
+    {
+      "name": "David Newman",
+      "url": "https://www.toaks.gov/index.php?section=citycouncil"
+    },
+    {
+      "name": "Al Adam",
+      "url": "https://www.toaks.gov/index.php?section=citycouncil"
+    },
+    {
+      "name": "C. Tie Gutierrez",
+      "url": "https://www.toaks.gov/index.php?section=citycouncil"
+    }
+  ],
+  "contactSource": "https://toaks.primegov.com/Portal/Meeting?meetingTemplateId=9846",
+  "supplementalRosterSources": [
+    "https://www.toaks.gov/index.php?section=citycouncil",
+    "https://toaks.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=aeb4fd3f-1ec4-4851-b005-c43a92f87abc",
+    "https://toaks.gov/topass",
+    "https://www.toaks.gov/capitalfacilitiescommittee"
+  ],
+  "electionSource": "https://toaks.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=aeb4fd3f-1ec4-4851-b005-c43a92f87abc",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/16",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/323a10e561864d3cb37575fc37b8e74d/data?f=json",
+  "boundaryPage": "https://toaks.gov/index.php?section=districts",
+  "boundaryReview": "Five valid, non-overlapping native county election districts. Compared district-by-district against the city-linked adopted Map 106B (Ordinance 1715-NS, July 18, 2023); all accepted addresses agree. Preserve current full-city exterior; no geometry repair.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 69970,
+      "method": "County public address points queried over full city extent, accepted only when one current council district and the same adopted district contain the address. No owner or voter data."
+    },
+    "acceptedCount": 51883,
+    "byDistrict": {
+      "2": 8517,
+      "4": 12737,
+      "5": 10130,
+      "1": 11016,
+      "3": 9483
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguous": 17911,
+      "invalidLabel": 16,
+      "deduplicated": 129,
+      "conflictingDuplicate": 31
+    },
+    "sha256": "fb25eeb7299acbf2b5a361cd0f2af3d71b10c50cba040ba5d854fb64dec1e053",
+    "samples": [
+      {
+        "label": "1 La Lomita",
+        "city": "Thousand Oaks",
+        "zip": "91320",
+        "lon": -118.9609134,
+        "lat": 34.1962375,
+        "district": "1",
+        "id": "4802d9ef8e8da3fb99ad"
+      },
+      {
+        "label": "1 Amgen Center Dr",
+        "city": "Thousand Oaks",
+        "zip": "91320",
+        "lon": -118.9196956,
+        "lat": 34.1920201,
+        "district": "2",
+        "id": "338400adf159777ebee3"
+      },
+      {
+        "label": "1000 Calle Tulipan",
+        "city": "Thousand Oaks",
+        "zip": "91360",
+        "lon": -118.8614262,
+        "lat": 34.2105538,
+        "district": "3",
+        "id": "413f5eb7fb1245d8255d"
+      },
+      {
+        "label": "1 Baxter Way",
+        "city": "Thousand Oaks",
+        "zip": "91362",
+        "lon": -118.8197911,
+        "lat": 34.156402,
+        "district": "4",
+        "id": "4dafe2f98986ae5c22ec"
+      },
+      {
+        "label": "1 Boardwalk Ave",
+        "city": "Thousand Oaks",
+        "zip": "91360",
+        "lon": -118.8731859,
+        "lat": 34.180013,
+        "district": "5",
+        "id": "dc8add6f26a3fe1dbcfb"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/16",
+    "comparisonSource": "https://www.arcgis.com/sharing/rest/content/items/323a10e561864d3cb37575fc37b8e74d/data?f=json",
+    "comparison": {
+      "county": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "1",
+            "iou": 0.9513196751935289,
+            "differenceM2": 1247198.7344927217,
+            "hausdorffM": 1312.2678470966148
+          },
+          {
+            "district": "2",
+            "iou": 0.999108052515587,
+            "differenceM2": 28711.78014272711,
+            "hausdorffM": 1.6831243352681298
+          },
+          {
+            "district": "3",
+            "iou": 0.9991688602778084,
+            "differenceM2": 20767.088420425993,
+            "hausdorffM": 1.6823626639648592
+          },
+          {
+            "district": "5",
+            "iou": 0.9990246898371193,
+            "differenceM2": 14973.899553438407,
+            "hausdorffM": 1.6821310383093842
+          },
+          {
+            "district": "4",
+            "iou": 0.9991287449417837,
+            "differenceM2": 40616.23906226516,
+            "hausdorffM": 1.6833278424379687
+          }
+        ]
+      },
+      "adopted": {
+        "overlaps": []
+      }
+    },
+    "method": "Five valid, non-overlapping native county election districts. Compared district-by-district against the city-linked adopted Map 106B (Ordinance 1715-NS, July 18, 2023); all accepted addresses agree. Preserve current full-city exterior; no geometry repair."
+  },
+  "assets": [
+    {
+      "agency": "thousand-oaks",
+      "id": "logo",
+      "path": "/branding/agencies/thousand-oaks.webp",
+      "source": "https://toaks.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=8e2d175a-259f-470b-a909-3add3137c2dc#page=1",
+      "sourceSize": [
+        573,
+        420
+      ]
+    },
+    {
+      "agency": "thousand-oaks",
+      "id": "kyle-rohrbach",
+      "path": "/portraits/thousand-oaks/kyle-rohrbach.webp",
+      "source": "https://toarts.org/wp-content/uploads/2024/05/HE3F9D1-scaled.jpe",
+      "sourceSize": [
+        2560,
+        2560
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm December 8 Mayor/Mayor Pro Tem selection.",
+    "Request approved portraits for Mikey Taylor, David Newman, Al Adam and C. Tie Gutierrez. Kyle Rohrbach has an interim TOArts portrait; confirm his new city email.",
+    "Thirty-one conflicting duplicate address records are withheld. All 51,883 accepted addresses agree between current county election polygons and adopted Map 106B."
+  ],
+  "portraitCredit": "City wordmark extracted from official election staff-report letterhead. Kyle Rohrbach portrait is published by TOArts alongside his name. Four unavailable city portraits use labeled Photo needed avatars."
+}

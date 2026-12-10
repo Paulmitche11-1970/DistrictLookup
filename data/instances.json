@@ -3563,5 +3563,74 @@
     "previewDirectory": "/design-previews/moorpark",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "santa-paula",
+    "name": "City of Santa Paula",
+    "shortName": "Santa Paula",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/santa-paula",
+    "bounds": [
+      -119.1070894577541,
+      34.316934644515506,
+      -119.02541573438947,
+      34.393641844987066
+    ],
+    "logo": "/branding/agencies/santa-paula.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 E Main St",
+    "addressNote": "Search addresses within Santa Paula boundaries.",
+    "previewDirectory": "/design-previews/santa-paula",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "simi-valley",
+    "name": "City of Simi Valley",
+    "shortName": "Simi Valley",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/simi-valley",
+    "bounds": [
+      -118.8411057890914,
+      34.198420143602895,
+      -118.6225587354648,
+      34.33264553824577
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "1654 Elliston Ct",
+    "addressNote": "Search addresses within Simi Valley boundaries.",
+    "previewDirectory": "/design-previews/simi-valley",
+    "districtCount": 4,
+    "officialCount": 5
+  },
+  {
+    "id": "thousand-oaks",
+    "name": "City of Thousand Oaks",
+    "shortName": "Thousand Oaks",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/thousand-oaks",
+    "bounds": [
+      -119.01166832258062,
+      34.1147818291273,
+      -118.76648628941263,
+      34.26078384414257
+    ],
+    "logo": "/branding/agencies/thousand-oaks.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 La Lomita",
+    "addressNote": "Search addresses within Thousand Oaks boundaries.",
+    "previewDirectory": "/design-previews/thousand-oaks",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]
