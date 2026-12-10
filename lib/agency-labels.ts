@@ -2,7 +2,7 @@ import type { Agency } from './model';
 
 type AgencyLabelSource = Pick<
   Agency,
-  'kind' | 'districtLabel' | 'bodyName' | 'memberName'
+  'kind' | 'districtLabel' | 'bodyName' | 'memberName' | 'electionSystem'
 >;
 
 /** Public terminology comes from the trusted agency instance, shared by every layout. */
@@ -61,7 +61,7 @@ export function agencyLookupHeadings(
   const memberName =
     agency.memberName ||
     (agency.kind === 'college' ? 'trustee' : labels.member);
-  const member = memberName.replace(/\b\w/g, (letter) => letter.toUpperCase());
+  const member = (memberName + (agency.electionSystem === 'residence-district' ? 's' : '')).replace(/\b\w/g, (letter) => letter.toUpperCase());
   const memberAgency =
     agency.kind === 'college' ? name.replace(/\s+District$/i, '') : name;
   const body =

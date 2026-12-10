@@ -734,5 +734,9 @@
   "claremont": {
     "ratio": 0.66519,
     "imageCount": 5
+  },
+  "reedley": {
+    "ratio": 0.79959,
+    "imageCount": 2
   }
 }

@@ -1931,5 +1931,16 @@
     "logo": "/branding/agencies/claremont.webp",
     "logoSource": "https://www.claremontca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/de835c84-2f97-4c05-84bd-3a89ad50208e/v/167/logo.svg",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "reedley",
+    "name": "City of Reedley",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://reedley.ca.gov",
+    "logo": "/branding/agencies/reedley.webp",
+    "logoSource": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=14",
+    "logoNote": "Official agency logo"
   }
 ]

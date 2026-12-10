@@ -78,6 +78,7 @@ export type Agency = {
   showBiographies?: boolean;
   showStaff: boolean;
   officialSort?: 'district' | 'title-district';
+  electionSystem?: 'by-district' | 'residence-district';
   lookupDesign?: 'classic' | 'concierge' | 'explorer' | 'directory';
 };
 export type Content = {

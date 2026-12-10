@@ -1,0 +1,1223 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://reedley.ca.gov/city-council/mayor/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster: November 30 final county results elect Eddie Jimenez to District 2, June Bracamontes to District 4 and Dustin Brook Dobbins to District 5 short term. Matthew Tuttle (1) and Michael Crutchfield (3) continue through December 2028 per current city directory. Incoming officers are not projected. City Municipal Code 1-5-10 confirms from-district / citywide elections; residence districts do not restrict representation.",
+  "profileSources": [
+    {
+      "name": "Matthew Tuttle",
+      "url": "https://reedley.ca.gov/city-council/mayor/"
+    },
+    {
+      "name": "Eddie Jimenez",
+      "url": "https://reedley.ca.gov/city-council/mayor/"
+    },
+    {
+      "name": "Michael Crutchfield",
+      "url": "https://reedley.ca.gov/city-council/mayor/"
+    },
+    {
+      "name": "June Bracamontes",
+      "url": "https://reedley.ca.gov/city-council/mayor/"
+    },
+    {
+      "name": "Dustin Brook Dobbins",
+      "url": "https://reedley.ca.gov/city-council/mayor/"
+    }
+  ],
+  "contactSource": "https://reedley.ca.gov/city-manager/",
+  "supplementalRosterSources": [
+    "https://codelibrary.amlegal.com/codes/reedleyca/latest/reedley_ca/0-0-0-120",
+    "https://www.fresnocountyca.gov/files/sharedassets/county/v/2/county-clerk-registrar-of-voters/1_election-pages/2026_3_nov_statewide-general/important-information/2026-5-27_candidate-guide-for-november-3-2026-election.pdf",
+    "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+  "agencyComparisonSource": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=15",
+  "boundaryPage": "https://reedley.ca.gov/city-council/mayor/",
+  "boundaryReview": "County geometry is retained unchanged and compared visually with the city January 2025 PDF reproduced in official LAFCo review. Thin source overlaps total 409.37 square meters and contain no source address coordinates. 101 parcel address records differing from NDC candidate 104c, 75 parcels touching district edges and other unreliable records are withheld. The candidate map is not treated as adoption authority. Agency GIS should review fringe coverage; markers are parcel placements, not rooftops.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 204.664415493273
+      },
+      {
+        "districts": [
+          "1",
+          "3"
+        ],
+        "squareMeters": 204.68828785447147
+      },
+      {
+        "districts": [
+          "2",
+          "3"
+        ],
+        "squareMeters": 0.001366609360000969
+      },
+      {
+        "districts": [
+          "2",
+          "4"
+        ],
+        "squareMeters": 0.015062086278096824
+      },
+      {
+        "districts": [
+          "2",
+          "5"
+        ],
+        "squareMeters": 0.0038378235434276082
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 0.0006213359699637524
+      },
+      {
+        "districts": [
+          "4",
+          "5"
+        ],
+        "squareMeters": 0.0003057067846380008
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "sourceAddressCount": 11049,
+    "geometryChanged": false
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "sourceCount": 11049,
+    "acceptedCount": 9339,
+    "byDistrict": {
+      "2": 2648,
+      "4": 1338,
+      "1": 2887,
+      "3": 981,
+      "5": 1485
+    },
+    "byCity": {
+      "Reedley": 9339
+    },
+    "exclusions": {
+      "missingAddressOrCoordinate": 829,
+      "outsideOrAmbiguousDistrict": 589,
+      "candidateMapDifference": 101,
+      "parcelTouchesDistrictEdge": 75,
+      "inactive": 92,
+      "unconfirmedLocality": 12,
+      "sourcePointOutsideParcel": 9,
+      "deduplicated": 3
+    },
+    "samples": [
+      {
+        "id": "fresno-parcel-126293",
+        "label": "1001 N Columbia Ave",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.44021284,
+        "lat": 36.6050763,
+        "district": "1"
+      },
+      {
+        "id": "fresno-parcel-132441",
+        "label": "100 N East St",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.44307606,
+        "lat": 36.59789087,
+        "district": "2"
+      },
+      {
+        "id": "fresno-parcel-126045",
+        "label": "1003 N Kady Ave",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.43397415,
+        "lat": 36.60510687,
+        "district": "3"
+      },
+      {
+        "id": "fresno-parcel-133268",
+        "label": "1000 I St",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.44662256,
+        "lat": 36.58909198,
+        "district": "4"
+      },
+      {
+        "id": "fresno-parcel-132990",
+        "label": "1006 E Duff Ave",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.43853691,
+        "lat": 36.5935641,
+        "district": "5"
+      }
+    ],
+    "sha256": "c0a30d851bcb7e539c46f0fdb992604313a3bd4bb74f32dfafe5119432908a9b",
+    "method": "Public active parcel situs addresses, county-supplied coordinates. Entire valid parcel must be contained by one residence district and avoid shared-edge overlap strips. Points must lie inside their parcels. County map compared visually with January 2025 city council PDF reproduced in official 2025 LAFCo municipal service review. As an additional conservative check, accepted points agree with NDC Public 104c; this alternative map is not treated as independent adoption proof. Differences, invalid parcels, inactive addresses and conflicting duplicates withheld. No owner or mailing data collected. Markers represent parcel placement, not rooftops."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-parcel-127966",
+      "label": "384 Lyon St",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44558858,
+      "lat": 36.62142013,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127949",
+      "label": "2742 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44538804,
+      "lat": 36.62066165,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127897",
+      "label": "230 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44729815,
+      "lat": 36.61998685,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127957",
+      "label": "265 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44690591,
+      "lat": 36.62027947,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127877",
+      "label": "205 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44760835,
+      "lat": 36.61959274,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127963",
+      "label": "2771 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44591611,
+      "lat": 36.62095691,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-131498",
+      "label": "1605 Upper Bridge Rd",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.46619742,
+      "lat": 36.60071567,
+      "district": "2",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127900",
+      "label": "284 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44668483,
+      "lat": 36.61998364,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127940",
+      "label": "2743 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44502001,
+      "lat": 36.62066205,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127960",
+      "label": "316 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4463424,
+      "lat": 36.62071763,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127880",
+      "label": "147 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44835138,
+      "lat": 36.61959599,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127917",
+      "label": "421 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44494524,
+      "lat": 36.61898489,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127886",
+      "label": "2740 Jasmine Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4478707,
+      "lat": 36.62067322,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127929",
+      "label": "2670 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447829,
+      "lat": 36.62001566,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127874",
+      "label": "255 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44699509,
+      "lat": 36.61958979,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-133525",
+      "label": "20349 E Huntsman Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4198554,
+      "lat": 36.58425055,
+      "district": "5",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127872",
+      "label": "291 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4465859,
+      "lat": 36.61958789,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127923",
+      "label": "2632 Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44448106,
+      "lat": 36.61966813,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127895",
+      "label": "194 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44771558,
+      "lat": 36.61998832,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127932",
+      "label": "2728 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447696,
+      "lat": 36.62053484,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127955",
+      "label": "301 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44649729,
+      "lat": 36.62027739,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127912",
+      "label": "2631 Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44507252,
+      "lat": 36.61966876,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127889",
+      "label": "247 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44711022,
+      "lat": 36.62028237,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127903",
+      "label": "342 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44598113,
+      "lat": 36.61999389,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127869",
+      "label": "2591 Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44626309,
+      "lat": 36.61934255,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127875",
+      "label": "237 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44719955,
+      "lat": 36.61959074,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127938",
+      "label": "2781 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44502373,
+      "lat": 36.62101126,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127892",
+      "label": "193 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4477225,
+      "lat": 36.620285,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127952",
+      "label": "359 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4458673,
+      "lat": 36.62027391,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127935",
+      "label": "2788 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447551,
+      "lat": 36.62105402,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127958",
+      "label": "276 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44679275,
+      "lat": 36.62071823,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127915",
+      "label": "385 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44535692,
+      "lat": 36.618989,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127918",
+      "label": "439 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44494524,
+      "lat": 36.61898489,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127941",
+      "label": "2723 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44501973,
+      "lat": 36.62049382,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127964",
+      "label": "2793 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44594742,
+      "lat": 36.62115183,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127901",
+      "label": "304 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44647189,
+      "lat": 36.61998258,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127883",
+      "label": "2681 Jasmine Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44838658,
+      "lat": 36.62018155,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127906",
+      "label": "2630 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44557184,
+      "lat": 36.61966639,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127881",
+      "label": "2645 Jasmine Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44841831,
+      "lat": 36.6198319,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127961",
+      "label": "336 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44611218,
+      "lat": 36.62071747,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127944",
+      "label": "2669 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44501982,
+      "lat": 36.61999449,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127967",
+      "label": "402 Lyon St",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44537305,
+      "lat": 36.62139872,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127904",
+      "label": "2668 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44541963,
+      "lat": 36.61999238,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127898",
+      "label": "248 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44709381,
+      "lat": 36.61998576,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127878",
+      "label": "183 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44781284,
+      "lat": 36.61959374,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127921",
+      "label": "2594 Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447402,
+      "lat": 36.61932965,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127947",
+      "label": "2704 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44538762,
+      "lat": 36.62032513,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127887",
+      "label": "2739 Del Altair Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44750808,
+      "lat": 36.62066132,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127930",
+      "label": "2690 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447782,
+      "lat": 36.62018873,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127953",
+      "label": "337 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44608839,
+      "lat": 36.62027535,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127910",
+      "label": "406 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44515617,
+      "lat": 36.61943726,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127867",
+      "label": "2549 Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44626572,
+      "lat": 36.61896668,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-133526",
+      "label": "20720 E Huntsman Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4198554,
+      "lat": 36.58425055,
+      "district": "5",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127890",
+      "label": "229 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44731359,
+      "lat": 36.62028357,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127950",
+      "label": "2760 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44538833,
+      "lat": 36.62083332,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127884",
+      "label": "2699 Jasmine Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44838593,
+      "lat": 36.62034751,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127907",
+      "label": "368 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44578399,
+      "lat": 36.61943545,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127933",
+      "label": "2746 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447654,
+      "lat": 36.62070781,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127870",
+      "label": "331 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44615603,
+      "lat": 36.6195929,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127893",
+      "label": "173 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44793949,
+      "lat": 36.62028379,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127899",
+      "label": "266 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4468893,
+      "lat": 36.61998462,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127939",
+      "label": "2761 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4450203,
+      "lat": 36.62083373,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127969",
+      "label": "440 Lyon St",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44494992,
+      "lat": 36.62139865,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127936",
+      "label": "2804 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447528,
+      "lat": 36.62122704,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127959",
+      "label": "296 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44656381,
+      "lat": 36.62071822,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127916",
+      "label": "409 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44515247,
+      "lat": 36.61898828,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127873",
+      "label": "273 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4467904,
+      "lat": 36.61958863,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127896",
+      "label": "212 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44750261,
+      "lat": 36.61998757,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127919",
+      "label": "463 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44466572,
+      "lat": 36.61894998,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-128188",
+      "label": "850 N Kings River Rd",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4676527,
+      "lat": 36.60262835,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127956",
+      "label": "283 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44670175,
+      "lat": 36.6202784,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127876",
+      "label": "219 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44740395,
+      "lat": 36.6195918,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127968",
+      "label": "420 Lyon St",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4451652,
+      "lat": 36.62139767,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127945",
+      "label": "2651 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44504225,
+      "lat": 36.61983092,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127879",
+      "label": "163 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44803109,
+      "lat": 36.61957807,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127885",
+      "label": "2741 Jasmine Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44841488,
+      "lat": 36.62070252,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127922",
+      "label": "2614 Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44448159,
+      "lat": 36.61950006,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127928",
+      "label": "2652 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447795,
+      "lat": 36.61983947,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127942",
+      "label": "2705 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44501945,
+      "lat": 36.62032559,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127965",
+      "label": "2805 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44589088,
+      "lat": 36.62140034,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127902",
+      "label": "324 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.4462505,
+      "lat": 36.61998143,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127948",
+      "label": "2722 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44538775,
+      "lat": 36.62049342,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127882",
+      "label": "2663 Jasmine Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44838655,
+      "lat": 36.62001684,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127905",
+      "label": "2650 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44548951,
+      "lat": 36.61982911,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127962",
+      "label": "358 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44586919,
+      "lat": 36.6207192,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127891",
+      "label": "211 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44751805,
+      "lat": 36.62028429,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127951",
+      "label": "2780 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44538752,
+      "lat": 36.62101232,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127908",
+      "label": "382 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44556508,
+      "lat": 36.61943775,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127934",
+      "label": "2766 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447604,
+      "lat": 36.62088082,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127914",
+      "label": "371 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44556137,
+      "lat": 36.61898972,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127871",
+      "label": "309 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44638188,
+      "lat": 36.61958737,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127946",
+      "label": "2686 N Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44539431,
+      "lat": 36.62015845,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127894",
+      "label": "174 Panther Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44794084,
+      "lat": 36.61999043,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127931",
+      "label": "2708 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447739,
+      "lat": 36.62036181,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127954",
+      "label": "319 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44629284,
+      "lat": 36.62027635,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127888",
+      "label": "254 Rebel Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44702947,
+      "lat": 36.62072018,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127911",
+      "label": "418 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44494346,
+      "lat": 36.61943789,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127868",
+      "label": "2569 Concord Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44626363,
+      "lat": 36.61915472,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127920",
+      "label": "481 Park Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44444744,
+      "lat": 36.61907455,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127943",
+      "label": "2687 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44501917,
+      "lat": 36.62016078,
+      "district": "1",
+      "comparisonDistricts": []
+    },
+    {
+      "id": "fresno-parcel-127937",
+      "label": "2822 N Northeast Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.44447485,
+      "lat": 36.62140144,
+      "district": "1",
+      "comparisonDistricts": []
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+    "districtField": "CD_CITYCNCLDIST",
+    "currentMap": "https://reedley.ca.gov/wp-content/uploads/2025/01/2025-City-of-Reedley-Map-Current-Council-Map-1735854057.pdf",
+    "currentMapCopy": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=15",
+    "currentMapDate": "2025-01",
+    "review": "Five numbered districts visually compared with current city-published map reproduced by Fresno LAFCo. County geometry is unchanged; detached northern city-owned territory retained. Thin source overlaps contain zero source parcel address coordinates. No claim of geometric identity to the raster PDF.",
+    "conservativeComparison": "NDC Public 104c candidate only; not adopted-map authority",
+    "withheldComparisonAddresses": 101
+  },
+  "assets": [
+    {
+      "agency": "reedley",
+      "id": "matthew-tuttle",
+      "path": "/portraits/reedley/matthew-tuttle.webp",
+      "source": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=14",
+      "note": "Extracted from city-supplied council graphic reproduced in the official LAFCo report; request higher-resolution originals."
+    },
+    {
+      "agency": "reedley",
+      "id": "michael-crutchfield",
+      "path": "/portraits/reedley/michael-crutchfield.webp",
+      "source": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=14",
+      "note": "Extracted from city-supplied council graphic reproduced in the official LAFCo report; request higher-resolution originals."
+    },
+    {
+      "agency": "reedley",
+      "id": "logo",
+      "path": "/branding/agencies/reedley.webp",
+      "source": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=14",
+      "note": "Extracted from city-supplied council graphic reproduced in the official LAFCo report; request higher-resolution originals."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain portraits and official council email addresses for Eddie Jimenez, June Bracamontes and Dustin Brook Dobbins. Labeled Photo needed avatars and City Clerk contact are supplied.",
+    "Confirm incoming mayor and mayor pro tempore designations; councilmember titles are used pending reorganization. Add agency-approved biographies and higher-resolution continuing portraits.",
+    "Approve residence-district wording and content before public launch. Reedley Municipal Code 1-5-10 confirms that all councilmembers are elected citywide. District numbers identify residence requirements, and searches show the full council.",
+    "County geometry is retained unchanged and compared visually with the city January 2025 PDF reproduced in official LAFCo review. Thin source overlaps total 409.37 square meters and contain no source address coordinates. 101 parcel address records differing from NDC candidate 104c, 75 parcels touching district edges and other unreliable records are withheld. The candidate map is not treated as adoption authority. Agency GIS should review fringe coverage; markers are parcel placements, not rooftops."
+  ],
+  "portraitCredit": "Two continuing council portraits and seal extracted from city council graphic reproduced in official 2025 Fresno LAFCo municipal service review. Three incoming portraits pending; labeled neutral avatars supplied."
+}

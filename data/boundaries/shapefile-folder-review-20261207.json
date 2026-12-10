@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 182,
+      "Preview verified — incoming roster": 183,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Prepared geometry — adoption review": 17,
@@ -39,7 +39,6 @@
       "Hold — reconcile adopted map and county coverage": 1,
       "Hold — annexation boundary reconciliation": 1,
       "Hold — current district-map reconciliation": 1,
-      "Hold — overlapping county geometry": 1,
       "Hold — boundary or representation review": 3,
       "Hold — full boundary review": 1,
       "Hold — current boundary comparison": 1,
@@ -4619,14 +4618,16 @@
       "id": "reedley",
       "name": "City of Reedley",
       "category": "Cities",
-      "stage": "Hold — overlapping county geometry",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
-      "mapConfirmed": false,
-      "preview": false,
+      "mapConfirmed": true,
+      "preview": true,
       "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
-      "issues": "County candidate has approximately 409 square meters of district overlaps. Confirm the adopted agency plan and reconcile overlaps before enabling address lookup; incoming roster and address preparation remain.",
-      "nextStep": "Confirm current adopted election boundaries, prepare incoming roster and address lookup, then test all layouts and editor.",
-      "rpProjectFiles": "Not established — public county GIS source"
+      "issues": "Obtain portraits and official council email addresses for Eddie Jimenez, June Bracamontes and Dustin Brook Dobbins. Labeled Photo needed avatars and City Clerk contact are supplied. Confirm incoming mayor and mayor pro tempore designations; councilmember titles are used pending reorganization. Add agency-approved biographies and higher-resolution continuing portraits. Approve residence-district wording and content before public launch. Reedley Municipal Code 1-5-10 confirms that all councilmembers are elected citywide. District numbers identify residence requirements, and searches show the full council. County geometry is retained unchanged and compared visually with the city January 2025 PDF reproduced in official LAFCo review. Thin source overlaps total 409.37 square meters and contain no source address coordinates. 101 parcel address records differing from NDC candidate 104c, 75 parcels touching district edges and other unreliable records are withheld. The candidate map is not treated as adoption authority. Agency GIS should review fringe coverage; markers are parcel placements, not rooftops.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
+      "rpProjectFiles": "Not established — public county GIS source",
+      "instanceId": "reedley",
+      "url": "https://wheresmydistrict.com/preview/reedley"
     },
     {
       "id": "oakland-unified-school-district",

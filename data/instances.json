@@ -4161,5 +4161,28 @@
     "previewDirectory": "/design-previews/claremont",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "reedley",
+    "name": "City of Reedley",
+    "shortName": "Reedley",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/reedley",
+    "bounds": [
+      -119.47969854281835,
+      36.564539782245134,
+      -119.40665712020594,
+      36.686762561031166
+    ],
+    "logo": "/branding/agencies/reedley.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 N Columbia Ave",
+    "addressNote": "Search addresses within Reedley boundaries.",
+    "previewDirectory": "/design-previews/reedley",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

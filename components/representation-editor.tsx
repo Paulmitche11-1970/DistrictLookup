@@ -177,10 +177,17 @@ function RepresentationForm({ content, busy, save }: Props) {
           </p>
         </div>
         <div className="notice">
+          {content.agency.electionSystem === 'residence-district' ? (
+            <>This agency uses residence districts. Assigned district numbers
+              identify where members must live; the full board or council
+              represents every resident. Change the election system under
+              display options only when the official election rules change.</>
+          ) : <>
           A mayor, chair, or board president can also hold a district seat.
           Update titles in the official’s profile. For a transition to district
           elections, keep continuing at-large members at large until their new
           district terms begin.
+          </>}
         </div>
       </div>
 

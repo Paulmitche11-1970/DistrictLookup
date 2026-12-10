@@ -1404,6 +1404,25 @@ function DisplayOptions({
     >
       <h3>Representative information</h3>
       <label className="field">
+        Election system
+        <select
+          aria-label="Election system"
+          value={draft.electionSystem || 'by-district'}
+          disabled={busy}
+          onChange={(e) => setDraft({ ...draft, electionSystem: e.target.value as Agency['electionSystem'] })}
+          aria-describedby="election-system-help"
+        >
+          <option value="by-district">By district — district member plus any at-large members</option>
+          <option value="residence-district">Residence districts — all members elected agency-wide</option>
+        </select>
+      </label>
+      <p id="election-system-help" className="small muted">
+        Use the agency’s official election rules. Residence districts determine
+        where members must live; every member represents the entire agency.
+        Address searches will show the full board or council in all four layouts.
+        This setting does not change district boundaries or seat assignments.
+      </p>
+      <label className="field">
         Representative order
         <select
           aria-label="Representative order"

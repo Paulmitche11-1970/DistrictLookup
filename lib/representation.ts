@@ -18,10 +18,11 @@ export function titleLabel(official: Official) {
 }
 export function constituencyLabel(
   official: Official,
-  agency: Pick<Agency, 'kind' | 'districtLabel'> = {},
+  agency: Pick<Agency, 'kind' | 'districtLabel' | 'electionSystem'> = {},
 ) {
   return official.district !== null
-    ? districtName(agency, official.district)
+    ? districtName(agency, official.district) +
+      (agency.electionSystem === 'residence-district' ? ' (residence)' : '')
     : official.selectionMethod === 'appointed'
       ? 'At Large · Appointed'
       : official.selectionMethod === 'elected'
@@ -53,6 +54,14 @@ export function districtOfficial(content: Content, district: string | null) {
   return content.officials.find((o) => o.district === district);
 }
 export function representativesFor(content: Content, district: string) {
+  if (content.agency.electionSystem === 'residence-district') {
+    if (!content.map.features.some((f) => f.properties.district === district))
+      return [];
+    // Residence requirements do not limit whom these members represent.
+    return content.officials
+      .filter((o) => !o.vacant && visibleOfficial(content, o))
+      .sort((a, b) => Number(b.district === district) - Number(a.district === district));
+  }
   const official = districtOfficial(content, district);
   return [
     ...(official && !official.vacant ? [official] : []),
@@ -60,6 +69,11 @@ export function representativesFor(content: Content, district: string) {
   ];
 }
 export function validateRepresentation(content: Content) {
+  if (
+    content.agency.electionSystem === 'residence-district' &&
+    Object.values(content.districtElections || {}).some((e) => e.status === 'transition')
+  )
+    throw Error('Residence-district elections cannot also be marked as a transition to district-only elections.');
   const districts = new Set(
     content.map.features.map((f) => f.properties.district),
   );

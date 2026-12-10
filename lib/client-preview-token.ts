@@ -189,6 +189,7 @@ const prefixes: Record<string, string> = {
   'nevada-irrigation-district': 'NID',
   'exeter': 'EXETER',
   'claremont': 'CLAREMONT',
+  'reedley': 'REEDLEY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

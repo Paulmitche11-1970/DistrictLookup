@@ -88,7 +88,7 @@ export function rosterSeatLabel(
 ) {
   const seat = presentation
     ? official.district !== null
-      ? `${agencyLabels(agency).presentationDistrict} ${official.district}`
+      ? `${agencyLabels(agency).presentationDistrict} ${official.district}${agency.electionSystem === 'residence-district' ? ' (residence)' : ''}`
       : hasTitle(official, 'Mayor')
         ? 'Mayor'
         : 'At Large'

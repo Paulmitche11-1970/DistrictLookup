@@ -11,6 +11,7 @@ import {
 } from '../lib/representation';
 import { visibleContent } from '../lib/store';
 import {
+  agencySchema,
   districtElectionSchema,
   managementSchema,
   officialSchema,
@@ -111,6 +112,39 @@ function content(): Content {
   };
 }
 const ids = (officials: Official[]) => officials.map((person) => person.id);
+
+void test('Residence districts return the full council without duplicate members and retain each residence label', () => {
+  const c = content();
+  c.agency.electionSystem = 'residence-district';
+  c.officials.push(official('mayor', null, { title: 'Mayor' }));
+  assert.doesNotThrow(() => validateRepresentation(c));
+  assert.equal(agencySchema.parse(c.agency).electionSystem, 'residence-district');
+  for (const district of ['1', '2', '3']) {
+    const representatives = representativesFor(c, district);
+    assert.equal(representatives[0].district, district);
+    assert.deepEqual(new Set(ids(representatives)), new Set(['one', 'two', 'three', 'mayor']));
+    assert.equal(representatives.length, 4);
+  }
+  assert.equal(constituencyLabel(c.officials[0], c.agency), 'District 1 (residence)');
+  assert.deepEqual(representativesFor(c, 'unknown'), []);
+});
+
+void test('Residence-district results omit vacancies and disabled at-large mayors without losing other members', () => {
+  const c = content();
+  c.agency.electionSystem = 'residence-district';
+  c.agency.showMayor = false;
+  c.officials[0].vacant = true;
+  c.officials.push(official('mayor', null, { title: 'Mayor' }));
+  assert.deepEqual(ids(representativesFor(c, '1')), ['two', 'three']);
+  assert.deepEqual(ids(representativesFor(visibleContent(c), '2')), ['two', 'three']);
+});
+
+void test('Residence-district elections cannot be mixed with a transition to district-only elections', () => {
+  const c = content();
+  c.agency.electionSystem = 'residence-district';
+  c.districtElections = { '1': { status: 'transition' } };
+  assert.throws(() => validateRepresentation(c), /Residence-district elections cannot/);
+});
 
 void test('Mixed representation returns the matched district and continuing at-large members, without unrelated district seats', () => {
   const c = content();

@@ -8104,6 +8104,42 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "reedley",
+      "name": "City of Reedley",
+      "category": "Cities",
+      "sourceFile": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "sourceUrl": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/reedley",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/5",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Obtain portraits and official council email addresses for Eddie Jimenez, June Bracamontes and Dustin Brook Dobbins. Labeled Photo needed avatars and City Clerk contact are supplied.",
+        "Confirm incoming mayor and mayor pro tempore designations; councilmember titles are used pending reorganization. Add agency-approved biographies and higher-resolution continuing portraits.",
+        "Approve residence-district wording and content before public launch. Reedley Municipal Code 1-5-10 confirms that all councilmembers are elected citywide. District numbers identify residence requirements, and searches show the full council.",
+        "County geometry is retained unchanged and compared visually with the city January 2025 PDF reproduced in official LAFCo review. Thin source overlaps total 409.37 square meters and contain no source address coordinates. 101 parcel address records differing from NDC candidate 104c, 75 parcels touching district edges and other unreliable records are withheld. The candidate map is not treated as adoption authority. Agency GIS should review fringe coverage; markers are parcel placements, not rooftops."
+      ],
+      "nextSteps": [
+        "Obtain portraits and official council email addresses for Eddie Jimenez, June Bracamontes and Dustin Brook Dobbins. Labeled Photo needed avatars and City Clerk contact are supplied.",
+        "Confirm incoming mayor and mayor pro tempore designations; councilmember titles are used pending reorganization. Add agency-approved biographies and higher-resolution continuing portraits.",
+        "Approve residence-district wording and content before public launch. Reedley Municipal Code 1-5-10 confirms that all councilmembers are elected citywide. District numbers identify residence requirements, and searches show the full council.",
+        "County geometry is retained unchanged and compared visually with the city January 2025 PDF reproduced in official LAFCo review. Thin source overlaps total 409.37 square meters and contain no source address coordinates. 101 parcel address records differing from NDC candidate 104c, 75 parcels touching district edges and other unreliable records are withheld. The candidate map is not treated as adoption authority. Agency GIS should review fringe coverage; markers are parcel placements, not rooftops."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

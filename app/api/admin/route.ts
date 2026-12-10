@@ -227,6 +227,8 @@ export async function POST(request: Request) {
       );
     } else if (body.action === 'agency') {
       content.agency = agencySchema.parse(body.agency);
+      if (content.agency.electionSystem === 'residence-district')
+        checkRepresentation(content);
       if (isSandbox()) content.agency.sandbox = true;
       changeDraft(
         revision,

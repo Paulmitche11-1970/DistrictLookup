@@ -439,6 +439,9 @@ export function OfficialDetails({
         <div>
           <div className="eyebrow">{titleLabel(official)}</div>
           <h2>{official.name}</h2>
+          {a.electionSystem === 'residence-district' && official.district !== null && (
+            <p className="small muted">{constituencyLabel(official, a)} · Represents the entire agency</p>
+          )}
           {a.showTerm && official.termEnd && (
             <p className="term">Term ends {termLabel(official.termEnd)}</p>
           )}
@@ -557,6 +560,17 @@ export function RepresentativeResult({
       )}
       {address && a.addressNote && (
         <p className="small muted address-note">{a.addressNote}</p>
+      )}
+      {selected && a.electionSystem === 'residence-district' && (
+        <div className="notice residence-district-notice">
+          <strong>The full {labels.bodyShort} represents you</strong>
+          <p>
+            These are residence districts. Members must live in their assigned
+            district but are elected by voters throughout the agency. Every
+            serving member below represents you, wherever you live within the
+            agency.
+          </p>
+        </div>
       )}
       {selected && transition?.status === 'transition' ? (
         <div className="notice transition-notice">
