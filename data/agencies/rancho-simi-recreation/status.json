@@ -1,0 +1,28 @@
+{
+  "slug": "rancho-simi-recreation",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 49772,
+  "pending": [
+    "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait.",
+    "Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch.",
+    "County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

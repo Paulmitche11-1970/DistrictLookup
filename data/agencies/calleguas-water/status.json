@@ -1,0 +1,33 @@
+{
+  "slug": "calleguas-water",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 1,
+  "missingPortraits": [
+    "Raul Avila",
+    "Reddy Pakala",
+    "Thibault Robert",
+    "Jacque McMillan"
+  ],
+  "addressCount": 225424,
+  "pending": [
+    "Agency approval before public launch; confirm January 2027 board officer designations.",
+    "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
+    "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

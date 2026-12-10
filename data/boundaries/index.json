@@ -9701,6 +9701,144 @@
         "4": 2,
         "5": 1
       }
+    },
+    {
+      "id": "calleguas-water",
+      "name": "Calleguas Municipal Water District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+      "category": "Special districts",
+      "mapAvailable": true,
+      "shapefile": "Official GIS board election divisions",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+      "districtField": "number_",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Five valid, non-overlapping current county election divisions. Agency adopted February 16, 2022 PDF was visually compared with district shapes and numbering. No independent adopted GIS available; do not interpret the same-layer address filter as an independent comparison. County current coastal territory retained; no reshaping.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "b3286e4774711a632d079115780cf4d0c693d513807b24cd448b5ebbf4bce324",
+      "compressedBytes": 140027,
+      "bounds": [
+        -119.31826515024272,
+        34.066331910319064,
+        -118.63251237643323,
+        34.36641137686156
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm January 2027 board officer designations.",
+        "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
+        "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 3,
+        "3": 1,
+        "4": 3,
+        "5": 5
+      }
+    },
+    {
+      "id": "pleasant-valley-recreation",
+      "name": "Pleasant Valley Recreation & Park District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+      "category": "Special districts",
+      "mapAvailable": true,
+      "shapefile": "Official GIS board election divisions",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+      "districtField": "number_",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Five valid, non-overlapping current county election divisions. Agency board page links directly to an NDC ArcGIS viewer of this exact county layer (item 372a960f4e70410ba16322244a8ba447, layer 7). Confirmed adopted/current selection; original resolution date pending. No independent GIS comparison claimed, and no reshaping.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "710f7c2619d2814fefa248fd19283c1a31c514ac812d13e48220e4263d26a4a6",
+      "compressedBytes": 40863,
+      "bounds": [
+        -119.10236634383864,
+        34.156308820224936,
+        -118.92696331702571,
+        34.25260583010129
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm December 2026 chair, vice-chair and secretary designations.",
+        "Agency links the exact current county election layer used here. Original 2021 resolution adoption date remains unverified and is left blank.",
+        "Conflicting duplicate address records are withheld; no boundary geometry repairs were applied."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "rancho-simi-recreation",
+      "name": "Rancho Simi Recreation & Park District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+      "category": "Special districts",
+      "mapAvailable": true,
+      "shapefile": "Official GIS board election divisions",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+      "districtField": "number_",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Five valid, non-overlapping current county election divisions. Compared with agency adopted Tan B III Mod 2, December 6, 2023, in official linked ArcGIS webmap. District IoU 99.81–99.92%; accepted addresses must agree in both sources. Full Oak Park and unincorporated coverage retained. No repairs.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "c211728cc704e781c49519bf20af558d198872ab49585c07e13cff01ecb59a01",
+      "compressedBytes": 41684,
+      "bounds": [
+        -118.83516629989873,
+        34.16786584122801,
+        -118.63250626754476,
+        34.37647586638441
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait.",
+        "Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch.",
+        "County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

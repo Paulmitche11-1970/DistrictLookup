@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 159,
+      "Preview verified — incoming roster": 162,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -4725,6 +4725,51 @@
       "url": "https://wheresmydistrict.com/preview/thousand-oaks",
       "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/16",
       "issues": "Agency approval before public launch; confirm December 8 Mayor/Mayor Pro Tem selection. Request approved portraits for Mikey Taylor, David Newman, Al Adam and C. Tie Gutierrez. Kyle Rohrbach has an interim TOArts portrait; confirm his new city email. Thirty-one conflicting duplicate address records are withheld. All 51,883 accepted addresses agree between current county election polygons and adopted Map 106B.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "calleguas-water",
+      "name": "Calleguas Municipal Water District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "source": "Official county board division GIS verified against agency-linked adopted map",
+      "instanceId": "calleguas-water",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/calleguas-water",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+      "issues": "Agency approval before public launch; confirm January 2027 board officer designations. Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan. County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "pleasant-valley-recreation",
+      "name": "Pleasant Valley Recreation & Park District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "source": "Official county board division GIS verified against agency-linked adopted map",
+      "instanceId": "pleasant-valley-recreation",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/pleasant-valley-recreation",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+      "issues": "Agency approval before public launch; confirm December 2026 chair, vice-chair and secretary designations. Agency links the exact current county election layer used here. Original 2021 resolution adoption date remains unverified and is left blank. Conflicting duplicate address records are withheld; no boundary geometry repairs were applied.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "rancho-simi-recreation",
+      "name": "Rancho Simi Recreation & Park District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "source": "Official county board division GIS verified against agency-linked adopted map",
+      "instanceId": "rancho-simi-recreation",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/rancho-simi-recreation",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+      "issues": "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait. Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch. County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

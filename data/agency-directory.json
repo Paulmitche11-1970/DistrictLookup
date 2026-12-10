@@ -1678,5 +1678,38 @@
     "logo": "/branding/agencies/thousand-oaks.webp",
     "logoSource": "https://toaks.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=8e2d175a-259f-470b-a909-3add3137c2dc#page=1",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "calleguas-water",
+    "name": "Calleguas Municipal Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.calleguas.com/",
+    "logo": "/branding/agencies/calleguas-water.webp",
+    "logoSource": "https://www.calleguas.com/wp-content/uploads/2024/06/Calleguas_Division_Map.pdf#page=1",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "pleasant-valley-recreation",
+    "name": "Pleasant Valley Recreation & Park District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.pvrpd.org/",
+    "logo": "/branding/agencies/pleasant-valley-recreation.webp",
+    "logoSource": "https://d2blwilx4xw5sk.cloudfront.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/c1f3062b-df7f-40fe-be83-56b8dfe57036/Website%20Banner%20.png?response-content-disposition=attachment%3B%20filename%3D%22Website%20Banner%20.png%22%3B%20filename%2A%3DUTF-8%27%27Website%2520Banner%2520.png&response-content-type=image%2Fpng&Expires=2147483647&Signature=kyOLzFzErPtuy1gMtYCN-gmJ8UEGaXufjA1VB69cmCD~WIzp-SeeZJUqRmGq~wgpW0xpnSA6REtuH-m4Z3DoncZ~JIJ9ruQJTPybtDo8s6V0zb3vhispen9C9IjobXqYr3aLEdqH0uY-vGyht2WU2dfowAQowk0SmOruDO1XkgqInnGwr9cClCDJ~FH~qDwXrADK2LSCniFFAidhmovV4pAXkafY~oeWoalUF5M8MQ-w7GvEpRAdGjynNI414OsbmKwKlDYqVVJZARZYBAXPsJgPF2eS6~-16RSuF25pH8yZxY1mMa-CvTHfkYZANElYObzpjSPSXFcw3hwNpUyLaQ__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "rancho-simi-recreation",
+    "name": "Rancho Simi Recreation & Park District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.rsrpd.org/",
+    "logo": "/branding/agencies/rancho-simi-recreation.webp",
+    "logoSource": "https://www.rsrpd.org/RSRPD%20Logo%20-%20Word%20Mark%20Tagline.jpg?t=202502210906320",
+    "logoNote": "Official agency logo"
   }
 ]

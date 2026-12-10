@@ -1,0 +1,28 @@
+{
+  "slug": "pleasant-valley-recreation",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 31346,
+  "pending": [
+    "Agency approval before public launch; confirm December 2026 chair, vice-chair and secretary designations.",
+    "Agency links the exact current county election layer used here. Original 2021 resolution adoption date remains unverified and is left blank.",
+    "Conflicting duplicate address records are withheld; no boundary geometry repairs were applied."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -3632,5 +3632,74 @@
     "previewDirectory": "/design-previews/thousand-oaks",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "calleguas-water",
+    "name": "Calleguas Municipal Water District",
+    "shortName": "Calleguas",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/calleguas-water",
+    "bounds": [
+      -119.32826515024273,
+      34.05633191031907,
+      -118.62251237643322,
+      34.376411376861554
+    ],
+    "logo": "/branding/agencies/calleguas-water.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Bonanza Ave",
+    "addressNote": "Search addresses within Calleguas boundaries.",
+    "previewDirectory": "/design-previews/calleguas-water",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "pleasant-valley-recreation",
+    "name": "Pleasant Valley Recreation & Park District",
+    "shortName": "Pleasant Valley",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/pleasant-valley-recreation",
+    "bounds": [
+      -119.11236634383864,
+      34.14630882022494,
+      -118.9169633170257,
+      34.262605830101286
+    ],
+    "logo": "/branding/agencies/pleasant-valley-recreation.webp",
+    "addressMode": "local",
+    "sampleAddress": "1605 E Burnley St",
+    "addressNote": "Search addresses within Pleasant Valley boundaries.",
+    "previewDirectory": "/design-previews/pleasant-valley-recreation",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "rancho-simi-recreation",
+    "name": "Rancho Simi Recreation & Park District",
+    "shortName": "Rancho Simi",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/rancho-simi-recreation",
+    "bounds": [
+      -118.84516629989874,
+      34.15786584122801,
+      -118.62250626754475,
+      34.38647586638441
+    ],
+    "logo": "/branding/agencies/rancho-simi-recreation.webp",
+    "addressMode": "local",
+    "sampleAddress": "1098 Enchanted Way",
+    "addressNote": "Search addresses within Rancho Simi boundaries.",
+    "previewDirectory": "/design-previews/rancho-simi-recreation",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1,0 +1,220 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.rsrpd.org/board_of_directors/our_board.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "December 9, 2026 official agenda names Brian Dennert, Brooke Grayson and Dawn Smollen for oaths, and recognizes outgoing Ed Abele. County nomination announcement reported by CLAIR identifies Divisions 1/2 as full terms and Division 3 as a short term; Grayson completes the remainder through 2028. Cofield (4) and Lundstrom (5) continue through 2028. Current board page still lists outgoing Abele and earlier terms; do not carry those forward. Chair/Vice Chair are confirmed on December 9 agenda.",
+  "profileSources": [
+    {
+      "name": "Brian Dennert",
+      "url": "https://www.rsrpd.org/board_of_directors/our_board.php"
+    },
+    {
+      "name": "Dawn Smollen",
+      "url": "https://dawnsmollen.com/"
+    },
+    {
+      "name": "Brooke Grayson",
+      "url": "https://www.rsrpd.org/board%20of%20directors/AgendasAndPackets/2026/120926/120926Agenda.pdf?t=202612041247340"
+    },
+    {
+      "name": "Kimberly Cofield",
+      "url": "https://www.rsrpd.org/board_of_directors/our_board.php"
+    },
+    {
+      "name": "Eric Lundstrom",
+      "url": "https://www.rsrpd.org/board_of_directors/our_board.php"
+    }
+  ],
+  "contactSource": "https://www.rsrpd.org/contact_us/index.php",
+  "supplementalRosterSources": [
+    "https://www.rsrpd.org/board_of_directors/our_board.php",
+    "https://www.rsrpd.org/board%20of%20directors/AgendasAndPackets/2026/120926/120926Agenda.pdf?t=202612041247340",
+    "https://www.rsrpd.org/board%20of%20directors/AgendasAndPackets/2024/020724/020724Packet%20TS.pdf#page=105",
+    "https://simi.clair.id/your-city-your-ballot-simi-valley-and-moorpark-candidates-have-until-august-7-to-enter-the-race/"
+  ],
+  "electionSource": "https://www.rsrpd.org/board%20of%20directors/AgendasAndPackets/2026/120926/120926Agenda.pdf?t=202612041247340",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/1a95617499c64b80a43a0d555454177e/data?f=json",
+  "boundaryPage": "https://www.rsrpd.org/administration/by_division_elections.php",
+  "boundaryReview": "Five valid, non-overlapping current county election divisions. Compared with agency adopted Tan B III Mod 2, December 6, 2023, in official linked ArcGIS webmap. District IoU 99.81–99.92%; accepted addresses must agree in both sources. Full Oak Park and unincorporated coverage retained. No repairs.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 57960,
+      "method": "County public address points queried over full agency extent, accepted only when one current agency division contains the address, with matching independent adopted GIS assignment for Rancho Simi; Calleguas and Pleasant Valley use the verified current county election layer. No owner or voter data."
+    },
+    "acceptedCount": 49772,
+    "byDistrict": {
+      "2": 9535,
+      "5": 10341,
+      "4": 9852,
+      "3": 10185,
+      "1": 9859
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 7994,
+      "invalidLabel": 17,
+      "deduplicated": 126,
+      "conflictingDuplicate": 51
+    },
+    "sha256": "1ce898c9becc7a418eb6b951a69e2f7054fe9a3a92039712cc20c2284d62d14e",
+    "samples": [
+      {
+        "label": "1098 Enchanted Way",
+        "city": "Simi Valley",
+        "zip": "93065",
+        "lon": -118.7796517,
+        "lat": 34.2830034,
+        "district": "1",
+        "id": "2756267ff7e4dab05b02"
+      },
+      {
+        "label": "1 Bonanza Ave",
+        "city": "Simi Valley",
+        "zip": "93063",
+        "lon": -118.6616093,
+        "lat": 34.2672595,
+        "district": "2",
+        "id": "79e551fbaada11c95a8d"
+      },
+      {
+        "label": "100 Black Canyon Rd",
+        "city": "Box Canyon",
+        "zip": "91304",
+        "lon": -118.6765997,
+        "lat": 34.2432972,
+        "district": "3",
+        "id": "474759e8e380fc20af0b"
+      },
+      {
+        "label": "10 Redwood Grove Ct",
+        "city": "Simi Valley",
+        "zip": "93065",
+        "lon": -118.7298163,
+        "lat": 34.2399291,
+        "district": "4",
+        "id": "8441dc838f2de2e51403"
+      },
+      {
+        "label": "1 N Meadowlark Ln",
+        "city": "Oak Park",
+        "zip": "91377",
+        "lon": -118.7662178,
+        "lat": 34.1682346,
+        "district": "5",
+        "id": "87d54c29ba35114f2ac6"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+    "comparisonSource": "https://www.arcgis.com/sharing/rest/content/items/1a95617499c64b80a43a0d555454177e/data?f=json",
+    "comparison": {
+      "county": {
+        "valid": true,
+        "overlaps": []
+      },
+      "comparison": [
+        {
+          "district": "4",
+          "iou": 0.998156069092408
+        },
+        {
+          "district": "1",
+          "iou": 0.999075313881644
+        },
+        {
+          "district": "3",
+          "iou": 0.9986590009168881
+        },
+        {
+          "district": "2",
+          "iou": 0.9991968660944207
+        },
+        {
+          "district": "5",
+          "iou": 0.9988962613411216
+        }
+      ],
+      "comparisonType": "Agency-linked adopted webmap vs county GIS"
+    },
+    "method": "Five valid, non-overlapping current county election divisions. Compared with agency adopted Tan B III Mod 2, December 6, 2023, in official linked ArcGIS webmap. District IoU 99.81–99.92%; accepted addresses must agree in both sources. Full Oak Park and unincorporated coverage retained. No repairs."
+  },
+  "assets": [
+    {
+      "agency": "rancho-simi-recreation",
+      "id": "logo",
+      "path": "/branding/agencies/rancho-simi-recreation.webp",
+      "source": "https://www.rsrpd.org/RSRPD%20Logo%20-%20Word%20Mark%20Tagline.jpg?t=202502210906320",
+      "sourceSize": [
+        911,
+        507
+      ]
+    },
+    {
+      "agency": "rancho-simi-recreation",
+      "id": "brian-dennert",
+      "path": "/portraits/rancho-simi-recreation/brian-dennert.webp",
+      "source": "https://www.rsrpd.org/board%20of%20directors/Brian%20Dennert.jpg?t=202207220905440",
+      "sourceSize": [
+        221,
+        297
+      ]
+    },
+    {
+      "agency": "rancho-simi-recreation",
+      "id": "dawn-smollen",
+      "path": "/portraits/rancho-simi-recreation/dawn-smollen.webp",
+      "source": "https://dawnsmollen.com/assets/images/dawn-hero-portrait.jpg",
+      "sourceSize": [
+        4032,
+        3024
+      ]
+    },
+    {
+      "agency": "rancho-simi-recreation",
+      "id": "brooke-grayson",
+      "path": "/portraits/rancho-simi-recreation/brooke-grayson.webp",
+      "source": "https://www.rsrpd.org/board%20of%20directors/Brooke%20-%20Copy%20(2).jpg?t=202509091501260",
+      "sourceSize": [
+        221,
+        297
+      ]
+    },
+    {
+      "agency": "rancho-simi-recreation",
+      "id": "kimberly-cofield",
+      "path": "/portraits/rancho-simi-recreation/kimberly-cofield.webp",
+      "source": "https://www.rsrpd.org/board%20of%20directors/Cofield.jpg?t=202412121445300",
+      "sourceSize": [
+        221,
+        297
+      ]
+    },
+    {
+      "agency": "rancho-simi-recreation",
+      "id": "eric-lundstrom",
+      "path": "/portraits/rancho-simi-recreation/eric-lundstrom.webp",
+      "source": "https://www.rsrpd.org/board%20of%20directors/Lundstorm.jpg?t=202412121447500",
+      "sourceSize": [
+        221,
+        297
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait.",
+    "Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch.",
+    "County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates."
+  ],
+  "portraitCredit": "Four continuing board portraits and logo come from the district website. Dawn Smollen portrait is from her own campaign website and remains interim pending agency approval."
+}

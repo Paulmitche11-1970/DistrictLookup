@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.pvrpd.org/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "December 3, 2026 staff report confirms Robert Kelley (2) was declared elected unopposed and Elaine Magner (4) was certified reelected, both for four-year terms. Fernandez (1), Dransfeldt (3) and Schlangen (5) continue through 2028. Dransfeldt profile header has a contradictory 2025–2029 typo; use official 2024 election report and board roster. Annual chair/vice-chair/secretary selection is not yet verified; use Director.",
+  "profileSources": [
+    {
+      "name": "Nick Fernandez",
+      "url": "https://www.pvrpd.org/nick-fernandez-district-1"
+    },
+    {
+      "name": "Robert Kelley",
+      "url": "https://www.pvrpd.org/robert-kelley-district-2"
+    },
+    {
+      "name": "Bev Dransfeldt",
+      "url": "https://www.pvrpd.org/bev-dransfeldt-district-3"
+    },
+    {
+      "name": "Elaine Magner",
+      "url": "https://www.pvrpd.org/elaine-magner-district-4"
+    },
+    {
+      "name": "David Schlangen",
+      "url": "https://www.pvrpd.org/david-schlangen-district-5"
+    }
+  ],
+  "contactSource": "https://www.pvrpd.org/contact-us",
+  "supplementalRosterSources": [
+    "https://www.pvrpd.org/board-members",
+    "https://www.pvrpd.org/files/c4efead08/Scan%2B12.03.2026.pdf",
+    "https://www.pvrpd.org/files/3df3ba01b/Scan%2B12.04.2024.pdf"
+  ],
+  "electionSource": "https://www.pvrpd.org/files/c4efead08/Scan%2B12.03.2026.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+  "agencyComparisonSource": "https://ndcresearch.maps.arcgis.com/apps/mapviewer/index.html?layerId=7&layers=372a960f4e70410ba16322244a8ba447",
+  "boundaryPage": "https://www.pvrpd.org/board-members",
+  "boundaryReview": "Five valid, non-overlapping current county election divisions. Agency board page links directly to an NDC ArcGIS viewer of this exact county layer (item 372a960f4e70410ba16322244a8ba447, layer 7). Confirmed adopted/current selection; original resolution date pending. No independent GIS comparison claimed, and no reshaping.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 43309,
+      "method": "County public address points queried over full agency extent, accepted only when one current agency division contains the address, with matching independent adopted GIS assignment for Rancho Simi; Calleguas and Pleasant Valley use the verified current county election layer. No owner or voter data."
+    },
+    "acceptedCount": 31346,
+    "byDistrict": {
+      "2": 6512,
+      "4": 6900,
+      "5": 5587,
+      "1": 6542,
+      "3": 5805
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 11675,
+      "invalidLabel": 28,
+      "deduplicated": 233,
+      "conflictingDuplicate": 27
+    },
+    "sha256": "d4b233394d08c81b5ffb90b70e565a5259e661d7c6f4a3a5f07f464f77daefaa",
+    "samples": [
+      {
+        "label": "1605 E Burnley St",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0493021,
+        "lat": 34.2263205,
+        "district": "1",
+        "id": "2ebf094cafdcffb5b1eb"
+      },
+      {
+        "label": "1 Altamont Way",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0518569,
+        "lat": 34.2501607,
+        "district": "2",
+        "id": "5145c2e63471e5af9858"
+      },
+      {
+        "label": "1000 Avenida Acaso",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -119.0155049,
+        "lat": 34.2263362,
+        "district": "3",
+        "id": "dfce68caa37110efd4cd"
+      },
+      {
+        "label": "1 Calle Fronte Unit 211",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -119.0128483,
+        "lat": 34.2242014,
+        "district": "4",
+        "id": "323043a600b0ad8af1e0"
+      },
+      {
+        "label": "1 Christina Ave Unit 183",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.9890391,
+        "lat": 34.1988424,
+        "district": "5",
+        "id": "1c77f3223869c42a02d9"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+    "comparisonSource": "https://ndcresearch.maps.arcgis.com/apps/mapviewer/index.html?layerId=7&layers=372a960f4e70410ba16322244a8ba447",
+    "comparison": {
+      "county": {
+        "valid": true,
+        "overlaps": []
+      },
+      "comparison": [],
+      "comparisonType": "Agency links this same county layer",
+      "independentGeometryComparison": false
+    },
+    "method": "Five valid, non-overlapping current county election divisions. Agency board page links directly to an NDC ArcGIS viewer of this exact county layer (item 372a960f4e70410ba16322244a8ba447, layer 7). Confirmed adopted/current selection; original resolution date pending. No independent GIS comparison claimed, and no reshaping."
+  },
+  "assets": [
+    {
+      "agency": "pleasant-valley-recreation",
+      "id": "logo",
+      "path": "/branding/agencies/pleasant-valley-recreation.webp",
+      "source": "https://d2blwilx4xw5sk.cloudfront.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/c1f3062b-df7f-40fe-be83-56b8dfe57036/Website%20Banner%20.png?response-content-disposition=attachment%3B%20filename%3D%22Website%20Banner%20.png%22%3B%20filename%2A%3DUTF-8%27%27Website%2520Banner%2520.png&response-content-type=image%2Fpng&Expires=2147483647&Signature=kyOLzFzErPtuy1gMtYCN-gmJ8UEGaXufjA1VB69cmCD~WIzp-SeeZJUqRmGq~wgpW0xpnSA6REtuH-m4Z3DoncZ~JIJ9ruQJTPybtDo8s6V0zb3vhispen9C9IjobXqYr3aLEdqH0uY-vGyht2WU2dfowAQowk0SmOruDO1XkgqInnGwr9cClCDJ~FH~qDwXrADK2LSCniFFAidhmovV4pAXkafY~oeWoalUF5M8MQ-w7GvEpRAdGjynNI414OsbmKwKlDYqVVJZARZYBAXPsJgPF2eS6~-16RSuF25pH8yZxY1mMa-CvTHfkYZANElYObzpjSPSXFcw3hwNpUyLaQ__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+      "sourceSize": [
+        1000,
+        250
+      ]
+    },
+    {
+      "agency": "pleasant-valley-recreation",
+      "id": "nick-fernandez",
+      "path": "/portraits/pleasant-valley-recreation/nick-fernandez.webp",
+      "source": "https://streamline.imgix.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/927bca7b-144c-40d3-8f73-3706ebf4e184/NickFernandez.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=73362916843dd604535c79b155fcbc3a",
+      "sourceSize": [
+        1333,
+        2000
+      ]
+    },
+    {
+      "agency": "pleasant-valley-recreation",
+      "id": "robert-kelley",
+      "path": "/portraits/pleasant-valley-recreation/robert-kelley.webp",
+      "source": "https://streamline.imgix.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/0a380b14-01be-4754-bfab-9dfee9243e07/Kelley.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=583f2b783ff8626e0af6fcc9b0d29add",
+      "sourceSize": [
+        1333,
+        2000
+      ]
+    },
+    {
+      "agency": "pleasant-valley-recreation",
+      "id": "bev-dransfeldt",
+      "path": "/portraits/pleasant-valley-recreation/bev-dransfeldt.webp",
+      "source": "https://streamline.imgix.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/ebd8b101-9a2f-4ad5-b617-8740976a62b9/Bev.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=1d5ebdf46a80c85e072499997ef23dd2",
+      "sourceSize": [
+        1333,
+        2000
+      ]
+    },
+    {
+      "agency": "pleasant-valley-recreation",
+      "id": "elaine-magner",
+      "path": "/portraits/pleasant-valley-recreation/elaine-magner.webp",
+      "source": "https://streamline.imgix.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/e044d367-4fc6-4fbf-8b1d-ee329fc45cb3/ElaineMagner.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=0c1b030733374fc72e0c6c5492b343fa",
+      "sourceSize": [
+        1333,
+        2000
+      ]
+    },
+    {
+      "agency": "pleasant-valley-recreation",
+      "id": "david-schlangen",
+      "path": "/portraits/pleasant-valley-recreation/david-schlangen.webp",
+      "source": "https://streamline.imgix.net/289d681b-bbf2-40c5-9eb7-87b674fd38c8/0dea462e-5f5e-4df1-9a50-4b5d70189551/DavidSchlangen.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=dc44b12332e9348b932cf3c830ab3c77",
+      "sourceSize": [
+        1333,
+        2000
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm December 2026 chair, vice-chair and secretary designations.",
+    "Agency links the exact current county election layer used here. Original 2021 resolution adoption date remains unverified and is left blank.",
+    "Conflicting duplicate address records are withheld; no boundary geometry repairs were applied."
+  ],
+  "portraitCredit": "All five member portraits and district wordmark are published by Pleasant Valley Recreation & Park District."
+}

@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.calleguas.com/about-us/board-of-directors/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Updated official roster lists Robert (4) and McMillan (5) through December 2030; December 9, 2026 agenda schedules their oaths. Avila (1), Quady (2) and Pakala (3) continue through December 2028. Current board officer titles are published by the agency; confirm any January 2027 rotation.",
+  "profileSources": [
+    {
+      "name": "Raul Avila",
+      "url": "https://www.calleguas.com/about-us/board-of-directors/"
+    },
+    {
+      "name": "Scott H. Quady",
+      "url": "https://www.calleguas.com/about-us/board-of-directors/"
+    },
+    {
+      "name": "Reddy Pakala",
+      "url": "https://www.calleguas.com/about-us/board-of-directors/"
+    },
+    {
+      "name": "Thibault Robert",
+      "url": "https://www.calleguas.com/about-us/board-of-directors/"
+    },
+    {
+      "name": "Jacque McMillan",
+      "url": "https://www.calleguas.com/about-us/board-of-directors/"
+    }
+  ],
+  "contactSource": "https://www.calleguas.com/team-member/kara-wade/",
+  "supplementalRosterSources": [
+    "https://www.calleguas.com/about-us/board-of-directors/",
+    "https://www.calleguas.com/wp-content/uploads/2026/12/2026-12-09-CMWD-Agenda-Packet.pdf",
+    "https://vcportal.ventura.org/CEO/COB/conflict-of-interest-codes/current-codes/Calleguas_Municipal_Water_District.pdf"
+  ],
+  "electionSource": "https://www.calleguas.com/wp-content/uploads/2026/12/2026-12-09-CMWD-Agenda-Packet.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+  "agencyComparisonSource": "https://www.calleguas.com/wp-content/uploads/2024/06/Calleguas_Division_Map.pdf",
+  "boundaryPage": "https://www.calleguas.com/about-us/board-of-directors/",
+  "boundaryReview": "Five valid, non-overlapping current county election divisions. Agency adopted February 16, 2022 PDF was visually compared with district shapes and numbering. No independent adopted GIS available; do not interpret the same-layer address filter as an independent comparison. County current coastal territory retained; no reshaping.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 280778,
+      "method": "County public address points queried over full agency extent, accepted only when one current agency division contains the address, with matching independent adopted GIS assignment for Rancho Simi; Calleguas and Pleasant Valley use the verified current county election layer. No owner or voter data."
+    },
+    "acceptedCount": 225424,
+    "byDistrict": {
+      "2": 49037,
+      "3": 44600,
+      "1": 44884,
+      "5": 46576,
+      "4": 40327
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 53775,
+      "invalidLabel": 253,
+      "deduplicated": 1107,
+      "conflictingDuplicate": 219
+    },
+    "sha256": "24de7e9b49a368cab29ccc20bff11781586ed51be4aa7eb5e0811910f66a7128",
+    "samples": [
+      {
+        "label": "1 Bonanza Ave",
+        "city": "Simi Valley",
+        "zip": "93063",
+        "lon": -118.6616093,
+        "lat": 34.2672595,
+        "district": "1",
+        "id": "530745c75eccb1e37eeb"
+      },
+      {
+        "label": "1 Alice Ann",
+        "city": "Thousand Oaks",
+        "zip": "91320",
+        "lon": -118.9267977,
+        "lat": 34.1705464,
+        "district": "2",
+        "id": "53a58221267b8be48569"
+      },
+      {
+        "label": "1 Altamont Way",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0518569,
+        "lat": 34.2501607,
+        "district": "3",
+        "id": "c5b8ae7dac44034d3d60"
+      },
+      {
+        "label": "1 W Delta Green",
+        "city": "Port Hueneme",
+        "zip": "93041",
+        "lon": -119.2015448,
+        "lat": 34.1787974,
+        "district": "4",
+        "id": "d35ff41267edcb6dccde"
+      },
+      {
+        "label": "1 Fhm",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0412086,
+        "lat": 34.2133055,
+        "district": "5",
+        "id": "6e0b7500c206cc057288"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+    "comparisonSource": "https://www.calleguas.com/wp-content/uploads/2024/06/Calleguas_Division_Map.pdf",
+    "comparison": {
+      "county": {
+        "valid": true,
+        "overlaps": []
+      },
+      "comparison": [],
+      "comparisonType": "County election GIS checked visually against agency February 16 2022 adopted PDF; no independent GIS comparison",
+      "independentGeometryComparison": false
+    },
+    "method": "Five valid, non-overlapping current county election divisions. Agency adopted February 16, 2022 PDF was visually compared with district shapes and numbering. No independent adopted GIS available; do not interpret the same-layer address filter as an independent comparison. County current coastal territory retained; no reshaping."
+  },
+  "assets": [
+    {
+      "agency": "calleguas-water",
+      "id": "logo",
+      "path": "/branding/agencies/calleguas-water.webp",
+      "source": "https://www.calleguas.com/wp-content/uploads/2024/06/Calleguas_Division_Map.pdf#page=1",
+      "sourceSize": [
+        444,
+        216
+      ]
+    },
+    {
+      "agency": "calleguas-water",
+      "id": "scott-quady",
+      "path": "/portraits/calleguas-water/scott-quady.webp",
+      "source": "https://www.calleguas.com/wp-content/uploads/2025/01/Quady.jpg",
+      "sourceSize": [
+        720,
+        720
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm January 2027 board officer designations.",
+    "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
+    "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
+  ],
+  "portraitCredit": "Official Calleguas logo extracted from adopted map and official Scott Quady portrait. Four other agency photo requests returned access errors; labeled Photo needed avatars are used."
+}

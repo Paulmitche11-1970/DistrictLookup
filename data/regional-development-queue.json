@@ -7116,6 +7116,108 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "calleguas-water",
+      "name": "Calleguas Municipal Water District",
+      "category": "Special districts",
+      "sourceFile": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/calleguas-water",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm January 2027 board officer designations.",
+        "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
+        "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm January 2027 board officer designations.",
+        "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
+        "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "pleasant-valley-recreation",
+      "name": "Pleasant Valley Recreation & Park District",
+      "category": "Special districts",
+      "sourceFile": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/pleasant-valley-recreation",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/7",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm December 2026 chair, vice-chair and secretary designations.",
+        "Agency links the exact current county election layer used here. Original 2021 resolution adoption date remains unverified and is left blank.",
+        "Conflicting duplicate address records are withheld; no boundary geometry repairs were applied."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm December 2026 chair, vice-chair and secretary designations.",
+        "Agency links the exact current county election layer used here. Original 2021 resolution adoption date remains unverified and is left blank.",
+        "Conflicting duplicate address records are withheld; no boundary geometry repairs were applied."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "rancho-simi-recreation",
+      "name": "Rancho Simi Recreation & Park District",
+      "category": "Special districts",
+      "sourceFile": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/rancho-simi-recreation",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait.",
+        "Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch.",
+        "County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait.",
+        "Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch.",
+        "County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }
