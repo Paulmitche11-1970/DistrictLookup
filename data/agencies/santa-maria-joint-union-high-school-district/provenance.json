@@ -1,0 +1,458 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.smjuhsd.org/board-of-education/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified county results confirm Diana Perez in Area 4 (2,845 votes) and Joe Dana in Area 5 (10,402 votes). Feliciano Aguilar is the sole Area 2 candidate, corroborated by the chamber guide and Noozhawk reporting that he wins another term; formal seating remains a launch check. Continuing Areas 1 and 3 expire in 2028. January 2027 preview replaces outgoing Serrano and Baskett; annual officer titles are not assumed.",
+  "profileSources": [
+    {
+      "name": "Dr. Tammie Castillo-Shiffer",
+      "url": "https://www.smjuhsd.org/board-of-education/board-members"
+    },
+    {
+      "name": "Feliciano Aguilar",
+      "url": "https://www.noozhawk.com/candidate-qa-santa-maria-joint-union-high-school-district-trustee-area-5/"
+    },
+    {
+      "name": "Alma Hernandez",
+      "url": "https://www.smjuhsd.org/board-of-education/board-members"
+    },
+    {
+      "name": "Diana Perez",
+      "url": "https://sbcassessor.com/SampleballotandpollplaceLookup/ballots/bt000077.pdf"
+    },
+    {
+      "name": "Joe Dana",
+      "url": "https://www.noozhawk.com/candidate-qa-santa-maria-joint-union-high-school-district-trustee-area-5/"
+    }
+  ],
+  "contactSource": "https://www.smjuhsd.org/news-media",
+  "supplementalRosterSources": [
+    "https://www.smjuhsd.org/board-of-education/board-members",
+    "https://www.sbcvote.com/Elections/results/2026nov03/results-1.htm",
+    "https://www.noozhawk.com/candidate-qa-santa-maria-joint-union-high-school-district-trustee-area-5/",
+    "https://www.santamaria.com/2026-voter-guide/"
+  ],
+  "electionSource": "https://www.sbcvote.com/Elections/results/2026nov03/results-1.htm",
+  "selectedBoundarySource": "Agency-linked NDC ArcGIS adopted Purple trustee-area feature collection",
+  "agencyComparisonSource": "https://experience.arcgis.com/experience/77bdaabce5ba418eb964719b8e6b8965",
+  "boundaryPage": "https://www.smjuhsd.org/board-of-education",
+  "boundaryReview": "Five valid complete adopted trustee polygons from the NDC ArcGIS Experience linked by the agency. Original geometry retained. CDE comparison differs primarily at the offshore exterior; 90.6134% footprint overlap, no CA Official badge. Native shared strips total 33,238 square meters but contain zero of 52,462 source county addresses. Zero CDE-only or adopted-map-only address differences beyond 5m. Adjacent San Luis Obispo accepted address index tested: zero hits. No county clipping or fabricated boundaries.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "2",
+        "squareMeters": 2994.7485372942933
+      },
+      {
+        "a": "1",
+        "b": "3",
+        "squareMeters": 13474.773870213705
+      },
+      {
+        "a": "1",
+        "b": "4",
+        "squareMeters": 383.1017812782975
+      },
+      {
+        "a": "1",
+        "b": "5",
+        "squareMeters": 3500.3478313817213
+      },
+      {
+        "a": "2",
+        "b": "3",
+        "squareMeters": 1874.3763634567877
+      },
+      {
+        "a": "2",
+        "b": "4",
+        "squareMeters": 925.5400808410668
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 10005.103814409547
+      },
+      {
+        "a": "3",
+        "b": "5",
+        "squareMeters": 80.12661551417301
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "method": "Agency-linked NDC adopted Purple trustee map retained without reshaping. Native overlaps total 33,238 square meters and contain no source address points. Coastline and adjacent-county review completed; no address impact found. Public launch still requires agency review.",
+    "nativeOverlapReviewComplete": true
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0",
+    "sourceCount": 52462,
+    "acceptedCount": 38107,
+    "byDistrict": {
+      "5": 11094,
+      "4": 6835,
+      "3": 7257,
+      "2": 4940,
+      "1": 7981
+    },
+    "exclusions": {
+      "deduplicated": 5566,
+      "distantOrCrossDistrictDuplicate": 4254
+    },
+    "sha256": "5c3a6a09637d161dc9a9dea85a5a36ac66a4829a8653921e4451579cbc96b3f0",
+    "samples": [
+      {
+        "id": "sb-1588493",
+        "label": "1000 Grapevine Rd",
+        "city": "Santa Maria",
+        "zip": "93454",
+        "lon": -120.41812571997657,
+        "lat": 34.96213223049367,
+        "district": "1"
+      },
+      {
+        "id": "sb-1558330",
+        "label": "100 N Broadway",
+        "city": "Santa Maria",
+        "zip": "93454",
+        "lon": -120.43530875903022,
+        "lat": 34.953560722761125,
+        "district": "2"
+      },
+      {
+        "id": "sb-1466963",
+        "label": "100 Moon Dance Dr",
+        "city": "Orcutt",
+        "zip": "93455",
+        "lon": -120.43676395230393,
+        "lat": 34.89880221140983,
+        "district": "3"
+      },
+      {
+        "id": "sb-1468107",
+        "label": "1 Hwy 1",
+        "city": "Santa Barbara Unincorporated",
+        "zip": "93434",
+        "lon": -120.57418227006812,
+        "lat": 34.957219406362235,
+        "district": "4"
+      },
+      {
+        "id": "sb-1586728",
+        "label": "1 Chamiso Dr",
+        "city": "Los Alamos",
+        "zip": "93440",
+        "lon": -120.28120459962496,
+        "lat": 34.74912661236576,
+        "district": "5"
+      }
+    ],
+    "stateExteriorReview": {
+      "source": "Agency-linked NDC ArcGIS Experience adopted Purple trustee areas",
+      "url": "https://www.smjuhsd.org/board-of-education",
+      "mapUrl": "https://experience.arcgis.com/experience/77bdaabce5ba418eb964719b8e6b8965",
+      "valid": true,
+      "districtCount": 5,
+      "overlaps": [
+        {
+          "a": "1",
+          "b": "2",
+          "squareMeters": 2994.7485372942933
+        },
+        {
+          "a": "1",
+          "b": "3",
+          "squareMeters": 13474.773870213705
+        },
+        {
+          "a": "1",
+          "b": "4",
+          "squareMeters": 383.1017812782975
+        },
+        {
+          "a": "1",
+          "b": "5",
+          "squareMeters": 3500.3478313817213
+        },
+        {
+          "a": "2",
+          "b": "3",
+          "squareMeters": 1874.3763634567877
+        },
+        {
+          "a": "2",
+          "b": "4",
+          "squareMeters": 925.5400808410668
+        },
+        {
+          "a": "3",
+          "b": "4",
+          "squareMeters": 10005.103814409547
+        },
+        {
+          "a": "3",
+          "b": "5",
+          "squareMeters": 80.12661551417301
+        }
+      ],
+      "stateMatches": [
+        {
+          "Year": "2025-26",
+          "FedID": "0635670",
+          "CDCode": "4269310",
+          "CDSCode": "42693100000000",
+          "CountyName": "Santa Barbara",
+          "DistrictNa": "Santa Maria Joint Union High",
+          "DistrictTy": "High",
+          "GradeLow": "09",
+          "GradeHigh": "12",
+          "GradeLowCe": "09",
+          "GradeHighC": "12",
+          "AssistStat": "Differentiated, Year 2",
+          "UpdateNote": "",
+          "EnrollTota": 8888,
+          "EnrollChar": 0,
+          "EnrollNonC": 8888,
+          "AAcount": 55,
+          "AApct": 0.6,
+          "AIcount": 27,
+          "AIpct": 0.3,
+          "AScount": 62,
+          "ASpct": 0.7,
+          "FIcount": 129,
+          "FIpct": 1.5,
+          "HIcount": 8056,
+          "HIpct": 90.6,
+          "PIcount": 9,
+          "PIpct": 0.1,
+          "WHcount": 505,
+          "WHpct": 5.7,
+          "MRcount": 23,
+          "MRpct": 0.3,
+          "NRcount": 22,
+          "NRpct": 0.2,
+          "ELcount": 1449,
+          "ELpct": 16.3,
+          "FOScount": 60,
+          "FOSpct": 0.7,
+          "HOMcount": 2442,
+          "HOMpct": 27.5,
+          "MIGcount": 380,
+          "MIGpct": 4.3,
+          "SWDcount": 1180,
+          "SWDpct": 13.3,
+          "SEDcount": 7824,
+          "SEDpct": 88.0,
+          "DistrctAre": 565.909410425,
+          "LocaleCode": "12",
+          "LocaleDesc": "12 - City, Midsize"
+        }
+      ],
+      "stateOverlapPercent": 90.61339377562628,
+      "maxBoundarySeparationMeters": 9038.708696296084,
+      "bounds": [
+        -120.73439165257221,
+        34.68496401124545,
+        -120.01910810759206,
+        35.10893612293624
+      ],
+      "addressesOutsideStateBeyond5m": 0,
+      "sourceAddressesInsideStateOutsideElectionMap": 0,
+      "CAOfficial": false
+    },
+    "method": "County public address points within exactly one adopted trustee area. Points more than 5m beyond the independent CDE exterior are withheld; duplicate address conflicts excluded. No voter or owner records. No county-edge clipping."
+  },
+  "addressDisagreements": {
+    "outsideState": [],
+    "stateOnly": []
+  },
+  "boundaryComparison": {
+    "source": "Agency-linked NDC ArcGIS Experience adopted Purple trustee areas",
+    "url": "https://www.smjuhsd.org/board-of-education",
+    "mapUrl": "https://experience.arcgis.com/experience/77bdaabce5ba418eb964719b8e6b8965",
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "2",
+        "squareMeters": 2994.7485372942933
+      },
+      {
+        "a": "1",
+        "b": "3",
+        "squareMeters": 13474.773870213705
+      },
+      {
+        "a": "1",
+        "b": "4",
+        "squareMeters": 383.1017812782975
+      },
+      {
+        "a": "1",
+        "b": "5",
+        "squareMeters": 3500.3478313817213
+      },
+      {
+        "a": "2",
+        "b": "3",
+        "squareMeters": 1874.3763634567877
+      },
+      {
+        "a": "2",
+        "b": "4",
+        "squareMeters": 925.5400808410668
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 10005.103814409547
+      },
+      {
+        "a": "3",
+        "b": "5",
+        "squareMeters": 80.12661551417301
+      }
+    ],
+    "stateMatches": [
+      {
+        "Year": "2025-26",
+        "FedID": "0635670",
+        "CDCode": "4269310",
+        "CDSCode": "42693100000000",
+        "CountyName": "Santa Barbara",
+        "DistrictNa": "Santa Maria Joint Union High",
+        "DistrictTy": "High",
+        "GradeLow": "09",
+        "GradeHigh": "12",
+        "GradeLowCe": "09",
+        "GradeHighC": "12",
+        "AssistStat": "Differentiated, Year 2",
+        "UpdateNote": "",
+        "EnrollTota": 8888,
+        "EnrollChar": 0,
+        "EnrollNonC": 8888,
+        "AAcount": 55,
+        "AApct": 0.6,
+        "AIcount": 27,
+        "AIpct": 0.3,
+        "AScount": 62,
+        "ASpct": 0.7,
+        "FIcount": 129,
+        "FIpct": 1.5,
+        "HIcount": 8056,
+        "HIpct": 90.6,
+        "PIcount": 9,
+        "PIpct": 0.1,
+        "WHcount": 505,
+        "WHpct": 5.7,
+        "MRcount": 23,
+        "MRpct": 0.3,
+        "NRcount": 22,
+        "NRpct": 0.2,
+        "ELcount": 1449,
+        "ELpct": 16.3,
+        "FOScount": 60,
+        "FOSpct": 0.7,
+        "HOMcount": 2442,
+        "HOMpct": 27.5,
+        "MIGcount": 380,
+        "MIGpct": 4.3,
+        "SWDcount": 1180,
+        "SWDpct": 13.3,
+        "SEDcount": 7824,
+        "SEDpct": 88.0,
+        "DistrctAre": 565.909410425,
+        "LocaleCode": "12",
+        "LocaleDesc": "12 - City, Midsize"
+      }
+    ],
+    "stateOverlapPercent": 90.61339377562628,
+    "maxBoundarySeparationMeters": 9038.708696296084,
+    "bounds": [
+      -120.73439165257221,
+      34.68496401124545,
+      -120.01910810759206,
+      35.10893612293624
+    ],
+    "addressesOutsideStateBeyond5m": 0,
+    "sourceAddressesInsideStateOutsideElectionMap": 0,
+    "CAOfficial": false,
+    "adjacentCountyAddressReview": {
+      "source": "elected-lookup\\data\\agencies\\san-luis-obispo-county\\addresses.json.gz",
+      "tested": 141522,
+      "hits": []
+    }
+  },
+  "assets": [
+    {
+      "agency": "santa-maria-joint-union-high-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/santa-maria-joint-union-high-school-district.webp",
+      "source": "https://www.smjuhsd.org/",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1746464546/smjuhsdk12caus/slszfzji0wpvnhoibgir/SMJUHSD-logo1.png",
+      "width": 800,
+      "height": 233,
+      "interim": false
+    },
+    {
+      "agency": "santa-maria-joint-union-high-school-district",
+      "id": "alma-hernandez",
+      "path": "/portraits/santa-maria-joint-union-high-school-district/alma-hernandez.webp",
+      "source": "https://www.smjuhsd.org/board-of-education/board-members",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto/v1748540404/smjuhsdk12caus/eoywjnvhhlvjimjanppx/AlmaHernandez.png",
+      "width": 750,
+      "height": 750,
+      "interim": false
+    },
+    {
+      "agency": "santa-maria-joint-union-high-school-district",
+      "id": "tammie-castillo-shiffer",
+      "path": "/portraits/santa-maria-joint-union-high-school-district/tammie-castillo-shiffer.webp",
+      "source": "https://www.smjuhsd.org/board-of-education/board-members",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1792079662/trdv0wbvwkrokvlc5g6i/Admin-2026-16_1.jpg",
+      "width": 800,
+      "height": 800,
+      "interim": false
+    },
+    {
+      "agency": "santa-maria-joint-union-high-school-district",
+      "id": "feliciano-aguilar",
+      "path": "/portraits/santa-maria-joint-union-high-school-district/feliciano-aguilar.webp",
+      "source": "https://www.smjuhsd.org/board-of-education/board-members",
+      "imageUrl": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1792080019/rcl9akdu5ncar5qpetw4/Feliciano25-26_1.jpg",
+      "width": 800,
+      "height": 800,
+      "interim": false
+    },
+    {
+      "agency": "santa-maria-joint-union-high-school-district",
+      "id": "diana-perez",
+      "path": "/portraits/santa-maria-joint-union-high-school-district/diana-perez.webp",
+      "source": "https://ballotpedia.org/Diana_Perez_(Santa_Maria_Joint_Union_High_School_District_school_board_Trustee_Area_4,_California,_candidate_2026)",
+      "imageUrl": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/DPerezHighSchoolBoarda_20260922_205336_34866_1.jpeg",
+      "width": 200,
+      "height": 300,
+      "interim": true
+    },
+    {
+      "agency": "santa-maria-joint-union-high-school-district",
+      "id": "joe-dana",
+      "path": "/portraits/santa-maria-joint-union-high-school-district/joe-dana.webp",
+      "source": "https://www.noozhawk.com/candidate-qa-santa-maria-joint-union-high-school-district-trustee-area-5/",
+      "imageUrl": "https://i0.wp.com/www.noozhawk.com/wp-content/uploads/2026/10/Election-SMJUHSD-Area5-Joe-Dana-cont-crop.jpg?resize=780%2C953&ssl=1",
+      "width": 780,
+      "height": 953,
+      "interim": true
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm the organizational meeting officer assignments, incoming trustee emails and formal seating record for unopposed Area 2 incumbent Feliciano Aguilar before public launch. January 2027 preview uses Board Member titles and the reported incoming 2026 winners.",
+    "Two incoming portraits use candidate-submitted public profiles/interviews; obtain agency approval or replacement official headshots. Direct emails for Diana Perez and Joe Dana remain blank rather than guessed.",
+    "Agency-linked adopted election polygons include offshore territory absent from the CDE exterior and native shared strips totaling 33,238 square meters. All 52,462 source address points were checked: zero in shared strips, zero CDE-only points and zero election-only points beyond 5m of the state exterior. Retain adopted geometry; no CA Official star. Border review found no accepted San Luis Obispo County addresses in the map. Distant or cross-district duplicate address records are withheld."
+  ],
+  "portraitCredit": "Three portraits and logo from the official district website. Diana Perez uses her candidate-supplied Ballotpedia profile portrait; Joe Dana uses the submitted portrait accompanying his Noozhawk candidate interview. Interim portraits await agency approval."
+}

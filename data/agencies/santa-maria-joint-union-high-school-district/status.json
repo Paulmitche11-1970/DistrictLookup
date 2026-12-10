@@ -1,0 +1,28 @@
+{
+  "slug": "santa-maria-joint-union-high-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 38107,
+  "pending": [
+    "Confirm the organizational meeting officer assignments, incoming trustee emails and formal seating record for unopposed Area 2 incumbent Feliciano Aguilar before public launch. January 2027 preview uses Board Member titles and the reported incoming 2026 winners.",
+    "Two incoming portraits use candidate-submitted public profiles/interviews; obtain agency approval or replacement official headshots. Direct emails for Diana Perez and Joe Dana remain blank rather than guessed.",
+    "Agency-linked adopted election polygons include offshore territory absent from the CDE exterior and native shared strips totaling 33,238 square meters. All 52,462 source address points were checked: zero in shared strips, zero CDE-only points and zero election-only points beyond 5m of the state exterior. Retain adopted geometry; no CA Official star. Border review found no accepted San Luis Obispo County addresses in the map. Distant or cross-district duplicate address records are withheld."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -8232,6 +8232,40 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "santa-maria-joint-union-high-school-district",
+      "name": "Santa Maria Joint Union High School District",
+      "category": "School districts",
+      "sourceFile": "Agency-linked NDC ArcGIS adopted Purple trustee-area feature collection",
+      "sourceUrl": "https://experience.arcgis.com/experience/77bdaabce5ba418eb964719b8e6b8965",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/santa-maria-joint-union-high-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Agency-linked NDC ArcGIS adopted Purple trustee-area feature collection",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Confirm the organizational meeting officer assignments, incoming trustee emails and formal seating record for unopposed Area 2 incumbent Feliciano Aguilar before public launch. January 2027 preview uses Board Member titles and the reported incoming 2026 winners.",
+        "Two incoming portraits use candidate-submitted public profiles/interviews; obtain agency approval or replacement official headshots. Direct emails for Diana Perez and Joe Dana remain blank rather than guessed.",
+        "Agency-linked adopted election polygons include offshore territory absent from the CDE exterior and native shared strips totaling 33,238 square meters. All 52,462 source address points were checked: zero in shared strips, zero CDE-only points and zero election-only points beyond 5m of the state exterior. Retain adopted geometry; no CA Official star. Border review found no accepted San Luis Obispo County addresses in the map. Distant or cross-district duplicate address records are withheld."
+      ],
+      "nextSteps": [
+        "Confirm the organizational meeting officer assignments, incoming trustee emails and formal seating record for unopposed Area 2 incumbent Feliciano Aguilar before public launch. January 2027 preview uses Board Member titles and the reported incoming 2026 winners.",
+        "Two incoming portraits use candidate-submitted public profiles/interviews; obtain agency approval or replacement official headshots. Direct emails for Diana Perez and Joe Dana remain blank rather than guessed.",
+        "Agency-linked adopted election polygons include offshore territory absent from the CDE exterior and native shared strips totaling 33,238 square meters. All 52,462 source address points were checked: zero in shared strips, zero CDE-only points and zero election-only points beyond 5m of the state exterior. Retain adopted geometry; no CA Official star. Border review found no accepted San Luis Obispo County addresses in the map. Distant or cross-district duplicate address records are withheld."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

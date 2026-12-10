@@ -196,6 +196,7 @@ const prefixes: Record<string, string> = {
   'lompoc-unified-school-district': 'LUSD',
   'riverside-county-board-of-education': 'RCOE',
   'santa-barbara-unified-school-district': 'SBUSD',
+  'santa-maria-joint-union-high-school-district': 'SMJUHSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -762,5 +762,9 @@
   "santa-barbara-unified-school-district": {
     "ratio": 0.66674,
     "imageCount": 5
+  },
+  "santa-maria-joint-union-high-school-district": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

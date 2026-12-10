@@ -4322,5 +4322,28 @@
     "previewDirectory": "/design-previews/santa-barbara-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "santa-maria-joint-union-high-school-district",
+    "name": "Santa Maria Joint Union High School District",
+    "shortName": "Santa Maria Joint Union High",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/santa-maria-joint-union-high-school-district",
+    "bounds": [
+      -120.74439165257222,
+      34.67496401124545,
+      -120.00910810759206,
+      35.11893612293624
+    ],
+    "logo": "/branding/agencies/santa-maria-joint-union-high-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Grapevine Rd",
+    "addressNote": "Search addresses within Santa Maria Joint Union High boundaries.",
+    "previewDirectory": "/design-previews/santa-maria-joint-union-high-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

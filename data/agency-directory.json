@@ -2008,5 +2008,16 @@
     "logo": "/branding/agencies/santa-barbara-unified-school-district.webp",
     "logoSource": "https://www.sbunified.org/",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "santa-maria-joint-union-high-school-district",
+    "name": "Santa Maria Joint Union High School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.smjuhsd.org/",
+    "logo": "/branding/agencies/santa-maria-joint-union-high-school-district.webp",
+    "logoSource": "https://www.smjuhsd.org/",
+    "logoNote": "Official agency logo"
   }
 ]

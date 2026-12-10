@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 189,
+      "Preview verified — incoming roster": 190,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -5220,6 +5220,21 @@
       "url": "https://wheresmydistrict.com/preview/santa-barbara-unified-school-district",
       "selectedSource": "Agency-linked adopted 2022 trustee-area Google My Maps KML",
       "issues": "Confirm December 15 organizational officer titles and obtain agency approval before public launch. All five officials currently use Board Member titles so outgoing annual leadership roles are not carried into the January preview. Obtain official district email addresses for incoming trustees Jacqueline “Inda” Karlsen and Valerie Amparan. Their direct email fields are blank; verified board-office contact details remain available. Confirm the two interim portraits supplied through the candidate profile/campaign site. Review seven source address points beyond the CDE exterior and five CDE-only source points at coastal/rural edges. Ambiguous records and distant duplicate address locations are withheld. The agency-linked adopted trustee geometry remains intact; no CA Official badge.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "santa-maria-joint-union-high-school-district",
+      "name": "Santa Maria Joint Union High School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "santa-maria-joint-union-high-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/santa-maria-joint-union-high-school-district",
+      "selectedSource": "Agency-linked NDC ArcGIS adopted Purple trustee-area feature collection",
+      "issues": "Confirm the organizational meeting officer assignments, incoming trustee emails and formal seating record for unopposed Area 2 incumbent Feliciano Aguilar before public launch. January 2027 preview uses Board Member titles and the reported incoming 2026 winners. Two incoming portraits use candidate-submitted public profiles/interviews; obtain agency approval or replacement official headshots. Direct emails for Diana Perez and Joe Dana remain blank rather than guessed. Agency-linked adopted election polygons include offshore territory absent from the CDE exterior and native shared strips totaling 33,238 square meters. All 52,462 source address points were checked: zero in shared strips, zero CDE-only points and zero election-only points beyond 5m of the state exterior. Retain adopted geometry; no CA Official star. Border review found no accepted San Luis Obispo County addresses in the map. Distant or cross-district duplicate address records are withheld.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],
