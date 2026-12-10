@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 170,
+      "Preview verified — incoming roster": 171,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -40,7 +40,8 @@
       "Hold — reconcile adopted map and county coverage": 1,
       "Prepared geometry — adoption comparison pending": 2,
       "Hold — overlapping county geometry": 1,
-      "Hold — boundary or representation review": 3
+      "Hold — boundary or representation review": 3,
+      "Hold — full boundary review": 1
     },
     "stateExteriorRecords": 936,
     "notes": [
@@ -4982,6 +4983,34 @@
       "url": "https://wheresmydistrict.com/preview/hueneme-elementary-school-district",
       "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/0",
       "issues": "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting. Detailed member biographies requested. State exterior differs along the coast/harbor and does not meet the CA Official threshold. County election map retained; no county address points were found in the exterior-only differences.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "oxnard-union-high-school-district",
+      "name": "Oxnard Union High School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "stage": "Hold — full boundary review",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://oxnardunionorg.finalsite.com/fs/resource-manager/view/2e02409f-9551-4329-9167-e6e3d9e491d5",
+      "selectedSource": "https://oxnardunionorg.finalsite.com/fs/resource-manager/view/2e02409f-9551-4329-9167-e6e3d9e491d5",
+      "issues": "County trustee GIS excludes 248 county address records inside the CDE school exterior (203 Malibu-postal coastal addresses and 45 Somis farmworker-housing addresses); one county-mapped address is outside CDE. The agency currently links a November 2021 Cooperative Strategies map image, not downloadable GIS. Do not interpolate the missing trustee areas. Obtain or confirm authoritative full-footprint election GIS before counting this preview as ready. Incoming Areas 2, 3, 4 verified by registrar unopposed list and September 16 minutes; Armando Piña portrait/email requested.",
+      "nextStep": "County trustee GIS excludes 248 county address records inside the CDE school exterior (203 Malibu-postal coastal addresses and 45 Somis farmworker-housing addresses); one county-mapped address is outside CDE. The agency currently links a November 2021 Cooperative Strategies map image, not downloadable GIS. Do not interpolate the missing trustee areas. Obtain or confirm authoritative full-footprint election GIS before counting this preview as ready. Incoming Areas 2, 3, 4 verified by registrar unopposed list and September 16 minutes; Armando Piña portrait/email requested."
+    },
+    {
+      "id": "briggs-elementary-school-district",
+      "name": "Briggs School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "briggs-elementary-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/briggs-elementary-school-district",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/18",
+      "issues": "Agency approval before public launch; confirm annual 2027 board officers after the organizational meeting. Incoming Veronica Frias (Area 5): headshot, district email and biography requested. Current published board still shows outgoing Charles Alvarez. Other member biographies also requested.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

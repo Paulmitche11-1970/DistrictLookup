@@ -3885,5 +3885,28 @@
     "previewDirectory": "/design-previews/hueneme-elementary-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "briggs-elementary-school-district",
+    "name": "Briggs School District",
+    "shortName": "Briggs School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/briggs-elementary-school-district",
+    "bounds": [
+      -119.1752413668662,
+      34.27043082982759,
+      -119.06294620387389,
+      34.42447684429969
+    ],
+    "logo": "/branding/agencies/briggs-elementary-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "12465 Foothill Rd",
+    "addressNote": "Search addresses within Briggs School District boundaries.",
+    "previewDirectory": "/design-previews/briggs-elementary-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

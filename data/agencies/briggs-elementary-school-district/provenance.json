@@ -1,0 +1,248 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.briggsesd.org/page/governing-board",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster: county registrar off-ballot list identifies each unopposed incoming trustee. Continuing members and terms verified on the current agency board page. Annual officers are not inferred from the outgoing board.",
+  "profileSources": [
+    {
+      "name": "Karen Schilbrack",
+      "url": "https://www.briggsesd.org/page/governing-board"
+    },
+    {
+      "name": "Claudia Patricia Saucedo",
+      "url": "https://www.briggsesd.org/page/governing-board"
+    },
+    {
+      "name": "Judy Barrios",
+      "url": "https://www.briggsesd.org/page/governing-board"
+    },
+    {
+      "name": "Jaime Padilla",
+      "url": "https://www.briggsesd.org/page/governing-board"
+    },
+    {
+      "name": "Veronica Frias",
+      "url": "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf"
+    }
+  ],
+  "contactSource": "https://www.briggsesd.org/page/superintendent",
+  "supplementalRosterSources": [
+    "https://www.briggsesd.org/page/governing-board",
+    "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf"
+  ],
+  "electionSource": "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/18",
+  "agencyComparisonSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/18",
+  "boundaryPage": "https://www.briggsesd.org/page/governing-board",
+  "boundaryReview": "Current Ventura County election GIS, district-provided post-2020 trustee boundaries. Five valid areas; original district field retained. Areas 3/4 have a 0.064874 square-meter numerical overlap, below the existing one-square-meter import tolerance; no geometry was changed. Full exterior compared with CDE: 99.53995% overlap, maximum separation 88.43 meters. No address points in differing exterior areas. No CA Official badge. Entire footprint lies within Ventura County.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "districts": [
+          "3",
+          "4"
+        ],
+        "squareMeters": 0.06487401618687727
+      }
+    ]
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 6129,
+      "method": "County public address points over full agency extent. Accepted records lie in exactly one current registrar trustee area and within the state school exterior plus a five-meter tolerance. Exterior differences excluded and recorded for agency confirmation. No owner or voter data."
+    },
+    "acceptedCount": 552,
+    "byDistrict": {
+      "5": 253,
+      "2": 126,
+      "3": 65,
+      "4": 84,
+      "1": 24
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 5540,
+      "invalidLabel": 12,
+      "deduplicated": 5,
+      "conflictingDuplicate": 20
+    },
+    "sha256": "2ca3d300cee87af5ca6b027214ef1720e7315048e04536aa17a4a00581125c47",
+    "samples": [
+      {
+        "label": "12465 Foothill Rd",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.1415791,
+        "lat": 34.3284068,
+        "district": "1",
+        "id": "ab0e81453c4c4c12ec85"
+      },
+      {
+        "label": "1015 Mission Rock Rd",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.1053694,
+        "lat": 34.311407,
+        "district": "2",
+        "id": "eca2fad9375ad1c507d3"
+      },
+      {
+        "label": "104 N Peck Rd",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0880192,
+        "lat": 34.3432381,
+        "district": "3",
+        "id": "175acecd1f23a2cb3638"
+      },
+      {
+        "label": "1046 Corte Descanso",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0922091,
+        "lat": 34.3385118,
+        "district": "4",
+        "id": "ba85493a9e681d5d9111"
+      },
+      {
+        "label": "100 Calavo St",
+        "city": "Santa Paula",
+        "zip": "93060",
+        "lon": -119.0874408,
+        "lat": 34.3397152,
+        "district": "5",
+        "id": "ab8b0d3656551b23989f"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "id": "briggs-elementary-school-district",
+    "stateName": "Briggs Elementary",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0606030",
+      "CDCode": "5672447",
+      "CDSCode": "56724470000000",
+      "CountyName": "Ventura",
+      "DistrictNa": "Briggs Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "KG",
+      "GradeHigh": "08",
+      "GradeLowCe": "KG",
+      "GradeHighC": "08",
+      "AssistStat": "General",
+      "UpdateNote": "",
+      "EnrollTota": 451,
+      "EnrollChar": 0,
+      "EnrollNonC": 451,
+      "AAcount": 0,
+      "AApct": 0.0,
+      "AIcount": 2,
+      "AIpct": 0.4,
+      "AScount": 2,
+      "ASpct": 0.4,
+      "FIcount": 1,
+      "FIpct": 0.2,
+      "HIcount": 426,
+      "HIpct": 94.5,
+      "PIcount": 1,
+      "PIpct": 0.2,
+      "WHcount": 19,
+      "WHpct": 4.2,
+      "MRcount": 0,
+      "MRpct": 0.0,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 107,
+      "ELpct": 23.7,
+      "FOScount": 0,
+      "FOSpct": 0.0,
+      "HOMcount": 7,
+      "HOMpct": 1.6,
+      "MIGcount": 4,
+      "MIGpct": 0.9,
+      "SWDcount": 53,
+      "SWDpct": 11.8,
+      "SEDcount": 269,
+      "SEDpct": 59.6,
+      "DistrctAre": 22.6107413127,
+      "LocaleCode": "41",
+      "LocaleDesc": "41 - Rural, Fringe"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 99.53994819092871,
+    "maxBoundarySeparationMeters": 88.42585604897818,
+    "differenceBeyondToleranceSquareMeters": 259897.58953894133,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Ventura County",
+        "areaM2": 59939357.8810251
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "briggs-elementary-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/briggs-elementary-school-district.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/18721/logo/20182/Briggs_School_District_CA_Logo.png",
+      "sourceSize": [
+        1200,
+        930
+      ]
+    },
+    {
+      "agency": "briggs-elementary-school-district",
+      "id": "karen-schilbrack",
+      "path": "/portraits/briggs-elementary-school-district/karen-schilbrack.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/18721/file/2668336/de984a79-80fc-4028-909e-fd647466eaac.jpeg",
+      "sourceSize": [
+        2656,
+        3320
+      ]
+    },
+    {
+      "agency": "briggs-elementary-school-district",
+      "id": "claudia-saucedo",
+      "path": "/portraits/briggs-elementary-school-district/claudia-saucedo.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/18721/file/2668342/5be0fa1c-4816-48d5-b892-09cf4cbda0bf.jpeg",
+      "sourceSize": [
+        2310,
+        2888
+      ]
+    },
+    {
+      "agency": "briggs-elementary-school-district",
+      "id": "judy-barrios",
+      "path": "/portraits/briggs-elementary-school-district/judy-barrios.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/18721/file/2668345/e4a4c422-6864-4172-a8c9-6a263cc380b3.jpeg",
+      "sourceSize": [
+        3320,
+        4150
+      ]
+    },
+    {
+      "agency": "briggs-elementary-school-district",
+      "id": "jaime-padilla",
+      "path": "/portraits/briggs-elementary-school-district/jaime-padilla.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/18721/file/4299088/2a380aae-c8e0-4076-abcc-ed4abeb434e2.jpeg",
+      "sourceSize": [
+        2319,
+        2899
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual 2027 board officers after the organizational meeting.",
+    "Incoming Veronica Frias (Area 5): headshot, district email and biography requested. Current published board still shows outgoing Charles Alvarez. Other member biographies also requested."
+  ],
+  "portraitCredit": "Individual photographs from the agency website, linked to each named profile/card."
+}

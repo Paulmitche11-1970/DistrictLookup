@@ -1799,5 +1799,16 @@
     "logo": "/branding/agencies/hueneme-elementary-school-district.webp",
     "logoSource": "https://files.smartsites.parentsquare.com/13052/_variants/contain-1440w/header_logo_img_tuqbma38dldtbedmklp.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "briggs-elementary-school-district",
+    "name": "Briggs School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.briggsesd.org/",
+    "logo": "/branding/agencies/briggs-elementary-school-district.webp",
+    "logoSource": "https://cmsv2-assets.apptegy.net/uploads/18721/logo/20182/Briggs_School_District_CA_Logo.png",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -7634,6 +7634,55 @@
       "reviewSources": [
         "https://www.camrosa.com/about/"
       ]
+    },
+    {
+      "id": "oxnard-union-high-school-district",
+      "name": "Oxnard Union High School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://oxnardunionorg.finalsite.com/fs/resource-manager/view/2e02409f-9551-4329-9167-e6e3d9e491d5",
+      "warnings": [
+        "County trustee GIS excludes 248 county address records inside the CDE school exterior (203 Malibu-postal coastal addresses and 45 Somis farmworker-housing addresses); one county-mapped address is outside CDE. The agency currently links a November 2021 Cooperative Strategies map image, not downloadable GIS. Do not interpolate the missing trustee areas. Obtain or confirm authoritative full-footprint election GIS before counting this preview as ready. Incoming Areas 2, 3, 4 verified by registrar unopposed list and September 16 minutes; Armando Piña portrait/email requested."
+      ],
+      "nextSteps": [
+        "County trustee GIS excludes 248 county address records inside the CDE school exterior (203 Malibu-postal coastal addresses and 45 Somis farmworker-housing addresses); one county-mapped address is outside CDE. The agency currently links a November 2021 Cooperative Strategies map image, not downloadable GIS. Do not interpolate the missing trustee areas. Obtain or confirm authoritative full-footprint election GIS before counting this preview as ready. Incoming Areas 2, 3, 4 verified by registrar unopposed list and September 16 minutes; Armando Piña portrait/email requested."
+      ]
+    },
+    {
+      "id": "briggs-elementary-school-district",
+      "name": "Briggs School District",
+      "category": "School districts",
+      "sourceFile": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/18",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/18",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/briggs-elementary-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/18",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 board officers after the organizational meeting.",
+        "Incoming Veronica Frias (Area 5): headshot, district email and biography requested. Current published board still shows outgoing Charles Alvarez. Other member biographies also requested."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm annual 2027 board officers after the organizational meeting.",
+        "Incoming Veronica Frias (Area 5): headshot, district email and biography requested. Current published board still shows outgoing Charles Alvarez. Other member biographies also requested."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }
