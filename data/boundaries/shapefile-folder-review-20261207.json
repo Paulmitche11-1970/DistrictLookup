@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 168,
+      "Preview verified — incoming roster": 170,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -39,7 +39,8 @@
       "Hold — conflicting election jurisdiction and service-area footprints": 1,
       "Hold — reconcile adopted map and county coverage": 1,
       "Prepared geometry — adoption comparison pending": 2,
-      "Hold — overlapping county geometry": 1
+      "Hold — overlapping county geometry": 1,
+      "Hold — boundary or representation review": 3
     },
     "stateExteriorRecords": 936,
     "notes": [
@@ -4912,6 +4913,75 @@
       "url": "https://wheresmydistrict.com/preview/casitas-water",
       "selectedSource": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
       "issues": "Agency approval before public launch; confirm annual 2027 board officer titles. Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested. Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded. Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "ojai-valley-sanitary",
+      "name": "Ojai Valley Sanitary District",
+      "category": "Special districts",
+      "districtCount": 7,
+      "stage": "Hold — boundary or representation review",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://www.ojaisan.org/district_division_map.php",
+      "selectedSource": "https://www.ojaisan.org/district_division_map.php",
+      "issues": "Agency-linked election geometry has 111,054 square meters of overlap between Divisions 4 and 5 after zero-area-change ring normalization. County source also has overlaps and substantive agency/county footprint differences. Incoming Tim Beaman (2) and returning Reed (1 short term), Curtis (4), Quilici (6) are identified in December 14 oath agenda. Confirm the authoritative geometry before building.",
+      "nextStep": "Agency-linked election geometry has 111,054 square meters of overlap between Divisions 4 and 5 after zero-area-change ring normalization. County source also has overlaps and substantive agency/county footprint differences. Incoming Tim Beaman (2) and returning Reed (1 short term), Curtis (4), Quilici (6) are identified in December 14 oath agenda. Confirm the authoritative geometry before building."
+    },
+    {
+      "id": "united-water-conservation",
+      "name": "United Water Conservation District",
+      "category": "Special districts",
+      "districtCount": 7,
+      "stage": "Hold — boundary or representation review",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://www.unitedwater.org/governance/",
+      "selectedSource": "https://www.unitedwater.org/governance/",
+      "issues": "County director layer has overlapping divisions up to 19,770 square meters. Agency currently supplies a PDF map. Obtain clean adopted election GIS. December 9 oath agenda confirms incoming Ricardo Sandoval (1), returning Keeling (2), Hasan (3). October 14 minutes confirm Luis Calderon appointment (4). Do not reuse outgoing Kimball or Maulhardt.",
+      "nextStep": "County director layer has overlapping divisions up to 19,770 square meters. Agency currently supplies a PDF map. Obtain clean adopted election GIS. December 9 oath agenda confirms incoming Ricardo Sandoval (1), returning Keeling (2), Hasan (3). October 14 minutes confirm Luis Calderon appointment (4). Do not reuse outgoing Kimball or Maulhardt."
+    },
+    {
+      "id": "camrosa-water",
+      "name": "Camrosa Water District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "stage": "Hold — boundary or representation review",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://www.camrosa.com/about/",
+      "selectedSource": "https://www.camrosa.com/about/",
+      "issues": "Agency explicitly elects directors at large from residency divisions. Current application assumes a district representative for each mapped division. Requires correct residency/at-large representation support before a preview is offered; do not present these as exclusively representing residents of one division.",
+      "nextStep": "Agency explicitly elects directors at large from residency divisions. Current application assumes a district representative for each mapped division. Requires correct residency/at-large representation support before a preview is offered; do not present these as exclusively representing residents of one division."
+    },
+    {
+      "id": "ojai-unified-school-district",
+      "name": "Ojai Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "ojai-unified-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/ojai-unified-school-district",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/4",
+      "issues": "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting. State exterior comparison does not meet the CA Official threshold. The county election map is retained; no county address points were found in the exterior-only differences. Full district extent retained. County/state generalized borders leave a 0.012 km² sliver along Santa Barbara County. The complete official trustee geometry is retained; no county-clipping operation was applied.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "hueneme-elementary-school-district",
+      "name": "Hueneme Elementary School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "hueneme-elementary-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/hueneme-elementary-school-district",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/0",
+      "issues": "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting. Detailed member biographies requested. State exterior differs along the coast/harbor and does not meet the CA Official threshold. County election map retained; no county address points were found in the exterior-only differences.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

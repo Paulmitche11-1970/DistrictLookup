@@ -1,0 +1,253 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.hueneme.org/board-of-education-home",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming roster for January 2027: official registrar off-ballot list records one qualified candidate for each office and no election for Areas 1, 3 and 5. Continuing Areas 2 and 4 terms confirmed by district sources. Annual 2027 officers not inferred from outgoing website.",
+  "profileSources": [
+    {
+      "name": "Charles Weis, Ph.D.",
+      "url": "https://www.hueneme.org/board-of-education-home"
+    },
+    {
+      "name": "Darlene Bruno",
+      "url": "https://www.hueneme.org/board-of-education-home"
+    },
+    {
+      "name": "Bexy Gomez",
+      "url": "https://www.hueneme.org/board-of-education-home"
+    },
+    {
+      "name": "Siugen Constanza",
+      "url": "https://www.hueneme.org/board-of-education-home"
+    },
+    {
+      "name": "Daisy Sampablo",
+      "url": "https://www.hueneme.org/board-of-education-home"
+    }
+  ],
+  "contactSource": "https://www.hueneme.org/superintendent",
+  "supplementalRosterSources": [
+    "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+    "https://www.hueneme.org/board-of-education-home",
+    "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/578/Hueneme_Elementary_School_District/5103671/Meeting_Packet_12-16-24_Regular_Mtg_REV.pdf#page=8"
+  ],
+  "electionSource": "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/0",
+  "agencyComparisonSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/0",
+  "boundaryPage": "https://www.hueneme.org/board-of-education-home",
+  "boundaryReview": "Current Ventura County election GIS: district-provided post-2020 trustee boundaries matched to election precincts and district exterior. Five valid, non-overlapping trustee areas; district attribute used for assignments. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Ventura County', 'areaM2': 19764851.614350382}]",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 19870,
+      "method": "County public address points over full agency extent. Accepted records lie in exactly one current registrar trustee area and within the state school exterior plus a five-meter tolerance. Exterior differences excluded and recorded for agency confirmation. No owner or voter data."
+    },
+    "acceptedCount": 15698,
+    "byDistrict": {
+      "5": 2563,
+      "3": 2618,
+      "1": 5153,
+      "4": 2771,
+      "2": 2593
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 4096,
+      "invalidLabel": 53,
+      "deduplicated": 17,
+      "conflictingDuplicate": 6
+    },
+    "sha256": "a204a80531627583a732d75f543219aa666f653dd641e8a3b8db8d35f7cbe1a2",
+    "samples": [
+      {
+        "label": "100 La Brea St",
+        "city": "Oxnard",
+        "zip": "93035",
+        "lon": -119.2323873,
+        "lat": 34.170474,
+        "district": "1",
+        "id": "dd5de2c0ed94f4fc5a04"
+      },
+      {
+        "label": "100 W Channel Islands Blvd",
+        "city": "Oxnard",
+        "zip": "93033",
+        "lon": -119.1781507,
+        "lat": 34.1731874,
+        "district": "2",
+        "id": "f5f38bcc8132a65eb963"
+      },
+      {
+        "label": "100 Carlisle Ct",
+        "city": "Oxnard",
+        "zip": "93033",
+        "lon": -119.1781513,
+        "lat": 34.1495781,
+        "district": "3",
+        "id": "468086c2b2a8fc651f3d"
+      },
+      {
+        "label": "100 W Bard Rd",
+        "city": "Oxnard",
+        "zip": "93033",
+        "lon": -119.1780692,
+        "lat": 34.1608118,
+        "district": "4",
+        "id": "300339cefe8bf9d3a516"
+      },
+      {
+        "label": "100 Borrego Ave",
+        "city": "Oxnard",
+        "zip": "93033",
+        "lon": -119.1771673,
+        "lat": 34.1636385,
+        "district": "5",
+        "id": "7d44a69cc434159ca3f0"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "id": "hueneme-elementary-school-district",
+    "stateName": "Hueneme Elementary",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0617850",
+      "CDCode": "5672462",
+      "CDSCode": "56724620000000",
+      "CountyName": "Ventura",
+      "DistrictNa": "Hueneme Elementary",
+      "DistrictTy": "Elementary",
+      "GradeLow": "KG",
+      "GradeHigh": "08",
+      "GradeLowCe": "KG",
+      "GradeHighC": "08",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 6422,
+      "EnrollChar": 0,
+      "EnrollNonC": 6422,
+      "AAcount": 68,
+      "AApct": 1.1,
+      "AIcount": 5,
+      "AIpct": 0.1,
+      "AScount": 22,
+      "ASpct": 0.3,
+      "FIcount": 176,
+      "FIpct": 2.7,
+      "HIcount": 5679,
+      "HIpct": 88.4,
+      "PIcount": 11,
+      "PIpct": 0.2,
+      "WHcount": 354,
+      "WHpct": 5.5,
+      "MRcount": 107,
+      "MRpct": 1.7,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 2442,
+      "ELpct": 38.0,
+      "FOScount": 13,
+      "FOSpct": 0.2,
+      "HOMcount": 798,
+      "HOMpct": 12.4,
+      "MIGcount": 153,
+      "MIGpct": 2.4,
+      "SWDcount": 1010,
+      "SWDpct": 15.7,
+      "SEDcount": 5285,
+      "SEDpct": 82.3,
+      "DistrctAre": 7.32387915058,
+      "LocaleCode": "12",
+      "LocaleDesc": "12 - City, Midsize"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 95.56147413081449,
+    "maxBoundarySeparationMeters": 1036.111703555402,
+    "differenceBeyondToleranceSquareMeters": 809064.0180284125,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Ventura County",
+        "areaM2": 19764851.614350382
+      }
+    ],
+    "addressDifferenceRecords": 0,
+    "adoptedPdfVisuallyReviewed": false
+  },
+  "assets": [
+    {
+      "agency": "hueneme-elementary-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/hueneme-elementary-school-district.webp",
+      "source": "https://files.smartsites.parentsquare.com/13052/_variants/contain-1440w/header_logo_img_tuqbma38dldtbedmklp.png",
+      "sourceSize": [
+        102,
+        100
+      ]
+    },
+    {
+      "agency": "hueneme-elementary-school-district",
+      "id": "charles-weis",
+      "path": "/portraits/hueneme-elementary-school-district/charles-weis.webp",
+      "source": "https://files.smartsites.parentsquare.com/13052/_variants/contain-480w/6acr24hg9c517ddgdkk.png",
+      "sourceSize": [
+        480,
+        475
+      ]
+    },
+    {
+      "agency": "hueneme-elementary-school-district",
+      "id": "darlene-bruno",
+      "path": "/portraits/hueneme-elementary-school-district/darlene-bruno.webp",
+      "source": "https://files.smartsites.parentsquare.com/13052/_variants/contain-480w/41o9uiga1vdofkkccmh.jpg",
+      "sourceSize": [
+        480,
+        518
+      ]
+    },
+    {
+      "agency": "hueneme-elementary-school-district",
+      "id": "bexy-gomez",
+      "path": "/portraits/hueneme-elementary-school-district/bexy-gomez.webp",
+      "source": "https://files.smartsites.parentsquare.com/13052/_variants/contain-480w/phcehhjk1a8o0aadjem.png",
+      "sourceSize": [
+        480,
+        477
+      ]
+    },
+    {
+      "agency": "hueneme-elementary-school-district",
+      "id": "siugen-constanza",
+      "path": "/portraits/hueneme-elementary-school-district/siugen-constanza.webp",
+      "source": "https://files.smartsites.parentsquare.com/13052/_variants/contain-480w/difrungkcqm07lipgej.png",
+      "sourceSize": [
+        480,
+        481
+      ]
+    },
+    {
+      "agency": "hueneme-elementary-school-district",
+      "id": "daisy-sampablo",
+      "path": "/portraits/hueneme-elementary-school-district/daisy-sampablo.webp",
+      "source": "https://files.smartsites.parentsquare.com/13052/_variants/contain-480w/8tlkqj29mar62geijck.jpg",
+      "sourceSize": [
+        480,
+        445
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting.",
+    "Detailed member biographies requested. State exterior differs along the coast/harbor and does not meet the CA Official threshold. County election map retained; no county address points were found in the exterior-only differences."
+  ],
+  "portraitCredit": "Individual photographs from the agency website, linked to each named profile/card."
+}

@@ -1,0 +1,258 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.ojaiusd.org/page/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming roster for January 2027: official registrar off-ballot list records one qualified candidate for each office and no election for Areas 1, 3 and 5. Continuing Areas 2 and 4 terms confirmed by district sources. Annual 2027 officers not inferred from outgoing website.",
+  "profileSources": [
+    {
+      "name": "Phil Moncharsh",
+      "url": "https://www.ojaiusd.org/page/phil-moncharsh"
+    },
+    {
+      "name": "Blair Braney",
+      "url": "https://www.ojaiusd.org/page/blair-braney"
+    },
+    {
+      "name": "Atticus Reyes",
+      "url": "https://www.ojaiusd.org/page/atticus-reyes"
+    },
+    {
+      "name": "Kathy Smith",
+      "url": "https://www.ojaiusd.org/page/kathy-smith"
+    },
+    {
+      "name": "Dr. Jim Halverson",
+      "url": "https://www.ojaiusd.org/page/jim-halverson"
+    }
+  ],
+  "contactSource": "https://www.ojaiusd.org/page/board-members",
+  "supplementalRosterSources": [
+    "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+    "https://www.ojaiusd.org/page/board-members",
+    "https://aptg.co/PXVK5-"
+  ],
+  "electionSource": "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/4",
+  "agencyComparisonSource": "https://aptg.co/PXVK5-",
+  "boundaryPage": "https://www.ojaiusd.org/page/board-members",
+  "boundaryReview": "Current Ventura County election GIS: district-provided post-2020 trustee boundaries matched to election precincts and district exterior. Five valid, non-overlapping trustee areas; district attribute used for assignments. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Ventura County', 'areaM2': 490674503.1974642}, {'county': 'Santa Barbara County', 'areaM2': 12079.915614554195}]",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 10732,
+      "method": "County public address points over full agency extent. Accepted records lie in exactly one current registrar trustee area and within the state school exterior plus a five-meter tolerance. Exterior differences excluded and recorded for agency confirmation. No owner or voter data."
+    },
+    "acceptedCount": 8657,
+    "byDistrict": {
+      "4": 1800,
+      "1": 1983,
+      "2": 1655,
+      "5": 1650,
+      "3": 1569
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 1943,
+      "invalidLabel": 47,
+      "deduplicated": 55,
+      "conflictingDuplicate": 30
+    },
+    "sha256": "82147f167110c8eb82edc236e308b068beb543694c7094ebbbf8bf1a7396a38e",
+    "samples": [
+      {
+        "label": "1 Don Antonio Way",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.2904465,
+        "lat": 34.4299227,
+        "district": "1",
+        "id": "43c1adead06cd2a25a9d"
+      },
+      {
+        "label": "100 S Arnaz Ave",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.2817084,
+        "lat": 34.4495172,
+        "district": "2",
+        "id": "e7dae0cb37fa9dbc3b71"
+      },
+      {
+        "label": "1000 N Foothill Rd",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.2559729,
+        "lat": 34.457176,
+        "district": "3",
+        "id": "78de03dcfdf6a3e68627"
+      },
+      {
+        "label": "1 Besant Rd",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.2756334,
+        "lat": 34.441726,
+        "district": "4",
+        "id": "96278fa33023ba162a3e"
+      },
+      {
+        "label": "100 Senior Canyon Rd",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.1962692,
+        "lat": 34.4802035,
+        "district": "5",
+        "id": "f675c71979debe623be1"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "id": "ojai-unified-school-district",
+    "stateName": "Ojai Unified",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0628270",
+      "CDCode": "5672520",
+      "CDSCode": "56725200000000",
+      "CountyName": "Ventura",
+      "DistrictNa": "Ojai Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 2136,
+      "EnrollChar": 107,
+      "EnrollNonC": 2029,
+      "AAcount": 17,
+      "AApct": 0.8,
+      "AIcount": 6,
+      "AIpct": 0.3,
+      "AScount": 21,
+      "ASpct": 1.0,
+      "FIcount": 7,
+      "FIpct": 0.3,
+      "HIcount": 811,
+      "HIpct": 38.0,
+      "PIcount": 3,
+      "PIpct": 0.1,
+      "WHcount": 1179,
+      "WHpct": 55.2,
+      "MRcount": 92,
+      "MRpct": 4.3,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 129,
+      "ELpct": 6.0,
+      "FOScount": 3,
+      "FOSpct": 0.1,
+      "HOMcount": 59,
+      "HOMpct": 2.8,
+      "MIGcount": 1,
+      "MIGpct": 0.0,
+      "SWDcount": 333,
+      "SWDpct": 15.6,
+      "SEDcount": 1084,
+      "SEDpct": 50.7,
+      "DistrctAre": 189.274300772,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 99.81368073364135,
+    "maxBoundarySeparationMeters": 669.158167626867,
+    "differenceBeyondToleranceSquareMeters": 551934.0857212348,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Ventura County",
+        "areaM2": 490674503.1974642
+      },
+      {
+        "county": "Santa Barbara County",
+        "areaM2": 12079.915614554195
+      }
+    ],
+    "addressDifferenceRecords": 0,
+    "adoptedPdfVisuallyReviewed": true
+  },
+  "assets": [
+    {
+      "agency": "ojai-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/ojai-unified-school-district.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/2263/logo/1603/ojaiunified.png",
+      "sourceSize": [
+        1131,
+        1129
+      ]
+    },
+    {
+      "agency": "ojai-unified-school-district",
+      "id": "phil-moncharsh",
+      "path": "/portraits/ojai-unified-school-district/phil-moncharsh.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/2263/file/5004723/d2bb9923-4b0f-4bec-b8c4-effa126bd700.jpeg",
+      "sourceSize": [
+        1365,
+        2048
+      ]
+    },
+    {
+      "agency": "ojai-unified-school-district",
+      "id": "blair-braney",
+      "path": "/portraits/ojai-unified-school-district/blair-braney.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/2263/file/2876290/2bf758a3-bfd2-46df-9bc8-65befea79571.png",
+      "sourceSize": [
+        547,
+        699
+      ]
+    },
+    {
+      "agency": "ojai-unified-school-district",
+      "id": "atticus-reyes",
+      "path": "/portraits/ojai-unified-school-district/atticus-reyes.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/2263/file/1605569/9cca886d-7cc0-4daf-a6f7-0edc03686f86.png",
+      "sourceSize": [
+        423,
+        395
+      ]
+    },
+    {
+      "agency": "ojai-unified-school-district",
+      "id": "kathy-smith",
+      "path": "/portraits/ojai-unified-school-district/kathy-smith.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/2263/file/2156622/17ab9a92-30f2-4497-b79f-9e6082c76a43.jpeg",
+      "sourceSize": [
+        258,
+        195
+      ]
+    },
+    {
+      "agency": "ojai-unified-school-district",
+      "id": "jim-halverson",
+      "path": "/portraits/ojai-unified-school-district/jim-halverson.webp",
+      "source": "https://cmsv2-assets.apptegy.net/uploads/2263/file/1605551/ae81480a-b803-4718-904f-d0aa1e62a04d.png",
+      "sourceSize": [
+        1333,
+        2000
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting.",
+    "State exterior comparison does not meet the CA Official threshold. The county election map is retained; no county address points were found in the exterior-only differences. Full district extent retained.",
+    "County/state generalized borders leave a 0.012 km² sliver along Santa Barbara County. The complete official trustee geometry is retained; no county-clipping operation was applied."
+  ],
+  "portraitCredit": "Individual photographs from the agency website, linked to each named profile/card."
+}

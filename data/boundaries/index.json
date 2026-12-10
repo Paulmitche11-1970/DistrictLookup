@@ -10163,6 +10163,115 @@
         "4": 1,
         "5": 1
       }
+    },
+    {
+      "id": "ojai-unified-school-district",
+      "name": "Ojai Unified School District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/4",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/4",
+      "districtField": "district",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Ventura County election GIS: district-provided post-2020 trustee boundaries matched to election precincts and district exterior. Five valid, non-overlapping trustee areas; district attribute used for assignments. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Ventura County', 'areaM2': 490674503.1974642}, {'county': 'Santa Barbara County', 'areaM2': 12079.915614554195}]",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "0a8ddf115877f0e1a847528c9cd3a42c07e4c130169942ad9ca3b3a1165479cd",
+      "compressedBytes": 81644,
+      "bounds": [
+        -119.4429518561663,
+        34.39126997573929,
+        -119.07747960639769,
+        34.56218668812907
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting.",
+        "State exterior comparison does not meet the CA Official threshold. The county election map is retained; no county address points were found in the exterior-only differences. Full district extent retained.",
+        "County/state generalized borders leave a 0.012 km² sliver along Santa Barbara County. The complete official trustee geometry is retained; no county-clipping operation was applied."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "schoolExteriorReview": {
+        "verified": false,
+        "currentMapSha256": "0a8ddf115877f0e1a847528c9cd3a42c07e4c130169942ad9ca3b3a1165479cd",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "maxBoundarySeparationMeters": 669.158167626867,
+        "overlapPercent": 99.81368073364135,
+        "reason": "Full state exterior comparison fails strict tolerance; zero downloaded county addresses in exterior-only differences. Official trustee map retained."
+      }
+    },
+    {
+      "id": "hueneme-elementary-school-district",
+      "name": "Hueneme Elementary School District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/0",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Education/FeatureServer/0",
+      "districtField": "district",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Ventura County election GIS: district-provided post-2020 trustee boundaries matched to election precincts and district exterior. Five valid, non-overlapping trustee areas; district attribute used for assignments. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Ventura County', 'areaM2': 19764851.614350382}]",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "70c3a7a1b907a5029649fa8ed5f5ab6fa6c3d3a88ee0648179871e3b10165be0",
+      "compressedBytes": 9931,
+      "bounds": [
+        -119.23679757544213,
+        34.131033069911254,
+        -119.15941008073884,
+        34.17598344933696
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 board president, vice president and clerk after the organizational meeting.",
+        "Detailed member biographies requested. State exterior differs along the coast/harbor and does not meet the CA Official threshold. County election map retained; no county address points were found in the exterior-only differences."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "schoolExteriorReview": {
+        "verified": false,
+        "currentMapSha256": "70c3a7a1b907a5029649fa8ed5f5ab6fa6c3d3a88ee0648179871e3b10165be0",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "maxBoundarySeparationMeters": 1036.111703555402,
+        "overlapPercent": 95.56147413081449,
+        "reason": "Full state exterior comparison fails strict tolerance; zero downloaded county addresses in exterior-only differences. Official trustee map retained."
+      }
     }
   ]
 }

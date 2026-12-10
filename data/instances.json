@@ -3839,5 +3839,51 @@
     "previewDirectory": "/design-previews/casitas-water",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "ojai-unified-school-district",
+    "name": "Ojai Unified School District",
+    "shortName": "Ojai Unified School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/ojai-unified-school-district",
+    "bounds": [
+      -119.45295185616631,
+      34.38126997573929,
+      -119.06747960639768,
+      34.572186688129065
+    ],
+    "logo": "/branding/agencies/ojai-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Don Antonio Way",
+    "addressNote": "Search addresses within Ojai Unified School District boundaries.",
+    "previewDirectory": "/design-previews/ojai-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "hueneme-elementary-school-district",
+    "name": "Hueneme Elementary School District",
+    "shortName": "Hueneme Elementary School District",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/hueneme-elementary-school-district",
+    "bounds": [
+      -119.24679757544213,
+      34.121033069911256,
+      -119.14941008073883,
+      34.18598344933696
+    ],
+    "logo": "/branding/agencies/hueneme-elementary-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 La Brea St",
+    "addressNote": "Search addresses within Hueneme Elementary School District boundaries.",
+    "previewDirectory": "/design-previews/hueneme-elementary-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

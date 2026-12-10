@@ -1777,5 +1777,27 @@
     "logo": "/branding/agencies/casitas-water.webp",
     "logoSource": "https://www.casitaswater.gov/files/58a965e55/AGENDA%2B11%2B18%2B2026.pdf",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "ojai-unified-school-district",
+    "name": "Ojai Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ojaiusd.org/",
+    "logo": "/branding/agencies/ojai-unified-school-district.webp",
+    "logoSource": "https://cmsv2-assets.apptegy.net/uploads/2263/logo/1603/ojaiunified.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "hueneme-elementary-school-district",
+    "name": "Hueneme Elementary School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.hueneme.org/",
+    "logo": "/branding/agencies/hueneme-elementary-school-district.webp",
+    "logoSource": "https://files.smartsites.parentsquare.com/13052/_variants/contain-1440w/header_logo_img_tuqbma38dldtbedmklp.png",
+    "logoNote": "Official agency logo"
   }
 ]

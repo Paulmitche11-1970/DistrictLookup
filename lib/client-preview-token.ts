@@ -175,6 +175,8 @@ const prefixes: Record<string, string> = {
   'tulare': 'TULARECITY',
   'conejo-recreation': 'CONEJO',
   'casitas-water': 'CASITAS',
+  'ojai-unified-school-district': 'OJAIUSD',
+  'hueneme-elementary-school-district': 'HUENEME',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
