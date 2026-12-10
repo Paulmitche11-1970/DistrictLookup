@@ -3710,9 +3710,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "City of Duarte/Base Data/Duarte-Adopted-Map-Files-for-Registrar.zip :: Duarte Adopted Map.shp",
+      "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
       "shapefile": "Duarte-Adopted-Map-Files-for-Registrar.zip :: Duarte Adopted Map.shp",
-      "selectionNote": "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed.",
+      "selectionNote": "The Registrar-Recorder/County Clerk-owned ArcGIS item 967387acf69d4c2eb1290fa485ef37a1 supplies seven non-overlapping election districts (owner FToma@rrcc.lacounty.gov_lacounty; records edited by RRCCgis_lacounty). District 4 includes 99.9666% of the official Royal Oaks annexation DUAR0015, effective March 17, 2025, consistent with the city planning record. Complete city exterior agrees 99.99786% with county Public Works. All 8,110 queried address points agree on city inclusion; 5,895 accepted unique addresses have exactly one district assignment. 1763 Royal Oaks Dr N correctly resolves to District 4. The older agency-linked 2022 map is retained for comparison, not used for lookup.",
       "districts": [
         "1",
         "2",
@@ -3722,20 +3722,22 @@
         "6",
         "7"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "Code",
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed."
+        "Confirm the December 8, 2026 mayor and mayor-pro-tem selections before public launch. All seven incoming council seats and new terms are verified; generic Councilmember titles avoid carrying expired officer roles forward.",
+        "Seven official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided.",
+        "Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -117.990543,
-        34.121377,
-        -117.924789,
-        34.194202
+        -117.990575912155,
+        34.1212909262857,
+        -117.924776098611,
+        34.1942067465621
       ],
       "parts": {
         "1": 1,
@@ -3747,8 +3749,9 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "4e4f7fe5a11ad67f60ca40cfab88ca4533c5b687b16d9294f79357e72366eac7",
-      "compressedBytes": 5369
+      "mapSha256": "3991a851dd1d7af99228bce0c008dcbea76ba0ef70da67210448c1cbbe545a2d",
+      "compressedBytes": 25150,
+      "previousSource": "City of Duarte/Base Data/Duarte-Adopted-Map-Files-for-Registrar.zip :: Duarte Adopted Map.shp"
     },
     {
       "id": "el-cerrito",

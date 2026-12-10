@@ -2129,5 +2129,16 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "duarte",
+    "name": "City of Duarte",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofduarte.ca.gov",
+    "logo": "/branding/agencies/duarte.webp",
+    "logoSource": "https://drawduarte.org/",
+    "logoNote": "Official agency logo"
   }
 ]

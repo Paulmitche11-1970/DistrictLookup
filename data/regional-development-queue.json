@@ -8281,17 +8281,26 @@
         "7"
       ],
       "sourceFile": "Duarte Adopted Map.shp",
-      "stage": "boundary-hold",
-      "readyForClientPreview": false,
-      "currentAdoptionVerified": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "currentAdoptionVerified": true,
       "checkedAt": "2026-12-10",
       "warnings": [
-        "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed."
+        "Confirm the December 8, 2026 mayor and mayor-pro-tem selections before public launch. All seven incoming council seats and new terms are verified; generic Councilmember titles avoid carrying expired officer roles forward.",
+        "Seven official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided.",
+        "Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld."
       ],
       "nextSteps": [
-        "Obtain the updated election district map including Royal Oaks / Annexation 2023-07; then verify lookup coverage, official portraits and December officer assignments."
+        "Confirm the December 8, 2026 mayor and mayor-pro-tem selections before public launch. All seven incoming council seats and new terms are verified; generic Councilmember titles avoid carrying expired officer roles forward.",
+        "Seven official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided.",
+        "Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld."
       ],
-      "sourceUrl": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/21"
+      "sourceUrl": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/21",
+      "sendingLink": "https://wheresmydistrict.com/preview/duarte",
+      "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "glendora",

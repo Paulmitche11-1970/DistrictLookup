@@ -4575,5 +4575,28 @@
     "previewDirectory": "/design-previews/west-covina",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "duarte",
+    "name": "City of Duarte",
+    "shortName": "Duarte",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/duarte",
+    "bounds": [
+      -118.000575912155,
+      34.111290926285704,
+      -117.914776098611,
+      34.2042067465621
+    ],
+    "logo": "/branding/agencies/duarte.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Mount Olive Dr",
+    "addressNote": "Search addresses within Duarte boundaries.",
+    "previewDirectory": "/design-previews/duarte",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

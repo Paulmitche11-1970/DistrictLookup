@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 200,
+      "Preview verified — incoming roster": 201,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -41,8 +41,7 @@
       "Hold — boundary or representation review": 2,
       "Hold — full boundary review": 1,
       "Hold — current boundary comparison": 1,
-      "Hold — boundary/address reconciliation": 4,
-      "Hold — missing Royal Oaks annexation": 1
+      "Hold — boundary/address reconciliation": 4
     },
     "stateExteriorRecords": 936,
     "notes": [
@@ -5244,12 +5243,14 @@
       "category": "Cities",
       "districtCount": 7,
       "source": "RP archive contains NDC adopted-map file; folder presence does not establish RP client relationship",
-      "stage": "Hold — missing Royal Oaks annexation",
-      "mapConfirmed": false,
-      "preview": false,
-      "issues": "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed.",
-      "nextStep": "Obtain the updated election district map including Royal Oaks / Annexation 2023-07; then verify lookup coverage, official portraits and December officer assignments.",
-      "selectedSource": "Agency-linked 2022 adopted map plus 2025 county annexation source pending reconciliation"
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "issues": "Confirm the December 8, 2026 mayor and mayor-pro-tem selections before public launch. All seven incoming council seats and new terms are verified; generic Councilmember titles avoid carrying expired officer roles forward. Seven official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided. Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
+      "selectedSource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "instanceId": "duarte",
+      "url": "https://wheresmydistrict.com/preview/duarte"
     },
     {
       "id": "glendora",

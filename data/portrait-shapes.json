@@ -806,5 +806,9 @@
   "west-covina": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "duarte": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }
