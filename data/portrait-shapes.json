@@ -582,5 +582,9 @@
   "los-angeles-county": {
     "ratio": 1.33136,
     "imageCount": 5
+  },
+  "placentia-yorba-linda-unified-school-district": {
+    "ratio": 1,
+    "imageCount": 5
   }
 }

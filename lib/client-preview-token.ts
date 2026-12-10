@@ -151,6 +151,7 @@ const prefixes: Record<string, string> = {
   'san-diego-county': 'SDCOUNTY',
   'san-luis-obispo-county-board-of-education': 'SLOCOE',
   'los-angeles-county': 'LACOUNTY',
+  'placentia-yorba-linda-unified-school-district': 'PYLUSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

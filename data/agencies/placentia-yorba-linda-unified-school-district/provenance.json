@@ -1,0 +1,338 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=202692&type=d&pREC_ID=2642917",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official November 25 certified results confirm Todd Frazier reelected in Area 4 (6,454 votes) and Carrie Buck in Area 5 (6,951 votes). Tricia Quintero (1), Marilyn Anderson (2) and Leandra Blades (3) continue to 2028. Annual board officer titles are intentionally not carried forward pending the December 2026 organization.",
+  "profileSources": [
+    {
+      "name": "Tricia Quintero",
+      "url": "https://www.pylusd.org/pdf/board_bios/Trustee%20Biography%20-%20Tricia%20Quintero%2012-2024.pdf"
+    },
+    {
+      "name": "Marilyn Anderson",
+      "url": "https://www.pylusd.org/pdf/board_bios/Trustee%20Biography%20-%20Marilyn%20Anderson%2012-2020.pdf"
+    },
+    {
+      "name": "Leandra Blades",
+      "url": "https://www.pylusd.org/pdf/board_bios/Trustee%20Biography - Leandra Blades 12-2020.pdf"
+    },
+    {
+      "name": "Todd Frazier",
+      "url": "https://www.pylusd.org/pdf/board_bios/Trustee%20Biography%20-%20Todd%20Frazier%2012-2022.pdf"
+    },
+    {
+      "name": "Carrie Buck",
+      "url": "https://www.pylusd.org/pdf/board_bios/Trustee%20Biography%20-%20Carrie%20Buck%2011-2024.pdf"
+    }
+  ],
+  "contactSource": "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=198895&type=d&pREC_ID=437970",
+  "supplementalRosterSources": [
+    "https://ocvote.gov/results"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+  "agencyComparisonSource": "https://4.files.edl.io/7e93/03/22/22/170032-eef15741-52fc-42a8-b800-23b3d56583c0.pdf",
+  "boundaryPage": "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=202692&type=d&pREC_ID=1215741",
+  "boundaryReview": "Exact numerical match to all five polygons in the current Registrar download. Visually compared with the agency-linked February 8, 2022 adopted plan; internal area arrangement agrees. The agency explicitly links the Registrar lookup. No exact equivalence is claimed against the PDF, whose legend says exterior lines use approximate census-block geography. CDE exterior differs; no CA Official badge. All accepted addresses must lie inside both source footprints. Full Registrar polygons retained; no clipping.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "All five source polygons are valid and nonoverlapping. No boundary repair, overlap removal or county clipping.",
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 59261,
+    "byDistrict": {
+      "2": 9127,
+      "4": 12166,
+      "5": 12590,
+      "3": 12260,
+      "1": 13118
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 14,
+      "invalidLabel": 29,
+      "deduplicated": 0
+    },
+    "sha256": "00f38e849fd9827217c579698c2fea06a112f8207fa52e05e131e4daff23085b",
+    "samples": [
+      {
+        "label": "1902 Arts Ave",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.8747621,
+        "lat": 33.9092183,
+        "district": "1",
+        "id": "3b94dd8d75b39cec409c"
+      },
+      {
+        "label": "100 N Kingsley St",
+        "city": "Anaheim",
+        "zip": "92806",
+        "lon": -117.866746,
+        "lat": 33.8418493,
+        "district": "2",
+        "id": "7fd1470b725236b894dd"
+      },
+      {
+        "label": "8323 E La Palma Ave",
+        "city": "Anaheim",
+        "zip": "92807",
+        "lon": -117.7508018,
+        "lat": 33.8754818,
+        "district": "3",
+        "id": "aa127b8b92d232d1fc9e"
+      },
+      {
+        "label": "1140 N Amberly Ln",
+        "city": "Anaheim",
+        "zip": "92807",
+        "lon": -117.7539095,
+        "lat": 33.8742684,
+        "district": "4",
+        "id": "559850c7c57b8ef8670f"
+      },
+      {
+        "label": "1700 N Community Dr",
+        "city": "Anaheim",
+        "zip": "92806",
+        "lon": -117.8666284,
+        "lat": 33.8656886,
+        "district": "5",
+        "id": "a15c78d83db81c5352e1"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "3471 Iron Bark Way",
+      "city": "Yorba Linda",
+      "lon": -117.8354935,
+      "lat": 33.9119283,
+      "district": "1"
+    },
+    {
+      "label": "3481 Iron Bark Way",
+      "city": "Yorba Linda",
+      "lon": -117.8355764,
+      "lat": 33.9119087,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 159",
+      "city": "Fullerton",
+      "lon": -117.8769322,
+      "lat": 33.9072709,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 166",
+      "city": "Fullerton",
+      "lon": -117.8779652,
+      "lat": 33.907222,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 163",
+      "city": "Fullerton",
+      "lon": -117.8775005,
+      "lat": 33.9072715,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 169",
+      "city": "Fullerton",
+      "lon": -117.878365,
+      "lat": 33.9070638,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 165",
+      "city": "Fullerton",
+      "lon": -117.8778044,
+      "lat": 33.9072516,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 160",
+      "city": "Fullerton",
+      "lon": -117.8770398,
+      "lat": 33.9072894,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 162",
+      "city": "Fullerton",
+      "lon": -117.8773418,
+      "lat": 33.9072694,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 191",
+      "city": "Fullerton",
+      "lon": -117.8794664,
+      "lat": 33.9071201,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 164",
+      "city": "Fullerton",
+      "lon": -117.8776512,
+      "lat": 33.9072734,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 161",
+      "city": "Fullerton",
+      "lon": -117.8771783,
+      "lat": 33.9072644,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 167",
+      "city": "Fullerton",
+      "lon": -117.8781074,
+      "lat": 33.9071638,
+      "district": "1"
+    },
+    {
+      "label": "2851 Rolling Hills Dr Spc 168",
+      "city": "Fullerton",
+      "lon": -117.8782407,
+      "lat": 33.9071108,
+      "district": "1"
+    }
+  ],
+  "boundaryComparison": {
+    "method": "Exact numerical match to all five polygons in the current Registrar download. Visually compared with the agency-linked February 8, 2022 adopted plan; internal area arrangement agrees. The agency explicitly links the Registrar lookup. No exact equivalence is claimed against the PDF, whose legend says exterior lines use approximate census-block geography. CDE exterior differs; no CA Official badge. All accepted addresses must lie inside both source footprints. Full Registrar polygons retained; no clipping.",
+    "freshRegistrar": {
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+      "districts": [
+        {
+          "district": "1",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0
+        },
+        {
+          "district": "2",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0
+        },
+        {
+          "district": "3",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0
+        },
+        {
+          "district": "4",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0
+        },
+        {
+          "district": "5",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0
+        }
+      ]
+    },
+    "adjacentCountyReview": {
+      "countySource": "https://services.arcgis.com/aA3snZwJfFkVyDuP/ArcGIS/rest/services/Accela_Master_pp/FeatureServer/59/query",
+      "schoolSource": "https://services.arcgis.com/aA3snZwJfFkVyDuP/ArcGIS/rest/services/Accela_Master_pp/FeatureServer/41",
+      "selectedElectionMapInSanBernardinoM2": 52880.14116119326,
+      "cdeMapInSanBernardinoM2": 235986.326705699,
+      "selectedElectionMapInChinoValleyM2": 43113.1178980973,
+      "cdeMapInChinoValleyM2": 224715.49082027675
+    },
+    "adjacentCountyAddresses": [
+      {
+        "county": "san-bernardino",
+        "source": "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
+        "sourceRecords": 51,
+        "withinEitherExtent": 0,
+        "addresses": []
+      },
+      {
+        "county": "riverside",
+        "source": "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/FeatureServer/8",
+        "sourceRecords": 7,
+        "withinEitherExtent": 0,
+        "addresses": []
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "placentia-yorba-linda-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/placentia-yorba-linda-unified-school-district.webp",
+      "source": "https://www.pylusd.org/pics/school-logo.png",
+      "sourceSize": [
+        299,
+        257
+      ]
+    },
+    {
+      "agency": "placentia-yorba-linda-unified-school-district",
+      "id": "tricia-quintero",
+      "path": "/portraits/placentia-yorba-linda-unified-school-district/tricia-quintero.webp",
+      "source": "https://3.files.edl.io/7bee/25/01/06/222856-ee8342af-00ef-4cdc-a4e0-dfc06055ff7d.png",
+      "sourceSize": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "agency": "placentia-yorba-linda-unified-school-district",
+      "id": "marilyn-anderson",
+      "path": "/portraits/placentia-yorba-linda-unified-school-district/marilyn-anderson.webp",
+      "source": "https://3.files.edl.io/f819/24/12/17/002847-f68148c2-8112-49a5-a214-5e2d3f5b0f35.png",
+      "sourceSize": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "agency": "placentia-yorba-linda-unified-school-district",
+      "id": "leandra-blades",
+      "path": "/portraits/placentia-yorba-linda-unified-school-district/leandra-blades.webp",
+      "source": "https://3.files.edl.io/c01a/24/12/17/003012-79da721b-61cd-4e70-8e95-bb480dd065db.png",
+      "sourceSize": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "agency": "placentia-yorba-linda-unified-school-district",
+      "id": "todd-frazier",
+      "path": "/portraits/placentia-yorba-linda-unified-school-district/todd-frazier.webp",
+      "source": "https://3.files.edl.io/f058/24/12/17/002934-45e0c2e8-20b0-4d0e-abf7-ede09d744608.png",
+      "sourceSize": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "agency": "placentia-yorba-linda-unified-school-district",
+      "id": "carrie-buck",
+      "path": "/portraits/placentia-yorba-linda-unified-school-district/carrie-buck.webp",
+      "source": "https://3.files.edl.io/3da1/24/12/17/002755-979899ed-cd79-4a2f-b17d-876969505052.png",
+      "sourceSize": [
+        1920,
+        1920
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval of the layout, photographs, factual biography summaries and contact information before public launch.",
+    "Confirm 2027 annual board president, vice president and clerk assignments following the December organizational meeting. All five members currently use Trustee.",
+    "Registrar trustee areas match the current official download exactly. The CDE service-area exterior differs (98.32% footprint overlap), so no CA Official star is applied. Preserve the full election map and review withheld exterior-disagreement addresses with agency GIS.",
+    "The adjacent-county screening found small geographic edge differences, but no San Bernardino or Riverside address records within either the selected election footprint or the CDE footprint. No county clipping is applied; newly added addresses may still require agency confirmation.",
+    "59261 accepted county address records; 14 source address records outside the CDE footprint withheld for agency review. The county address file is not a guarantee of all new/rural addresses."
+  ],
+  "portraitCredit": "All five portraits and the logo are published on the official district board page."
+}

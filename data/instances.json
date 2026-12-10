@@ -3287,5 +3287,28 @@
     "previewDirectory": "/design-previews/los-angeles-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "placentia-yorba-linda-unified-school-district",
+    "name": "Placentia-Yorba Linda Unified School District",
+    "shortName": "Placentia–Yorba Linda Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/placentia-yorba-linda-unified-school-district",
+    "bounds": [
+      -117.90596935799995,
+      33.82563126400003,
+      -117.66161050499998,
+      33.94398379500007
+    ],
+    "logo": "/branding/agencies/placentia-yorba-linda-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1902 Arts Ave",
+    "addressNote": "Search addresses within Placentia–Yorba Linda Unified boundaries.",
+    "previewDirectory": "/design-previews/placentia-yorba-linda-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

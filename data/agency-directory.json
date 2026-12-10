@@ -1524,5 +1524,16 @@
     "logo": "/agency-logos/los-angeles-county.webp",
     "logoSource": "https://assets-us-01.kc-usercontent.com:443/0234f496-d2b7-00b6-17a4-b43e949b70a2/bba601c3-2cc9-41aa-8419-d88bc5c4ea4c/Seal-of-los-angeles-county.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "placentia-yorba-linda-unified-school-district",
+    "name": "Placentia-Yorba Linda Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.pylusd.org/",
+    "logo": "/branding/agencies/placentia-yorba-linda-unified-school-district.webp",
+    "logoSource": "https://www.pylusd.org/pics/school-logo.png",
+    "logoNote": "Official agency logo"
   }
 ]

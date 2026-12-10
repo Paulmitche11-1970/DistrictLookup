@@ -7457,7 +7457,7 @@
         "stateCounty": "Los Angeles",
         "cdsCode": "19642120000000",
         "stateDistrictType": "Unified",
-        "overlapPercent": 6.081e-05,
+        "overlapPercent": 0.00006081,
         "maxBoundarySeparationMeters": 9053.597,
         "symmetricDifferenceSquareMeters": 39325957.037,
         "differenceBeyondToleranceSquareMeters": 39323730.435,
@@ -7950,11 +7950,11 @@
       "name": "Placentia-Yorba Linda Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "OC Unified_School_Subdistrict.zip",
-      "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+      "shapefile": "Unified_School_Subdistrict.shp",
+      "selectionNote": "Exact numerical match to all five polygons in the current Registrar download. Visually compared with the agency-linked February 8, 2022 adopted plan; internal area arrangement agrees. The agency explicitly links the Registrar lookup. No exact equivalence is claimed against the PDF, whose legend says exterior lines use approximate census-block geography. CDE exterior differs; no CA Official badge. All accepted addresses must lie inside both source footprints. Full Registrar polygons retained; no clipping.",
       "districts": [
         "1",
         "2",
@@ -7966,12 +7966,14 @@
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: San Bernardino County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "CDE service-area screening found 0.137 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of the layout, photographs, factual biography summaries and contact information before public launch.",
+        "Confirm 2027 annual board president, vice president and clerk assignments following the December organizational meeting. All five members currently use Trustee.",
+        "Registrar trustee areas match the current official download exactly. The CDE service-area exterior differs (98.32% footprint overlap), so no CA Official star is applied. Preserve the full election map and review withheld exterior-disagreement addresses with agency GIS.",
+        "The adjacent-county screening found small geographic edge differences, but no San Bernardino or Riverside address records within either the selected election footprint or the CDE footprint. No county clipping is applied; newly added addresses may still require agency confirmation.",
+        "59261 accepted county address records; 14 source address records outside the CDE footprint withheld for agency review. The county address file is not a guarantee of all new/rural addresses."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7982,7 +7984,7 @@
       },
       "overlaps": [],
       "mapSha256": "919cfcc33108096f0a7723a1d30ee12187a592ae94f4a8d08e8235c4d631e738",
-      "compressedBytes": 27366,
+      "compressedBytes": 26998,
       "bounds": [
         -117.89596935799995,
         33.83563126400003,
@@ -8009,7 +8011,9 @@
         "currentMapSha256": "919cfcc33108096f0a7723a1d30ee12187a592ae94f4a8d08e8235c4d631e738",
         "stateBoundaryUpdateNote": "SY 2011-12 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "OC Unified_School_Subdistrict.zip",
+      "outputCrs": "EPSG:4326"
     },
     {
       "id": "rowland-unified-school-district",

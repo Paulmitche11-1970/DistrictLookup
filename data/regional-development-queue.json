@@ -3015,20 +3015,22 @@
         }
       },
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: San Bernardino County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "CDE service-area screening found 0.137 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of the layout, photographs, factual biography summaries and contact information before public launch.",
+        "Confirm 2027 annual board president, vice president and clerk assignments following the December organizational meeting. All five members currently use Trustee.",
+        "Registrar trustee areas match the current official download exactly. The CDE service-area exterior differs (98.32% footprint overlap), so no CA Official star is applied. Preserve the full election map and review withheld exterior-disagreement addresses with agency GIS.",
+        "The adjacent-county screening found small geographic edge differences, but no San Bernardino or Riverside address records within either the selected election footprint or the CDE footprint. No county clipping is applied; newly added addresses may still require agency confirmation.",
+        "59261 accepted county address records; 14 source address records outside the CDE footprint withheld for agency review. The county address file is not a guarantee of all new/rural addresses."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Agency approval of the layout, photographs, factual biography summaries and contact information before public launch.",
+        "Confirm 2027 annual board president, vice president and clerk assignments following the December organizational meeting. All five members currently use Trustee.",
+        "Registrar trustee areas match the current official download exactly. The CDE service-area exterior differs (98.32% footprint overlap), so no CA Official star is applied. Preserve the full election map and review withheld exterior-disagreement addresses with agency GIS.",
+        "The adjacent-county screening found small geographic edge differences, but no San Bernardino or Riverside address records within either the selected election footprint or the CDE footprint. No county clipping is applied; newly added addresses may still require agency confirmation.",
+        "59261 accepted county address records; 14 source address records outside the CDE footprint withheld for agency review. The county address file is not a guarantee of all new/rural addresses."
       ],
       "schoolExteriorReview": {
         "id": "placentia-yorba-linda-unified-school-district",
@@ -3050,7 +3052,12 @@
         "currentMapSha256": "919cfcc33108096f0a7723a1d30ee12187a592ae94f4a8d08e8235c4d631e738",
         "stateBoundaryUpdateNote": "SY 2011-12 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/placentia-yorba-linda-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "rowland-unified-school-district",
