@@ -1535,5 +1535,16 @@
     "logo": "/branding/agencies/placentia-yorba-linda-unified-school-district.webp",
     "logoSource": "https://www.pylusd.org/pics/school-logo.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "capistrano-unified-school-district",
+    "name": "Capistrano Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.capousd.org/",
+    "logo": "/branding/agencies/capistrano-unified-school-district.webp",
+    "logoSource": "https://schoolmanager.s3.us-west-2.amazonaws.com/uploads/pictures/45aba99320b14b519ddd6d8c097e596c.png",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -1,0 +1,825 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.capousd.org/District/Board/Board-Members/Meet-Our-Board-Members/index.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official certified county results: Melissa Caldwell Area 4 (10,058), Mandy Bourne Area 6 (9,971), Linda Shepard Area 7 (11,997). Continuing trustees: Adnams 1, Zollinger 2, Davis 3 and Castellanos 5 through 2028. Student trustee excluded from the seven geographically elected voting seats. Annual officer titles not carried forward. Official board email addresses are pending except Lisa Davis, confirmed on her public SONGS panel listing.",
+  "profileSources": [
+    {
+      "name": "Jennifer Adnams",
+      "url": "https://www.capousd.org/District/Board/Board-Members/Meet-Our-Board-Members/index.html"
+    },
+    {
+      "name": "Lisa Zollinger",
+      "url": "https://www.capousd.org/District/Board/Board-Members/Meet-Our-Board-Members/index.html"
+    },
+    {
+      "name": "Lisa Davis",
+      "url": "https://www.capousd.org/District/Board/Board-Members/Meet-Our-Board-Members/index.html"
+    },
+    {
+      "name": "Melissa Caldwell",
+      "url": "https://melissaforcusd.com/"
+    },
+    {
+      "name": "Krista Castellanos",
+      "url": "https://www.capousd.org/District/Board/Board-Members/Meet-Our-Board-Members/index.html"
+    },
+    {
+      "name": "Mandy Bourne",
+      "url": "https://mandy4capo.com/"
+    },
+    {
+      "name": "Linda Shepard",
+      "url": "https://www.lindaforcusd.com/"
+    }
+  ],
+  "contactSource": "https://cusdinsider.org/contact-us/",
+  "supplementalRosterSources": [
+    "https://ocvote.gov/results",
+    "https://www.songscommunity.com/community-engagement/community-engagement-panel",
+    "https://directory.ocde.us/capistrano-unified-school-district/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+  "agencyComparisonSource": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano%20Unified%20School%20District.pdf",
+  "boundaryPage": "https://www.capousd.org/District/Board/Trustee-Election-Areas/index.html",
+  "boundaryReview": "All seven valid, nonoverlapping polygons exactly match the current official Registrar download. The full-district 2026 Registrar PDF (dated August 11, 2026) was downloaded/rendered and visually compared with the imported map: trustee labels 1–7 and the full footprint agree. All seven separate area PDFs were also retained. The district signed February 16, 2022 minutes record unanimous approval of Plan Echo and Resolution 2122-38. The district-hosted overview PDF was text-accessible through the web index but its direct download timed out; it was not used for a claimed independent geometric comparison. No county clipping or geometry modification. CDE exterior differences remain documented; no CA Official badge.",
+  "topology": {
+    "overlapRemovedM2": 0,
+    "method": "All seven polygons valid/nonoverlapping; no repairs or county clipping.",
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county address points strictly contained in one trustee area, within both Registrar and CDE service-area footprints; no owner or voter records"
+    },
+    "acceptedCount": 160708,
+    "byDistrict": {
+      "5": 21874,
+      "2": 21081,
+      "7": 20094,
+      "1": 27842,
+      "4": 21715,
+      "6": 24368,
+      "3": 23734
+    },
+    "exclusions": {
+      "stateExteriorDisagreement": 64,
+      "invalidLabel": 348,
+      "deduplicated": 0
+    },
+    "sha256": "139a71dc6890a92d2e4c40b3985a8a0da3037d91e86b640646a6071df67e9e55",
+    "samples": [
+      {
+        "label": "1 Andalucia Dr",
+        "city": "Dana Point",
+        "zip": "92629",
+        "lon": -117.7113059,
+        "lat": 33.4795221,
+        "district": "1",
+        "id": "ed25ec9c8f2c40e106b4"
+      },
+      {
+        "label": "1 Addington Pl",
+        "city": "Coto De Caza",
+        "zip": "92679",
+        "lon": -117.5776562,
+        "lat": 33.5718742,
+        "district": "2",
+        "id": "e35104260a0704870a13"
+      },
+      {
+        "label": "1 Albergar St",
+        "city": "San Clemente",
+        "zip": "92672",
+        "lon": -117.593916,
+        "lat": 33.4438102,
+        "district": "3",
+        "id": "e273eccb81f321250420"
+      },
+      {
+        "label": "1 Andover Ct",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.6927129,
+        "lat": 33.5040078,
+        "district": "4",
+        "id": "707828fd571da8d163fd"
+      },
+      {
+        "label": "1 Abbeywood Ln",
+        "city": "Aliso Viejo",
+        "zip": "92656",
+        "lon": -117.7109113,
+        "lat": 33.5747503,
+        "district": "5",
+        "id": "59ff158d091fae8e46c6"
+      },
+      {
+        "label": "1 Avenida Del Caballo",
+        "city": "Laguna Niguel",
+        "zip": "92677",
+        "lon": -117.6798435,
+        "lat": 33.5419812,
+        "district": "6",
+        "id": "617c584277010b9afe9d"
+      },
+      {
+        "label": "1 De Soto Way",
+        "city": "Coto De Caza",
+        "zip": "92679",
+        "lon": -117.5845451,
+        "lat": 33.6354405,
+        "district": "7",
+        "id": "06491ef671da6593deb5"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "3255 San Amadeo Unit C",
+      "city": "Laguna Woods",
+      "lon": -117.7443884,
+      "lat": 33.6043559,
+      "district": "5"
+    },
+    {
+      "label": "5532 Via La Mesa Apt C",
+      "city": "Laguna Woods",
+      "lon": -117.7457925,
+      "lat": 33.6018025,
+      "district": "5"
+    },
+    {
+      "label": "3270 San Amadeo Unit A",
+      "city": "Laguna Woods",
+      "lon": -117.7435906,
+      "lat": 33.6037998,
+      "district": "5"
+    },
+    {
+      "label": "5531 Via La Mesa Unit C",
+      "city": "Laguna Woods",
+      "lon": -117.7456935,
+      "lat": 33.6012711,
+      "district": "5"
+    },
+    {
+      "label": "5531 Via La Mesa Unit P",
+      "city": "Laguna Woods",
+      "lon": -117.7456768,
+      "lat": 33.6012583,
+      "district": "5"
+    },
+    {
+      "label": "5533 Via La Mesa Unit C",
+      "city": "Laguna Woods",
+      "lon": -117.7453739,
+      "lat": 33.601565,
+      "district": "5"
+    },
+    {
+      "label": "5533 Via La Mesa Unit P",
+      "city": "Laguna Woods",
+      "lon": -117.7453532,
+      "lat": 33.6015456,
+      "district": "5"
+    },
+    {
+      "label": "5531 Via La Mesa Unit A",
+      "city": "Laguna Woods",
+      "lon": -117.7455793,
+      "lat": 33.6013887,
+      "district": "5"
+    },
+    {
+      "label": "5531 Via La Mesa Unit N",
+      "city": "Laguna Woods",
+      "lon": -117.7455431,
+      "lat": 33.6013653,
+      "district": "5"
+    },
+    {
+      "label": "5531 Via La Mesa Unit O",
+      "city": "Laguna Woods",
+      "lon": -117.7456068,
+      "lat": 33.6013183,
+      "district": "5"
+    },
+    {
+      "label": "5533 Via La Mesa Unit A",
+      "city": "Laguna Woods",
+      "lon": -117.7452133,
+      "lat": 33.6016718,
+      "district": "5"
+    },
+    {
+      "label": "5535 Via La Mesa Apt A",
+      "city": "Laguna Woods",
+      "lon": -117.7456789,
+      "lat": 33.6021912,
+      "district": "5"
+    },
+    {
+      "label": "3256 San Amadeo Unit A",
+      "city": "Laguna Woods",
+      "lon": -117.7442411,
+      "lat": 33.6042665,
+      "district": "5"
+    },
+    {
+      "label": "3269 San Amadeo Unit C",
+      "city": "Laguna Woods",
+      "lon": -117.743492,
+      "lat": 33.6038109,
+      "district": "5"
+    },
+    {
+      "label": "3270 San Amadeo Unit C",
+      "city": "Laguna Woods",
+      "lon": -117.7438789,
+      "lat": 33.6038923,
+      "district": "5"
+    },
+    {
+      "label": "5531 Via La Mesa Unit B",
+      "city": "Laguna Woods",
+      "lon": -117.74563,
+      "lat": 33.6013319,
+      "district": "5"
+    },
+    {
+      "label": "5533 Via La Mesa Unit B",
+      "city": "Laguna Woods",
+      "lon": -117.7452918,
+      "lat": 33.6016226,
+      "district": "5"
+    },
+    {
+      "label": "5533 Via La Mesa Unit N",
+      "city": "Laguna Woods",
+      "lon": -117.7451928,
+      "lat": 33.6016526,
+      "district": "5"
+    },
+    {
+      "label": "5533 Via La Mesa Unit O",
+      "city": "Laguna Woods",
+      "lon": -117.7452679,
+      "lat": 33.6015955,
+      "district": "5"
+    },
+    {
+      "label": "5534 Via La Mesa Apt A",
+      "city": "Laguna Woods",
+      "lon": -117.7451337,
+      "lat": 33.6020515,
+      "district": "5"
+    },
+    {
+      "label": "5534 Via La Mesa Apt B",
+      "city": "Laguna Woods",
+      "lon": -117.7451343,
+      "lat": 33.6018953,
+      "district": "5"
+    },
+    {
+      "label": "5535 Via La Mesa Apt B",
+      "city": "Laguna Woods",
+      "lon": -117.7455145,
+      "lat": 33.6021217,
+      "district": "5"
+    },
+    {
+      "label": "5535 Via La Mesa Apt C",
+      "city": "Laguna Woods",
+      "lon": -117.7453777,
+      "lat": 33.6020743,
+      "district": "5"
+    },
+    {
+      "label": "5536 Via La Mesa Apt B",
+      "city": "Laguna Woods",
+      "lon": -117.7458039,
+      "lat": 33.6022248,
+      "district": "5"
+    },
+    {
+      "label": "3255 San Amadeo Unit B",
+      "city": "Laguna Woods",
+      "lon": -117.7444492,
+      "lat": 33.6044458,
+      "district": "5"
+    },
+    {
+      "label": "3270 San Amadeo Unit B",
+      "city": "Laguna Woods",
+      "lon": -117.7437526,
+      "lat": 33.603839,
+      "district": "5"
+    },
+    {
+      "label": "28061 Greenfield Dr",
+      "city": "Laguna Niguel",
+      "lon": -117.6864429,
+      "lat": 33.5564561,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste A",
+      "city": "Laguna Niguel",
+      "lon": -117.6865587,
+      "lat": 33.5554924,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste F",
+      "city": "Laguna Niguel",
+      "lon": -117.6870423,
+      "lat": 33.5553876,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste D",
+      "city": "Laguna Niguel",
+      "lon": -117.6868764,
+      "lat": 33.5554163,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste C",
+      "city": "Laguna Niguel",
+      "lon": -117.6867861,
+      "lat": 33.5554335,
+      "district": "6"
+    },
+    {
+      "label": "28031 Greenfield Dr",
+      "city": "Laguna Niguel",
+      "lon": -117.6876749,
+      "lat": 33.555695,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste E",
+      "city": "Laguna Niguel",
+      "lon": -117.6869548,
+      "lat": 33.5554067,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste J",
+      "city": "Laguna Niguel",
+      "lon": -117.6872747,
+      "lat": 33.5553365,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste H",
+      "city": "Laguna Niguel",
+      "lon": -117.6872431,
+      "lat": 33.5552836,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste G",
+      "city": "Laguna Niguel",
+      "lon": -117.6871175,
+      "lat": 33.5553719,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr Ste B",
+      "city": "Laguna Niguel",
+      "lon": -117.6866961,
+      "lat": 33.555462,
+      "district": "6"
+    },
+    {
+      "label": "28051 Greenfield Dr I",
+      "city": "Laguna Niguel",
+      "lon": -117.6872059,
+      "lat": 33.5553508,
+      "district": "6"
+    },
+    {
+      "label": "22191 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.655047,
+      "lat": 33.6403845,
+      "district": "7"
+    },
+    {
+      "label": "22192 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.654799,
+      "lat": 33.6405688,
+      "district": "7"
+    },
+    {
+      "label": "22141 Bande",
+      "city": "Mission Viejo",
+      "lon": -117.6536149,
+      "lat": 33.6411185,
+      "district": "7"
+    },
+    {
+      "label": "22211 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6547229,
+      "lat": 33.6401633,
+      "district": "7"
+    },
+    {
+      "label": "22185 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6551621,
+      "lat": 33.6404957,
+      "district": "7"
+    },
+    {
+      "label": "22182 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6550606,
+      "lat": 33.6406752,
+      "district": "7"
+    },
+    {
+      "label": "27425 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.6523084,
+      "lat": 33.6416284,
+      "district": "7"
+    },
+    {
+      "label": "27435 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.6521503,
+      "lat": 33.641817,
+      "district": "7"
+    },
+    {
+      "label": "27441 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.652048,
+      "lat": 33.6418344,
+      "district": "7"
+    },
+    {
+      "label": "27401 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.6525488,
+      "lat": 33.6411784,
+      "district": "7"
+    },
+    {
+      "label": "27411 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.6524831,
+      "lat": 33.6413224,
+      "district": "7"
+    },
+    {
+      "label": "27431 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.6522419,
+      "lat": 33.6417509,
+      "district": "7"
+    },
+    {
+      "label": "22186 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6549241,
+      "lat": 33.6406845,
+      "district": "7"
+    },
+    {
+      "label": "22202 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6546965,
+      "lat": 33.6404116,
+      "district": "7"
+    },
+    {
+      "label": "22201 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6548835,
+      "lat": 33.6402866,
+      "district": "7"
+    },
+    {
+      "label": "22181 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6551521,
+      "lat": 33.6406072,
+      "district": "7"
+    },
+    {
+      "label": "27421 Cenajo",
+      "city": "Mission Viejo",
+      "lon": -117.6523961,
+      "lat": 33.641478,
+      "district": "7"
+    },
+    {
+      "label": "22212 Abrazo",
+      "city": "Mission Viejo",
+      "lon": -117.6545394,
+      "lat": 33.6402915,
+      "district": "7"
+    },
+    {
+      "label": "22151 Bande",
+      "city": "Mission Viejo",
+      "lon": -117.6536271,
+      "lat": 33.6409532,
+      "district": "7"
+    },
+    {
+      "label": "22145 Bande",
+      "city": "Mission Viejo",
+      "lon": -117.6536563,
+      "lat": 33.6410258,
+      "district": "7"
+    },
+    {
+      "label": "22142 Bande",
+      "city": "Mission Viejo",
+      "lon": -117.653504,
+      "lat": 33.641179,
+      "district": "7"
+    },
+    {
+      "label": "22146 Bande",
+      "city": "Mission Viejo",
+      "lon": -117.6533906,
+      "lat": 33.641183,
+      "district": "7"
+    },
+    {
+      "label": "22152 Bande",
+      "city": "Mission Viejo",
+      "lon": -117.6532953,
+      "lat": 33.6411014,
+      "district": "7"
+    },
+    {
+      "label": "5 Foxhollow",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.5628403,
+      "lat": 33.6306959,
+      "district": "2"
+    },
+    {
+      "label": "17 E Greenbrier",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.570996,
+      "lat": 33.6362387,
+      "district": "2"
+    },
+    {
+      "label": "100 Bell Canyon Dr",
+      "city": "Rancho Santa Margarita",
+      "lon": -117.5618627,
+      "lat": 33.6300448,
+      "district": "2"
+    }
+  ],
+  "boundaryComparison": {
+    "method": "All seven valid, nonoverlapping polygons exactly match the current official Registrar download. The full-district 2026 Registrar PDF (dated August 11, 2026) was downloaded/rendered and visually compared with the imported map: trustee labels 1–7 and the full footprint agree. All seven separate area PDFs were also retained. The district signed February 16, 2022 minutes record unanimous approval of Plan Echo and Resolution 2122-38. The district-hosted overview PDF was text-accessible through the web index but its direct download timed out; it was not used for a claimed independent geometric comparison. No county clipping or geometry modification. CDE exterior differences remain documented; no CA Official badge.",
+    "registrarAndState": {
+      "freshRegistrar": [
+        {
+          "district": "1",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        },
+        {
+          "district": "2",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        },
+        {
+          "district": "3",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        },
+        {
+          "district": "4",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        },
+        {
+          "district": "5",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        },
+        {
+          "district": "6",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        },
+        {
+          "district": "7",
+          "iouPercent": 100.0,
+          "differenceM2": 0.0,
+          "valid": true
+        }
+      ],
+      "countyScreen": [
+        {
+          "county": {
+            "NAME": "Orange County",
+            "STATE": "06",
+            "COUNTY": "059"
+          },
+          "electionAreaKm2": 408.26839967437644,
+          "stateAreaKm2": 409.1535532789547
+        },
+        {
+          "county": {
+            "NAME": "Riverside County",
+            "STATE": "06",
+            "COUNTY": "065"
+          },
+          "electionAreaKm2": 0.377816638093521,
+          "stateAreaKm2": 0.0003188989741966542
+        },
+        {
+          "county": {
+            "NAME": "San Diego County",
+            "STATE": "06",
+            "COUNTY": "073"
+          },
+          "electionAreaKm2": 0.09869314439960457,
+          "stateAreaKm2": 0.05869726989819443
+        }
+      ],
+      "cdeIouPercent": 99.3508118885203,
+      "maxBoundaryDifferenceM": 4553.577924539419,
+      "overlaps": []
+    },
+    "sanDiegoAddresses": {
+      "source": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0",
+      "checkedRecords": 1198922,
+      "withinEitherFootprint": 0,
+      "features": []
+    },
+    "riversideAddresses": [
+      {
+        "county": "riverside",
+        "source": "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/FeatureServer/8",
+        "sourceRecords": 140,
+        "withinEitherExtent": 0,
+        "addresses": []
+      }
+    ],
+    "publishedMapEvidence": [
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 1.pdf",
+        "sha256": "5d0a532e8d74cbef5aa0f7e63652c2eeb3f56eab4ce7263b50a4a09a798b299d",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 2.pdf",
+        "sha256": "9c454e3194d12b8d2a9dcca4db27be668bd964ab249d52b6e4b160c6b0fff3cb",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 3.pdf",
+        "sha256": "10d3227302701eb30a5dc06764fb7ad2cdfbb0bb59aaf62467f4480f2ea54809",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 4.pdf",
+        "sha256": "1ddf1cd32ce828cda6c65797945011c2e4a2c1e0550dc1b816bc71a4456ccf80",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 5.pdf",
+        "sha256": "a11b42737d1ceb03c791a9594268797d9bea3fdc67b671bbd770f77a8a5c66a6",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 6.pdf",
+        "sha256": "d1d9146d7493864914b99a8d5692a04abe41c20bf35b45eae4a7c75fed9ab991",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District - Trustee Area 7.pdf",
+        "sha256": "ee2b87282a3523156d03e32d368c13a27538fe2049d6d972271b3671e0d9f9dd",
+        "pages": 1
+      },
+      {
+        "url": "https://ocvote.gov/bin/maps/pdf/School/Map_Capistrano Unified School District.pdf",
+        "sha256": "8a67f09359ef50a606f6a2630eb9b4fe4c280e0b6e163ee3c4b8ac40e53bc2e9",
+        "pages": 1
+      }
+    ],
+    "visualReview": "Full-district 2026 Registrar PDF compared with selected-map.png; 1 southwest coast, 2 eastern interior, 3 southeast/San Clemente, 4 Laguna Niguel, 5 Aliso Viejo, 6 central/San Juan Capistrano, 7 Mission Viejo/Rancho Santa Margarita. This is a visual check, not a claim of geometric equality to the PDF."
+  },
+  "assets": [
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/capistrano-unified-school-district.webp",
+      "source": "https://schoolmanager.s3.us-west-2.amazonaws.com/uploads/pictures/45aba99320b14b519ddd6d8c097e596c.png",
+      "sourceSize": [
+        200,
+        200
+      ]
+    },
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "jennifer-adnams",
+      "path": "/portraits/capistrano-unified-school-district/jennifer-adnams.webp",
+      "source": "https://d16k74nzx9emoe.cloudfront.net/d969eda4-a567-4db8-91fb-fb35998ae419.jpg",
+      "sourceSize": [
+        399,
+        500
+      ]
+    },
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "lisa-zollinger",
+      "path": "/portraits/capistrano-unified-school-district/lisa-zollinger.webp",
+      "source": "https://d16k74nzx9emoe.cloudfront.net/7cca2647-6de0-4c64-8c3e-412fc6aeee56.jpg",
+      "sourceSize": [
+        400,
+        500
+      ]
+    },
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "lisa-davis",
+      "path": "/portraits/capistrano-unified-school-district/lisa-davis.webp",
+      "source": "https://s3.amazonaws.com/cms.ipressroom.com/339/files/20266/da1f13462638fb4c228fd83e626cf67d/LisaDavis.png",
+      "sourceSize": [
+        250,
+        250
+      ]
+    },
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "melissa-caldwell",
+      "path": "/portraits/capistrano-unified-school-district/melissa-caldwell.webp",
+      "source": "https://melissaforcusd.com/images/melissa-meet.jpg",
+      "sourceSize": [
+        900,
+        1352
+      ]
+    },
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "krista-castellanos",
+      "path": "/portraits/capistrano-unified-school-district/krista-castellanos.webp",
+      "source": "https://d16k74nzx9emoe.cloudfront.net/c063790b-60ea-4a08-b7bf-af121f24f208.jpg",
+      "sourceSize": [
+        400,
+        500
+      ]
+    },
+    {
+      "agency": "capistrano-unified-school-district",
+      "id": "linda-shepard",
+      "path": "/portraits/capistrano-unified-school-district/linda-shepard.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/6a6e523b88d11750dcf90f65/3066337f-995c-48ae-8a92-0c822a7872e0/Linda_portrait01.jpg",
+      "sourceSize": [
+        1200,
+        1800
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval of layout, biographies and contact information before public launch.",
+    "Confirm annual president, vice president and clerk after December organization; all members use Trustee.",
+    "Confirm official district email addresses for the incoming trustees and the remaining continuing trustees; do not display campaign emails as constituent contacts. Board office phone is provided.",
+    "Mandy Bourne needs a usable portrait. The campaign site returns a TLS certificate error; use a labeled grayscale placeholder until an approved image is available.",
+    "Confirm the interim campaign-sourced portraits of Melissa Caldwell and Linda Shepard and the SONGS panel portrait of Lisa Davis, or replace with agency-approved versions.",
+    "CDE exterior overlap is 99.35%, so no CA Official star is displayed. Keep the full Registrar geography; 64 source addresses outside the state school footprint are withheld for agency GIS review.",
+    "Adjacent-county screening found no San Diego or Riverside addresses inside either election or state footprint. The address inventory may omit new developments or units.",
+    "Retain the current Registrar 2026 map as the selected electoral source. The older district-hosted overview PDF could not be directly downloaded; archive it when available. The adopted-plan date is confirmed by signed agency minutes."
+  ],
+  "portraitCredit": "Three portraits from district-published CDN assets; Lisa Davis from the SONGS Community Engagement Panel; Melissa Caldwell and Linda Shepard from their own campaign sites. Mandy Bourne uses a labeled placeholder pending a usable approved portrait.",
+  "adoptionSource": "https://www.capousd.org/documents/Board/2021-22%20Meeting%20Minutes/February-16-2022-Regular-Board-Meeting-Minutes-EXECUTED.pdf",
+  "adoptionRecord": {
+    "date": "2022-02-16",
+    "plan": "Echo",
+    "resolution": "2122-38",
+    "vote": "7-0",
+    "source": "https://www.capousd.org/documents/Board/2021-22%20Meeting%20Minutes/February-16-2022-Regular-Board-Meeting-Minutes-EXECUTED.pdf",
+    "pages": [
+      9,
+      10
+    ]
+  }
+}

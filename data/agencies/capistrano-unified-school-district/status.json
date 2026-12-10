@@ -1,0 +1,35 @@
+{
+  "slug": "capistrano-unified-school-district",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 6,
+  "missingPortraits": [
+    "Mandy Bourne"
+  ],
+  "addressCount": 160708,
+  "pending": [
+    "Agency approval of layout, biographies and contact information before public launch.",
+    "Confirm annual president, vice president and clerk after December organization; all members use Trustee.",
+    "Confirm official district email addresses for the incoming trustees and the remaining continuing trustees; do not display campaign emails as constituent contacts. Board office phone is provided.",
+    "Mandy Bourne needs a usable portrait. The campaign site returns a TLS certificate error; use a labeled grayscale placeholder until an approved image is available.",
+    "Confirm the interim campaign-sourced portraits of Melissa Caldwell and Linda Shepard and the SONGS panel portrait of Lisa Davis, or replace with agency-approved versions.",
+    "CDE exterior overlap is 99.35%, so no CA Official star is displayed. Keep the full Registrar geography; 64 source addresses outside the state school footprint are withheld for agency GIS review.",
+    "Adjacent-county screening found no San Diego or Riverside addresses inside either election or state footprint. The address inventory may omit new developments or units.",
+    "Retain the current Registrar 2026 map as the selected electoral source. The older district-hosted overview PDF could not be directly downloaded; archive it when available. The adopted-plan date is confirmed by signed agency minutes."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

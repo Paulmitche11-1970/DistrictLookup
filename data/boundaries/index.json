@@ -4295,23 +4295,18 @@
       "name": "City of Rancho Palos Verdes",
       "category": "Cities",
       "state": "CA",
-      "status": "imported",
-      "mapAvailable": true,
+      "status": "needs-source-review",
+      "mapAvailable": false,
       "source": "RPV/Richmond/Adopted Map 201.shp",
       "shapefile": "Adopted Map 201.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
-      "districts": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6"
-      ],
+      "selectionNote": "Wrong-jurisdiction source: RPV/Richmond/Adopted Map 201.shp contains six districts around Richmond in the Bay Area (37.88–38.03 N), not Rancho Palos Verdes. Rejected December 9. The RPV official website lists five council members and its 2026 election calls for three council seats; no RPV council-district map has been verified.",
+      "districts": [],
       "districtField": "DISTRICT",
       "sourceRecords": 6,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Wrong-jurisdiction source: RPV/Richmond/Adopted Map 201.shp contains six districts around Richmond in the Bay Area (37.88–38.03 N), not Rancho Palos Verdes. Rejected December 9. The RPV official website lists five council members and its 2026 election calls for three council seats; no RPV council-district map has been verified."
+      ],
       "localRosterCount": 0,
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
@@ -4330,8 +4325,16 @@
         "6": 1
       },
       "overlaps": [],
-      "mapSha256": "a8929551ec2ca09400bc639a38cfef4151560fa008396acc5ce99531cbaceab8",
-      "compressedBytes": 27600
+      "compressedBytes": 27600,
+      "rejectedSource": "RPV/Richmond/Adopted Map 201.shp",
+      "rejectedDistricts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
     },
     {
       "id": "redwood-city",
@@ -7457,7 +7460,7 @@
         "stateCounty": "Los Angeles",
         "cdsCode": "19642120000000",
         "stateDistrictType": "Unified",
-        "overlapPercent": 0.00006081,
+        "overlapPercent": 6.081e-05,
         "maxBoundarySeparationMeters": 9053.597,
         "symmetricDifferenceSquareMeters": 39325957.037,
         "differenceBeyondToleranceSquareMeters": 39323730.435,
@@ -7539,11 +7542,11 @@
       "name": "Capistrano Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "OC Unified_School_Subdistrict.zip",
-      "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+      "shapefile": "Unified_School_Subdistrict.shp",
+      "selectionNote": "All seven valid, nonoverlapping polygons exactly match the current official Registrar download. The full-district 2026 Registrar PDF (dated August 11, 2026) was downloaded/rendered and visually compared with the imported map: trustee labels 1–7 and the full footprint agree. All seven separate area PDFs were also retained. The district signed February 16, 2022 minutes record unanimous approval of Plan Echo and Resolution 2122-38. The district-hosted overview PDF was text-accessible through the web index but its direct download timed out; it was not used for a claimed independent geometric comparison. No county clipping or geometry modification. CDE exterior differences remain documented; no CA Official badge.",
       "districts": [
         "1",
         "2",
@@ -7557,12 +7560,17 @@
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: San Diego County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "CDE service-area screening found 0.240 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of layout, biographies and contact information before public launch.",
+        "Confirm annual president, vice president and clerk after December organization; all members use Trustee.",
+        "Confirm official district email addresses for the incoming trustees and the remaining continuing trustees; do not display campaign emails as constituent contacts. Board office phone is provided.",
+        "Mandy Bourne needs a usable portrait. The campaign site returns a TLS certificate error; use a labeled grayscale placeholder until an approved image is available.",
+        "Confirm the interim campaign-sourced portraits of Melissa Caldwell and Linda Shepard and the SONGS panel portrait of Lisa Davis, or replace with agency-approved versions.",
+        "CDE exterior overlap is 99.35%, so no CA Official star is displayed. Keep the full Registrar geography; 64 source addresses outside the state school footprint are withheld for agency GIS review.",
+        "Adjacent-county screening found no San Diego or Riverside addresses inside either election or state footprint. The address inventory may omit new developments or units.",
+        "Retain the current Registrar 2026 map as the selected electoral source. The older district-hosted overview PDF could not be directly downloaded; archive it when available. The adopted-plan date is confirmed by signed agency minutes."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "parts": {
         "1": 1,
@@ -7575,7 +7583,7 @@
       },
       "overlaps": [],
       "mapSha256": "8df56b48834633029502d86a1d28d8eb5f06a590a045fba535306f8d2bd6f923",
-      "compressedBytes": 88441,
+      "compressedBytes": 87685,
       "bounds": [
         -117.75020425099996,
         33.38693620200007,
@@ -7602,7 +7610,11 @@
         "currentMapSha256": "8df56b48834633029502d86a1d28d8eb5f06a590a045fba535306f8d2bd6f923",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "OC Unified_School_Subdistrict.zip",
+      "outputCrs": "EPSG:4326",
+      "adoptionDate": "2022-02-16",
+      "adoptionSource": "https://www.capousd.org/documents/Board/2021-22%20Meeting%20Minutes/February-16-2022-Regular-Board-Meeting-Minutes-EXECUTED.pdf"
     },
     {
       "id": "garden-grove-unified-school-district",

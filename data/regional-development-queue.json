@@ -2554,20 +2554,28 @@
         }
       },
       "warnings": [
-        "Statewide CDE extent intersects adjacent county data: San Diego County. Resolve county-edge alignment or cross-county coverage before lookup launch.",
-        "CDE service-area screening found 0.240 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval of layout, biographies and contact information before public launch.",
+        "Confirm annual president, vice president and clerk after December organization; all members use Trustee.",
+        "Confirm official district email addresses for the incoming trustees and the remaining continuing trustees; do not display campaign emails as constituent contacts. Board office phone is provided.",
+        "Mandy Bourne needs a usable portrait. The campaign site returns a TLS certificate error; use a labeled grayscale placeholder until an approved image is available.",
+        "Confirm the interim campaign-sourced portraits of Melissa Caldwell and Linda Shepard and the SONGS panel portrait of Lisa Davis, or replace with agency-approved versions.",
+        "CDE exterior overlap is 99.35%, so no CA Official star is displayed. Keep the full Registrar geography; 64 source addresses outside the state school footprint are withheld for agency GIS review.",
+        "Adjacent-county screening found no San Diego or Riverside addresses inside either election or state footprint. The address inventory may omit new developments or units.",
+        "Retain the current Registrar 2026 map as the selected electoral source. The older district-hosted overview PDF could not be directly downloaded; archive it when available. The adopted-plan date is confirmed by signed agency minutes."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Agency approval of layout, biographies and contact information before public launch.",
+        "Confirm annual president, vice president and clerk after December organization; all members use Trustee.",
+        "Confirm official district email addresses for the incoming trustees and the remaining continuing trustees; do not display campaign emails as constituent contacts. Board office phone is provided.",
+        "Mandy Bourne needs a usable portrait. The campaign site returns a TLS certificate error; use a labeled grayscale placeholder until an approved image is available.",
+        "Confirm the interim campaign-sourced portraits of Melissa Caldwell and Linda Shepard and the SONGS panel portrait of Lisa Davis, or replace with agency-approved versions.",
+        "CDE exterior overlap is 99.35%, so no CA Official star is displayed. Keep the full Registrar geography; 64 source addresses outside the state school footprint are withheld for agency GIS review.",
+        "Adjacent-county screening found no San Diego or Riverside addresses inside either election or state footprint. The address inventory may omit new developments or units.",
+        "Retain the current Registrar 2026 map as the selected electoral source. The older district-hosted overview PDF could not be directly downloaded; archive it when available. The adopted-plan date is confirmed by signed agency minutes."
       ],
       "schoolExteriorReview": {
         "id": "capistrano-unified-school-district",
@@ -2589,7 +2597,12 @@
         "currentMapSha256": "8df56b48834633029502d86a1d28d8eb5f06a590a045fba535306f8d2bd6f923",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/capistrano-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/zip/SchoolDistrict/Unified_School_Subdistrict.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "garden-grove-unified-school-district",

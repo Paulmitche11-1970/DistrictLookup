@@ -586,5 +586,9 @@
   "placentia-yorba-linda-unified-school-district": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "capistrano-unified-school-district": {
+    "ratio": 0.79933,
+    "imageCount": 6
   }
 }

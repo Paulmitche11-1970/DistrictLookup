@@ -3310,5 +3310,28 @@
     "previewDirectory": "/design-previews/placentia-yorba-linda-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "capistrano-unified-school-district",
+    "name": "Capistrano Unified School District",
+    "shortName": "Capistrano Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/capistrano-unified-school-district",
+    "bounds": [
+      -117.76020425099996,
+      33.376936202000074,
+      -117.45108525099998,
+      33.65827049100006
+    ],
+    "logo": "/branding/agencies/capistrano-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Andalucia Dr",
+    "addressNote": "Search addresses within Capistrano Unified boundaries.",
+    "previewDirectory": "/design-previews/capistrano-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]
