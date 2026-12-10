@@ -1,0 +1,33 @@
+{
+  "slug": "clay-joint-elementary-school-district",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 3,
+  "officialCount": 3,
+  "portraitCount": 2,
+  "missingPortraits": [
+    "Chelsea Ketelsen"
+  ],
+  "addressCount": 138,
+  "pending": [
+    "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+    "Confirm seating and officer titles after the December 15 organizational meeting. The 2026 county uncontested list names John Shepard (Area 2) and Chelsea Ketelsen (Area 3) as sole qualified candidates; neutral Trustee titles are used.",
+    "Obtain an approved portrait and district contact information for Chelsea Ketelsen; labeled grayscale avatar displayed.",
+    "Confirm two Mac Donough Avenue addresses where the county election copy and adopted RP plan differ, and 18 parcels spanning area boundaries. Those records are withheld from search.",
+    "Full adopted geography includes Tulare County. CDE outer-boundary comparison is 98.7067% with 31.773 m maximum separation, so no CA Official star is claimed. Retain full map and resolve exterior differences before public launch.",
+    "Local search uses public parcel situs and structure addresses; coverage is not a guarantee that every residence has been indexed."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

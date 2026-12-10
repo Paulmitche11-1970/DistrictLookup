@@ -1,0 +1,250 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 preview: continuing Kyle Harrell (Area 1, 2028); John R. Shepard (Area 2, sole qualified 2026 candidate); Chelsea Ketelsen (Area 3, sole qualified 2026 candidate replacing Jeff Boldt). Uncontested candidacy is not represented as proof of the swearing-in date. Officer titles await organizational meeting.",
+  "profileSources": [
+    {
+      "name": "Kyle Harrell",
+      "url": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html"
+    },
+    {
+      "name": "John R. Shepard",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    },
+    {
+      "name": "Chelsea Ketelsen",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    }
+  ],
+  "contactSource": "https://www.clayschool.k12.ca.us/District/1112-Untitled.html",
+  "supplementalRosterSources": [
+    "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+    "https://www.clayschool.k12.ca.us/files/user/4/file/_AGENDA-12-01-2026.docx.pdf"
+  ],
+  "electionSource": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+  "selectedBoundarySource": "Clay Elementary School/Final Plan/Clay Elementary Final Plan.shp",
+  "agencyComparisonSource": "Clay Elementary School/Final Plan/2022. Resolution 22-02-6.2 (00136884xB1334).pdf",
+  "boundaryPage": "https://www.clayschool.k12.ca.us/files/public_files/20-21/Clay-Board/Special-Board-MInutes-02-24-22-.docx.pdf",
+  "boundaryReview": "RP final three-area shapefile retained unchanged. Signed Resolution 22-02-6.2 adopted February 24, 2022, 3-0; Exhibit A visually agrees with the selected numbered polygons, including the Tulare County portion. Current county election copy is Fresno-only and differs along some internal edges; accepted Fresno addresses agree with both sources. Two disagreements and 18 cross-area parcels withheld. All accepted addresses lie in the adopted plan and CDE footprint. No CA Official exterior-alignment claim.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "Fresno public parcel situs + Tulare County public structure-address points",
+    "sources": [
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+      "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Site_Structure_Address_Points/FeatureServer/0"
+    ],
+    "sourceCount": 920,
+    "sourceCounts": {
+      "clay-fresno-parcels": 645,
+      "clay-tulare-county-addresses": 275
+    },
+    "acceptedCount": 138,
+    "byDistrict": {
+      "1": 51,
+      "2": 49,
+      "3": 38
+    },
+    "byCounty": {
+      "Fresno": 98,
+      "Tulare": 40
+    },
+    "byCity": {
+      "Kingsburg": 66,
+      "Reedley": 72
+    },
+    "exclusions": {
+      "outsideMap": 595,
+      "inactive": 167,
+      "parcelSpansBoundary": 18,
+      "countyMapDisagreement": 2,
+      "deduplicated": 0
+    },
+    "samples": [
+      {
+        "id": "fresno-144360",
+        "label": "11043 S Smith Ave",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.50494926,
+        "lat": 36.57376164,
+        "district": "1",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-143987",
+        "label": "12060 S Zediker Ave",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.51895731,
+        "lat": 36.55769688,
+        "district": "2",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-143914",
+        "label": "12199 S Zediker Ave",
+        "city": "Kingsburg",
+        "zip": "93631",
+        "lon": -119.52328772,
+        "lat": 36.55764907,
+        "district": "3",
+        "county": "Fresno"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "id": "tulare-90270",
+        "label": "12158 S Mac Donough Ave",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.48660534659882,
+        "lat": 36.55821559566705,
+        "district": "2",
+        "county": "Tulare"
+      },
+      {
+        "id": "tulare-48730",
+        "label": "12276 S Mac Donough Ave",
+        "city": "Reedley",
+        "zip": "93654",
+        "lon": -119.48709522666937,
+        "lat": 36.557305323025254,
+        "district": "2",
+        "county": "Tulare"
+      }
+    ],
+    "sha256": "d9222b8f07e896cc241d578d6d34da7f624d65559cba21ed952f4b51aa4be697",
+    "method": "Full adopted RP trustee areas, including Tulare County. All accepted addresses lie within the adopted election plan and CDE service footprint. Fresno points also agree with the current county election copy; edge disagreements and cross-district parcels withheld. Tulare public structure addresses use the full adopted plan; county source, not the City of Tulare address service. No owners or mailing addresses downloaded."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-143959",
+      "label": "12344 S Mac Donough Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.48917442,
+      "lat": 36.55719285,
+      "district": "2",
+      "county": "Fresno",
+      "countyDistrict": "1"
+    },
+    {
+      "id": "fresno-143960",
+      "label": "12346 S Mac Donough Ave",
+      "city": "Reedley",
+      "zip": "93654",
+      "lon": -119.48917442,
+      "lat": 36.55719285,
+      "district": "2",
+      "county": "Fresno",
+      "countyDistrict": "1"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedMapSha256": "fb99dbb8eb447e540903159bc2a4bb28299ec102ac9c5db80acb8dffe76fb98a",
+    "adoptedDate": "2022-02-24",
+    "adoptionMinutes": "https://www.clayschool.k12.ca.us/files/public_files/20-21/Clay-Board/Special-Board-MInutes-02-24-22-.docx.pdf",
+    "signedResolution": "Clay Elementary School/Final Plan/2022. Resolution 22-02-6.2 (00136884xB1334).pdf",
+    "exhibitAVerification": "Visually compared district numbers and polygon divisions, including both triangular internal boundaries, to signed Exhibit A; no claim of pixel-level digitization.",
+    "countyComparison": [
+      {
+        "district": "1",
+        "iou": 0.9648335061462406,
+        "symmetricDifferenceM2": 173785.06067394934,
+        "maxSeparationM": 106.56441224342812,
+        "rpAreaM2": 4787124.4288274795,
+        "countyAreaM2": 4922649.639062265
+      },
+      {
+        "district": "2",
+        "iou": 0.7082185075259682,
+        "symmetricDifferenceM2": 1018239.0150554758,
+        "maxSeparationM": 861.1475017271717,
+        "rpAreaM2": 3482432.6221189457,
+        "countyAreaM2": 2478791.017716877
+      },
+      {
+        "district": "3",
+        "iou": 0.6783886379199234,
+        "symmetricDifferenceM2": 1741799.225327237,
+        "maxSeparationM": 1200.2422880463002,
+        "rpAreaM2": 5366882.3949029995,
+        "countyAreaM2": 3723020.4319724743
+      }
+    ],
+    "withinFresnoComparison": [
+      {
+        "district": "1",
+        "iouWithinFresno": 0.9655294588161603,
+        "differenceM2": 170223.03100379463
+      },
+      {
+        "district": "2",
+        "iouWithinFresno": 0.981071104476386,
+        "differenceM2": 47685.24884727358
+      },
+      {
+        "district": "3",
+        "iouWithinFresno": 0.9765319714936733,
+        "differenceM2": 88294.86798404259
+      }
+    ],
+    "cdeExterior": {
+      "overlapPercent": 98.70671098,
+      "maxSeparationM": 31.773,
+      "caOfficial": false
+    },
+    "review": "RP final three-area shapefile retained unchanged. Signed Resolution 22-02-6.2 adopted February 24, 2022, 3-0; Exhibit A visually agrees with the selected numbered polygons, including the Tulare County portion. Current county election copy is Fresno-only and differs along some internal edges; accepted Fresno addresses agree with both sources. Two disagreements and 18 cross-area parcels withheld. All accepted addresses lie in the adopted plan and CDE footprint. No CA Official exterior-alignment claim."
+  },
+  "assets": [
+    {
+      "agency": "clay-joint-elementary-school-district",
+      "id": "kyle-harrell",
+      "path": "/portraits/clay-joint-elementary-school-district/kyle-harrell.webp",
+      "url": "https://www.clayschool.k12.ca.us/files/user/4/image/Harrell_Mr.-Kyle.png",
+      "source": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "clay-joint-elementary-school-district",
+      "id": "john-shepard",
+      "path": "/portraits/clay-joint-elementary-school-district/john-shepard.webp",
+      "url": "https://www.clayschool.k12.ca.us/files/user/4/image/Shepard_Mr.-John.png",
+      "source": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "clay-joint-elementary-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/clay-joint-elementary-school-district.webp",
+      "url": "https://www.clayschool.k12.ca.us/images/getSchoolPicture.cfm?id=1",
+      "source": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
+      "sourceSize": [
+        850,
+        773
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+    "Confirm seating and officer titles after the December 15 organizational meeting. The 2026 county uncontested list names John Shepard (Area 2) and Chelsea Ketelsen (Area 3) as sole qualified candidates; neutral Trustee titles are used.",
+    "Obtain an approved portrait and district contact information for Chelsea Ketelsen; labeled grayscale avatar displayed.",
+    "Confirm two Mac Donough Avenue addresses where the county election copy and adopted RP plan differ, and 18 parcels spanning area boundaries. Those records are withheld from search.",
+    "Full adopted geography includes Tulare County. CDE outer-boundary comparison is 98.7067% with 31.773 m maximum separation, so no CA Official star is claimed. Retain full map and resolve exterior differences before public launch.",
+    "Local search uses public parcel situs and structure addresses; coverage is not a guarantee that every residence has been indexed."
+  ],
+  "portraitCredit": "Official Clay school portraits and logo; Chelsea Ketelsen uses a labeled grayscale placeholder pending an approved photograph."
+}

@@ -154,6 +154,7 @@ const prefixes: Record<string, string> = {
   'placentia-yorba-linda-unified-school-district': 'PYLUSD',
   'capistrano-unified-school-district': 'CAPOUSD',
   'san-bernardino-county': 'SBCOUNTY',
+  'clay-joint-elementary-school-district': 'CLAY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

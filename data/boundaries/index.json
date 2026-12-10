@@ -181,7 +181,7 @@
       "mapAvailable": true,
       "source": "Clay Elementary School/Final Plan/Clay Elementary Final Plan.shp",
       "shapefile": "Clay Elementary Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final three-area shapefile retained unchanged. Signed Resolution 22-02-6.2 adopted February 24, 2022, 3-0; Exhibit A visually agrees with the selected numbered polygons, including the Tulare County portion. Current county election copy is Fresno-only and differs along some internal edges; accepted Fresno addresses agree with both sources. Two disagreements and 18 cross-area parcels withheld. All accepted addresses lie in the adopted plan and CDE footprint. No CA Official exterior-alignment claim.",
       "districts": [
         "1",
         "2",
@@ -191,10 +191,15 @@
       "sourceRecords": 4,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+        "Confirm seating and officer titles after the December 15 organizational meeting. The 2026 county uncontested list names John Shepard (Area 2) and Chelsea Ketelsen (Area 3) as sole qualified candidates; neutral Trustee titles are used.",
+        "Obtain an approved portrait and district contact information for Chelsea Ketelsen; labeled grayscale avatar displayed.",
+        "Confirm two Mac Donough Avenue addresses where the county election copy and adopted RP plan differ, and 18 parcels spanning area boundaries. Those records are withheld from search.",
+        "Full adopted geography includes Tulare County. CDE outer-boundary comparison is 98.7067% with 31.773 m maximum separation, so no CA Official star is claimed. Retain full map and resolve exterior differences before public launch.",
+        "Local search uses public parcel situs and structure addresses; coverage is not a guarantee that every residence has been indexed."
       ],
-      "localRosterCount": 4,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 3,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -119.529728,
@@ -230,7 +235,8 @@
         "currentMapSha256": "fb99dbb8eb447e540903159bc2a4bb28299ec102ac9c5db80acb8dffe76fb98a",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "Clay Elementary School/Final Plan/Clay Elementary Final Plan.shp"
     },
     {
       "id": "dry-creek-joint-elementary-school-district",

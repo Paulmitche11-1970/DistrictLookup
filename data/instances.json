@@ -3356,5 +3356,28 @@
     "previewDirectory": "/design-previews/san-bernardino-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "clay-joint-elementary-school-district",
+    "name": "Clay Joint Elementary School District",
+    "shortName": "Clay Joint Elementary",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/clay-joint-elementary-school-district",
+    "bounds": [
+      -119.53972800000001,
+      36.520688,
+      -119.472112,
+      36.585488
+    ],
+    "logo": "/branding/agencies/clay-joint-elementary-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "11043 S Smith Ave",
+    "addressNote": "Search addresses within Clay Joint Elementary boundaries.",
+    "previewDirectory": "/design-previews/clay-joint-elementary-school-district",
+    "districtCount": 3,
+    "officialCount": 3
   }
 ]

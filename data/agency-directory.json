@@ -1546,5 +1546,16 @@
     "logo": "/branding/agencies/capistrano-unified-school-district.webp",
     "logoSource": "https://schoolmanager.s3.us-west-2.amazonaws.com/uploads/pictures/45aba99320b14b519ddd6d8c097e596c.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "clay-joint-elementary-school-district",
+    "name": "Clay Joint Elementary School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.clayschool.k12.ca.us/",
+    "logo": "/branding/agencies/clay-joint-elementary-school-district.webp",
+    "logoSource": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
+    "logoNote": "Official agency logo"
   }
 ]
