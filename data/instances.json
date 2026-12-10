@@ -4069,5 +4069,28 @@
     "previewDirectory": "/design-previews/dinuba",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "siskiyou-joint-community-college-district",
+    "name": "Siskiyou Joint Community College District",
+    "shortName": "College of the Siskiyous",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/siskiyou-joint-community-college-district",
+    "bounds": [
+      -123.729174,
+      40.982193,
+      -121.435994,
+      42.019503
+    ],
+    "logo": "/branding/agencies/siskiyou-joint-community-college-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 6Th Street",
+    "addressNote": "Search addresses within College of the Siskiyous boundaries.",
+    "previewDirectory": "/design-previews/siskiyou-joint-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

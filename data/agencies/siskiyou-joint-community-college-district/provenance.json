@@ -1,0 +1,326 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.siskiyous.edu/board/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster. Certified November 30 results: Dennis Roberts 1,020 votes, Carol L. Cupp 770, Area 3. Final county candidate list confirms sole candidates Kellar 1, Derby 2, Duncan 4 (SHORT TERM to 2028), Mitchell 7. Continuing Koon 5 and Hanna 6 expire December 2028. Current college directory still lists outgoing Cupp and pre-election expiration dates. Annual officer titles require the incoming board reorganization.",
+  "profileSources": [
+    {
+      "name": "Ray Kellar",
+      "url": "https://www.siskiyous.edu/board/"
+    },
+    {
+      "name": "Debbie Derby",
+      "url": "https://www.siskiyous.edu/board/"
+    },
+    {
+      "name": "Dennis Roberts",
+      "url": "https://www.siskiyoucounty.gov/DocumentCenter/View/6384/November-3-2026-Election-Certified-Final-Results"
+    },
+    {
+      "name": "Christal Duncan",
+      "url": "https://www.siskiyous.edu/board/"
+    },
+    {
+      "name": "Kathy Koon",
+      "url": "https://www.siskiyous.edu/board/"
+    },
+    {
+      "name": "Gregory Hanna",
+      "url": "https://www.siskiyous.edu/board/"
+    },
+    {
+      "name": "Erica Mitchell",
+      "url": "https://www.siskiyous.edu/board/"
+    }
+  ],
+  "contactSource": "https://www.siskiyous.edu/publicrelations/staff.htm",
+  "supplementalRosterSources": [
+    "https://www.siskiyoucounty.gov/sites/default/files/fileattachments/elections/page/32998/ele_20261103_08122026cadidatelist.pdf",
+    "https://www.siskiyous.edu/board/"
+  ],
+  "electionSource": "https://www.siskiyoucounty.gov/DocumentCenter/View/6384/November-3-2026-Election-Certified-Final-Results",
+  "selectedBoundarySource": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
+  "agencyComparisonSource": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Siskiyou-CCD-Draft-Plan-B3.html",
+  "boundaryPage": "https://www.siskiyous.edu/board/generalinfoareas.htm",
+  "boundaryReview": "Seven assigned native RP Final Plan B3 areas exactly match the map currently linked by the college. College confirms adoption for the 2022 election cycle. Valid nonoverlapping geometry preserved with full Shasta County portion (approximately 479.295 square kilometers outside Siskiyou County). One unassigned sliver record has zero source population and zero source address points; excluded without altering seven adopted polygons.",
+  "topology": {
+    "valid": true,
+    "districtCount": 7,
+    "overlaps": [],
+    "blankSourceFeatures": 1,
+    "blankSourcePopulation": 0,
+    "blankSourceAreaM2": 3.578208018936756,
+    "blankSourceAddressPoints": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 21814,
+    "sourceRecords": 22478,
+    "sources": [
+      "https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0",
+      "https://services9.arcgis.com/jlS3bBZGj44UAM9Z/ArcGIS/rest/services/ShastaCountyAddressPoints/FeatureServer/0"
+    ],
+    "sourceNote": "Siskiyou County NG911 public points and City of Shasta Lake published copy of Shasta County physical addresses. Shasta layer item updated April 2026. Full ID enumeration; not a truncated 1,000-record query. Question-flagged Shasta points excluded.",
+    "exclusions": {
+      "sourceQuestionedShastaPoint": 360,
+      "outsideAdoptedMap": 495,
+      "invalidAddress": 3,
+      "deduplicated": 103,
+      "conflictingDuplicate": 63
+    },
+    "shastaVerificationFlags": {
+      "Question": 360,
+      "Yes": 677,
+      "Reviewed": 7
+    },
+    "byDistrict": {
+      "3": 2781,
+      "4": 2505,
+      "5": 3032,
+      "7": 3306,
+      "2": 3137,
+      "6": 3355,
+      "1": 3698
+    },
+    "byCounty": {
+      "Siskiyou": 21619,
+      "Shasta": 195
+    },
+    "sha256": "7b10c805c40691bcd279da9e51bf598856be2789e4c06bb1428674016f9823ae",
+    "samples": [
+      {
+        "label": "100 6Th Street",
+        "city": "Unincorporated Siskiyou County",
+        "zip": "96025",
+        "lon": -122.2697258,
+        "lat": 41.2023142,
+        "district": "1",
+        "id": "155d755c65636e0eae33"
+      },
+      {
+        "label": "1 North Old Stage Road",
+        "city": "Unincorporated Siskiyou County",
+        "zip": "96067",
+        "lon": -122.3290727,
+        "lat": 41.3088384,
+        "district": "2",
+        "id": "23a97301706bd29de1e1"
+      },
+      {
+        "label": "1 Alamo Avenue",
+        "city": "Unincorporated Siskiyou County",
+        "zip": "96094",
+        "lon": -122.3818672,
+        "lat": 41.4319812,
+        "district": "3",
+        "id": "9e987fb0944fc1ab3757"
+      },
+      {
+        "label": "1 Childs Way",
+        "city": "Yreka",
+        "zip": "96097",
+        "lon": -122.6437218,
+        "lat": 41.7268141,
+        "district": "4",
+        "id": "90e92936970cb4687afc"
+      },
+      {
+        "label": "1 Honker Court",
+        "city": "Tulelake",
+        "zip": "96134",
+        "lon": -121.4758384,
+        "lat": 41.9478105,
+        "district": "5",
+        "id": "167429e183a17a0ab122"
+      },
+      {
+        "label": "10 Industrial Parkway",
+        "city": "Etna",
+        "zip": "96027",
+        "lon": -122.890141,
+        "lat": 41.4624431,
+        "district": "6",
+        "id": "98c2b35207fd1fa006f4"
+      },
+      {
+        "label": "1 Indian Creek Road",
+        "city": "Unincorporated Siskiyou County",
+        "zip": "96039",
+        "lon": -123.3786005,
+        "lat": 41.7915602,
+        "district": "7",
+        "id": "47cfa6e2a0faa9ec3afb"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "38916 State Highway 96",
+        "city": "Unincorporated Siskiyou County",
+        "zip": "96086",
+        "lon": -123.1030794,
+        "lat": 41.8074507,
+        "district": "7",
+        "id": "edd3f2b022e2d7ec6311"
+      },
+      {
+        "label": "30856 Crag View Dr",
+        "city": "Dunsmuir",
+        "zip": "96025",
+        "lon": -122.2892832,
+        "lat": 41.1828226,
+        "district": "1",
+        "id": "0ff44d1e4d616cd2c012"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
+    "agencyLinkedWebmap": "https://redistrictingpartners.com/wp-content/uploads/2022/02/Siskiyou-CCD-Draft-Plan-B3.html",
+    "byDistrict": [
+      {
+        "district": "1",
+        "valid": true,
+        "webValid": false,
+        "iou": 0.9999999999999597,
+        "hausdorffM": 8.383721963612692e-09
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999997169,
+        "hausdorffM": 7.76832429338095e-09
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999998295,
+        "hausdorffM": 7.452626679054774e-09
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999990214,
+        "hausdorffM": 5.833848114296239e-09
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "webValid": true,
+        "iou": 1.0,
+        "hausdorffM": 8.383721963612692e-09
+      },
+      {
+        "district": "6",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999999521,
+        "hausdorffM": 8.373258514048172e-09
+      },
+      {
+        "district": "7",
+        "valid": true,
+        "webValid": true,
+        "iou": 0.9999999999999636,
+        "hausdorffM": 8.385136306923398e-09
+      }
+    ],
+    "overlaps": [],
+    "outsideHomeCountyKm2": 479.2946815556268,
+    "sourceBlankFeatures": 1,
+    "countyComparison": "siskiyou-county",
+    "readyForLookup": true,
+    "sourceRecords": 8,
+    "assignedRecords": 7,
+    "excludedUnassignedRecord": {
+      "valid": true,
+      "districtCount": 7,
+      "overlaps": [],
+      "blankSourceFeatures": 1,
+      "blankSourcePopulation": 0,
+      "blankSourceAreaM2": 3.578208018936756,
+      "blankSourceAddressPoints": 0
+    }
+  },
+  "assets": [
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/siskiyou-joint-community-college-district.webp",
+      "source": "https://www.siskiyous.edu/images/logos/COS_logo2.png",
+      "sourceSize": [
+        147,
+        125
+      ]
+    },
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "ray-kellar",
+      "path": "/portraits/siskiyou-joint-community-college-district/ray-kellar.webp",
+      "source": "https://www.siskiyous.edu/board/images/raykellar100x140.jpg",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "debbie-derby",
+      "path": "/portraits/siskiyou-joint-community-college-district/debbie-derby.webp",
+      "source": "https://www.siskiyous.edu/board/images/debieederby100x140.jpg",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "christal-duncan",
+      "path": "/portraits/siskiyou-joint-community-college-district/christal-duncan.webp",
+      "source": "https://www.siskiyous.edu/board/images/christalduncan100x140.jpg",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "kathy-koon",
+      "path": "/portraits/siskiyou-joint-community-college-district/kathy-koon.webp",
+      "source": "https://www.siskiyous.edu/board/images/kathykoon100x140.jpg",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "gregory-hanna",
+      "path": "/portraits/siskiyou-joint-community-college-district/gregory-hanna.webp",
+      "source": "https://www.siskiyous.edu/board/images/greghanna100x140.jpg",
+      "sourceSize": [
+        100,
+        140
+      ]
+    },
+    {
+      "agency": "siskiyou-joint-community-college-district",
+      "id": "erica-mitchell",
+      "path": "/portraits/siskiyou-joint-community-college-district/erica-mitchell.webp",
+      "source": "https://www.siskiyous.edu/board/images/ericamitchell100x140.jpg",
+      "sourceSize": [
+        100,
+        140
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm annual Board President and Vice President assignments and obtain agency approval before public launch. Officer titles are not projected into the incoming roster.",
+    "Obtain Dennis Roberts portrait and official board email; labeled Photo needed avatar supplied. Six continuing portraits are low resolution; request larger agency-approved originals. Biographies can be supplied through the editor.",
+    "Full adopted RP Plan B3 footprint retained, including Shasta County territory. Two public address sources are used; source-questioned Shasta points and conflicting duplicates are excluded."
+  ],
+  "portraitCredit": "Six continuing trustee portraits and college logo from the official College of the Siskiyous board page. Original 100 x 140 portraits are low resolution; request larger originals. Incoming Dennis Roberts uses a labeled Photo needed avatar."
+}

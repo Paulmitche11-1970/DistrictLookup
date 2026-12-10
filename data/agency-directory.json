@@ -1887,5 +1887,16 @@
     "logo": "/branding/agencies/dinuba.webp",
     "logoSource": "https://www.dinuba.org/images/logo.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "siskiyou-joint-community-college-district",
+    "name": "Siskiyou Joint Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.siskiyous.edu/",
+    "logo": "/branding/agencies/siskiyou-joint-community-college-district.webp",
+    "logoSource": "https://www.siskiyous.edu/images/logos/COS_logo2.png",
+    "logoNote": "Official agency logo"
   }
 ]

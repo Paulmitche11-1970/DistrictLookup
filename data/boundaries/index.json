@@ -1979,7 +1979,7 @@
       "mapAvailable": true,
       "source": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
       "shapefile": "Final Plan from Plan B3.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Seven assigned native RP Final Plan B3 areas exactly match the map currently linked by the college. College confirms adoption for the 2022 election cycle. Valid nonoverlapping geometry preserved with full Shasta County portion (approximately 479.295 square kilometers outside Siskiyou County). One unassigned sliver record has zero source population and zero source address points; excluded without altering seven adopted polygons.",
       "districts": [
         "1",
         "2",
@@ -1993,10 +1993,12 @@
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Confirm annual Board President and Vice President assignments and obtain agency approval before public launch. Officer titles are not projected into the incoming roster.",
+        "Obtain Dennis Roberts portrait and official board email; labeled Photo needed avatar supplied. Six continuing portraits are low resolution; request larger agency-approved originals. Biographies can be supplied through the editor.",
+        "Full adopted RP Plan B3 footprint retained, including Shasta County territory. Two public address sources are used; source-questioned Shasta points and conflicting duplicates are excluded."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -123.719174,
@@ -2015,7 +2017,8 @@
       },
       "overlaps": [],
       "mapSha256": "fc1eb2e0c8ddc8b5372f230eb288f2be52a65b7f8756da55f2dcfe4773f66382",
-      "compressedBytes": 209246
+      "compressedBytes": 209246,
+      "previousSource": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp"
     },
     {
       "id": "sonoma-county-junior-college-district-santa-rosa",

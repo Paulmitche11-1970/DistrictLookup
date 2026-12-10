@@ -1,0 +1,30 @@
+{
+  "slug": "siskiyou-joint-community-college-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 6,
+  "missingPortraits": [
+    "Dennis Roberts"
+  ],
+  "addressCount": 21814,
+  "pending": [
+    "Confirm annual Board President and Vice President assignments and obtain agency approval before public launch. Officer titles are not projected into the incoming roster.",
+    "Obtain Dennis Roberts portrait and official board email; labeled Photo needed avatar supplied. Six continuing portraits are low resolution; request larger agency-approved originals. Biographies can be supplied through the editor.",
+    "Full adopted RP Plan B3 footprint retained, including Shasta County territory. Two public address sources are used; source-questioned Shasta points and conflicting duplicates are excluded."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

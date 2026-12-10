@@ -6247,18 +6247,20 @@
         "6",
         "7"
       ],
-      "checkedAt": "2026-12-09",
-      "stage": "Confirmed boundaries — roster/address preparation",
+      "checkedAt": "2026-12-10",
+      "stage": "preview-ready",
       "currentAdoptionVerified": true,
-      "readyForClientPreview": false,
+      "readyForClientPreview": true,
       "issues": "December 9: all seven assigned RP Final Plan B3 trustee areas exactly match the map linked by the college. Valid, nonoverlapping RP geometry retains approximately 479.295 square kilometres outside Siskiyou County in Shasta County; do not clip to the home county. Certified Area 3 winner Dennis Roberts replaces Carol Cupp; verify uncontested Areas 1/2/4/7 and any short-term Area 4 appointment before sending.",
       "nextSteps": [
-        "Verify incoming unopposed appointments and Area 4 term.",
-        "Prepare public addresses across both Siskiyou and Shasta counties.",
-        "Assemble portraits, biographies and layout/editor checks."
+        "Confirm annual Board President and Vice President assignments and obtain agency approval before public launch. Officer titles are not projected into the incoming roster.",
+        "Obtain Dennis Roberts portrait and official board email; labeled Photo needed avatar supplied. Six continuing portraits are low resolution; request larger agency-approved originals. Biographies can be supplied through the editor.",
+        "Full adopted RP Plan B3 footprint retained, including Shasta County territory. Two public address sources are used; source-questioned Shasta points and conflicting duplicates are excluded."
       ],
       "warnings": [
-        "December 9: all seven assigned RP Final Plan B3 trustee areas exactly match the map linked by the college. Valid, nonoverlapping RP geometry retains approximately 479.295 square kilometres outside Siskiyou County in Shasta County; do not clip to the home county. Certified Area 3 winner Dennis Roberts replaces Carol Cupp; verify uncontested Areas 1/2/4/7 and any short-term Area 4 appointment before sending."
+        "Confirm annual Board President and Vice President assignments and obtain agency approval before public launch. Officer titles are not projected into the incoming roster.",
+        "Obtain Dennis Roberts portrait and official board email; labeled Photo needed avatar supplied. Six continuing portraits are low resolution; request larger agency-approved originals. Biographies can be supplied through the editor.",
+        "Full adopted RP Plan B3 footprint retained, including Shasta County territory. Two public address sources are used; source-questioned Shasta points and conflicting duplicates are excluded."
       ],
       "boundaryReview": {
         "source": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
@@ -6319,7 +6321,12 @@
         "sourceBlankFeatures": 1,
         "countyComparison": "siskiyou-county",
         "readyForLookup": false
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/siskiyou-joint-community-college-district",
+      "selectedBoundarySource": "Siskiyou CCD/Final Plan/Final Plan from Plan B3.shp",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "mt-san-jacinto-community-college-district",
