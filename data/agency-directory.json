@@ -1557,5 +1557,16 @@
     "logo": "/branding/agencies/clay-joint-elementary-school-district.webp",
     "logoSource": "https://www.clayschool.k12.ca.us/District/1349-Untitled.html",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "riverdale-joint-unified-school-district",
+    "name": "Riverdale Joint Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.rjusd.org/",
+    "logo": "/branding/agencies/riverdale-joint-unified-school-district.webp",
+    "logoSource": "Official district LCAP hosted by Fresno County Superintendent of Schools, page 4",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -155,6 +155,7 @@ const prefixes: Record<string, string> = {
   'capistrano-unified-school-district': 'CAPOUSD',
   'san-bernardino-county': 'SBCOUNTY',
   'clay-joint-elementary-school-district': 'CLAY',
+  'riverdale-joint-unified-school-district': 'RIVERDALE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

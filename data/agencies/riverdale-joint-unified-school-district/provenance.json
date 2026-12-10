@@ -1,0 +1,403 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.rjusd.org/board-of-trustees/board-info",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Target January 2027: Robert Alfred Martin (1), Tiffany Cantieri (2), Connor McKean (3) and Michelle Schultz (5) are sole qualified 2026 candidates for terms through 2030. Daniel Conway (4), John Mendes (6), Anita Cuevas (7) continue through 2028. Tiffany replaces outgoing Charles Cox. Neutral Trustee titles pending reorganization; candidacy is not a claim of completed oath.",
+  "profileSources": [
+    {
+      "name": "Robert Alfred Martin",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    },
+    {
+      "name": "Tiffany Cantieri",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    },
+    {
+      "name": "Connor McKean",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    },
+    {
+      "name": "Daniel Conway",
+      "url": "https://www.rjusd.org/board-of-trustees/board-info"
+    },
+    {
+      "name": "Michelle Schultz",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    },
+    {
+      "name": "John Mendes",
+      "url": "https://www.rjusd.org/board-of-trustees/board-info"
+    },
+    {
+      "name": "Anita Cuevas",
+      "url": "https://www.rjusd.org/board-of-trustees/board-info"
+    }
+  ],
+  "contactSource": "https://www.rjusd.org/departments/office-of-the-superintendent",
+  "supplementalRosterSources": [
+    "https://www.rjusd.org/board-of-trustees/board-info",
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+  ],
+  "electionSource": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+  "selectedBoundarySource": "Riverdale Unified School District/FINAL PLAN FOLDER RIVERDALE JUSD/Final Plan Shapefile/Riverdale Final Plan Shapefile.shp",
+  "agencyComparisonSource": "Riverdale Unified School District/FINAL PLAN FOLDER RIVERDALE JUSD/Resolution Adopting Revised Trustee Areas & Maps.pdf",
+  "boundaryPage": "https://www.rjusd.org/board-of-trustees/postings",
+  "boundaryReview": "RP final seven-area plan retained unchanged. Signed board resolution adopted February 28, 2022, by 4 ayes / 2 noes / 1 absent; exhibit Map A v3 visually agrees with selected map, including Kings County extensions. County election copy is clipped to Fresno; accepted Fresno addresses agree with both maps. Kings address points checked against full adopted map and CDE footprint. CDE exterior differences are recorded, not silently clipped or labeled CA Official.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "Fresno public parcel situs + Kings County public address points",
+    "sources": [
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+      "https://services3.arcgis.com/24gLq1DBBzDfd0cZ/arcgis/rest/services/Address_Kings_County_view/FeatureServer/4"
+    ],
+    "sourceCount": 21488,
+    "sourceCounts": {
+      "fresno-parcels": 7821,
+      "kings-addresses": 13667
+    },
+    "acceptedCount": 2204,
+    "byDistrict": {
+      "5": 286,
+      "7": 293,
+      "1": 306,
+      "6": 309,
+      "4": 364,
+      "3": 384,
+      "2": 262
+    },
+    "byCounty": {
+      "Fresno": 2154,
+      "Kings": 50
+    },
+    "byCity": {
+      "Riverdale": 1848,
+      "Laton": 61,
+      "Five Points": 184,
+      "Huron": 13,
+      "Fresno": 1,
+      "Helm": 2,
+      "Caruthers": 39,
+      "Coalinga": 54,
+      "Cantua Creek": 2
+    },
+    "exclusions": {
+      "outsideMap": 7140,
+      "inactive": 12077,
+      "parcelSpansBoundary": 48,
+      "countyMapDisagreement": 7,
+      "invalidAddress": 9,
+      "outsideCdeFootprint": 1,
+      "deduplicated": 0,
+      "conflictingDuplicate": 2
+    },
+    "samples": [
+      {
+        "id": "fresno-29201",
+        "label": "1036 W Mount Whitney Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.81788798,
+        "lat": 36.43372521,
+        "district": "1",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-27785",
+        "label": "20914 Malsbary St 101",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.86109941,
+        "lat": 36.43162779,
+        "district": "2",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-28127",
+        "label": "20145 S Marks Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.85354792,
+        "lat": 36.44176751,
+        "district": "3",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-29204",
+        "label": "1662 W Mount Whitney Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.82984559,
+        "lat": 36.43616162,
+        "district": "4",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-22999",
+        "label": "10015 W Kamm Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.98062209,
+        "lat": 36.52481706,
+        "district": "5",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-26628",
+        "label": "10635 W Mount Whitney Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.99046545,
+        "lat": 36.42899619,
+        "district": "6",
+        "county": "Fresno"
+      },
+      {
+        "id": "fresno-26784",
+        "label": "10030 W Mount Whitney Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.97823004,
+        "lat": 36.43169645,
+        "district": "7",
+        "county": "Fresno"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "id": "kings-30901",
+        "label": "20256 Everett Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.82002070571778,
+        "lat": 36.39512461029763,
+        "district": "1",
+        "county": "Kings"
+      },
+      {
+        "id": "kings-50522",
+        "label": "22051 Everett Ave",
+        "city": "Riverdale",
+        "zip": "93656",
+        "lon": -119.85221548939121,
+        "lat": 36.394344433198306,
+        "district": "6",
+        "county": "Kings"
+      }
+    ],
+    "sha256": "4cb683f032f6ab7d803f81a5dedce71832fa2410cd92549bfeb285cc0d59faab",
+    "method": "Full adopted RP trustee areas, including Kings County. All accepted addresses lie within adopted plan and CDE service footprint. Fresno points also agree with county election map; edge disagreements and cross-area parcels withheld. Kings public address points use full adopted plan. No owners or mailing addresses downloaded."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-27022",
+      "label": "6944 W Harlan Ave",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.92262183,
+      "lat": 36.44562101,
+      "district": "5",
+      "county": "Fresno",
+      "countyDistrict": "6"
+    },
+    {
+      "id": "fresno-28173",
+      "label": "20528 Malsbary St",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.86135566,
+      "lat": 36.43648102,
+      "district": "3",
+      "county": "Fresno",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-28182",
+      "label": "20527 Valley Oak Ln",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.86099752,
+      "lat": 36.43645188,
+      "district": "3",
+      "county": "Fresno",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-27782",
+      "label": "20891 S Valentine Ave",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.86003095,
+      "lat": 36.43196862,
+      "district": "4",
+      "county": "Fresno",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-28927",
+      "label": "21409 S Kincaid Ave",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.84856817,
+      "lat": 36.42475257,
+      "district": "1",
+      "county": "Fresno",
+      "countyDistrict": "2"
+    },
+    {
+      "id": "fresno-28195",
+      "label": "20528 Valley Oak Ln",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.86041094,
+      "lat": 36.43643299,
+      "district": "3",
+      "county": "Fresno",
+      "countyDistrict": "4"
+    },
+    {
+      "id": "fresno-28922",
+      "label": "21408 S Monte Ave",
+      "city": "Riverdale",
+      "zip": "93656",
+      "lon": -119.84901142,
+      "lat": 36.4247589,
+      "district": "1",
+      "county": "Fresno",
+      "countyDistrict": "2"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedMapSha256": "dc15f7ca57502d66f99d31480c79608e38ae579aff899445a626abe2ae73a097",
+    "adoptedDate": "2022-02-28",
+    "signedResolution": "Riverdale Unified School District/FINAL PLAN FOLDER RIVERDALE JUSD/Resolution Adopting Revised Trustee Areas & Maps.pdf",
+    "exhibitAVerification": "Visual comparison of numbered Map A v3 exhibit to RP final shapefile; no claim of pixel-level digitization.",
+    "countyComparison": [
+      {
+        "district": "1",
+        "iou": 0.6749130079776308,
+        "symmetricDifferenceM2": 7281898.896715287,
+        "maxSeparationM": 2375.340658452771,
+        "rpAreaM2": 22264309.78531588,
+        "countyAreaM2": 15253485.402401635
+      },
+      {
+        "district": "2",
+        "iou": 0.968336953213482,
+        "symmetricDifferenceM2": 150042.19683070944,
+        "maxSeparationM": 159.57570089562535,
+        "rpAreaM2": 4709518.9964971775,
+        "countyAreaM2": 4617871.464517161
+      },
+      {
+        "district": "3",
+        "iou": 0.9772838490218422,
+        "symmetricDifferenceM2": 80741.57214280026,
+        "maxSeparationM": 1952.7479691612361,
+        "rpAreaM2": 3545459.0149205127,
+        "countyAreaM2": 3482536.4714671196
+      },
+      {
+        "district": "4",
+        "iou": 0.9922255547810974,
+        "symmetricDifferenceM2": 322595.40605820576,
+        "maxSeparationM": 43.289206781825364,
+        "rpAreaM2": 41381482.15994214,
+        "countyAreaM2": 41284585.155234136
+      },
+      {
+        "district": "5",
+        "iou": 0.993625291006777,
+        "symmetricDifferenceM2": 878135.3425969281,
+        "maxSeparationM": 326.1189017222391,
+        "rpAreaM2": 137448990.54498667,
+        "countyAreaM2": 137178891.25937402
+      },
+      {
+        "district": "6",
+        "iou": 0.9047047907881495,
+        "symmetricDifferenceM2": 26420120.798961774,
+        "maxSeparationM": 5120.439839768714,
+        "rpAreaM2": 276826191.4603656,
+        "countyAreaM2": 251243698.6755849
+      },
+      {
+        "district": "7",
+        "iou": 0.997095881330554,
+        "symmetricDifferenceM2": 1247418.158006438,
+        "maxSeparationM": 1568.5571057135621,
+        "rpAreaM2": 428806999.7256249,
+        "countyAreaM2": 429013891.63872004
+      }
+    ],
+    "withinFresnoComparison": [
+      {
+        "district": "1",
+        "iouWithinFresno": 0.9876084207802392,
+        "differenceM2": 189685.75800330634
+      },
+      {
+        "district": "2",
+        "iouWithinFresno": 0.9734035478212234,
+        "differenceM2": 125377.03640195596
+      },
+      {
+        "district": "3",
+        "iouWithinFresno": 0.9772838490218434,
+        "differenceM2": 80741.57214279997
+      },
+      {
+        "district": "4",
+        "iouWithinFresno": 0.9924993867986166,
+        "differenceM2": 311147.0599527016
+      },
+      {
+        "district": "5",
+        "iouWithinFresno": 0.9936252910067748,
+        "differenceM2": 878135.3425969281
+      },
+      {
+        "district": "6",
+        "iouWithinFresno": 0.9975570954477221,
+        "differenceM2": 614241.786521558
+      },
+      {
+        "district": "7",
+        "iouWithinFresno": 0.9970958813305536,
+        "differenceM2": 1247418.158006438
+      }
+    ],
+    "cdeExterior": {
+      "overlapPercent": 96.99927,
+      "maxSeparationM": 6789,
+      "caOfficial": false
+    },
+    "review": "RP final seven-area plan retained unchanged. Signed board resolution adopted February 28, 2022, by 4 ayes / 2 noes / 1 absent; exhibit Map A v3 visually agrees with selected map, including Kings County extensions. County election copy is clipped to Fresno; accepted Fresno addresses agree with both maps. Kings address points checked against full adopted map and CDE footprint. CDE exterior differences are recorded, not silently clipped or labeled CA Official."
+  },
+  "assets": [
+    {
+      "agency": "riverdale-joint-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/riverdale-joint-unified-school-district.webp",
+      "url": "https://www.fcoe.org/sites/default/files/documents/riverdalejointunifiedschooldistrict2024-2025lcap.pdf",
+      "source": "Official district LCAP hosted by Fresno County Superintendent of Schools, page 4",
+      "sourceSize": [
+        144,
+        144
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; incoming roster prepared for January 2027 outreach.",
+    "Confirm seating and officer titles after the December 16 special organizational meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
+    "Obtain approved portraits and district-issued individual contact information for all seven trustees. Labeled grayscale avatars and published board-office contact are provided.",
+    "Seven public situs addresses disagree between adopted RP and county election copies; 48 parcels span area boundaries, one lies outside CDE footprint, and two duplicate records conflict. These records are withheld from search.",
+    "Retain the full adopted plan including Kings County. The selected map does not pass the strict CDE exterior alignment check (96.99927% overlap; maximum separation 6.789 km). No CA Official star is claimed. Agency should reconcile exterior differences before public launch.",
+    "Local search has 2,204 accepted public situs/address records, including 50 in Kings County; it does not guarantee every residence is indexed."
+  ],
+  "portraitCredit": "Official district logo extracted from its LCAP. All seven trustees use labeled grayscale placeholders pending approved portraits; no unauthenticated social-media portraits substituted."
+}

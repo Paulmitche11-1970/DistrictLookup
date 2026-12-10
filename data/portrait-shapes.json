@@ -598,5 +598,9 @@
   "clay-joint-elementary-school-district": {
     "ratio": 0.8,
     "imageCount": 2
+  },
+  "riverdale-joint-unified-school-district": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

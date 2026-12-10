@@ -1,0 +1,39 @@
+{
+  "slug": "riverdale-joint-unified-school-district",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Robert Alfred Martin",
+    "Tiffany Cantieri",
+    "Connor McKean",
+    "Daniel Conway",
+    "Michelle Schultz",
+    "John Mendes",
+    "Anita Cuevas"
+  ],
+  "addressCount": 2204,
+  "pending": [
+    "Agency approval before public launch; incoming roster prepared for January 2027 outreach.",
+    "Confirm seating and officer titles after the December 16 special organizational meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
+    "Obtain approved portraits and district-issued individual contact information for all seven trustees. Labeled grayscale avatars and published board-office contact are provided.",
+    "Seven public situs addresses disagree between adopted RP and county election copies; 48 parcels span area boundaries, one lies outside CDE footprint, and two duplicate records conflict. These records are withheld from search.",
+    "Retain the full adopted plan including Kings County. The selected map does not pass the strict CDE exterior alignment check (96.99927% overlap; maximum separation 6.789 km). No CA Official star is claimed. Agency should reconcile exterior differences before public launch.",
+    "Local search has 2,204 accepted public situs/address records, including 50 in Kings County; it does not guarantee every residence is indexed."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

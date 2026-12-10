@@ -504,7 +504,7 @@
       "mapAvailable": true,
       "source": "Riverdale Unified School District/FINAL PLAN FOLDER RIVERDALE JUSD/Final Plan Shapefile/Riverdale Final Plan Shapefile.shp",
       "shapefile": "Riverdale Final Plan Shapefile.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final seven-area plan retained unchanged. Signed board resolution adopted February 28, 2022, by 4 ayes / 2 noes / 1 absent; exhibit Map A v3 visually agrees with selected map, including Kings County extensions. County election copy is clipped to Fresno; accepted Fresno addresses agree with both maps. Kings address points checked against full adopted map and CDE footprint. CDE exterior differences are recorded, not silently clipped or labeled CA Official.",
       "districts": [
         "1",
         "2",
@@ -517,9 +517,16 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Agency approval before public launch; incoming roster prepared for January 2027 outreach.",
+        "Confirm seating and officer titles after the December 16 special organizational meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
+        "Obtain approved portraits and district-issued individual contact information for all seven trustees. Labeled grayscale avatars and published board-office contact are provided.",
+        "Seven public situs addresses disagree between adopted RP and county election copies; 48 parcels span area boundaries, one lies outside CDE footprint, and two duplicate records conflict. These records are withheld from search.",
+        "Retain the full adopted plan including Kings County. The selected map does not pass the strict CDE exterior alignment check (96.99927% overlap; maximum separation 6.789 km). No CA Official star is claimed. Agency should reconcile exterior differences before public launch.",
+        "Local search has 2,204 accepted public situs/address records, including 50 in Kings County; it does not guarantee every residence is indexed."
+      ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -120.393515,
@@ -559,7 +566,8 @@
         "currentMapSha256": "dc15f7ca57502d66f99d31480c79608e38ae579aff899445a626abe2ae73a097",
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "Riverdale Unified School District/FINAL PLAN FOLDER RIVERDALE JUSD/Final Plan Shapefile/Riverdale Final Plan Shapefile.shp"
     },
     {
       "id": "roseville-city-school-district",

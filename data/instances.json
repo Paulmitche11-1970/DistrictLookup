@@ -3379,5 +3379,28 @@
     "previewDirectory": "/design-previews/clay-joint-elementary-school-district",
     "districtCount": 3,
     "officialCount": 3
+  },
+  {
+    "id": "riverdale-joint-unified-school-district",
+    "name": "Riverdale Joint Unified School District",
+    "shortName": "Riverdale Joint Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/riverdale-joint-unified-school-district",
+    "bounds": [
+      -120.403515,
+      36.245447,
+      -119.751477,
+      36.556821
+    ],
+    "logo": "/branding/agencies/riverdale-joint-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1036 W Mount Whitney Ave",
+    "addressNote": "Search addresses within Riverdale Joint Unified boundaries.",
+    "previewDirectory": "/design-previews/riverdale-joint-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]
