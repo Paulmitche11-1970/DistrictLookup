@@ -2,7 +2,7 @@
   "checkedAt": "2026-12-07",
   "rosterSource": "https://www.lbcc.edu/board-trustees",
   "rosterTargetDate": "2027-01-01",
-  "rosterNote": "Incoming January 2027 roster. The district’s current board-info page records December 2030 terms for Uduak-Joe Ntuk (1) and Sunny Zia (3), who returned unopposed. Certified county results confirm Huy “Henry” Nguyen succeeds Virginia Baxter in Area 5 through 2030. Vivian Malauulu (2) and Ennette Morton (4) continue through 2028.",
+  "rosterNote": "OUTREACH HOLD: Verify Trustee Area 2 succession before sending the January 2027 preview. Vivian Malauulu won City Council District 7 and is listed for the December 15 city inauguration; LBCC held a November farewell for her. The college board-info page still lists her through 2028, which does not establish that she continues after the city inauguration. No replacement or effective vacancy date has been verified. Do not infer a successor or describe the existing roster as confirmed for January.",
   "profileSources": [
     {
       "name": "Uduak-Joe Ntuk",
@@ -193,6 +193,7 @@
     }
   ],
   "publicLaunchChecks": [
+    "OUTREACH HOLD: Verify Trustee Area 2 succession before sending the January 2027 preview. Vivian Malauulu won City Council District 7 and is listed for the December 15 city inauguration; LBCC held a November farewell for her. The college board-info page still lists her through 2028, which does not establish that she continues after the city inauguration. No replacement or effective vacancy date has been verified. Do not infer a successor or describe the existing roster as confirmed for January.",
     "Obtain agency approval of the layout, content and portraits before public launch.",
     "Confirm annual board officer titles after the December organizational meeting.",
     "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
@@ -343,5 +344,11 @@
       "id": "a1c8bb2d670f4257348b",
       "reason": "county election GIS disagreement"
     }
+  ],
+  "rosterFollowupSources": [
+    "https://www.longbeach.gov/mayor/2026-inauguration/",
+    "https://www.lbcc.edu/loop-employee",
+    "https://www.lbcc.edu/pod/lbccd-board-info",
+    "https://lbcc.community.highbond.com/Portal/MeetingInformation.aspx?Id=3072"
   ]
 }

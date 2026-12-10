@@ -143,6 +143,7 @@ const prefixes: Record<string, string> = {
   'fresno': 'FRESNO',
   'central-unified-school-district': 'CENTRALUSD',
   'glenn-county': 'GLENN',
+  'long-beach': 'LONGBEACH',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

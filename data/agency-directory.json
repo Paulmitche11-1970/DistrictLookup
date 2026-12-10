@@ -22,16 +22,16 @@
     "logoNote": "HTTPError"
   },
   {
-    "name": "Long Beach",
+    "name": "City of Long Beach",
     "type": "cities",
     "website": "https://www.longbeach.gov/",
     "state": "CA",
     "id": "long-beach",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "https://www.longbeach.gov/globalassets/common-content/home-page/lbtv-logo.png",
+    "status": "in-progress",
+    "logo": "/branding/agencies/long-beach.webp",
+    "logoSource": "https://www.longbeach.gov/officials/",
     "logoAlt": "lbtv logo",
-    "logoNote": "Downloaded candidate was not the agency brand; logo pending verification"
+    "logoNote": "Official agency logo"
   },
   {
     "name": "Berkeley",

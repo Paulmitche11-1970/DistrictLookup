@@ -1,0 +1,31 @@
+{
+  "slug": "long-beach",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2026-12-15",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 9,
+  "officialCount": 10,
+  "portraitCount": 10,
+  "missingPortraits": [],
+  "addressCount": 180055,
+  "pending": [
+    "Agency approval before public launch. This preview is prepared for the incoming council sworn in December 15, 2026.",
+    "Confirm any new vice mayor and annual committee assignments after council reorganization; district members use Councilmember until then.",
+    "Vivian Malauulu uses her official college portrait while awaiting a City Council portrait. Tunua Thrash-Ntuk and Joni Ricks-Oddie use smaller city directory portraits; request larger originals for Presentation layout.",
+    "The archived RP Proposed Final Map 2 is not the adopted current city map. Use the current city GIS corroborated against the city’s adopted-map PDF. Preserve Signal Hill and county exclusions.",
+    "Confirm any incoming District 7 staff changes. The published district-office inbox and phone are retained.",
+    "180,055 county address points agree across current city GIS and the adopted-map GeoPDF. Forty-one non-Long Beach postal labels, ambiguous duplicates and invalid house numbers are withheld. Confirm coverage for excluded or newly added properties before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

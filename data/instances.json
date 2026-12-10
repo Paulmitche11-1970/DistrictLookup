@@ -3103,5 +3103,28 @@
     "previewDirectory": "/design-previews/glenn-county",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "long-beach",
+    "name": "City of Long Beach",
+    "shortName": "Long Beach",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/long-beach",
+    "bounds": [
+      -118.258927858804,
+      33.7229027796889,
+      -118.053262203915,
+      33.8955471641958
+    ],
+    "logo": "/branding/agencies/long-beach.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Bay St",
+    "addressNote": "Search addresses within Long Beach boundaries.",
+    "previewDirectory": "/design-previews/long-beach",
+    "districtCount": 9,
+    "officialCount": 10
   }
 ]

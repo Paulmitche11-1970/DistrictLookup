@@ -1,0 +1,553 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.longbeach.gov/officials/",
+  "rosterTargetDate": "2026-12-15",
+  "rosterNote": "Official June 2, 2026 cumulative report (resolution RES-26-0116) identifies all six city mayor/council winners as elected outright. The official inauguration page lists Mayor Richardson, Zendejas (1), Duggan (3), Kerr (5), Malauulu (7) and Ricks-Oddie (9). Allen (2), Supernaw (4), Saro (6) and Thrash-Ntuk (8) continue to December 2028. Incoming terms end December 2030. This is the city roster, not the community college board.",
+  "profileSources": [
+    {
+      "name": "Mary Zendejas",
+      "url": "https://www.longbeach.gov/district1/about-us/"
+    },
+    {
+      "name": "Cindy Allen",
+      "url": "https://www.longbeach.gov/district2/"
+    },
+    {
+      "name": "Kristina Duggan",
+      "url": "https://www.longbeach.gov/district3/"
+    },
+    {
+      "name": "Daryl Supernaw",
+      "url": "https://www.longbeach.gov/district4/"
+    },
+    {
+      "name": "Megan Kerr",
+      "url": "https://www.longbeach.gov/district5/"
+    },
+    {
+      "name": "Dr. Suely Saro",
+      "url": "https://www.longbeach.gov/district6/about-us/"
+    },
+    {
+      "name": "Dr. Vivian Malauulu",
+      "url": "https://www.lbcc.edu/profile/dr-vivian-malauulu"
+    },
+    {
+      "name": "Tunua Thrash-Ntuk",
+      "url": "https://www.longbeach.gov/district8/"
+    },
+    {
+      "name": "Dr. Joni Ricks-Oddie",
+      "url": "https://www.longbeach.gov/district9/about-us/"
+    },
+    {
+      "name": "Rex Richardson",
+      "url": "https://www.longbeach.gov/mayor/about/"
+    }
+  ],
+  "contactSource": "https://www.longbeach.gov/officials/",
+  "supplementalRosterSources": [
+    "https://www.longbeach.gov/mayor/2026-inauguration/",
+    "https://www.longbeach.gov/mayor/about/",
+    "https://www.longbeach.gov/district2/",
+    "https://www.longbeach.gov/district4/",
+    "https://www.longbeach.gov/district6/",
+    "https://www.longbeach.gov/district8/"
+  ],
+  "electionSource": "https://www.longbeach.gov/globalassets/city-clerk/media-library/documents/elections/results/2026/2026-june-6---primary-nominating-election---cumulative-report",
+  "selectedBoundarySource": "https://services6.arcgis.com/yCArG7wGXGyWLqav/ArcGIS/rest/services/City_of_Long_Beach_Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://www.longbeach.gov/globalassets/ti/media-library/documents/resources/map-catalog/council_small_8.5x11l_photos",
+  "boundaryPage": "https://www.longbeach.gov/ti/gis-maps---data/",
+  "boundaryReview": "Current city-published COUNCIL_NUMBER 1–9 geometry is valid and non-overlapping, corroborated with the city’s 12/2024 GeoPDF identifying adoption November 18, 2021 (R.C.02-2021). Most edge differences are 2.5–2.9 m from GeoPDF rendering; District 1 has a localized 74.9 m discrepancy requiring address exclusion checks. The archived RP Proposed Final Map 2 A–I is materially different (some districts only 33–72% overlap), so it is preserved as prior-source evidence and not used. See the source comparison and address audit for quantified checks. All 180,055 accepted county address points agree across the city GIS and GeoPDF; no retained address is affected by the localized District 1 geometry difference.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 253936,
+    "acceptedCount": 180055,
+    "byDistrict": {
+      "3": 26247,
+      "1": 22595,
+      "2": 26650,
+      "5": 22723,
+      "8": 14545,
+      "9": 13952,
+      "6": 17587,
+      "7": 15990,
+      "4": 19766
+    },
+    "exclusions": {
+      "outsideCity": 70734,
+      "invalidLabelOrAnomalousNumber": 2586,
+      "cityNameNeedsVerification": 41,
+      "deduplicated": 313,
+      "conflictingDuplicates": 207
+    },
+    "samples": [
+      {
+        "label": "1 Bay St",
+        "city": "Long Beach",
+        "zip": "90802",
+        "lon": -118.1933886,
+        "lat": 33.7652983,
+        "district": "1",
+        "source": "la",
+        "id": "f67e40bef355ebb9bef9"
+      },
+      {
+        "label": "1 Bonito Ave",
+        "city": "Long Beach",
+        "zip": "90802",
+        "lon": -118.1811216,
+        "lat": 33.7664074,
+        "district": "2",
+        "source": "la",
+        "id": "cb98e9abfd07f84c5f65"
+      },
+      {
+        "label": "1 62Nd Pl",
+        "city": "Long Beach",
+        "zip": "90803",
+        "lon": -118.1232569,
+        "lat": 33.7482898,
+        "district": "3",
+        "source": "la",
+        "id": "abd12dda7ebf93b6235d"
+      },
+      {
+        "label": "1000 El Mirador Ave",
+        "city": "Long Beach",
+        "zip": "90815",
+        "lon": -118.1258853,
+        "lat": 33.7787307,
+        "district": "4",
+        "source": "la",
+        "id": "505f612366675c5d6039"
+      },
+      {
+        "label": "10 W 47Th St",
+        "city": "Long Beach",
+        "zip": "90805",
+        "lon": -118.193139,
+        "lat": 33.842862,
+        "district": "5",
+        "source": "la",
+        "id": "85c0d3031d83d4fda086"
+      },
+      {
+        "label": "100 E Eagle St",
+        "city": "Long Beach",
+        "zip": "90806",
+        "lon": -118.1923589,
+        "lat": 33.7996394,
+        "district": "6",
+        "source": "la",
+        "id": "d6f9e75d60f6782b2778"
+      },
+      {
+        "label": "100 Henry Ford Ave",
+        "city": "Long Beach",
+        "zip": "90802",
+        "lon": -118.2406153,
+        "lat": 33.7604127,
+        "district": "7",
+        "source": "la",
+        "id": "23cf45ae608408cc7c04"
+      },
+      {
+        "label": "10 W Adams St",
+        "city": "Long Beach",
+        "zip": "90805",
+        "lon": -118.2018254,
+        "lat": 33.8696883,
+        "district": "8",
+        "source": "la",
+        "id": "58cc8752821cc1ad2708"
+      },
+      {
+        "label": "100 E 59Th St",
+        "city": "Long Beach",
+        "zip": "90805",
+        "lon": -118.1943575,
+        "lat": 33.8627334,
+        "district": "9",
+        "source": "la",
+        "id": "5e00bd21a626ead24f74"
+      }
+    ],
+    "sha256": "2d38da2dd99b6718f083f0417558a651d670e78f693ce462deee45d2091e1b6e",
+    "sourceCoverage": {
+      "cityBoundingBox": [
+        -118.248927858804,
+        33.7329027796889,
+        -118.063262203915,
+        33.8855471641958
+      ],
+      "currentCountyPointCount": 253936,
+      "cachedCountyPointCount": 292803,
+      "additionalDownloaded": 253936
+    },
+    "method": "Fresh public LA County CAMS street-address points for the full city bounding box, not clipped to a college boundary. Points must be inside exactly one city council district and the matching district on the adopted-map GeoPDF. Signal Hill and county exclusions remain outside. Conflicting map assignments, ambiguous duplicate locations, anomalous house numbers and non-Long Beach postal labels are withheld for verification. No voter or owner records. This does not guarantee every new or unaddressed property is covered."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "currentCityPdf": {
+      "controlResidualFeet": 0.5784309096634388,
+      "districts": [
+        {
+          "district": "1",
+          "valid": true,
+          "iouPercent": 99.73250426214025,
+          "edgeMeters": 74.901317859686,
+          "differenceM2": 34681.26654201994
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iouPercent": 99.81607927666894,
+          "edgeMeters": 2.7198580883128547,
+          "differenceM2": 10637.553051757312
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iouPercent": 99.90929188818,
+          "edgeMeters": 2.7198580883128547,
+          "differenceM2": 15493.185193118936
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iouPercent": 99.89597239561553,
+          "edgeMeters": 2.8550664394354572,
+          "differenceM2": 26353.49248984601
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iouPercent": 99.86221570283796,
+          "edgeMeters": 2.6371914803950003,
+          "differenceM2": 36589.3933892098
+        },
+        {
+          "district": "6",
+          "valid": true,
+          "iouPercent": 99.82682251396349,
+          "edgeMeters": 2.5293803177298524,
+          "differenceM2": 11494.642857656236
+        },
+        {
+          "district": "7",
+          "valid": true,
+          "iouPercent": 99.86962613977157,
+          "edgeMeters": 2.6357678172440653,
+          "differenceM2": 26728.41861120911
+        },
+        {
+          "district": "8",
+          "valid": true,
+          "iouPercent": 99.82122683577097,
+          "edgeMeters": 2.7899795457819816,
+          "differenceM2": 20159.977537933202
+        },
+        {
+          "district": "9",
+          "valid": true,
+          "iouPercent": 99.87363290329765,
+          "edgeMeters": 2.523526665480307,
+          "differenceM2": 14304.864054806058
+        }
+      ]
+    },
+    "archivedRpDraft": [
+      {
+        "rpDistrict": "A",
+        "match": {
+          "properties": {
+            "OBJECTID": 4,
+            "COUNCIL_NUMBER": 1,
+            "POPULATION": 52781,
+            "REPRESENTATIVE": "MARY ZENDEJAS",
+            "PHONE_NUMBER": "570-6919",
+            "GlobalID": "f5d200e9-7431-4197-a30b-cc4d483b920d",
+            "Shape__Area": 18796810.559635162,
+            "Shape__Length": 41162.54303087598
+          },
+          "iou": 0.9105008413475765,
+          "edgeMeters": 1161.8316431909109
+        }
+      },
+      {
+        "rpDistrict": "B",
+        "match": {
+          "properties": {
+            "OBJECTID": 9,
+            "COUNCIL_NUMBER": 2,
+            "POPULATION": 53670,
+            "REPRESENTATIVE": "CINDY ALLEN",
+            "PHONE_NUMBER": "570-2222",
+            "GlobalID": "6b4f5eb6-d7c8-4c5a-8850-7fac65c93781",
+            "Shape__Area": 8386238.0703125,
+            "Shape__Length": 15362.158334734972
+          },
+          "iou": 0.3347289363512276,
+          "edgeMeters": 4333.597155033759
+        }
+      },
+      {
+        "rpDistrict": "C",
+        "match": {
+          "properties": {
+            "OBJECTID": 7,
+            "COUNCIL_NUMBER": 3,
+            "POPULATION": 50157,
+            "REPRESENTATIVE": "KRISTINA DUGGAN",
+            "PHONE_NUMBER": "570-6300",
+            "GlobalID": "7f1c59a4-f1a9-431d-b06e-2ee1ec675fed",
+            "Shape__Area": 24781267.065864563,
+            "Shape__Length": 23110.184379888666
+          },
+          "iou": 0.6220328631215581,
+          "edgeMeters": 3526.005991827799
+        }
+      },
+      {
+        "rpDistrict": "D",
+        "match": {
+          "properties": {
+            "OBJECTID": 2,
+            "COUNCIL_NUMBER": 4,
+            "POPULATION": 51146,
+            "REPRESENTATIVE": "DARYL SUPERNAW",
+            "PHONE_NUMBER": "570-6918",
+            "GlobalID": "a49f9797-43b2-4d11-9d8e-f72bece83efc",
+            "Shape__Area": 36780039.82421875,
+            "Shape__Length": 36139.16314214128
+          },
+          "iou": 0.9977711543944434,
+          "edgeMeters": 15.729878588188443
+        }
+      },
+      {
+        "rpDistrict": "E",
+        "match": {
+          "properties": {
+            "OBJECTID": 3,
+            "COUNCIL_NUMBER": 5,
+            "POPULATION": 54627,
+            "REPRESENTATIVE": "MEGAN KERR",
+            "PHONE_NUMBER": "570-5555",
+            "GlobalID": "17badbd1-2249-4e06-8c15-946d2ff601e2",
+            "Shape__Area": 38573517.15625,
+            "Shape__Length": 52227.71359248865
+          },
+          "iou": 0.8535798100254993,
+          "edgeMeters": 1444.7204673222213
+        }
+      },
+      {
+        "rpDistrict": "F",
+        "match": {
+          "properties": {
+            "OBJECTID": 1,
+            "COUNCIL_NUMBER": 6,
+            "POPULATION": 53796,
+            "REPRESENTATIVE": "SUELY SARO",
+            "PHONE_NUMBER": "570-6816",
+            "GlobalID": "ddc7fb62-5047-490e-baab-78041aaafab8",
+            "Shape__Area": 9632121.9921875,
+            "Shape__Length": 18878.884597063698
+          },
+          "iou": 0.997239228405299,
+          "edgeMeters": 9.390033222633585
+        }
+      },
+      {
+        "rpDistrict": "G",
+        "match": {
+          "properties": {
+            "OBJECTID": 8,
+            "COUNCIL_NUMBER": 7,
+            "POPULATION": 50425,
+            "REPRESENTATIVE": "ROBERTO URANGA",
+            "PHONE_NUMBER": "570-7777",
+            "GlobalID": "a1b4f73d-1342-4eda-9535-72c639adb0da",
+            "Shape__Area": 29754454.56640625,
+            "Shape__Length": 43118.825642747914
+          },
+          "iou": 0.5793797735542251,
+          "edgeMeters": 4123.0422975107485
+        }
+      },
+      {
+        "rpDistrict": "H",
+        "match": {
+          "properties": {
+            "OBJECTID": 6,
+            "COUNCIL_NUMBER": 8,
+            "POPULATION": 50809,
+            "REPRESENTATIVE": "TUNUA THRASH-NTUK",
+            "PHONE_NUMBER": "570-6685",
+            "GlobalID": "2f68a1e7-0f05-4ade-a8ab-2afc2fe7c4ed",
+            "Shape__Area": 16383234.113830566,
+            "Shape__Length": 28353.982658101024
+          },
+          "iou": 0.718239787448632,
+          "edgeMeters": 1743.3557808452465
+        }
+      },
+      {
+        "rpDistrict": "I",
+        "match": {
+          "properties": {
+            "OBJECTID": 5,
+            "COUNCIL_NUMBER": 9,
+            "POPULATION": 51483,
+            "REPRESENTATIVE": "JONI RICKS-ODDIE",
+            "PHONE_NUMBER": "570-6137",
+            "GlobalID": "2d948998-e2d9-409a-be81-4858db44e492",
+            "Shape__Area": 16460682.80859375,
+            "Shape__Length": 21885.508464107
+          },
+          "iou": 0.9944029581760409,
+          "edgeMeters": 14.245568406085194
+        }
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "long-beach",
+      "id": "mary-zendejas",
+      "path": "/portraits/long-beach/mary-zendejas.webp",
+      "url": "https://www.longbeach.gov/globalassets/district-1/media-library/images/home/maryzendejas.jpg",
+      "source": "https://www.longbeach.gov/district1/about-us/",
+      "sourceSize": [
+        600,
+        700
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "cindy-allen",
+      "path": "/portraits/long-beach/cindy-allen.webp",
+      "url": "https://www.longbeach.gov/globalassets/district-2/media-library/images/home/cindyallenheadshot.jpg",
+      "source": "https://www.longbeach.gov/district2/",
+      "sourceSize": [
+        700,
+        467
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "kristina-duggan",
+      "path": "/portraits/long-beach/kristina-duggan.webp",
+      "url": "https://www.longbeach.gov/globalassets/district-3/media-library/images/home/kristinaduggan.jpg",
+      "source": "https://www.longbeach.gov/district3/",
+      "sourceSize": [
+        300,
+        365
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "daryl-supernaw",
+      "path": "/portraits/long-beach/daryl-supernaw.webp",
+      "url": "https://www.longbeach.gov/globalassets/district-4/media-library/images/about-us/ds.jpg",
+      "source": "https://www.longbeach.gov/district4/",
+      "sourceSize": [
+        1090,
+        1365
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "megan-kerr",
+      "path": "/portraits/long-beach/megan-kerr.webp",
+      "url": "https://www.longbeach.gov/globalassets/district-5/media-library/images/home/cd5_megankerr.jpg",
+      "source": "https://www.longbeach.gov/district5/",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "suely-saro",
+      "path": "/portraits/long-beach/suely-saro.webp",
+      "url": "https://www.longbeach.gov/globalassets/district-6/media-library/images/d6_suelysaro.jpg",
+      "source": "https://www.longbeach.gov/district6/about-us/",
+      "sourceSize": [
+        555,
+        777
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "vivian-malauulu",
+      "path": "/portraits/long-beach/vivian-malauulu.webp",
+      "url": "https://www.lbcc.edu/sites/main/files/main-images/vmalauulu-pic-cr.png?1734471918",
+      "source": "https://www.lbcc.edu/profile/dr-vivian-malauulu",
+      "sourceSize": [
+        1600,
+        2000
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "tunua-thrash-ntuk",
+      "path": "/portraits/long-beach/tunua-thrash-ntuk.webp",
+      "url": "https://www.longbeach.gov/globalassets/officials/media-library/images/tunua185x200.jpg",
+      "source": "https://www.longbeach.gov/district8/",
+      "sourceSize": [
+        185,
+        200
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "joni-ricks-oddie",
+      "path": "/portraits/long-beach/joni-ricks-oddie.webp",
+      "url": "https://www.longbeach.gov/globalassets/officials/media-library/images/ricks-oddie185x200.jpg",
+      "source": "https://www.longbeach.gov/district9/about-us/",
+      "sourceSize": [
+        185,
+        200
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "rex-richardson",
+      "path": "/portraits/long-beach/rex-richardson.webp",
+      "url": "https://www.longbeach.gov/globalassets/mayor/media-library/images/rex-headshot.jpg",
+      "source": "https://www.longbeach.gov/mayor/about/",
+      "sourceSize": [
+        570,
+        800
+      ]
+    },
+    {
+      "agency": "long-beach",
+      "id": "logo",
+      "path": "/branding/agencies/long-beach.webp",
+      "url": "https://www.longbeach.gov/globalassets/council/development-assets/long-beach-seal.png",
+      "source": "https://www.longbeach.gov/officials/",
+      "sourceSize": [
+        100,
+        100
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch. This preview is prepared for the incoming council sworn in December 15, 2026.",
+    "Confirm any new vice mayor and annual committee assignments after council reorganization; district members use Councilmember until then.",
+    "Vivian Malauulu uses her official college portrait while awaiting a City Council portrait. Tunua Thrash-Ntuk and Joni Ricks-Oddie use smaller city directory portraits; request larger originals for Presentation layout.",
+    "The archived RP Proposed Final Map 2 is not the adopted current city map. Use the current city GIS corroborated against the city’s adopted-map PDF. Preserve Signal Hill and county exclusions.",
+    "Confirm any incoming District 7 staff changes. The published district-office inbox and phone are retained.",
+    "180,055 county address points agree across current city GIS and the adopted-map GeoPDF. Forty-one non-Long Beach postal labels, ambiguous duplicates and invalid house numbers are withheld. Confirm coverage for excluded or newly added properties before public launch."
+  ],
+  "portraitCredit": "City website portraits and seal; Vivian Malauulu portrait from the official Long Beach City College website. Small directory images should be replaced with larger city originals before public launch."
+}

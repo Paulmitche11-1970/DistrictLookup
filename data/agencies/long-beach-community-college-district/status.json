@@ -1,11 +1,11 @@
 {
   "slug": "long-beach-community-college-district",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-09",
   "lookupReady": true,
-  "readyForClientPreview": true,
+  "readyForClientPreview": false,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board",
-  "rosterVerified": true,
+  "completion": "Hold — incoming Area 2 representative needs confirmation",
+  "rosterVerified": false,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
   "rosterTiming": "Incoming trustees for outreach after mid-December 2026 / January 2027; not a claim that all members have already taken office.",
@@ -16,6 +16,7 @@
   "missingPortraits": [],
   "addressCount": 198317,
   "pending": [
+    "OUTREACH HOLD: Verify Trustee Area 2 succession before sending the January 2027 preview. Vivian Malauulu won City Council District 7 and is listed for the December 15 city inauguration; LBCC held a November farewell for her. The college board-info page still lists her through 2028, which does not establish that she continues after the city inauguration. No replacement or effective vacancy date has been verified. Do not infer a successor or describe the existing roster as confirmed for January.",
     "Obtain agency approval of the layout, content and portraits before public launch.",
     "Confirm annual board officer titles after the December organizational meeting.",
     "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
@@ -26,5 +27,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "outreachHold": true
 }

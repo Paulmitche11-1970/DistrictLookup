@@ -3984,14 +3984,15 @@
         "5"
       ],
       "sourceCrs": "EPSG:3857",
-      "stage": "preview-ready",
-      "readyForClientPreview": true,
+      "stage": "roster-review",
+      "readyForClientPreview": false,
       "sendingLink": "https://wheresmydistrict.com/preview/long-beach-community-college-district",
       "currentAdoptionVerified": true,
       "selectedBoundarySource": "Long Beach City College/Final Submissions Folder/Long Beach CCD Final Plan - D5.shp",
       "rosterTargetDate": "2027-01-01",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-09",
       "warnings": [
+        "OUTREACH HOLD: Verify Trustee Area 2 succession before sending the January 2027 preview. Vivian Malauulu won City Council District 7 and is listed for the December 15 city inauguration; LBCC held a November farewell for her. The college board-info page still lists her through 2028, which does not establish that she continues after the city inauguration. No replacement or effective vacancy date has been verified. Do not infer a successor or describe the existing roster as confirmed for January.",
         "Obtain agency approval of the layout, content and portraits before public launch.",
         "Confirm annual board officer titles after the December organizational meeting.",
         "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
@@ -3999,6 +4000,7 @@
         "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
       ],
       "nextSteps": [
+        "OUTREACH HOLD: Verify Trustee Area 2 succession before sending the January 2027 preview. Vivian Malauulu won City Council District 7 and is listed for the December 15 city inauguration; LBCC held a November farewell for her. The college board-info page still lists her through 2028, which does not establish that she continues after the city inauguration. No replacement or effective vacancy date has been verified. Do not infer a successor or describe the existing roster as confirmed for January.",
         "Obtain agency approval of the layout, content and portraits before public launch.",
         "Confirm annual board officer titles after the December organizational meeting.",
         "Obtain the incoming district portrait and email for Huy “Henry” Nguyen; preview uses his campaign portrait. Confirm direct email links for the other trustees; the verified board office is available.",
@@ -4006,7 +4008,7 @@
         "Current LA County election GIS has small edge differences from the adopted RP plan; conflicting suggestions and anomalous source house numbers are excluded pending GIS verification."
       ],
       "publicLaunchApproved": false,
-      "completion": "Preview verified — incoming board"
+      "completion": "Hold — incoming Area 2 representative needs confirmation"
     },
     {
       "id": "cabrillo-community-college-district",
@@ -5925,6 +5927,50 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "long-beach",
+      "name": "City of Long Beach",
+      "category": "Cities",
+      "sourceFile": "https://services6.arcgis.com/yCArG7wGXGyWLqav/ArcGIS/rest/services/City_of_Long_Beach_Council_Districts/FeatureServer/0",
+      "sourceUrl": "https://services6.arcgis.com/yCArG7wGXGyWLqav/ArcGIS/rest/services/City_of_Long_Beach_Council_Districts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/long-beach",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services6.arcgis.com/yCArG7wGXGyWLqav/ArcGIS/rest/services/City_of_Long_Beach_Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2026-12-15",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch. This preview is prepared for the incoming council sworn in December 15, 2026.",
+        "Confirm any new vice mayor and annual committee assignments after council reorganization; district members use Councilmember until then.",
+        "Vivian Malauulu uses her official college portrait while awaiting a City Council portrait. Tunua Thrash-Ntuk and Joni Ricks-Oddie use smaller city directory portraits; request larger originals for Presentation layout.",
+        "The archived RP Proposed Final Map 2 is not the adopted current city map. Use the current city GIS corroborated against the city’s adopted-map PDF. Preserve Signal Hill and county exclusions.",
+        "Confirm any incoming District 7 staff changes. The published district-office inbox and phone are retained.",
+        "180,055 county address points agree across current city GIS and the adopted-map GeoPDF. Forty-one non-Long Beach postal labels, ambiguous duplicates and invalid house numbers are withheld. Confirm coverage for excluded or newly added properties before public launch."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch. This preview is prepared for the incoming council sworn in December 15, 2026.",
+        "Confirm any new vice mayor and annual committee assignments after council reorganization; district members use Councilmember until then.",
+        "Vivian Malauulu uses her official college portrait while awaiting a City Council portrait. Tunua Thrash-Ntuk and Joni Ricks-Oddie use smaller city directory portraits; request larger originals for Presentation layout.",
+        "The archived RP Proposed Final Map 2 is not the adopted current city map. Use the current city GIS corroborated against the city’s adopted-map PDF. Preserve Signal Hill and county exclusions.",
+        "Confirm any incoming District 7 staff changes. The published district-office inbox and phone are retained.",
+        "180,055 county address points agree across current city GIS and the adopted-map GeoPDF. Forty-one non-Long Beach postal labels, ambiguous duplicates and invalid house numbers are withheld. Confirm coverage for excluded or newly added properties before public launch."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

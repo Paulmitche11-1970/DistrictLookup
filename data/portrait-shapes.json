@@ -550,5 +550,9 @@
   "glenn-county": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "long-beach": {
+    "ratio": 0.79957,
+    "imageCount": 10
   }
 }
