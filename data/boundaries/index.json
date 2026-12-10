@@ -9151,6 +9151,80 @@
         "6": 1,
         "7": 1
       }
+    },
+    {
+      "id": "oakland-unified-school-district",
+      "name": "Oakland Unified School District",
+      "source": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Oakland Final Plan.shp",
+      "state": "CA",
+      "previousSource": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4269",
+      "status": "imported",
+      "selectionNote": "RP adopted Final Plan F5, seven valid non-overlapping districts. Official city adoption page links the RP PDF and interactive map and records Resolution 22-004 on February 23, 2022. Current city GIS agrees at 99.67–99.88% intersection/union with 5.7–70.0 m maximum edge differences. 132,432 accepted county address points agree in both sources; 29 discrepancies withheld. City GIS official names are historical and were not used for the incoming roster. The city adoption explicitly applies to school-board districts as well. School service-area CDE comparison fails the strict exterior test; no badge. Additionally exclude 603 accepted city addresses outside the CDE footprint, leaving 131829 points for school lookup.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 7,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "mapSha256": "eecaa1fef1600f1dc1788bbda82f2aab5ceb1c5311e34f96ddfc5229e8789412",
+      "compressedBytes": 39411,
+      "bounds": [
+        -122.355881,
+        37.631714,
+        -122.114793,
+        37.885355
+      ],
+      "warnings": [
+        "Agency approval before public launch. Incoming January 4, 2027 directors include Kathryn Camp (District 4) and Alexandra Williams (District 6); Jennifer Brouhard was reelected in District 2. Confirm 2027 board officers after the organizational meeting.",
+        "Obtain district-issued portraits and official email addresses for Kathryn Camp and Alexandra Williams. Their own campaign portraits and factual biographical summaries are used temporarily; contact routes through the published Board office. No official email address was guessed.",
+        "The city’s February 23, 2022 adoption explicitly covers both City Council and School Board districts. RP F5 election geometry is preserved. Its outer footprint differs substantially from the CDE 2025–26 school service-area file (68.65% overlap, up to 9.955 km); no CA Official star is awarded. 603 county address points outside the CDE footprint are additionally withheld until the district resolves those exterior differences.",
+        "The district’s linked older interactive map queries a legacy city council service, so it is not used as the selected adopted 2022 boundary source. Another 29 RP/current-city GIS conflicts and ambiguous duplicate/city-label records are excluded. New addresses and unit coverage may need follow-up.",
+        "This preview shows the seven geographic elected directors. Student representatives are not part of geographic address assignments; confirm whether the agency wants them listed separately on its landing page."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      },
+      "outputCrs": "EPSG:4326",
+      "schoolExteriorReview": {
+        "sourceFile": "C:\\PDI - Redistricting Dropbox\\Projects\\RP Elected Official Lookup Tool\\Shapefiles\\State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+        "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+        "stateDistrictName": "Oakland Unified",
+        "stateCounty": "Alameda",
+        "cdsCode": "01612590000000",
+        "overlapPercent": 68.64933710280035,
+        "maxBoundarySeparationMeters": 9954.99932024495,
+        "differenceBeyondToleranceSquareMeters": 63086679.194041096,
+        "verified": false,
+        "scope": "Exterior only; internal election districts verified through adopted RP F5 and district-linked city map.",
+        "id": "oakland-unified-school-district",
+        "name": "Oakland Unified School District",
+        "status": "needs-review",
+        "checkedAt": "2026-12-09",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "currentMapSha256": "eecaa1fef1600f1dc1788bbda82f2aab5ceb1c5311e34f96ddfc5229e8789412",
+        "reason": "The adopted election footprint differs from the CDE school service area; no CA Official badge. 603 CDE-exterior addresses withheld pending agency review."
+      },
+      "sourceRecords": 7,
+      "excludedRecords": 0,
+      "districtCount": 7
     }
   ]
 }

@@ -1479,5 +1479,16 @@
     "logo": "/branding/agencies/central-unified-school-district.webp",
     "logoSource": "https://www.centralunified.org/about-us/board-of-trustees",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "oakland-unified-school-district",
+    "name": "Oakland Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ousd.org/",
+    "logo": "/branding/agencies/oakland-unified-school-district.webp",
+    "logoSource": "https://www.ousd.org/",
+    "logoNote": "Official agency logo"
   }
 ]

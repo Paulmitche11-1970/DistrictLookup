@@ -3172,5 +3172,28 @@
     "previewDirectory": "/design-previews/oakland",
     "districtCount": 7,
     "officialCount": 9
+  },
+  {
+    "id": "oakland-unified-school-district",
+    "name": "Oakland Unified School District",
+    "shortName": "Oakland Unified",
+    "kind": "school",
+    "districtLabel": "District",
+    "bodyName": "Board of Education",
+    "memberName": "board director",
+    "seedDirectory": "agencies/oakland-unified-school-district",
+    "bounds": [
+      -122.365881,
+      37.621714000000004,
+      -122.104793,
+      37.895354999999995
+    ],
+    "logo": "/branding/agencies/oakland-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Beechwood Dr",
+    "addressNote": "Search addresses within Oakland Unified boundaries.",
+    "previewDirectory": "/design-previews/oakland-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

@@ -562,5 +562,9 @@
   "oakland": {
     "ratio": 1,
     "imageCount": 9
+  },
+  "oakland-unified-school-district": {
+    "ratio": 1.77778,
+    "imageCount": 7
   }
 }

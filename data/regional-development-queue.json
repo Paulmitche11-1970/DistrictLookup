@@ -6048,6 +6048,46 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "oakland-unified-school-district",
+      "name": "Oakland Unified School District",
+      "category": "School districts",
+      "sourceFile": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+      "sourceUrl": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/oakland-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+      "rosterTargetDate": "2027-01-04",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch. Incoming January 4, 2027 directors include Kathryn Camp (District 4) and Alexandra Williams (District 6); Jennifer Brouhard was reelected in District 2. Confirm 2027 board officers after the organizational meeting.",
+        "Obtain district-issued portraits and official email addresses for Kathryn Camp and Alexandra Williams. Their own campaign portraits and factual biographical summaries are used temporarily; contact routes through the published Board office. No official email address was guessed.",
+        "The city’s February 23, 2022 adoption explicitly covers both City Council and School Board districts. RP F5 election geometry is preserved. Its outer footprint differs substantially from the CDE 2025–26 school service-area file (68.65% overlap, up to 9.955 km); no CA Official star is awarded. 603 county address points outside the CDE footprint are additionally withheld until the district resolves those exterior differences.",
+        "The district’s linked older interactive map queries a legacy city council service, so it is not used as the selected adopted 2022 boundary source. Another 29 RP/current-city GIS conflicts and ambiguous duplicate/city-label records are excluded. New addresses and unit coverage may need follow-up.",
+        "This preview shows the seven geographic elected directors. Student representatives are not part of geographic address assignments; confirm whether the agency wants them listed separately on its landing page."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch. Incoming January 4, 2027 directors include Kathryn Camp (District 4) and Alexandra Williams (District 6); Jennifer Brouhard was reelected in District 2. Confirm 2027 board officers after the organizational meeting.",
+        "Obtain district-issued portraits and official email addresses for Kathryn Camp and Alexandra Williams. Their own campaign portraits and factual biographical summaries are used temporarily; contact routes through the published Board office. No official email address was guessed.",
+        "The city’s February 23, 2022 adoption explicitly covers both City Council and School Board districts. RP F5 election geometry is preserved. Its outer footprint differs substantially from the CDE 2025–26 school service-area file (68.65% overlap, up to 9.955 km); no CA Official star is awarded. 603 county address points outside the CDE footprint are additionally withheld until the district resolves those exterior differences.",
+        "The district’s linked older interactive map queries a legacy city council service, so it is not used as the selected adopted 2022 boundary source. Another 29 RP/current-city GIS conflicts and ambiguous duplicate/city-label records are excluded. New addresses and unit coverage may need follow-up.",
+        "This preview shows the seven geographic elected directors. Student representatives are not part of geographic address assignments; confirm whether the agency wants them listed separately on its landing page."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

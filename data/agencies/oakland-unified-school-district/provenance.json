@@ -1,0 +1,671 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.ousd.org/board-of-ed/welcome-meet-the-board",
+  "rosterTargetDate": "2027-01-04",
+  "rosterNote": "Certified November 25 ranked-choice final rounds: District 2 Jennifer Brouhard 9,077 (51.14%); District 4 Kathryn Camp 14,879 (55.71%); District 6 Alexandra Williams 9,026 (54.81%). Continuing odd-numbered directors have January 2029 term-end dates on official OUSD pages. Use incoming members rather than the still-outgoing district directory.",
+  "profileSources": [
+    {
+      "name": "Rachel Latta",
+      "url": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-1-board-director"
+    },
+    {
+      "name": "Jennifer Brouhard",
+      "url": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-2-board-director"
+    },
+    {
+      "name": "VanCedric Williams",
+      "url": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-3-board-director"
+    },
+    {
+      "name": "Kathryn Camp",
+      "url": "https://www.kathryncamp.com/"
+    },
+    {
+      "name": "Patrice Berry",
+      "url": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-5-board-director"
+    },
+    {
+      "name": "Alexandra Williams",
+      "url": "https://alexandraforoakland.com/"
+    },
+    {
+      "name": "Dr. Clifford Thompson",
+      "url": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-7-board-director"
+    }
+  ],
+  "contactSource": "https://www.ousd.org/board-of-ed",
+  "supplementalRosterSources": [
+    "https://www.ousd.org/board-of-ed/contact-boe-staff",
+    "https://www.alamedacountyca.gov/rovresults/rcv/260/rcvresults.htm?race=Oakland/006-SchoolDirector_District_2",
+    "https://www.alamedacountyca.gov/rovresults/rcv/260/rcvresults.htm?race=Oakland/007-SchoolDirector_District_4",
+    "https://www.alamedacountyca.gov/rovresults/rcv/260/rcvresults.htm?race=Oakland/008-SchoolDirector_District_6"
+  ],
+  "electionSource": "https://www.alamedacountyca.gov/rovresults/260/",
+  "selectedBoundarySource": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+  "agencyComparisonSource": "https://gisapps1.mapoakland.com/oakgis/rest/services/Prod/CouncilDistricts2022/MapServer/0",
+  "boundaryPage": "https://www.oaklandca.gov/Government/Boards-Commissions/Redistricting-Commission/Final-District-Map-Plan",
+  "boundaryReview": "RP adopted Final Plan F5, seven valid non-overlapping districts. Official city adoption page links the RP PDF and interactive map and records Resolution 22-004 on February 23, 2022. Current city GIS agrees at 99.67–99.88% intersection/union with 5.7–70.0 m maximum edge differences. 132,432 accepted county address points agree in both sources; 29 discrepancies withheld. City GIS official names are historical and were not used for the incoming roster. The city adoption explicitly applies to school-board districts as well. School service-area CDE comparison fails the strict exterior test; no badge. Additionally exclude 603 accepted city addresses outside the CDE footprint, leaving 131829 points for school lookup.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "acceptedCount": 131829,
+    "byDistrict": {
+      "3": 22248,
+      "4": 23288,
+      "7": 15749,
+      "2": 17283,
+      "6": 18392,
+      "1": 22471,
+      "5": 12398
+    },
+    "sourceRecordCount": 637953,
+    "source": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0",
+    "exclusions": {
+      "invalidLabel": 80,
+      "unconfirmedCity": 244,
+      "deduplicated": 46,
+      "conflictingDuplicate": 18,
+      "outsideCdeExterior": 603
+    },
+    "sourceDisagreements": 29,
+    "samples": [
+      {
+        "id": "oakland-unified-school-district-573790",
+        "label": "1 Beechwood Dr",
+        "city": "Oakland",
+        "zip": "94618",
+        "lon": -122.24172452127539,
+        "lat": 37.843102522992496,
+        "district": "1"
+      },
+      {
+        "id": "oakland-unified-school-district-526541",
+        "label": "1 Ashmount Way",
+        "city": "Oakland",
+        "zip": "94610",
+        "lon": -122.2297115117793,
+        "lat": 37.81481351296598,
+        "district": "2"
+      },
+      {
+        "id": "oakland-unified-school-district-353129",
+        "label": "1 8Th St",
+        "city": "Oakland",
+        "zip": "94607",
+        "lon": -122.27921721433621,
+        "lat": 37.8021472568558,
+        "district": "3"
+      },
+      {
+        "id": "oakland-unified-school-district-541280",
+        "label": "1 Abbott Dr",
+        "city": "Oakland",
+        "zip": "94611",
+        "lon": -122.21371691382244,
+        "lat": 37.839775899784065,
+        "district": "4"
+      },
+      {
+        "id": "oakland-unified-school-district-134531",
+        "label": "10 Channel Way",
+        "city": "Oakland",
+        "zip": "94601",
+        "lon": -122.233168258637,
+        "lat": 37.77130915052859,
+        "district": "5"
+      },
+      {
+        "id": "oakland-unified-school-district-426606",
+        "label": "1 Barmied Pl",
+        "city": "Oakland",
+        "zip": "94619",
+        "lon": -122.14410639687898,
+        "lat": 37.78271066858382,
+        "district": "6"
+      },
+      {
+        "id": "oakland-unified-school-district-449031",
+        "label": "1 Anair Way",
+        "city": "Oakland",
+        "zip": "94605",
+        "lon": -122.15550568006793,
+        "lat": 37.750955047470306,
+        "district": "7"
+      }
+    ],
+    "sha256": "05f865401e82984115e8dcfe9c9bf017a3ded1809c31c490a57bb5daf025264d",
+    "method": "Reuse December 8 full-county public address-point download; select Oakland-labeled addresses only when the adopted RP map and city 2022 GIS assign the point to the same single council district. Exclude disagreement points and ambiguous duplicates. Points and unit coverage reflect county GIS, not rooftop guarantees. For this school preview, also require the point to be within the published CDE 2025–26 Oakland Unified service-area footprint; retain adopted election geometry unchanged."
+  },
+  "addressDisagreements": [
+    {
+      "id": "oakland-51349",
+      "label": "3140 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25312597120079,
+      "lat": 37.852314862823384,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-58601",
+      "label": "3610 Peralta St 501",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28060669697666,
+      "lat": 37.82763329497378,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-77250",
+      "label": "3132 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25315150042285,
+      "lat": 37.852591038130505,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-122139",
+      "label": "1920 Woolsey St",
+      "city": "Oakland",
+      "zip": "94703",
+      "lon": -122.268729405852,
+      "lat": 37.85166956169211,
+      "district": "0",
+      "cityGisDistrict": "1",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-130325",
+      "label": "2645 Cherokee Ave",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15540425128921,
+      "lat": 37.75135256845294,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-165683",
+      "label": "3610 Peralta St 301",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28061493003626,
+      "lat": 37.82761562239165,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-169767",
+      "label": "3610 Peralta St 303",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28043480973695,
+      "lat": 37.82756569397163,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-172421",
+      "label": "1749 Trestle Glen Rd",
+      "city": "Oakland",
+      "zip": "94610",
+      "lon": -122.22007234893051,
+      "lat": 37.813203943948835,
+      "district": "2",
+      "cityGisDistrict": "4",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-184030",
+      "label": "1555 Park Ave Unit J",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.29037660871673,
+      "lat": 37.82992048602908,
+      "district": "3",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-185453",
+      "label": "3610 Peralta St 404",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28031986580476,
+      "lat": 37.82754606374271,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-200203",
+      "label": "3136 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25313271754858,
+      "lat": 37.85247740492087,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-212992",
+      "label": "3610 Peralta St 402",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28052123395547,
+      "lat": 37.827599487384994,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-236589",
+      "label": "3144 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25310662777777,
+      "lat": 37.85219367365588,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-272360",
+      "label": "1555 Park Ave Unit K",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.29046279578004,
+      "lat": 37.82991341352635,
+      "district": "3",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-285913",
+      "label": "3610 Peralta St 401",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28061032437377,
+      "lat": 37.82762408510896,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-346739",
+      "label": "2611 98Th Ave",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15540425128921,
+      "lat": 37.75135256845294,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-354712",
+      "label": "3610 Peralta St 505",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28020706615116,
+      "lat": 37.8275355589499,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-363592",
+      "label": "1122 36Th St",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.27931735223589,
+      "lat": 37.827306766248604,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-386631",
+      "label": "284 Alvarado Rd",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.23756014721388,
+      "lat": 37.85760854668753,
+      "district": "4",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-393858",
+      "label": "3610 Peralta St 502",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28051760655835,
+      "lat": 37.827608698672,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-399425",
+      "label": "1555 Park Ave Unit L",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.29054521800398,
+      "lat": 37.829892372684746,
+      "district": "3",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-434624",
+      "label": "3610 Peralta St 405",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28021069354828,
+      "lat": 37.82752634836332,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-462333",
+      "label": "3610 Peralta St 302",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28052583961795,
+      "lat": 37.82759102537442,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-480277",
+      "label": "9798 Macarthur Blvd",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15864740841673,
+      "lat": 37.75004701792178,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-513539",
+      "label": "3610 Peralta St 305",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28021529921072,
+      "lat": 37.8275178856348,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-520163",
+      "label": "9796 Lawlor St",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15659140368324,
+      "lat": 37.75093188525669,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-552074",
+      "label": "3610 Peralta St 504",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28031623930596,
+      "lat": 37.82755527503633,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-573395",
+      "label": "3610 Peralta St 503",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28042657577905,
+      "lat": 37.82758336656571,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-584246",
+      "label": "3610 Peralta St 403",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28043020227786,
+      "lat": 37.82757415598516,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\City of Oakland\\City of Oakland Final Plan\\Oakland Final Plan.shp",
+    "sourceCrs": "EPSG:4269",
+    "rawSha256": "96e436382da918278f38e29bd9b768befa9993de857b89f1a58fbf91f1fc450e",
+    "citySource": "https://gisapps1.mapoakland.com/oakgis/rest/services/Prod/CouncilDistricts2022/MapServer/0",
+    "comparisons": [
+      {
+        "district": "1",
+        "valid": true,
+        "iou": 99.82154164827392,
+        "edgeMeters": 57.790191885545326,
+        "rpOnlyM2": 9541.324247553935,
+        "cityOnlyM2": 14072.401908363987
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "iou": 99.8363915565094,
+        "edgeMeters": 6.733042133728648,
+        "rpOnlyM2": 8008.21221785196,
+        "cityOnlyM2": 9098.9280511145
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "iou": 99.72837648682447,
+        "edgeMeters": 47.62552386713083,
+        "rpOnlyM2": 37875.60714924984,
+        "cityOnlyM2": 52511.68463872047
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "iou": 99.86680814019688,
+        "edgeMeters": 45.803109795837614,
+        "rpOnlyM2": 15918.30955330686,
+        "cityOnlyM2": 26944.75639612683
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "iou": 99.87303046101582,
+        "edgeMeters": 7.162223888689156,
+        "rpOnlyM2": 5694.170560139465,
+        "cityOnlyM2": 6565.380222102015
+      },
+      {
+        "district": "6",
+        "valid": true,
+        "iou": 99.88073494731645,
+        "edgeMeters": 5.7348032857636255,
+        "rpOnlyM2": 14114.478172807556,
+        "cityOnlyM2": 14222.091120429373
+      },
+      {
+        "district": "7",
+        "valid": true,
+        "iou": 99.67435346556438,
+        "edgeMeters": 69.95148767216584,
+        "rpOnlyM2": 216733.8502563648,
+        "cityOnlyM2": 42388.97568655099
+      }
+    ],
+    "schoolExteriorReview": {
+      "sourceFile": "C:\\PDI - Redistricting Dropbox\\Projects\\RP Elected Official Lookup Tool\\Shapefiles\\State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+      "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+      "stateDistrictName": "Oakland Unified",
+      "stateCounty": "Alameda",
+      "cdsCode": "01612590000000",
+      "overlapPercent": 68.64933710280035,
+      "maxBoundarySeparationMeters": 9954.99932024495,
+      "differenceBeyondToleranceSquareMeters": 63086679.194041096,
+      "verified": false,
+      "scope": "Exterior only; internal election districts verified through adopted RP F5 and district-linked city map."
+    },
+    "adoptionScope": "Resolution 22-004 covers both City Council and School Board, per official Final District Map Plan page."
+  },
+  "assets": [
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "rachel-latta",
+      "path": "/portraits/oakland-unified-school-district/rachel-latta.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1735931073/ousdorg/kgdtlokubqc0bng1nagh/rachel-latta.jpg",
+      "source": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-1-board-director",
+      "sourceSize": [
+        1778,
+        1000
+      ]
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/oakland-unified-school-district.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1704927331/ousdorg/undkq5nf9lov4tlqnqam/colourlogo.png",
+      "source": "https://www.ousd.org/",
+      "sourceSize": [
+        325,
+        84
+      ]
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "jennifer-brouhard",
+      "path": "/portraits/oakland-unified-school-district/jennifer-brouhard.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1699913722/ousdorg/maoqveahgakvzu3pq5bx/jennifer-brouhard.jpg",
+      "source": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-2-board-director",
+      "sourceSize": [
+        1776,
+        1000
+      ]
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "vancedric-williams",
+      "path": "/portraits/oakland-unified-school-district/vancedric-williams.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1699913689/ousdorg/iphekkrjfsuddoyhpwgx/vancedric-williams.jpg",
+      "source": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-3-board-director",
+      "sourceSize": [
+        1776,
+        1000
+      ]
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "patrice-berry",
+      "path": "/portraits/oakland-unified-school-district/patrice-berry.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1735931367/ousdorg/z3o664rc54the4iis7th/patrice-berry.jpg",
+      "source": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-5-board-director",
+      "sourceSize": [
+        1778,
+        1000
+      ]
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "clifford-thompson",
+      "path": "/portraits/oakland-unified-school-district/clifford-thompson.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1692101944/ousdorg/wcvtnlydonnyc4s5qxzu/CT_Port-22_crop.jpg",
+      "source": "https://www.ousd.org/board-of-ed/welcome-meet-the-board/district-7-board-director",
+      "sourceSize": [
+        350,
+        350
+      ]
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "kathryn-camp",
+      "path": "/portraits/oakland-unified-school-district/kathryn-camp.webp",
+      "url": "https://assets.nationbuilder.com/kathryncamp/pages/136/attachments/original/1791358876/hero-mobile.jpg?1791358876",
+      "source": "https://www.kathryncamp.com/",
+      "sourceSize": [
+        900,
+        1200
+      ],
+      "interim": true,
+      "note": "Incoming director’s own campaign portrait; replace with district-issued portrait after taking office."
+    },
+    {
+      "agency": "oakland-unified-school-district",
+      "id": "alexandra-williams",
+      "path": "/portraits/oakland-unified-school-district/alexandra-williams.webp",
+      "url": "https://alexandraforoakland.com/images/portrait.jpg",
+      "source": "https://alexandraforoakland.com/",
+      "sourceSize": [
+        2356,
+        2515
+      ],
+      "interim": true,
+      "note": "Incoming director’s own campaign portrait; replace with district-issued portrait after taking office."
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch. Incoming January 4, 2027 directors include Kathryn Camp (District 4) and Alexandra Williams (District 6); Jennifer Brouhard was reelected in District 2. Confirm 2027 board officers after the organizational meeting.",
+    "Obtain district-issued portraits and official email addresses for Kathryn Camp and Alexandra Williams. Their own campaign portraits and factual biographical summaries are used temporarily; contact routes through the published Board office. No official email address was guessed.",
+    "The city’s February 23, 2022 adoption explicitly covers both City Council and School Board districts. RP F5 election geometry is preserved. Its outer footprint differs substantially from the CDE 2025–26 school service-area file (68.65% overlap, up to 9.955 km); no CA Official star is awarded. 603 county address points outside the CDE footprint are additionally withheld until the district resolves those exterior differences.",
+    "The district’s linked older interactive map queries a legacy city council service, so it is not used as the selected adopted 2022 boundary source. Another 29 RP/current-city GIS conflicts and ambiguous duplicate/city-label records are excluded. New addresses and unit coverage may need follow-up.",
+    "This preview shows the seven geographic elected directors. Student representatives are not part of geographic address assignments; confirm whether the agency wants them listed separately on its landing page."
+  ],
+  "portraitCredit": "Five continuing-director portraits and the logo are from OUSD. Kathryn Camp and Alexandra Williams portraits come from their own public campaign sites and are interim pending district approval."
+}
