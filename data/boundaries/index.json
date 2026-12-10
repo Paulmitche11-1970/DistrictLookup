@@ -71,10 +71,10 @@
       ],
       "parts": {
         "1": 2,
-        "5": 1,
         "2": 1,
         "3": 1,
-        "4": 1
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "177b3a4e6223e4667a312912bb9dfaa5aa641b4514df244c5cf7e10e770f3e86",
@@ -166,7 +166,7 @@
         "overlapPercent": 99.96909731,
         "maxBoundarySeparationMeters": 1.265,
         "symmetricDifferenceSquareMeters": 69228.24,
-        "differenceBeyondToleranceSquareMeters": 0.0,
+        "differenceBeyondToleranceSquareMeters": 0,
         "currentMapSha256": "dfb708f5d4fa66c575e4a0c134d5a557c901281ea8b6a2b3f968760f50497680",
         "stateBoundaryUpdateNote": "",
         "reason": "Full exterior aligns within five meters and at least 99.9% area overlap."
@@ -203,9 +203,9 @@
         36.575488
       ],
       "parts": {
-        "3": 1,
+        "1": 1,
         "2": 1,
-        "1": 1
+        "3": 1
       },
       "overlaps": [],
       "mapSha256": "fb99dbb8eb447e540903159bc2a4bb28299ec102ac9c5db80acb8dffe76fb98a",
@@ -330,11 +330,11 @@
         34.780058
       ],
       "parts": {
-        "3": 1,
         "1": 1,
-        "5": 1,
+        "2": 1,
+        "3": 1,
         "4": 1,
-        "2": 1
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "358345123c5679ab1851bc2caa9589db03c8652ecb907cce09bc204c7cc5efcd",
@@ -522,13 +522,13 @@
         36.546821
       ],
       "parts": {
-        "7": 2,
+        "1": 2,
+        "2": 1,
+        "3": 2,
         "4": 1,
         "5": 1,
-        "3": 2,
-        "2": 1,
-        "1": 2,
-        "6": 1
+        "6": 1,
+        "7": 2
       },
       "overlaps": [],
       "mapSha256": "dc15f7ca57502d66f99d31480c79608e38ae579aff899445a626abe2ae73a097",
@@ -694,11 +694,11 @@
         38.099878
       ],
       "parts": {
-        "2": 1,
         "1": 1,
-        "5": 1,
+        "2": 1,
         "3": 1,
-        "4": 1
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "c6f8381ac58f31a6a95e873b1721d9ef9ccb470265bfd74ffbfb54245a6ca32b",
@@ -1675,11 +1675,11 @@
         34.034243400620525
       ],
       "parts": {
-        "5": 1,
-        "4": 1,
         "1": 1,
         "2": 1,
-        "3": 1
+        "3": 1,
+        "4": 1,
+        "5": 1
       },
       "overlaps": [
         {
@@ -1795,11 +1795,11 @@
         38.48426
       ],
       "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
         "4": 1,
         "5": 1,
-        "3": 1,
-        "2": 1,
-        "1": 1,
         "6": 1,
         "7": 1
       },
@@ -1841,10 +1841,10 @@
       "parts": {
         "1": 2,
         "2": 1,
-        "5": 1,
-        "6": 1,
         "3": 1,
         "4": 1,
+        "5": 1,
+        "6": 1,
         "7": 1
       },
       "overlaps": [],
@@ -2251,13 +2251,13 @@
         39.757539
       ],
       "parts": {
-        "7": 1,
-        "6": 1,
-        "5": 1,
-        "3": 1,
         "1": 1,
+        "2": 1,
+        "3": 1,
         "4": 1,
-        "2": 1
+        "5": 1,
+        "6": 1,
+        "7": 1
       },
       "overlaps": [],
       "mapSha256": "28bb01694f7d619aa9767b763640a537a39b12fc12657d05378b6711b1bdbefb",
@@ -2293,11 +2293,11 @@
         37.536104
       ],
       "parts": {
-        "4": 1,
-        "3": 5,
-        "5": 2,
+        "1": 1,
         "2": 1,
-        "1": 1
+        "3": 5,
+        "4": 1,
+        "5": 2
       },
       "overlaps": [],
       "mapSha256": "155c2d7f2c9bda4e7eab1b142745461fb76922be42055249cc4a216b016b9e37",
@@ -2467,10 +2467,10 @@
         34.460704
       ],
       "parts": {
-        "2": 1,
         "1": 2,
-        "4": 1,
+        "2": 1,
         "3": 2,
+        "4": 1,
         "5": 2
       },
       "overlaps": [],
@@ -2552,11 +2552,11 @@
         33.426432
       ],
       "parts": {
-        "3": 38,
         "1": 107,
-        "5": 6,
+        "2": 1,
+        "3": 38,
         "4": 7,
-        "2": 1
+        "5": 6
       },
       "overlaps": [],
       "mapSha256": "ffa0feec93223c392f7a2b90ae49a26e338ef52ec8b92989dee743e711948c52",
@@ -2718,10 +2718,10 @@
         37.580503
       ],
       "parts": {
-        "3": 1,
         "1": 1,
-        "4": 1,
         "2": 1,
+        "3": 1,
+        "4": 1,
         "5": 1
       },
       "overlaps": [],
@@ -2758,11 +2758,11 @@
         39.34197499999998
       ],
       "parts": {
-        "4": 1,
-        "3": 3,
-        "5": 26,
+        "1": 4,
         "2": 1,
-        "1": 4
+        "3": 3,
+        "4": 1,
+        "5": 26
       },
       "overlaps": [],
       "mapSha256": "7e47d133eac331e240a8494009643685ded57d48c46f56941672a22dc8cf1fe8",
@@ -2939,11 +2939,11 @@
         39.11539905029764
       ],
       "parts": {
-        "5": 1,
+        "1": 4,
+        "2": 1,
         "3": 3,
         "4": 1,
-        "1": 4,
-        "2": 1
+        "5": 1
       },
       "overlaps": [
         {
@@ -3009,10 +3009,10 @@
       ],
       "parts": {
         "1": 1,
-        "4": 1,
+        "2": 1,
         "3": 1,
-        "5": 2,
-        "2": 1
+        "4": 1,
+        "5": 2
       },
       "overlaps": [],
       "mapSha256": "12ec8f892283fa6abb1246bea9c84ff12e5df5f2bb29674c538eeae3c707f2f0",
@@ -3197,11 +3197,11 @@
         37.708617
       ],
       "parts": {
-        "2": 1,
-        "5": 1,
-        "4": 1,
         "1": 1,
-        "3": 1
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "a9e438d05ee8dcfbc440826783588ef97b0c288c9a6ef64ee8e76f02c5a72ae8",
@@ -4275,12 +4275,12 @@
         38.299326
       ],
       "parts": {
-        "6": 2,
-        "5": 2,
+        "1": 1,
+        "2": 1,
         "3": 1,
         "4": 4,
-        "2": 1,
-        "1": 1
+        "5": 2,
+        "6": 2
       },
       "overlaps": [],
       "mapSha256": "61577aa99d218c05e8c7cbab5c5f440ca35e0505405574080710522f099fbf43",
@@ -4385,11 +4385,11 @@
       "name": "City of Riverside",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "City of Riverside/A3 edit map series/A4 and D3 Mod shapefiles/Draft D3 Modified Final.shp",
-      "shapefile": "Draft D3 Modified Final.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "source": "City of Riverside/FINAL MAP MATERIALS/City of Riverside Redistricting 2023/Shapefile FINAL RIVERSIDE/Riverside 2023 Final Map.shp",
+      "shapefile": "Riverside 2023 Final Map.shp",
+      "selectionNote": "Selected RP final delivery A4-A Mt Rubidoux, adopted June 13, 2023, effective July 13. The city’s GeoPDF matches the RP final shapefile at 99.9075–99.9366% footprint overlap per ward. Seven valid nonoverlapping DISTRICT geometries; one blank-label feature excluded. Archived D3 draft superseded. Current city lookup differs at localized edges and six county address points; those points are withheld. 76,416 address records agree on a single ward in both maps.",
       "districts": [
         "1",
         "2",
@@ -4403,14 +4403,18 @@
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Agency approval before public launch. Use the city’s updated roster: Aram Ayra took office December 8, 2026 in Ward 2; Luis Hernandez took office July 7 in Ward 6; Chuck Conder remains the listed Ward 4 member after the runoff. Confirm exact term-end dates and any 2027 mayor pro tem designation; only term-end years are shown.",
+        "Request expanded biographies for Aram Ayra and Luis Hernandez; the city profiles currently provide only their swearing-in dates. All eight photos are official city images. Larger unframed portrait originals would improve consistency with the current hexagon-framed council photos.",
+        "The adopted A4-A Mt Rubidoux map is confirmed against the city’s June 13, 2023 adoption page and georeferenced PDF. The matching final RP shapefile replaces an older D3 draft in the inventory. Current city lookup GIS differs; six county address points are withheld (four outside the adopted map and two Ward 5/6 conflicts) pending city review. Boundary geometry was not altered to resolve the conflicts.",
+        "76,416 accepted county address points agree between the adopted RP map and current city-linked lookup. Invalid labels, out-of-city records and ambiguous duplicate locations are excluded; unit and new-development coverage may need additions.",
+        "Direct email addresses not published on the current profiles were left blank, with published Council/Mayor office phone numbers and named staff contacts where available. Confirm additional direct elected-official inboxes with the city."
       ],
       "localRosterCount": 8,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -117.523722,
-        33.872608,
+        33.872605,
         -117.278802,
         34.019357
       ],
@@ -4419,13 +4423,15 @@
         "2": 1,
         "3": 1,
         "4": 1,
-        "5": 5,
-        "6": 10,
+        "5": 1,
+        "6": 1,
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "d73f61f0a8d21d3d00a5b79a056b6ce1a528a7e8ce8257cc1d1d722b64e59f20",
-      "compressedBytes": 68180
+      "mapSha256": "a41c38778b4f480d6834efff612955ada46ce2e575eda9c63f2c8320a3726593",
+      "compressedBytes": 70900,
+      "previousSource": "City of Riverside/A3 edit map series/A4 and D3 Mod shapefiles/Draft D3 Modified Final.shp",
+      "outputCrs": "EPSG:4326"
     },
     {
       "id": "sacramento",
@@ -4570,11 +4576,11 @@
         33.784012
       ],
       "parts": {
-        "2": 1,
         "1": 1,
-        "5": 1,
-        "4": 1,
+        "2": 1,
         "3": 1,
+        "4": 1,
+        "5": 1,
         "6": 1
       },
       "overlaps": [],
@@ -4782,8 +4788,8 @@
       "parts": {
         "1": 1,
         "2": 1,
-        "4": 2,
-        "3": 4
+        "3": 4,
+        "4": 2
       },
       "overlaps": [],
       "mapSha256": "6874494206c78d30b4d8d4935d8321dd0bb52601953758af3e00517ecf1501ad",
@@ -7447,7 +7453,7 @@
         "stateCounty": "Los Angeles",
         "cdsCode": "19642120000000",
         "stateDistrictType": "Unified",
-        "overlapPercent": 6.081e-05,
+        "overlapPercent": 0.00006081,
         "maxBoundarySeparationMeters": 9053.597,
         "symmetricDifferenceSquareMeters": 39325957.037,
         "differenceBeyondToleranceSquareMeters": 39323730.435,
@@ -8713,10 +8719,10 @@
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:2230",
       "parts": {
-        "2": 1,
         "1": 1,
-        "4": 1,
-        "3": 1
+        "2": 1,
+        "3": 1,
+        "4": 1
       },
       "overlaps": [
         {
@@ -8804,15 +8810,15 @@
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:2230",
       "parts": {
-        "2": 1,
         "1": 1,
-        "8": 3,
-        "6": 1,
+        "2": 1,
         "3": 1,
-        "7": 1,
-        "9": 1,
         "4": 1,
-        "5": 1
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 3,
+        "9": 1
       },
       "overlaps": [
         {

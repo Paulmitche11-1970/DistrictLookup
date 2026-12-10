@@ -3195,5 +3195,28 @@
     "previewDirectory": "/design-previews/oakland-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "riverside",
+    "name": "City of Riverside",
+    "shortName": "Riverside",
+    "kind": "city",
+    "districtLabel": "Ward",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/riverside",
+    "bounds": [
+      -117.53372200000001,
+      33.862605,
+      -117.268802,
+      34.029357
+    ],
+    "logo": "/branding/agencies/riverside.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 Clark St",
+    "addressNote": "Search addresses within Riverside boundaries.",
+    "previewDirectory": "/design-previews/riverside",
+    "districtCount": 7,
+    "officialCount": 8
   }
 ]

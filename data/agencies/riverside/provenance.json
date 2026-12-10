@@ -1,0 +1,595 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://riversideca.gov/council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Current official city roster includes incoming 2026 members, corroborated by city profile swearing-in dates (Ayra December 8; Hernandez July 7) and the city elections page. Odd wards and Mayor next election 2028; even wards four-year terms from 2026. County November results and Legistar canvass request returned 403; the updated official city roster is the primary officeholder evidence, not unverified election-night leads.",
+  "profileSources": [
+    {
+      "name": "Patricia Lock Dawson",
+      "url": "https://riversideca.gov/mayor/mayor-patricia-lock-dawson"
+    },
+    {
+      "name": "Philip Falcone",
+      "url": "https://riversideca.gov/council/wards/ward-1"
+    },
+    {
+      "name": "Aram Ayra",
+      "url": "https://riversideca.gov/council/wards/ward-2"
+    },
+    {
+      "name": "Steven Robillard",
+      "url": "https://riversideca.gov/council/wards/ward-3"
+    },
+    {
+      "name": "Chuck Conder",
+      "url": "https://riversideca.gov/council/wards/ward-4"
+    },
+    {
+      "name": "Sean Mill",
+      "url": "https://riversideca.gov/council/wards/ward-5"
+    },
+    {
+      "name": "Luis Hernandez",
+      "url": "https://riversideca.gov/council/wards/ward-6"
+    },
+    {
+      "name": "Steve Hemenway",
+      "url": "https://riversideca.gov/council/wards/ward-7"
+    }
+  ],
+  "contactSource": "https://riversideca.gov/cityclerk/contact-info",
+  "supplementalRosterSources": [
+    "https://www.riversideca.gov/city-organizational-chart",
+    "https://riversideca.gov/council/wards/ward-2",
+    "https://riversideca.gov/council/wards/ward-6",
+    "https://www.riversideca.gov/connect"
+  ],
+  "electionSource": "https://www.riversideca.gov/cityclerk/cityclerk/elections",
+  "selectedBoundarySource": "City of Riverside/FINAL MAP MATERIALS/City of Riverside Redistricting 2023/Shapefile FINAL RIVERSIDE/Riverside 2023 Final Map.shp",
+  "agencyComparisonSource": "https://services.arcgis.com/Fu2oOWg1Aw7azh41/arcgis/rest/services/FINDMYWardNeighborhoods2024/FeatureServer/0",
+  "boundaryPage": "https://riversideca.gov/cityclerk/reshape-riverside",
+  "boundaryReview": "Selected RP final delivery A4-A Mt Rubidoux, adopted June 13, 2023, effective July 13. The city’s GeoPDF matches the RP final shapefile at 99.9075–99.9366% footprint overlap per ward. Seven valid nonoverlapping DISTRICT geometries; one blank-label feature excluded. Archived D3 draft superseded. Current city lookup differs at localized edges and six county address points; those points are withheld. 76,416 address records agree on a single ward in both maps.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "acceptedCount": 76416,
+    "byDistrict": {
+      "2": 8985,
+      "4": 13887,
+      "7": 10124,
+      "6": 8699,
+      "5": 10650,
+      "1": 11225,
+      "3": 12846
+    },
+    "sourceRecordCount": 126819,
+    "source": "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/MapServer/8",
+    "exclusions": {
+      "outsideCityMap": 44933,
+      "invalidLabel": 4910,
+      "otherPostalCity": 32,
+      "deduplicated": 285,
+      "conflictingDuplicate": 237
+    },
+    "sourceDisagreements": 6,
+    "samples": [
+      {
+        "id": "riverside-848380",
+        "label": "1001 Clark St",
+        "city": "Riverside",
+        "zip": "92501",
+        "lon": -117.3535769093119,
+        "lat": 34.00605971116925,
+        "district": "1"
+      },
+      {
+        "id": "riverside-547595",
+        "label": "100 Clearwood Ave",
+        "city": "Riverside",
+        "zip": "92506",
+        "lon": -117.33113866657372,
+        "lat": 33.92580724308939,
+        "district": "2"
+      },
+      {
+        "id": "riverside-551760",
+        "label": "1700 Shoemaker Rd",
+        "city": "Riverside",
+        "zip": "92506",
+        "lon": -117.34789233886399,
+        "lat": 33.9549772826914,
+        "district": "3"
+      },
+      {
+        "id": "riverside-544744",
+        "label": "1000 Ginsberg Ct",
+        "city": "Riverside",
+        "zip": "92506",
+        "lon": -117.36672042275939,
+        "lat": 33.92134210837486,
+        "district": "4"
+      },
+      {
+        "id": "riverside-567561",
+        "label": "10001 Indiana Ave",
+        "city": "Riverside",
+        "zip": "92503",
+        "lon": -117.45112262224647,
+        "lat": 33.90904904017133,
+        "district": "5"
+      },
+      {
+        "id": "riverside-649961",
+        "label": "10000 Magnolia Ave",
+        "city": "Riverside",
+        "zip": "92503",
+        "lon": -117.45558710608007,
+        "lat": 33.91477422500526,
+        "district": "6"
+      },
+      {
+        "id": "riverside-663470",
+        "label": "10000 Hillsborough Ln",
+        "city": "Riverside",
+        "zip": "92503",
+        "lon": -117.47344042471696,
+        "lat": 33.95211941830196,
+        "district": "7"
+      }
+    ],
+    "sha256": "396bf4d54f508763921fc001d3626579564681dc67d8349a0f66ab481023175c",
+    "method": "County public address points, clipped to the combined adopted/current city ward extent. Retain Riverside postal-city labels only where the adopted RP A4-A Mt Rubidoux map and the city-linked 2024 lookup service agree on one ward. Exclude conflicts and ambiguous duplicate addresses. No owner or voter data; point and unit coverage is not a rooftop guarantee."
+  },
+  "addressDisagreements": [
+    {
+      "id": "riverside-546391",
+      "label": "20200 Central Ave",
+      "city": "Riverside",
+      "zip": "92507",
+      "lon": -117.31087969040827,
+      "lat": 33.95821487725682,
+      "district": "0",
+      "cityGisDistrict": "2",
+      "adoptedMatches": 0,
+      "cityGisMatches": 1
+    },
+    {
+      "id": "riverside-546392",
+      "label": "20250 Central Ave",
+      "city": "Riverside",
+      "zip": "92507",
+      "lon": -117.31081528801525,
+      "lat": 33.95821542329568,
+      "district": "0",
+      "cityGisDistrict": "2",
+      "adoptedMatches": 0,
+      "cityGisMatches": 1
+    },
+    {
+      "id": "riverside-660182",
+      "label": "9867 Magnolia Ave",
+      "city": "Riverside",
+      "zip": "92503",
+      "lon": -117.45369398774662,
+      "lat": 33.916715073639054,
+      "district": "5",
+      "cityGisDistrict": "6",
+      "adoptedMatches": 1,
+      "cityGisMatches": 1
+    },
+    {
+      "id": "riverside-824106",
+      "label": "9811 Magnolia Ave",
+      "city": "Riverside",
+      "zip": "92503",
+      "lon": -117.45302073712462,
+      "lat": 33.917295597753224,
+      "district": "5",
+      "cityGisDistrict": "6",
+      "adoptedMatches": 1,
+      "cityGisMatches": 1
+    },
+    {
+      "id": "riverside-946715",
+      "label": "5102 Sycamore Canyon Blvd",
+      "city": "Riverside",
+      "zip": "92507",
+      "lon": -117.31141043209836,
+      "lat": 33.95941750973402,
+      "district": "0",
+      "cityGisDistrict": "2",
+      "adoptedMatches": 0,
+      "cityGisMatches": 1
+    },
+    {
+      "id": "riverside-946716",
+      "label": "160 Central Ave",
+      "city": "Riverside",
+      "zip": "92507",
+      "lon": -117.3108661008094,
+      "lat": 33.958685878151556,
+      "district": "0",
+      "cityGisDistrict": "2",
+      "adoptedMatches": 0,
+      "cityGisMatches": 1
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\City of Riverside\\FINAL MAP MATERIALS\\City of Riverside Redistricting 2023\\Shapefile FINAL RIVERSIDE\\Riverside 2023 Final Map.shp",
+    "sourceCrs": "EPSG:4269",
+    "rawSha256": "01f74911718cf2adc56aad2611561cee873140bdf013ce3727c65bd39fe7c76d",
+    "comparison": {
+      "ward2023": [
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 97.60976446799478,
+          "edgeMeters": 1230.8017009344671,
+          "rpOnlyM2": 309685.96965527534,
+          "cityOnlyM2": 262429.61871317466
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 99.33740069939051,
+          "edgeMeters": 320.09056344767447,
+          "rpOnlyM2": 88340.80896729747,
+          "cityOnlyM2": 199070.8442034823
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 98.09867412029676,
+          "edgeMeters": 292.1806614540862,
+          "rpOnlyM2": 208976.51359255408,
+          "cityOnlyM2": 325731.7127184376
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 99.77749581768563,
+          "edgeMeters": 223.31176778101621,
+          "rpOnlyM2": 91314.79915971066,
+          "cityOnlyM2": 27861.499602430096
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 99.49449754479815,
+          "edgeMeters": 187.2755601069886,
+          "rpOnlyM2": 63586.2438774783,
+          "cityOnlyM2": 36749.43089707175
+        },
+        {
+          "district": "6",
+          "valid": true,
+          "iou": 99.26927427011806,
+          "edgeMeters": 187.2755601069886,
+          "rpOnlyM2": 38592.611400315574,
+          "cityOnlyM2": 78143.43300578163
+        },
+        {
+          "district": "7",
+          "valid": true,
+          "iou": 99.41243021503408,
+          "edgeMeters": 215.86078871392408,
+          "rpOnlyM2": 117930.65795840733,
+          "cityOnlyM2": 41213.265527578544
+        }
+      ],
+      "wardcurrent": [
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 97.61378685969838,
+          "edgeMeters": 1233.1300570305636,
+          "rpOnlyM2": 309393.41262138454,
+          "cityOnlyM2": 261743.01097340602
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 99.341242289179,
+          "edgeMeters": 320.09056344767447,
+          "rpOnlyM2": 88869.37002563597,
+          "cityOnlyM2": 196861.3852157306
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 98.09583573266836,
+          "edgeMeters": 570.8224095893057,
+          "rpOnlyM2": 208986.94398618076,
+          "cityOnlyM2": 326534.8119415512
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 99.8617845185103,
+          "edgeMeters": 9.450258535794068,
+          "rpOnlyM2": 47136.08711483885,
+          "cityOnlyM2": 26892.685737258915
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 99.49449412636899,
+          "edgeMeters": 187.2755601069886,
+          "rpOnlyM2": 63585.3419478162,
+          "cityOnlyM2": 36751.019370362366
+        },
+        {
+          "district": "6",
+          "valid": true,
+          "iou": 99.26920821126262,
+          "edgeMeters": 187.2755601069886,
+          "rpOnlyM2": 38625.57968190339,
+          "cityOnlyM2": 78120.85284826285
+        },
+        {
+          "district": "7",
+          "valid": true,
+          "iou": 99.41240212968292,
+          "edgeMeters": 215.86078871392408,
+          "rpOnlyM2": 117930.64279369087,
+          "cityOnlyM2": 41220.932692693736
+        }
+      ]
+    },
+    "adoptedPdfComparison": {
+      "controlResidualFeet": 1.3103145491331816,
+      "districts": {
+        "1": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.91368770715826,
+            "edgeMeters": 7.658176908223613,
+            "differenceM2": 20439.71979666713
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 97.60852623183915,
+            "edgeMeters": 1231.2217391920572,
+            "differenceM2": 572362.3128889555
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 97.61252506948968,
+            "edgeMeters": 1233.549156411426,
+            "differenceM2": 571388.9292789226
+          }
+        },
+        "2": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.93115195735709,
+            "edgeMeters": 2.364633660078348,
+            "differenceM2": 29737.79192046712
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 99.3271355177903,
+            "edgeMeters": 320.2521087726009,
+            "differenceM2": 291887.3533412375
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 99.32928538971271,
+            "edgeMeters": 320.2521087726009,
+            "differenceM2": 290942.3917761674
+          }
+        },
+        "3": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.92351580522985,
+            "edgeMeters": 941.4910854912407,
+            "differenceM2": 21269.09707782194
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 98.0856277306283,
+            "edgeMeters": 944.3513999511856,
+            "differenceM2": 538425.6722145894
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 98.08279289094679,
+            "edgeMeters": 944.3513999511856,
+            "differenceM2": 539238.3725455664
+          }
+        },
+        "4": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.93562189399023,
+            "edgeMeters": 2.151922244836005,
+            "differenceM2": 34476.09618052305
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 99.77047896400366,
+            "edgeMeters": 222.1267107462428,
+            "differenceM2": 122942.997614016
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 99.85262740060631,
+            "edgeMeters": 9.817502541261678,
+            "differenceM2": 78939.5832634659
+          }
+        },
+        "5": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.92312394225,
+            "edgeMeters": 1.9761867802641404,
+            "differenceM2": 15236.195370129337
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 99.48144253669054,
+            "edgeMeters": 186.55281579540542,
+            "differenceM2": 102931.57038276752
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 99.48144132551846,
+            "edgeMeters": 186.55281579540542,
+            "differenceM2": 102931.8178943807
+          }
+        },
+        "6": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.90751666919451,
+            "edgeMeters": 1.989671644209937,
+            "differenceM2": 14708.193556472934
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 99.24119171764997,
+            "edgeMeters": 186.55281579540542,
+            "differenceM2": 121232.16726388338
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 99.24113087252684,
+            "edgeMeters": 186.55281579540542,
+            "differenceM2": 121241.71373078499
+          }
+        },
+        "7": {
+          "riverside-districts": {
+            "valid": true,
+            "iouPercent": 99.93659373700419,
+            "edgeMeters": 2.0787929212357126,
+            "differenceM2": 17152.489736360338
+          },
+          "ward2023": {
+            "valid": true,
+            "iouPercent": 99.397845958448,
+            "edgeMeters": 216.29709851595157,
+            "differenceM2": 163101.51338422945
+          },
+          "wardcurrent": {
+            "valid": true,
+            "iouPercent": 99.3978177616189,
+            "edgeMeters": 216.29709851595157,
+            "differenceM2": 163109.19714019657
+          }
+        }
+      }
+    },
+    "adoption": "City adoption June 13, 2023, Ordinance O-7636, effective July 13, 2023; A4-A Mt Rubidoux.",
+    "pdfComparisonCaveat": "99.9075–99.9366% footprint overlap with selected RP final shapefile; PDF line simplification and registration differ at meter scale. The extracted Ward 3 PDF path also contains a very small detached polygon near Mt Rubidoux, so its maximum Hausdorff statistic is 941 m despite 99.92% footprint overlap. This PDF detail is retained as a review exception; extraction is comparison evidence only, never used as lookup geometry."
+  },
+  "assets": [
+    {
+      "agency": "riverside",
+      "id": "patricia-lock-dawson",
+      "path": "/portraits/riverside/patricia-lock-dawson.webp",
+      "url": "https://riversideca.gov/mayor/sites/riversideca.gov.mayor/files/Mayor_cropped.jpg",
+      "source": "https://riversideca.gov/council",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "philip-falcone",
+      "path": "/portraits/riverside/philip-falcone.webp",
+      "url": "https://riversideca.gov/sites/default/files/Ward%201-Philip%20Falcone_Council%20Hexagon.jpg",
+      "source": "https://riversideca.gov/council/wards/ward-1",
+      "sourceSize": [
+        397,
+        458
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "aram-ayra",
+      "path": "/portraits/riverside/aram-ayra.webp",
+      "url": "https://riversideca.gov/sites/default/files/Ward%202-AramAyra_Council%20Hexagon.jpg",
+      "source": "https://riversideca.gov/council/wards/ward-2",
+      "sourceSize": [
+        254,
+        293
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "steven-robillard",
+      "path": "/portraits/riverside/steven-robillard.webp",
+      "url": "https://riversideca.gov/sites/default/files/council/images/2026/Ward%203-Steven%20Robillard_Council%20Hexagon.jpg",
+      "source": "https://riversideca.gov/council/wards/ward-3",
+      "sourceSize": [
+        397,
+        458
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "chuck-conder",
+      "path": "/portraits/riverside/chuck-conder.webp",
+      "url": "https://riversideca.gov/sites/default/files/Chuck%20Condor%20Council%20Hexagon.png",
+      "source": "https://riversideca.gov/council/wards/ward-4",
+      "sourceSize": [
+        397,
+        458
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "sean-mill",
+      "path": "/portraits/riverside/sean-mill.webp",
+      "url": "https://riversideca.gov/sites/default/files/Ward%205-Sean%20Mill_Council%20Hexagon.jpg",
+      "source": "https://riversideca.gov/council/wards/ward-5",
+      "sourceSize": [
+        397,
+        458
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "luis-hernandez",
+      "path": "/portraits/riverside/luis-hernandez.webp",
+      "url": "https://riversideca.gov/sites/default/files/council/images/2026/Luis Hernandez_Council Hexagon.png",
+      "source": "https://riversideca.gov/council/wards/ward-6",
+      "sourceSize": [
+        397,
+        458
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "steve-hemenway",
+      "path": "/portraits/riverside/steve-hemenway.webp",
+      "url": "https://riversideca.gov/sites/default/files/council/images/2019/Ronaldo%20Ward%203%20Close%20Council%20Hexagon%20Template.jpg",
+      "source": "https://riversideca.gov/council/wards/ward-7",
+      "sourceSize": [
+        254,
+        293
+      ]
+    },
+    {
+      "agency": "riverside",
+      "id": "logo",
+      "path": "/branding/agencies/riverside.webp",
+      "url": "https://riversideca.gov/sites/all/themes/city_of_riverside/images/cor-logo.jpg",
+      "source": "https://riversideca.gov/"
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch. Use the city’s updated roster: Aram Ayra took office December 8, 2026 in Ward 2; Luis Hernandez took office July 7 in Ward 6; Chuck Conder remains the listed Ward 4 member after the runoff. Confirm exact term-end dates and any 2027 mayor pro tem designation; only term-end years are shown.",
+    "Request expanded biographies for Aram Ayra and Luis Hernandez; the city profiles currently provide only their swearing-in dates. All eight photos are official city images. Larger unframed portrait originals would improve consistency with the current hexagon-framed council photos.",
+    "The adopted A4-A Mt Rubidoux map is confirmed against the city’s June 13, 2023 adoption page and georeferenced PDF. The matching final RP shapefile replaces an older D3 draft in the inventory. Current city lookup GIS differs; six county address points are withheld (four outside the adopted map and two Ward 5/6 conflicts) pending city review. Boundary geometry was not altered to resolve the conflicts.",
+    "76,416 accepted county address points agree between the adopted RP map and current city-linked lookup. Invalid labels, out-of-city records and ambiguous duplicate locations are excluded; unit and new-development coverage may need additions.",
+    "Direct email addresses not published on the current profiles were left blank, with published Council/Mayor office phone numbers and named staff contacts where available. Confirm additional direct elected-official inboxes with the city."
+  ],
+  "portraitCredit": "All eight portraits and logo are official City of Riverside images; current council portraits include city-provided hexagon framing."
+}

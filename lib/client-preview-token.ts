@@ -147,6 +147,7 @@ const prefixes: Record<string, string> = {
   'modesto': 'MODESTO',
   'oakland': 'OAKLAND',
   'oakland-unified-school-district': 'OUSD',
+  'riverside': 'RIVERSIDE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

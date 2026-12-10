@@ -199,15 +199,16 @@
     "logoNote": "Official city logo"
   },
   {
-    "name": "Riverside",
+    "name": "City of Riverside",
     "type": "cities",
-    "website": "https://www.riversideca.gov/",
+    "website": "https://riversideca.gov/",
     "state": "CA",
     "id": "riverside",
-    "status": "beginning-soon",
+    "status": "in-progress",
     "logo": "/branding/agencies/riverside.webp",
-    "logoSource": "https://www.riversideca.gov/sites/all/themes/city_of_riverside/images/cor-logo-30x30.png",
-    "logoAlt": "City of Riverside Logo"
+    "logoSource": "https://riversideca.gov/",
+    "logoAlt": "City of Riverside Logo",
+    "logoNote": "Official agency logo"
   },
   {
     "name": "City of Monterey",

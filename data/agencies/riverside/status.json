@@ -1,0 +1,30 @@
+{
+  "slug": "riverside",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 8,
+  "portraitCount": 8,
+  "missingPortraits": [],
+  "addressCount": 76416,
+  "pending": [
+    "Agency approval before public launch. Use the city’s updated roster: Aram Ayra took office December 8, 2026 in Ward 2; Luis Hernandez took office July 7 in Ward 6; Chuck Conder remains the listed Ward 4 member after the runoff. Confirm exact term-end dates and any 2027 mayor pro tem designation; only term-end years are shown.",
+    "Request expanded biographies for Aram Ayra and Luis Hernandez; the city profiles currently provide only their swearing-in dates. All eight photos are official city images. Larger unframed portrait originals would improve consistency with the current hexagon-framed council photos.",
+    "The adopted A4-A Mt Rubidoux map is confirmed against the city’s June 13, 2023 adoption page and georeferenced PDF. The matching final RP shapefile replaces an older D3 draft in the inventory. Current city lookup GIS differs; six county address points are withheld (four outside the adopted map and two Ward 5/6 conflicts) pending city review. Boundary geometry was not altered to resolve the conflicts.",
+    "76,416 accepted county address points agree between the adopted RP map and current city-linked lookup. Invalid labels, out-of-city records and ambiguous duplicate locations are excluded; unit and new-development coverage may need additions.",
+    "Direct email addresses not published on the current profiles were left blank, with published Council/Mayor office phone numbers and named staff contacts where available. Confirm additional direct elected-official inboxes with the city."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
