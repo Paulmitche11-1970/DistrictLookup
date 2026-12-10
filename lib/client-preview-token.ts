@@ -171,6 +171,8 @@ const prefixes: Record<string, string> = {
   'rancho-simi-recreation': 'RSRPD',
   'visalia': 'VISALIA',
   'porterville': 'PORTERVILLE',
+  'tulare-county': 'TULARE',
+  'tulare': 'TULARECITY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

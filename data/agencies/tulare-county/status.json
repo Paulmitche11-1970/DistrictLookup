@@ -1,0 +1,28 @@
+{
+  "slug": "tulare-county",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 170619,
+  "pending": [
+    "Agency approval before public launch; confirm 2027 Board Chair and Vice-Chair selections.",
+    "Current county-published supervisor map is valid with five non-overlapping districts; no independent adopted-vector comparison claimed.",
+    "County address dataset uses a year-9999 sentinel in date fields; this is not interpreted as an actual future start date. Ambiguous and conflicting duplicate addresses are excluded."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

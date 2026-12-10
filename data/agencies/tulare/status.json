@@ -1,0 +1,34 @@
+{
+  "slug": "tulare",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 1,
+  "missingPortraits": [
+    "Jose Sigala",
+    "Jocelyn Limas",
+    "Steve Celentano",
+    "Patrick Isherwood"
+  ],
+  "addressCount": 23924,
+  "pending": [
+    "Agency approval before public launch; confirm incoming officials’ direct emails and 2027 mayor/vice-mayor designations.",
+    "Request official portraits for Sigala, Limas, Celentano and Isherwood, and the city logo. Nesper uses her prior healthcare-district portrait pending city approval.",
+    "Nesper’s November 3 appointment is confirmed in city minutes via a public mirror and corroborated by local reporting; original city PDF returned HTTP 403.",
+    "Current city GIS contains all five districts. A different hosted city layer contains only four and was rejected. Three sub-square-meter source slivers are retained unchanged under the existing one-square-meter application tolerance."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

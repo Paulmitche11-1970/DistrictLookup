@@ -1,0 +1,841 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.tulare.ca.gov/government/city-council/city-councilmembers",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "County November 30 certified results confirm incoming Jocelyn Limas (2) and Steve Celentano (4), full terms through 2030. The city November 3 council minutes reproduced in its November 17 packet confirm Kathleen (Kathy) Nesper unanimously appointed and sworn into District 3 through November 2028 following Stephen Harrell’s death. City original PDF returned HTTP 403; the complete minutes are accessible in the public Cities Index mirror and the appointment is corroborated by the November 4 Visalia Times-Delta report. Jose Sigala (1) and Patrick Isherwood (5) continue through 2028. Annual mayor/vice-mayor selection after incoming members join needs confirmation; all labeled Councilmember.",
+  "profileSources": [
+    {
+      "name": "Jose Sigala",
+      "url": "https://www.tulare.ca.gov/government/city-council/city-councilmembers"
+    },
+    {
+      "name": "Jocelyn Limas",
+      "url": "https://www.linkedin.com/posts/jocelyn-limas-pls_im-excited-to-share-that-ive-officially-activity-7493762463243620352-ds3P"
+    },
+    {
+      "name": "Kathleen (Kathy) Nesper",
+      "url": "https://cities-index.com/tulare/2026-11-17-city-council/agenda-packet.html"
+    },
+    {
+      "name": "Steve Celentano",
+      "url": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report"
+    },
+    {
+      "name": "Patrick Isherwood",
+      "url": "https://www.tulare.ca.gov/government/city-council/city-councilmembers"
+    }
+  ],
+  "contactSource": "https://www.tulare.ca.gov/government/departments/administration/city-clerk-s-office",
+  "supplementalRosterSources": [
+    "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+    "https://www.tulare.ca.gov/home/showpublisheddocument/25400",
+    "https://cities-index.com/tulare/2026-11-17-city-council/agenda-packet.html",
+    "https://www.aol.com/articles/kathy-nesper-appointed-tulare-city-223230000.html"
+  ],
+  "electionSource": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+  "selectedBoundarySource": "https://maps.tulare.ca.gov/server/rest/services/BaseLayers/Districts/FeatureServer/5",
+  "agencyComparisonSource": "https://www.tulare.ca.gov/home/showpublisheddocument/21779/638503450227130000",
+  "boundaryPage": "https://www.tulare.ca.gov/government/city-council/redistricting",
+  "boundaryReview": "Current City of Tulare BaseLayers/Districts layer 5 includes all five council districts with valid geometries. No polygon repair. Source slivers below 0.03 m² per pair retained under existing application tolerance. The four-feature Hosted/Public_CityCouncil_Districts layer was rejected as incomplete. Current city map includes annexation updates; adopted March 15, 2022 Resolution 2022-07 is referenced in official city documents. No independent adopted-vector comparison claimed.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 0.000622775694778258
+      },
+      {
+        "districts": [
+          "1",
+          "3"
+        ],
+        "squareMeters": 0.022850150519843737
+      },
+      {
+        "districts": [
+          "2",
+          "3"
+        ],
+        "squareMeters": 0.0014117943431326552
+      },
+      {
+        "districts": [
+          "2",
+          "4"
+        ],
+        "squareMeters": 0.009181293061900617
+      }
+    ],
+    "overlapRemovedM2": 0,
+    "method": "Preserve original city GIS polygons; only points contained by exactly one district are accepted. No repair or reshaping. Published sub-square-meter slivers fall below the existing application one-square-meter import threshold."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.tulare.ca.gov/server/rest/services/Hosted/Public_Address_Points/FeatureServer/0",
+      "sourceRecords": 24041,
+      "method": "City public address points, accepted only inside exactly one current city council district. No owner or voter data; no independent adopted-geometry comparison claimed."
+    },
+    "acceptedCount": 23924,
+    "byDistrict": {
+      "4": 6051,
+      "3": 4617,
+      "2": 4266,
+      "5": 4875,
+      "1": 4115
+    },
+    "exclusions": {
+      "deduplicated": 38,
+      "conflictingDuplicate": 79
+    },
+    "sourceStatuses": {
+      "None": 24041
+    },
+    "sha256": "c9619587793b53e9e8e46be8ea64ea5905a7c01c136f79e6808b017336565927",
+    "samples": [
+      {
+        "label": "1000 S Vetter Dr",
+        "city": "Tulare",
+        "zip": "93274",
+        "lon": -119.3491833,
+        "lat": 36.1963388,
+        "district": "1",
+        "id": "961cb520548661fd00b7"
+      },
+      {
+        "label": "100 E Pleasant Ave",
+        "city": "Tulare",
+        "zip": "93274",
+        "lon": -119.349315,
+        "lat": 36.2185296,
+        "district": "2",
+        "id": "97c9407ab8b96c02c128"
+      },
+      {
+        "label": "100 E Inyo Ave",
+        "city": "Tulare",
+        "zip": "93274",
+        "lon": -119.346619,
+        "lat": 36.205519,
+        "district": "3",
+        "id": "524a8179e93821fd70ae"
+      },
+      {
+        "label": "10 Olympic Cir",
+        "city": "Tulare",
+        "zip": "93274",
+        "lon": -119.3318016,
+        "lat": 36.2121852,
+        "district": "4",
+        "id": "8b873e5ba6f52565e0e7"
+      },
+      {
+        "label": "100 S Mooney Blvd",
+        "city": "Tulare",
+        "zip": "93274",
+        "lon": -119.3126055,
+        "lat": 36.2109141,
+        "district": "5",
+        "id": "6539eeb7390826f409d5"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "537 N West St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673498,
+      "lat": 36.2144652,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3677788,
+      "lat": 36.2133591,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673427,
+      "lat": 36.21288,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673479,
+      "lat": 36.2131489,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.367135,
+      "lat": 36.2133834,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673541,
+      "lat": 36.2136293,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3679356,
+      "lat": 36.2128845,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3678857,
+      "lat": 36.213117,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3682946,
+      "lat": 36.2128898,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3683245,
+      "lat": 36.2131046,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 101",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.368183,
+      "lat": 36.2134757,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673427,
+      "lat": 36.21288,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673479,
+      "lat": 36.2131489,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.367135,
+      "lat": 36.2133834,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3673541,
+      "lat": 36.2136293,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3679356,
+      "lat": 36.2128845,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3678857,
+      "lat": 36.213117,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3682946,
+      "lat": 36.2128898,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3683245,
+      "lat": 36.2131046,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 201",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.368183,
+      "lat": 36.2134757,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3672704,
+      "lat": 36.212955,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3672828,
+      "lat": 36.2130902,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3672197,
+      "lat": 36.2134404,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3672634,
+      "lat": 36.2135676,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3678436,
+      "lat": 36.2129373,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3678363,
+      "lat": 36.2130646,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3682082,
+      "lat": 36.2129451,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3682427,
+      "lat": 36.21306,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 203",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.368262,
+      "lat": 36.2134296,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3671995,
+      "lat": 36.2129075,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3671889,
+      "lat": 36.2131668,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3672998,
+      "lat": 36.2133765,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3671636,
+      "lat": 36.2136363,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3677825,
+      "lat": 36.2128882,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3677634,
+      "lat": 36.2131158,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3681451,
+      "lat": 36.2128954,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3681562,
+      "lat": 36.2131061,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 102",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3682301,
+      "lat": 36.2133289,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3671995,
+      "lat": 36.2129075,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3671889,
+      "lat": 36.2131668,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3672998,
+      "lat": 36.2133765,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3671636,
+      "lat": 36.2136363,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3677825,
+      "lat": 36.2128882,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3677634,
+      "lat": 36.2131158,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3681451,
+      "lat": 36.2128954,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3681562,
+      "lat": 36.2131061,
+      "district": "1"
+    },
+    {
+      "label": "537 N West St Unit 202",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3682301,
+      "lat": 36.2133289,
+      "district": "1"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.322844,
+      "lat": 36.1847303,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3223934,
+      "lat": 36.1846394,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3224095,
+      "lat": 36.1842432,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3231522,
+      "lat": 36.1852473,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.322884,
+      "lat": 36.1852538,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3226453,
+      "lat": 36.1852495,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3223824,
+      "lat": 36.1852517,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3232624,
+      "lat": 36.1847281,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3236808,
+      "lat": 36.1847303,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3233856,
+      "lat": 36.1852127,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3242793,
+      "lat": 36.185013,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3241983,
+      "lat": 36.185256,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3239381,
+      "lat": 36.185256,
+      "district": "3"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3241073,
+      "lat": 36.1847368,
+      "district": "3"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3206789,
+      "lat": 36.1951727,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3206463,
+      "lat": 36.19514,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3205722,
+      "lat": 36.1953408,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3216044,
+      "lat": 36.1960021,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3213021,
+      "lat": 36.195916,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.321408,
+      "lat": 36.1956898,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3214536,
+      "lat": 36.1950026,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3211358,
+      "lat": 36.1954788,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3217379,
+      "lat": 36.1950881,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3213544,
+      "lat": 36.1952342,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3208099,
+      "lat": 36.195468,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3216789,
+      "lat": 36.1957959,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3216172,
+      "lat": 36.1953175,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3209198,
+      "lat": 36.1952526,
+      "district": "5"
+    },
+    {
+      "label": "4500 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.323445,
+      "lat": 36.1651424,
+      "district": "3"
+    },
+    {
+      "label": "4500 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3280104,
+      "lat": 36.1647639,
+      "district": "3"
+    },
+    {
+      "label": "1150 S Morrison St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3029589,
+      "lat": 36.1953429,
+      "district": "5"
+    },
+    {
+      "label": "1150 S Morrison St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3016755,
+      "lat": 36.1951721,
+      "district": "5"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.tulare.ca.gov/server/rest/services/BaseLayers/Districts/FeatureServer/5",
+    "comparisonSource": "https://www.tulare.ca.gov/home/showpublisheddocument/21779/638503450227130000",
+    "independentGeometryComparison": false,
+    "method": "Current City of Tulare BaseLayers/Districts layer 5 includes all five council districts with valid geometries. No polygon repair. Source slivers below 0.03 m² per pair retained under existing application tolerance. The four-feature Hosted/Public_CityCouncil_Districts layer was rejected as incomplete. Current city map includes annexation updates; adopted March 15, 2022 Resolution 2022-07 is referenced in official city documents. No independent adopted-vector comparison claimed.",
+    "topology": {
+      "valid": true,
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 0.000622775694778258
+        },
+        {
+          "districts": [
+            "1",
+            "3"
+          ],
+          "squareMeters": 0.022850150519843737
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 0.0014117943431326552
+        },
+        {
+          "districts": [
+            "2",
+            "4"
+          ],
+          "squareMeters": 0.009181293061900617
+        }
+      ],
+      "overlapRemovedM2": 0,
+      "method": "Preserve original city GIS polygons; only points contained by exactly one district are accepted. No repair or reshaping. Published sub-square-meter slivers fall below the existing application one-square-meter import threshold."
+    }
+  },
+  "assets": [
+    {
+      "agency": "tulare",
+      "id": "kathy-nesper",
+      "path": "/portraits/tulare/kathy-nesper.webp",
+      "source": "https://streamline.imgix.net/d5e1b223-9720-4469-ad18-44547633b068/e833084e-94f9-4e68-a1b1-d891e1111c69/Kathy3.png?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=7113dd6c62f33c9cdd5161f6d06a9345",
+      "sourceSize": [
+        720,
+        720
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm incoming officials’ direct emails and 2027 mayor/vice-mayor designations.",
+    "Request official portraits for Sigala, Limas, Celentano and Isherwood, and the city logo. Nesper uses her prior healthcare-district portrait pending city approval.",
+    "Nesper’s November 3 appointment is confirmed in city minutes via a public mirror and corroborated by local reporting; original city PDF returned HTTP 403.",
+    "Current city GIS contains all five districts. A different hosted city layer contains only four and was rejected. Three sub-square-meter source slivers are retained unchanged under the existing one-square-meter application tolerance."
+  ],
+  "portraitCredit": "Kathy Nesper portrait from her official Tulare Local Healthcare District profile; city portrait endpoints unavailable for other members. Four clearly labeled neutral photo placeholders."
+}

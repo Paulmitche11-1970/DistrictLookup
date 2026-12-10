@@ -9940,6 +9940,128 @@
         "4": 1,
         "5": 4
       }
+    },
+    {
+      "id": "tulare-county",
+      "name": "Tulare County",
+      "source": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Supervisor_Districts_App_View/FeatureServer/0",
+      "category": "Counties",
+      "mapAvailable": true,
+      "shapefile": "Official county GIS supervisor districts",
+      "state": "CA",
+      "previousSource": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Supervisor_Districts_App_View/FeatureServer/0",
+      "districtField": "DISTRICTID",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current county Find My District application d2a340e7bf7143ed87abeced08c95115 uses webmap 2a195612b2414b75b5ace3e394dd8dbd and the selected county-owned Supervisor_Districts_App_View layer. Original Esri JSON imported without reshaping: five valid polygons, no interdistrict overlaps. Full county footprint retained. Official county address points accepted only when contained by exactly one district.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "ef7253a36edcb9f8e6c90299ab0027a6ad2a1fa74cadc015ebd147a280849955",
+      "compressedBytes": 156461,
+      "bounds": [
+        -119.57321926237466,
+        35.78894511580153,
+        -117.98078560734477,
+        36.753664341834316
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm 2027 Board Chair and Vice-Chair selections.",
+        "Current county-published supervisor map is valid with five non-overlapping districts; no independent adopted-vector comparison claimed.",
+        "County address dataset uses a year-9999 sentinel in date fields; this is not interpreted as an actual future start date. Ambiguous and conflicting duplicate addresses are excluded."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "tulare",
+      "name": "City of Tulare",
+      "source": "https://maps.tulare.ca.gov/server/rest/services/BaseLayers/Districts/FeatureServer/5",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official city GIS council districts",
+      "state": "CA",
+      "previousSource": "https://maps.tulare.ca.gov/server/rest/services/BaseLayers/Districts/FeatureServer/5",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current City of Tulare BaseLayers/Districts layer 5 includes all five council districts with valid geometries. No polygon repair. Source slivers below 0.03 m² per pair retained under existing application tolerance. The four-feature Hosted/Public_CityCouncil_Districts layer was rejected as incomplete. Current city map includes annexation updates; adopted March 15, 2022 Resolution 2022-07 is referenced in official city documents. No independent adopted-vector comparison claimed.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "c18407607e76886d644d4dd1e3fc728a6081eaea6acc7e485f6305d755e383c7",
+      "compressedBytes": 17596,
+      "bounds": [
+        -119.39325162583562,
+        36.12364101156408,
+        -119.27772129493592,
+        36.24769801305769
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm incoming officials’ direct emails and 2027 mayor/vice-mayor designations.",
+        "Request official portraits for Sigala, Limas, Celentano and Isherwood, and the city logo. Nesper uses her prior healthcare-district portrait pending city approval.",
+        "Nesper’s November 3 appointment is confirmed in city minutes via a public mirror and corroborated by local reporting; original city PDF returned HTTP 403.",
+        "Current city GIS contains all five districts. A different hosted city layer contains only four and was rejected. Three sub-square-meter source slivers are retained unchanged under the existing one-square-meter application tolerance."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 0.000622775694778258
+        },
+        {
+          "districts": [
+            "1",
+            "3"
+          ],
+          "squareMeters": 0.022850150519843737
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 0.0014117943431326552
+        },
+        {
+          "districts": [
+            "2",
+            "4"
+          ],
+          "squareMeters": 0.009181293061900617
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

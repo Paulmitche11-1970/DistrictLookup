@@ -1733,5 +1733,27 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "tulare-county",
+    "name": "Tulare County",
+    "type": "counties",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://tularecounty.ca.gov/",
+    "logo": "/branding/agencies/tulare-county.webp",
+    "logoSource": "https://tc-web.widen.net/content/25c97de0-94c9-4e1d-8b06-39fe1361327d/web/450x200%20Tulare%20County%20Seal.png?crop=yes&h=500&itok=pmHzvgb-&k=c&v=25c97de0-94c9-4e1d-8b06-39fe1361327d&w=1440",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "tulare",
+    "name": "City of Tulare",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.tulare.ca.gov/",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
   }
 ]

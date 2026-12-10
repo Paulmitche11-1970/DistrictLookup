@@ -3747,5 +3747,51 @@
     "previewDirectory": "/design-previews/porterville",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "tulare-county",
+    "name": "Tulare County",
+    "shortName": "Tulare County",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/tulare-county",
+    "bounds": [
+      -119.58321926237467,
+      35.778945115801534,
+      -117.97078560734477,
+      36.763664341834314
+    ],
+    "logo": "/branding/agencies/tulare-county.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Ash Ct",
+    "addressNote": "Search addresses within Tulare County boundaries.",
+    "previewDirectory": "/design-previews/tulare-county",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "tulare",
+    "name": "City of Tulare",
+    "shortName": "Tulare",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/tulare",
+    "bounds": [
+      -119.40325162583562,
+      36.113641011564084,
+      -119.26772129493591,
+      36.25769801305769
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "1000 S Vetter Dr",
+    "addressNote": "Search addresses within Tulare boundaries.",
+    "previewDirectory": "/design-previews/tulare",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

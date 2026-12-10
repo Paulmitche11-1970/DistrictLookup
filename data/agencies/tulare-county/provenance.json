@@ -1,0 +1,991 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://tularecounty.ca.gov/board/county-supervisors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official supervisor profiles confirm continuing Districts 1, 2 and 3 terms ending January 2029. County certified June 2 Statement of Vote confirms Dennis Townsend elected unopposed in District 5 with 9,221 votes. County November 30 final results confirm Eddie Valero reelected in District 4. Incoming Districts 4/5 terms run January 2027 through January 2031. All are labeled Supervisor pending the annual 2027 chair and vice-chair selection.",
+  "profileSources": [
+    {
+      "name": "Larry Micari",
+      "url": "https://tularecounty.ca.gov/board/county-supervisors/larry-micari-district-1"
+    },
+    {
+      "name": "Pete Vander Poel III",
+      "url": "https://tularecounty.ca.gov/board/county-supervisors/supervisors/pete-vander-poel-iii-district-2"
+    },
+    {
+      "name": "Amy Shuklian",
+      "url": "https://tularecounty.ca.gov/board/board-supervisors/supervisors/amy-shuklian-district-3"
+    },
+    {
+      "name": "Eddie Valero",
+      "url": "https://tularecounty.ca.gov/board/county-supervisors/supervisors/eddie-valero-district-4"
+    },
+    {
+      "name": "Dennis Townsend",
+      "url": "https://tularecounty.ca.gov/board/board-supervisors/supervisors/dennis-townsend-district-5"
+    }
+  ],
+  "contactSource": "https://www.tularecemetery.net/files/bae7bb28f/2026-0127%2BTPCD%2BBoard%2BMeeting%2BPacket.pdf",
+  "supplementalRosterSources": [
+    "https://tc-web.widen.net/s/fkq6vdxkxx/june-2-2026-statement-of-vote",
+    "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+    "https://tularecounty.ca.gov/board/county-supervisors",
+    "https://myemail.constantcontact.com/Around-Tulare-County.html?aid=lcuGWosZw0g&soid=1132125304630"
+  ],
+  "electionSource": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+  "selectedBoundarySource": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Supervisor_Districts_App_View/FeatureServer/0",
+  "agencyComparisonSource": "https://tularecounty.maps.arcgis.com/apps/instant/lookup/index.html?appid=d2a340e7bf7143ed87abeced08c95115",
+  "boundaryPage": "https://tularecounty.ca.gov/board/county-supervisors",
+  "boundaryReview": "Current county Find My District application d2a340e7bf7143ed87abeced08c95115 uses webmap 2a195612b2414b75b5ace3e394dd8dbd and the selected county-owned Supervisor_Districts_App_View layer. Original Esri JSON imported without reshaping: five valid polygons, no interdistrict overlaps. Full county footprint retained. Official county address points accepted only when contained by exactly one district.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Original Esri JSON transformed to WGS84 without polygon repair; five valid non-overlapping supervisor districts."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Site_Structure_Address_Points/FeatureServer/0",
+      "sourceRecords": 171064,
+      "method": "Public county address points; accepted only inside exactly one supervisor district. No owner or voter data. Year-9999 effective-date sentinel treated as unspecified."
+    },
+    "acceptedCount": 170619,
+    "byDistrict": {
+      "1": 29974,
+      "5": 32281,
+      "3": 44207,
+      "2": 33554,
+      "4": 30603
+    },
+    "exclusions": {
+      "invalidAddress": 62,
+      "outsideAgencyOrAmbiguous": 1,
+      "deduplicated": 283,
+      "conflictingDuplicate": 99
+    },
+    "sha256": "6d94d681377c63ac27322c312779fda75346b0e99dd1b3a44d19dbb4a4427672",
+    "samples": [
+      {
+        "label": "1 Ash Ct",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.149822,
+        "lat": 36.08295,
+        "district": "1",
+        "id": "094130215e340d0ddac1"
+      },
+      {
+        "label": "10 Olympic Cir",
+        "city": "Tulare",
+        "zip": "93274",
+        "lon": -119.3318016,
+        "lat": 36.2121852,
+        "district": "2",
+        "id": "6df13aa78bcebed12a8d"
+      },
+      {
+        "label": "1 Molenstraat",
+        "city": "Visalia",
+        "zip": "93277",
+        "lon": -119.35708,
+        "lat": 36.3203111,
+        "district": "3",
+        "id": "8287ade447bad13ae48a"
+      },
+      {
+        "label": "100 E Sierra Ave",
+        "city": "Woodlake",
+        "zip": "93286",
+        "lon": -119.0985433,
+        "lat": 36.4214309,
+        "district": "4",
+        "id": "d5534f7b6524db4ccb15"
+      },
+      {
+        "label": "1 Chimney Rd",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -118.8248823,
+        "lat": 36.0166411,
+        "district": "5",
+        "id": "eaac930b0a06bb688a82"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3233856,
+      "lat": 36.1852127,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3231522,
+      "lat": 36.1852473,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3241073,
+      "lat": 36.1847368,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3232624,
+      "lat": 36.1847281,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3223824,
+      "lat": 36.1852517,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3239381,
+      "lat": 36.185256,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3226453,
+      "lat": 36.1852495,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3241983,
+      "lat": 36.185256,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3242793,
+      "lat": 36.185013,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.322844,
+      "lat": 36.1847303,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3236808,
+      "lat": 36.1847303,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.322884,
+      "lat": 36.1852538,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3223934,
+      "lat": 36.1846394,
+      "district": "2"
+    },
+    {
+      "label": "2100 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3224095,
+      "lat": 36.1842432,
+      "district": "2"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2118916,
+      "lat": 36.2986502,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2123007,
+      "lat": 36.2985136,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2115348,
+      "lat": 36.2985221,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2109494,
+      "lat": 36.2988188,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.213176,
+      "lat": 36.2986694,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2128252,
+      "lat": 36.298577,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2105134,
+      "lat": 36.2987886,
+      "district": "1"
+    },
+    {
+      "label": "200 N Steven Ave",
+      "city": "Farmersville",
+      "zip": "93223",
+      "lon": -119.2113322,
+      "lat": 36.2987752,
+      "district": "1"
+    },
+    {
+      "label": "350 W Firebaugh Ave",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.1425916,
+      "lat": 36.2871875,
+      "district": "1"
+    },
+    {
+      "label": "350 W Firebaugh Ave",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.1424712,
+      "lat": 36.2891024,
+      "district": "1"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3216172,
+      "lat": 36.1953175,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3205722,
+      "lat": 36.1953408,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3206789,
+      "lat": 36.1951727,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3213544,
+      "lat": 36.1952342,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3214536,
+      "lat": 36.1950026,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3206463,
+      "lat": 36.19514,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3216789,
+      "lat": 36.1957959,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3208099,
+      "lat": 36.195468,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3216044,
+      "lat": 36.1960021,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3213021,
+      "lat": 36.195916,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3217379,
+      "lat": 36.1950881,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3209198,
+      "lat": 36.1952526,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3211358,
+      "lat": 36.1954788,
+      "district": "2"
+    },
+    {
+      "label": "1150 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.321408,
+      "lat": 36.1956898,
+      "district": "2"
+    },
+    {
+      "label": "35599 Rd 150",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.2407,
+      "lat": 36.4355174,
+      "district": "4"
+    },
+    {
+      "label": "35599 Rd 150",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.2418031,
+      "lat": 36.4355591,
+      "district": "4"
+    },
+    {
+      "label": "28950 Rd 164 Unit D",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.206769,
+      "lat": 36.316235,
+      "district": "1"
+    },
+    {
+      "label": "28950 Rd 164 Unit D",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.2038565,
+      "lat": 36.3147457,
+      "district": "1"
+    },
+    {
+      "label": "28950 Rd 164 Unit D",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.2067688,
+      "lat": 36.3162344,
+      "district": "1"
+    },
+    {
+      "label": "565 E Scranton Ave",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.005473,
+      "lat": 36.0372545,
+      "district": "5"
+    },
+    {
+      "label": "565 E Scranton Ave",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.0047979,
+      "lat": 36.0346971,
+      "district": "5"
+    },
+    {
+      "label": "565 E Scranton Ave",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.005473,
+      "lat": 36.0372545,
+      "district": "5"
+    },
+    {
+      "label": "39743 Rd 88",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.3809289,
+      "lat": 36.511901,
+      "district": "4"
+    },
+    {
+      "label": "39743 Rd 88",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.3772494,
+      "lat": 36.5119133,
+      "district": "4"
+    },
+    {
+      "label": "83691 Fir Ln",
+      "city": "Kings Canyon National Pk",
+      "zip": "93633",
+      "lon": -118.9601058,
+      "lat": 36.7358507,
+      "district": "4"
+    },
+    {
+      "label": "83691 Fir Ln",
+      "city": "Kings Canyon National Pk",
+      "zip": "93633",
+      "lon": -118.9607891,
+      "lat": 36.7350944,
+      "district": "4"
+    },
+    {
+      "label": "4500 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.323445,
+      "lat": 36.1651424,
+      "district": "2"
+    },
+    {
+      "label": "4500 S Laspina St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3280104,
+      "lat": 36.1647639,
+      "district": "2"
+    },
+    {
+      "label": "33511 Sierra Dr",
+      "city": "Woodlake",
+      "zip": "93286",
+      "lon": -119.020422,
+      "lat": 36.3979599,
+      "district": "1"
+    },
+    {
+      "label": "33511 Sierra Dr",
+      "city": "Woodlake",
+      "zip": "93286",
+      "lon": -119.0198873,
+      "lat": 36.3989633,
+      "district": "1"
+    },
+    {
+      "label": "621 E Prosperity Ave",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3383522,
+      "lat": 36.2249169,
+      "district": "2"
+    },
+    {
+      "label": "621 E Prosperity Ave",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3395352,
+      "lat": 36.225659,
+      "district": "2"
+    },
+    {
+      "label": "30685 Mehrten Dr",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.052728,
+      "lat": 36.34261,
+      "district": "1"
+    },
+    {
+      "label": "30685 Mehrten Dr",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.0533552,
+      "lat": 36.3420538,
+      "district": "1"
+    },
+    {
+      "label": "19198 Ave 16",
+      "city": "Delano",
+      "zip": "93215",
+      "lon": -119.1430764,
+      "lat": 35.819845,
+      "district": "5"
+    },
+    {
+      "label": "19198 Ave 16",
+      "city": "Delano",
+      "zip": "93215",
+      "lon": -119.0940054,
+      "lat": 35.813702,
+      "district": "5"
+    },
+    {
+      "label": "31382 Rd 204",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.1167556,
+      "lat": 36.3590994,
+      "district": "1"
+    },
+    {
+      "label": "31382 Rd 204",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.1118963,
+      "lat": 36.3566161,
+      "district": "1"
+    },
+    {
+      "label": "18 Elm St",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.1443333,
+      "lat": 36.0819901,
+      "district": "1"
+    },
+    {
+      "label": "18 Elm St",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.1459394,
+      "lat": 36.0817197,
+      "district": "1"
+    },
+    {
+      "label": "23856 Ave 124",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.0284693,
+      "lat": 36.0139894,
+      "district": "5"
+    },
+    {
+      "label": "23856 Ave 124",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.0386589,
+      "lat": 36.0168725,
+      "district": "5"
+    },
+    {
+      "label": "30576 Sierra Dr",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.0599873,
+      "lat": 36.3389649,
+      "district": "1"
+    },
+    {
+      "label": "30576 Sierra Dr",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.0608453,
+      "lat": 36.3430908,
+      "district": "1"
+    },
+    {
+      "label": "20 Elm St",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.1458212,
+      "lat": 36.081716,
+      "district": "1"
+    },
+    {
+      "label": "20 Elm St",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.1443515,
+      "lat": 36.0815874,
+      "district": "1"
+    },
+    {
+      "label": "17802 Rd 220",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.0767052,
+      "lat": 36.11277,
+      "district": "1"
+    },
+    {
+      "label": "17802 Rd 220",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.0797219,
+      "lat": 36.1129486,
+      "district": "1"
+    },
+    {
+      "label": "1237 N Cherry St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3378015,
+      "lat": 36.2252383,
+      "district": "2"
+    },
+    {
+      "label": "1237 N Cherry St",
+      "city": "Tulare",
+      "zip": "93274",
+      "lon": -119.3395029,
+      "lat": 36.2249314,
+      "district": "2"
+    },
+    {
+      "label": "14395 Ave 336",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.2517726,
+      "lat": 36.4000989,
+      "district": "4"
+    },
+    {
+      "label": "14395 Ave 336",
+      "city": "Visalia",
+      "zip": "93292",
+      "lon": -119.2539832,
+      "lat": 36.3940892,
+      "district": "4"
+    },
+    {
+      "label": "4406 Ave 352",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.4745448,
+      "lat": 36.4305647,
+      "district": "4"
+    },
+    {
+      "label": "4406 Ave 352",
+      "city": "Kingsburg",
+      "zip": "93631",
+      "lon": -119.4792006,
+      "lat": 36.4420815,
+      "district": "4"
+    },
+    {
+      "label": "330 N Reservation Rd",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -118.7967014,
+      "lat": 36.0267798,
+      "district": "5"
+    },
+    {
+      "label": "330 N Reservation Rd",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -118.7986495,
+      "lat": 36.0287505,
+      "district": "5"
+    },
+    {
+      "label": "441 Rd 152",
+      "city": "Delano",
+      "zip": "93215",
+      "lon": -119.2344524,
+      "lat": 35.7960895,
+      "district": "2"
+    },
+    {
+      "label": "441 Rd 152",
+      "city": "Delano",
+      "zip": "93215",
+      "lon": -119.2328192,
+      "lat": 35.7984474,
+      "district": "2"
+    },
+    {
+      "label": "20902 Ave 240",
+      "city": "Lindsay",
+      "zip": "93247",
+      "lon": -119.1195314,
+      "lat": 36.1772152,
+      "district": "1"
+    },
+    {
+      "label": "20902 Ave 240",
+      "city": "Lindsay",
+      "zip": "93247",
+      "lon": -119.107329,
+      "lat": 36.2244864,
+      "district": "1"
+    },
+    {
+      "label": "6603 Betty Dr",
+      "city": "Visalia",
+      "zip": "93291",
+      "lon": -119.4253057,
+      "lat": 36.3505334,
+      "district": "4"
+    },
+    {
+      "label": "6603 Betty Dr",
+      "city": "Visalia",
+      "zip": "93291",
+      "lon": -119.424482,
+      "lat": 36.3497649,
+      "district": "4"
+    },
+    {
+      "label": "261 N Burnett Rd",
+      "city": "Tipton",
+      "zip": "93272",
+      "lon": -119.315594,
+      "lat": 36.062152,
+      "district": "2"
+    },
+    {
+      "label": "261 N Burnett Rd",
+      "city": "Tipton",
+      "zip": "93272",
+      "lon": -119.3145841,
+      "lat": 36.0610895,
+      "district": "2"
+    },
+    {
+      "label": "1643 E Springville Ave",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -118.9803963,
+      "lat": 36.0529754,
+      "district": "5"
+    },
+    {
+      "label": "1643 E Springville Ave",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -118.9803674,
+      "lat": 36.0546504,
+      "district": "5"
+    },
+    {
+      "label": "1300 N Crawford Ave",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.3722309,
+      "lat": 36.5558515,
+      "district": "4"
+    },
+    {
+      "label": "1300 N Crawford Ave",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.3721964,
+      "lat": 36.555345,
+      "district": "4"
+    },
+    {
+      "label": "1300 N Crawford Ave",
+      "city": "Dinuba",
+      "zip": "93618",
+      "lon": -119.3713215,
+      "lat": 36.555717,
+      "district": "4"
+    },
+    {
+      "label": "16 Elm St",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.1448058,
+      "lat": 36.0819895,
+      "district": "1"
+    },
+    {
+      "label": "16 Elm St",
+      "city": "Porterville",
+      "zip": "93257",
+      "lon": -119.1459253,
+      "lat": 36.081781,
+      "district": "1"
+    },
+    {
+      "label": "719 E Marinette Ave Unit A",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.1332412,
+      "lat": 36.3092205,
+      "district": "1"
+    },
+    {
+      "label": "719 E Marinette Ave Unit A",
+      "city": "Exeter",
+      "zip": "93221",
+      "lon": -119.1330181,
+      "lat": 36.3113676,
+      "district": "1"
+    },
+    {
+      "label": "33978 Globe Dr",
+      "city": "Springville",
+      "zip": "93265",
+      "lon": -118.8092208,
+      "lat": 36.1041746,
+      "district": "5"
+    },
+    {
+      "label": "33978 Globe Dr",
+      "city": "Springville",
+      "zip": "93265",
+      "lon": -118.8117602,
+      "lat": 36.1110368,
+      "district": "5"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Supervisor_Districts_App_View/FeatureServer/0",
+    "comparisonSource": "https://tularecounty.maps.arcgis.com/apps/instant/lookup/index.html?appid=d2a340e7bf7143ed87abeced08c95115",
+    "independentGeometryComparison": false,
+    "method": "Current county Find My District application d2a340e7bf7143ed87abeced08c95115 uses webmap 2a195612b2414b75b5ace3e394dd8dbd and the selected county-owned Supervisor_Districts_App_View layer. Original Esri JSON imported without reshaping: five valid polygons, no interdistrict overlaps. Full county footprint retained. Official county address points accepted only when contained by exactly one district.",
+    "topology": {
+      "valid": true,
+      "overlaps": [],
+      "overlapRemovedM2": 0,
+      "method": "Original Esri JSON transformed to WGS84 without polygon repair; five valid non-overlapping supervisor districts."
+    }
+  },
+  "assets": [
+    {
+      "agency": "tulare-county",
+      "id": "logo",
+      "path": "/branding/agencies/tulare-county.webp",
+      "source": "https://tc-web.widen.net/content/25c97de0-94c9-4e1d-8b06-39fe1361327d/web/450x200%20Tulare%20County%20Seal.png?crop=yes&h=500&itok=pmHzvgb-&k=c&v=25c97de0-94c9-4e1d-8b06-39fe1361327d&w=1440",
+      "sourceSize": [
+        1440,
+        500
+      ]
+    },
+    {
+      "agency": "tulare-county",
+      "id": "larry-micari",
+      "path": "/portraits/tulare-county/larry-micari.webp",
+      "source": "https://files.constantcontact.com/6373de79701/8dc20f63-006c-423f-9186-6bfedd4e1a91.png?rdr=true",
+      "sourceSize": [
+        1200,
+        1804
+      ]
+    },
+    {
+      "agency": "tulare-county",
+      "id": "pete-vander-poel",
+      "path": "/portraits/tulare-county/pete-vander-poel.webp",
+      "source": "https://files.constantcontact.com/6373de79701/48600d03-f7c8-412e-86d8-7396bdcb4b71.png?rdr=true",
+      "sourceSize": [
+        1200,
+        1804
+      ]
+    },
+    {
+      "agency": "tulare-county",
+      "id": "amy-shuklian",
+      "path": "/portraits/tulare-county/amy-shuklian.webp",
+      "source": "https://files.constantcontact.com/6373de79701/dc179355-39f9-45c5-af55-b86f710a1baf.png?rdr=true",
+      "sourceSize": [
+        1200,
+        1680
+      ]
+    },
+    {
+      "agency": "tulare-county",
+      "id": "eddie-valero",
+      "path": "/portraits/tulare-county/eddie-valero.webp",
+      "source": "https://files.constantcontact.com/6373de79701/a4d37b4b-fe12-41c2-b354-4e7159eaf6b6.png?rdr=true",
+      "sourceSize": [
+        1200,
+        1804
+      ]
+    },
+    {
+      "agency": "tulare-county",
+      "id": "dennis-townsend",
+      "path": "/portraits/tulare-county/dennis-townsend.webp",
+      "source": "https://files.constantcontact.com/6373de79701/f2260534-5c8a-4440-948a-1c88a428737e.png?rdr=true",
+      "sourceSize": [
+        1200,
+        1804
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm 2027 Board Chair and Vice-Chair selections.",
+    "Current county-published supervisor map is valid with five non-overlapping districts; no independent adopted-vector comparison claimed.",
+    "County address dataset uses a year-9999 sentinel in date fields; this is not interpreted as an actual future start date. Ambiguous and conflicting duplicate addresses are excluded."
+  ],
+  "portraitCredit": "All five portraits are from the official county newsletter, linked to the corresponding supervisor email and district heading."
+}
