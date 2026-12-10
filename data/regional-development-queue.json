@@ -7420,6 +7420,97 @@
         "https://www.dinuba.org/government/redistricting-process",
         "https://www.dinuba.org/images/2022/Dinuba-Council-Map-2022.pdf"
       ]
+    },
+    {
+      "id": "conejo-recreation",
+      "name": "Conejo Recreation & Park District",
+      "category": "Special districts",
+      "sourceFile": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/conejo-recreation",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 chair and vice-chair titles.",
+        "Amy Buss direct district email and agency-approved portrait requested; interim campaign portrait used. Ashley Orozco detailed biography requested.",
+        "County election geometry follows the adopted Map 110 layout and is valid with no overlap. The published adopted webmap has interdivision overlaps; its four road-edge address disagreements and nine White Stallion Road addresses outside the county footprint are excluded from search pending agency confirmation. All 55,110 accepted addresses have the same division assignment in both sources."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm annual 2027 chair and vice-chair titles.",
+        "Amy Buss direct district email and agency-approved portrait requested; interim campaign portrait used. Ashley Orozco detailed biography requested.",
+        "County election geometry follows the adopted Map 110 layout and is valid with no overlap. The published adopted webmap has interdivision overlaps; its four road-edge address disagreements and nine White Stallion Road addresses outside the county footprint are excluded from search pending agency confirmation. All 55,110 accepted addresses have the same division assignment in both sources."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "casitas-water",
+      "name": "Casitas Municipal Water District",
+      "category": "Special districts",
+      "sourceFile": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+      "sourceUrl": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/casitas-water",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 board officer titles.",
+        "Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested.",
+        "Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded.",
+        "Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm annual 2027 board officer titles.",
+        "Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested.",
+        "Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded.",
+        "Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "camarillo-healthcare",
+      "name": "Camarillo Health Care District",
+      "category": "Special districts",
+      "stage": "boundary-review",
+      "readyForClientPreview": false,
+      "currentAdoptionVerified": false,
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://www.camhealth.com/district-boundary-map",
+      "warnings": [
+        "Agency-linked CamHealth_Adopted_Parcel_Match_no_pieces map and county election layer disagree on 653 address records; another 44 agency-only and 96 county-only records differ in footprint. County layer also has a 2.13 m² source overlap. Do not count this as confirmed or ready. Published final reporting identifies incoming Jordan Roberts (Zone 1 short term), Matthew Flood (4), Neal Dixon (5), continuing Tom Doria (2), Lydia Dixon (3); original county final report could not be retrieved from Clarity (403). Official agency seating confirmation and boundary reconciliation remain required."
+      ],
+      "nextSteps": [
+        "Resolve agency/county district differences, then finalize incoming roster against official seating record."
+      ],
+      "reviewSources": [
+        "https://www.camhealth.com/district-boundary-map",
+        "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/1",
+        "https://camarillocaller.com/camarillo-election-results-2026"
+      ]
     }
   ]
 }

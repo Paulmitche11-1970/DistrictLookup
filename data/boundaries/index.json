@@ -10062,6 +10062,107 @@
         "4": 1,
         "5": 1
       }
+    },
+    {
+      "id": "conejo-recreation",
+      "name": "Conejo Recreation & Park District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+      "category": "Special districts",
+      "mapAvailable": true,
+      "shapefile": "Official board voting divisions",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+      "districtField": "number_",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "County election layer has five valid, non-overlapping divisions. Compared with agency-linked adopted Map 110, adopted January 19, 2023; corresponding geometry overlap is 96.8–99.8%. Adopted webmap has source overlaps and census-edge differences. Only four geocoded road-edge records change division, each within 5.4 meters of both sources’ borders; these and nine White Stallion Road records outside the county footprint are excluded pending confirmation. No geometry repair or arbitrary district reassignment. Accepted 55,110 records agree in both maps. Current official county election layer retained, original adopted layer preserved in work evidence.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "58169444e30e9577d1a756482d239c8c49f709ecc6dafb13cdac55839fdc9e21",
+      "compressedBytes": 53408,
+      "bounds": [
+        -119.0016682744743,
+        34.11874282731975,
+        -118.77650089656841,
+        34.24997784206073
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 chair and vice-chair titles.",
+        "Amy Buss direct district email and agency-approved portrait requested; interim campaign portrait used. Ashley Orozco detailed biography requested.",
+        "County election geometry follows the adopted Map 110 layout and is valid with no overlap. The published adopted webmap has interdivision overlaps; its four road-edge address disagreements and nine White Stallion Road addresses outside the county footprint are excluded from search pending agency confirmation. All 55,110 accepted addresses have the same division assignment in both sources."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "casitas-water",
+      "name": "Casitas Municipal Water District",
+      "source": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+      "category": "Special districts",
+      "mapAvailable": true,
+      "shapefile": "Official board voting divisions",
+      "state": "CA",
+      "previousSource": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+      "districtField": "DistrictNu",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current agency-linked CasitasBoardVotingDistricts2022_AGOL map has all five board voting divisions. Independently compared with county election layer: union/intersection agreement effectively 100%, maximum symmetric difference 0.031 m². All 25,591 accepted address assignments agree. The source has a 0.034 m² Division 3/5 overlap, preserved under the existing application tolerance, with no ambiguous addresses accepted. No clipping to water service delivery areas.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "3603a912207ec643f3d64e75cce1bea0bfd6da77e3ec2b3ed4e759abf88153b7",
+      "compressedBytes": 59042,
+      "bounds": [
+        -119.478314624081,
+        34.2407477113376,
+        -119.127884150719,
+        34.4937102983775
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual 2027 board officer titles.",
+        "Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested.",
+        "Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded.",
+        "Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "3",
+            "5"
+          ],
+          "squareMeters": 0.03404457292697982
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

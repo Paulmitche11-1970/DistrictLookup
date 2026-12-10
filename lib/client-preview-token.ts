@@ -173,6 +173,8 @@ const prefixes: Record<string, string> = {
   'porterville': 'PORTERVILLE',
   'tulare-county': 'TULARE',
   'tulare': 'TULARECITY',
+  'conejo-recreation': 'CONEJO',
+  'casitas-water': 'CASITAS',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

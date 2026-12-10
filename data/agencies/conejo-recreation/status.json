@@ -1,0 +1,28 @@
+{
+  "slug": "conejo-recreation",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 55110,
+  "pending": [
+    "Agency approval before public launch; confirm annual 2027 chair and vice-chair titles.",
+    "Amy Buss direct district email and agency-approved portrait requested; interim campaign portrait used. Ashley Orozco detailed biography requested.",
+    "County election geometry follows the adopted Map 110 layout and is valid with no overlap. The published adopted webmap has interdivision overlaps; its four road-edge address disagreements and nine White Stallion Road addresses outside the county footprint are excluded from search pending agency confirmation. All 55,110 accepted addresses have the same division assignment in both sources."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

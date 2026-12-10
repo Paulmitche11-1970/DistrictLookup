@@ -1755,5 +1755,27 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "conejo-recreation",
+    "name": "Conejo Recreation & Park District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.crpd.org/",
+    "logo": "/branding/agencies/conejo-recreation.webp",
+    "logoSource": "https://streamline.imgix.net/667ab652-a7be-4bc3-9ce9-a24f5760fea0/ab2a8025-f7d0-49fd-a13c-c6bb40fd8f41/CRPD_Combination_Green.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=12651ce0a8a89cafb8530f2737bb33a9",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "casitas-water",
+    "name": "Casitas Municipal Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.casitaswater.gov/",
+    "logo": "/branding/agencies/casitas-water.webp",
+    "logoSource": "https://www.casitaswater.gov/files/58a965e55/AGENDA%2B11%2B18%2B2026.pdf",
+    "logoNote": "Official agency logo"
   }
 ]

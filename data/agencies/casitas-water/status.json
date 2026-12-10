@@ -1,0 +1,32 @@
+{
+  "slug": "casitas-water",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 3,
+  "missingPortraits": [
+    "Neil Cole",
+    "Mary Bergen"
+  ],
+  "addressCount": 25591,
+  "pending": [
+    "Agency approval before public launch; confirm annual 2027 board officer titles.",
+    "Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested.",
+    "Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded.",
+    "Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

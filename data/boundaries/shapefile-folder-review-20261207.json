@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 166,
+      "Preview verified — incoming roster": 168,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -34,7 +34,7 @@
       "Hold — conflicting published trustee map": 1,
       "Hold — overlapping adopted source geometry": 1,
       "Confirmed boundaries — roster/address preparation": 1,
-      "Hold — boundary reconciliation": 4,
+      "Hold — boundary reconciliation": 5,
       "Hold — boundary review": 1,
       "Hold — conflicting election jurisdiction and service-area footprints": 1,
       "Hold — reconcile adopted map and county coverage": 1,
@@ -4869,6 +4869,49 @@
       "url": "https://wheresmydistrict.com/preview/tulare",
       "selectedSource": "https://maps.tulare.ca.gov/server/rest/services/BaseLayers/Districts/FeatureServer/5",
       "issues": "Agency approval before public launch; confirm incoming officials’ direct emails and 2027 mayor/vice-mayor designations. Request official portraits for Sigala, Limas, Celentano and Isherwood, and the city logo. Nesper uses her prior healthcare-district portrait pending city approval. Nesper’s November 3 appointment is confirmed in city minutes via a public mirror and corroborated by local reporting; original city PDF returned HTTP 403. Current city GIS contains all five districts. A different hosted city layer contains only four and was rejected. Three sub-square-meter source slivers are retained unchanged under the existing one-square-meter application tolerance.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "camarillo-healthcare",
+      "name": "Camarillo Health Care District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "stage": "Hold — boundary reconciliation",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://www.camhealth.com/district-boundary-map",
+      "selectedSource": "https://www.camhealth.com/district-boundary-map",
+      "issues": "Agency-linked CamHealth_Adopted_Parcel_Match_no_pieces map and county election layer disagree on 653 address records; another 44 agency-only and 96 county-only records differ in footprint. County layer also has a 2.13 m² source overlap. Do not count this as confirmed or ready. Published final reporting identifies incoming Jordan Roberts (Zone 1 short term), Matthew Flood (4), Neal Dixon (5), continuing Tom Doria (2), Lydia Dixon (3); original county final report could not be retrieved from Clarity (403). Official agency seating confirmation and boundary reconciliation remain required.",
+      "nextStep": "Resolve agency/county boundary differences before client preview."
+    },
+    {
+      "id": "conejo-recreation",
+      "name": "Conejo Recreation & Park District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "conejo-recreation",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/conejo-recreation",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+      "issues": "Agency approval before public launch; confirm annual 2027 chair and vice-chair titles. Amy Buss direct district email and agency-approved portrait requested; interim campaign portrait used. Ashley Orozco detailed biography requested. County election geometry follows the adopted Map 110 layout and is valid with no overlap. The published adopted webmap has interdivision overlaps; its four road-edge address disagreements and nine White Stallion Road addresses outside the county footprint are excluded from search pending agency confirmation. All 55,110 accepted addresses have the same division assignment in both sources.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "casitas-water",
+      "name": "Casitas Municipal Water District",
+      "category": "Special districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "casitas-water",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/casitas-water",
+      "selectedSource": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+      "issues": "Agency approval before public launch; confirm annual 2027 board officer titles. Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested. Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded. Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

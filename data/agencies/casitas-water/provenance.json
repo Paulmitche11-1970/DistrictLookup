@@ -1,0 +1,204 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.casitaswater.gov/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "County November 2026 off-ballot candidate list identifies Brian Brennan Division 1 and Mary Bergen Division 4 as the sole qualified candidates appointed in lieu. Extend their four-year terms to December 2030. Agency audited directory confirms continuing Cole Division 2, Kaiser Division 3 and Hajas Division 5 through December 2028. Annual 2027 officers await confirmation.",
+  "profileSources": [
+    {
+      "name": "Brian Brennan",
+      "url": "https://www.centralcoastclimate.org/symposium/speakers/"
+    },
+    {
+      "name": "Neil Cole",
+      "url": "https://www.casitaswater.gov/neil-cole"
+    },
+    {
+      "name": "Pete Kaiser",
+      "url": "https://www.casitaswater.gov/pete-kaiser"
+    },
+    {
+      "name": "Mary Bergen",
+      "url": "https://www.casitaswater.gov/mary-bergen"
+    },
+    {
+      "name": "Richard Hajas",
+      "url": "https://www.casitaswater.gov/richard-hajas"
+    }
+  ],
+  "contactSource": "https://www.casitaswater.gov/contact-us",
+  "supplementalRosterSources": [
+    "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+    "https://www.casitaswater.gov/files/d3f62faa9/AGENDA%2BFinance%2BNov%2B2025.pdf",
+    "https://www.casitaswater.gov/files/58a965e55/AGENDA%2B11%2B18%2B2026.pdf"
+  ],
+  "electionSource": "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+  "selectedBoundarySource": "https://services8.arcgis.com/jV1Cw5w7n2ZgKmhs/arcgis/rest/services/CasitasBoardVotingDistricts2022_AGOL/FeatureServer/0",
+  "agencyComparisonSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/2",
+  "boundaryPage": "https://www.casitaswater.gov/board-of-directors",
+  "boundaryReview": "Current agency-linked CasitasBoardVotingDistricts2022_AGOL map has all five board voting divisions. Independently compared with county election layer: union/intersection agreement effectively 100%, maximum symmetric difference 0.031 m². All 25,591 accepted address assignments agree. The source has a 0.034 m² Division 3/5 overlap, preserved under the existing application tolerance, with no ambiguous addresses accepted. No clipping to water service delivery areas.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 0.03404457292697982
+      }
+    ],
+    "overlapRemovedM2": 0,
+    "method": "Preserved published geometry; no overlap repair or district reassignment."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 60470,
+      "method": "County public address points over full agency extent. Each accepted record must fall in exactly one district and receive the same assignment in the agency-linked and county election layers. Conflicting or exclusive records excluded and listed separately. No owner or voter data."
+    },
+    "acceptedCount": 25591,
+    "byDistrict": {
+      "3": 5540,
+      "1": 6676,
+      "4": 4499,
+      "5": 4872,
+      "2": 4004
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 34569,
+      "invalidLabel": 95,
+      "deduplicated": 143,
+      "conflictingDuplicate": 72
+    },
+    "sha256": "deb853f71562e44cbd9bffe9b5a17fb1bd0695d68a111a0c67773363ac539128",
+    "samples": [
+      {
+        "label": "10 Aliso Ln",
+        "city": "Ventura",
+        "zip": "93001",
+        "lon": -119.2785012,
+        "lat": 34.281071,
+        "district": "1",
+        "id": "f79fc28111faca22ad23"
+      },
+      {
+        "label": "100 De Anza Dr",
+        "city": "Ventura",
+        "zip": "93001",
+        "lon": -119.2928671,
+        "lat": 34.3002831,
+        "district": "2",
+        "id": "56172edda66bbf46f86b"
+      },
+      {
+        "label": "1 Besant Rd",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.2756334,
+        "lat": 34.441726,
+        "district": "3",
+        "id": "e406783a70d2b0ecae11"
+      },
+      {
+        "label": "10 Brandt Ave",
+        "city": "Oak View",
+        "zip": "93022",
+        "lon": -119.2860694,
+        "lat": 34.4148509,
+        "district": "4",
+        "id": "11af09f6a6e81812b7ec"
+      },
+      {
+        "label": "10 Taormina Ln",
+        "city": "Ojai",
+        "zip": "93023",
+        "lon": -119.2706366,
+        "lat": 34.4389772,
+        "district": "5",
+        "id": "ee67c42be42003458af4"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "comparisonType": "Agency-linked adopted map versus county election divisions",
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 0.9999999999999851,
+        "symmetricDifferenceM2": 1.1999143948902228e-07
+      },
+      {
+        "district": "2",
+        "iou": 0.9999999999598982,
+        "symmetricDifferenceM2": 0.00015043847916410761
+      },
+      {
+        "district": "4",
+        "iou": 1.0,
+        "symmetricDifferenceM2": 0.0
+      },
+      {
+        "district": "5",
+        "iou": 0.9999999999923387,
+        "symmetricDifferenceM2": 0.0003946986636105337
+      },
+      {
+        "district": "3",
+        "iou": 0.9999999998084605,
+        "symmetricDifferenceM2": 0.03054992263962927
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "casitas-water",
+      "id": "logo",
+      "path": "/branding/agencies/casitas-water.webp",
+      "source": "https://www.casitaswater.gov/files/58a965e55/AGENDA%2B11%2B18%2B2026.pdf",
+      "sourceSize": [
+        316,
+        180
+      ]
+    },
+    {
+      "agency": "casitas-water",
+      "id": "brian-brennan",
+      "path": "/portraits/casitas-water/brian-brennan.webp",
+      "source": "https://www.centralcoastclimate.org/wp-content/uploads/2026/12/Brian-3-953x1024.jpeg",
+      "sourceSize": [
+        953,
+        1024
+      ]
+    },
+    {
+      "agency": "casitas-water",
+      "id": "pete-kaiser",
+      "path": "/portraits/casitas-water/pete-kaiser.webp",
+      "source": "https://streamline.imgix.net/1df01cd0-f160-4cfe-872f-0d28ceea01ae/e2255b24-4269-4e25-9223-1e428d4bfb05/kaiser.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=aabff51fd982af7003c59880c4ded057",
+      "sourceSize": [
+        225,
+        245
+      ]
+    },
+    {
+      "agency": "casitas-water",
+      "id": "richard-hajas",
+      "path": "/portraits/casitas-water/richard-hajas.webp",
+      "source": "https://streamline.imgix.net/1df01cd0-f160-4cfe-872f-0d28ceea01ae/9423a63d-d9c2-4ea1-9eb7-defe7200abde/hajas.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=9d1b9c11df8ec0bbcf934f0187d030a5",
+      "sourceSize": [
+        499,
+        500
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual 2027 board officer titles.",
+    "Neil Cole and Mary Bergen photos requested. Brian Brennan conference portrait requires agency approval or replacement. Additional biographies for Neil Cole and Mary Bergen requested.",
+    "Official agency map agrees with the county election map to sub-square-meter precision and all accepted addresses have matching assignments. A 0.034 m² source overlap is preserved; ambiguous address points are excluded.",
+    "Customer service page says no solicitation; do not use its customer-service inbox for marketing. Outreach record routes to General Manager Michael Flood, with the page notice retained for human review."
+  ],
+  "portraitCredit": "Pete Kaiser and Richard Hajas from official agency profiles. Brian Brennan interim portrait from Central Coast Climate Collaborative speaker biography. Neil Cole and Mary Bergen use labeled grayscale placeholders."
+}

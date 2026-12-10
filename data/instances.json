@@ -3793,5 +3793,51 @@
     "previewDirectory": "/design-previews/tulare",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "conejo-recreation",
+    "name": "Conejo Recreation & Park District",
+    "shortName": "Conejo Recreation & Park District",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/conejo-recreation",
+    "bounds": [
+      -119.0116682744743,
+      34.10874282731975,
+      -118.7665008965684,
+      34.25997784206073
+    ],
+    "logo": "/branding/agencies/conejo-recreation.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Autumn Leaf Dr",
+    "addressNote": "Search addresses within Conejo Recreation & Park District boundaries.",
+    "previewDirectory": "/design-previews/conejo-recreation",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "casitas-water",
+    "name": "Casitas Municipal Water District",
+    "shortName": "Casitas Municipal Water District",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/casitas-water",
+    "bounds": [
+      -119.488314624081,
+      34.2307477113376,
+      -119.117884150719,
+      34.5037102983775
+    ],
+    "logo": "/branding/agencies/casitas-water.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Aliso Ln",
+    "addressNote": "Search addresses within Casitas Municipal Water District boundaries.",
+    "previewDirectory": "/design-previews/casitas-water",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

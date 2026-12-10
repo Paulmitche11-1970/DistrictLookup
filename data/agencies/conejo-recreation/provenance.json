@@ -1,0 +1,330 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.crpd.org/board-of-directors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official December 3, 2026 agenda names Amy Buss, Nellie Cusworth and Doug Nickles for administration of the oath of office. November 2 registrar letter confirms unopposed Nickles Division 2 and Cusworth Division 3, terms December 4, 2026 through December 6, 2030. Continuing Huffer Division 1 and Orozco Division 5 were elected in 2024. Annual 2027 chair/vice-chair selections not assumed from outgoing directory.",
+  "profileSources": [
+    {
+      "name": "Chuck Huffer",
+      "url": "https://www.crpd.org/chuck-huffer"
+    },
+    {
+      "name": "Doug Nickles",
+      "url": "https://www.crpd.org/doug-nickles"
+    },
+    {
+      "name": "Nellie Cusworth",
+      "url": "https://www.crpd.org/nellie-cusworth"
+    },
+    {
+      "name": "Amy Buss",
+      "url": "https://www.crpd.org/files/ed8aac943/2026%2B1203%2BRegular%2BMeeting%2BAgenda.pdf"
+    },
+    {
+      "name": "Ashley Orozco",
+      "url": "https://www.crpd.org/ashley-orozco"
+    }
+  ],
+  "contactSource": "https://www.crpd.org/contact-us",
+  "supplementalRosterSources": [
+    "https://www.crpd.org/files/ed8aac943/2026%2B1203%2BRegular%2BMeeting%2BAgenda.pdf",
+    "https://www.crpd.org/files/6643b9dc1/Divison%2B2%2Band%2B3%2BAnnouncement%2Bto%2Bbe%2Bincluded%2Bin%2Bchair.vc%2Bmemo.pdf",
+    "https://www.crpd.org/board-of-directors"
+  ],
+  "electionSource": "https://www.crpd.org/files/ed8aac943/2026%2B1203%2BRegular%2BMeeting%2BAgenda.pdf",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/9",
+  "agencyComparisonSource": "https://ndcresearch.maps.arcgis.com/apps/View/index.html?appid=e390f33854ce4786a84ae9a2bd67fc2e",
+  "boundaryPage": "https://www.crpd.org/elections",
+  "boundaryReview": "County election layer has five valid, non-overlapping divisions. Compared with agency-linked adopted Map 110, adopted January 19, 2023; corresponding geometry overlap is 96.8–99.8%. Adopted webmap has source overlaps and census-edge differences. Only four geocoded road-edge records change division, each within 5.4 meters of both sources’ borders; these and nine White Stallion Road records outside the county footprint are excluded pending confirmation. No geometry repair or arbitrary district reassignment. Accepted 55,110 records agree in both maps. Current official county election layer retained, original adopted layer preserved in work evidence.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Preserved published geometry; no overlap repair or district reassignment."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 69804,
+      "method": "County public address points over full agency extent. Each accepted record must fall in exactly one district and receive the same assignment in the agency-linked and county election layers. Conflicting or exclusive records excluded and listed separately. No owner or voter data."
+    },
+    "acceptedCount": 55110,
+    "byDistrict": {
+      "5": 11897,
+      "4": 10300,
+      "2": 12654,
+      "3": 10185,
+      "1": 10074
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 14499,
+      "comparisonOnly": 9,
+      "invalidLabel": 16,
+      "districtMismatch": 4,
+      "deduplicated": 139,
+      "conflictingDuplicate": 36
+    },
+    "sha256": "46a2e26952fa044f275c7ae1aa8a0c0cdbe5d81cce15f00e436a97fc95a80679",
+    "samples": [
+      {
+        "label": "10 Autumn Leaf Dr",
+        "city": "Thousand Oaks",
+        "zip": "91360",
+        "lon": -118.8754336,
+        "lat": 34.2315184,
+        "district": "1",
+        "id": "38b6b43c706a06013d89"
+      },
+      {
+        "label": "1 Baxter Way",
+        "city": "Thousand Oaks",
+        "zip": "91362",
+        "lon": -118.8197911,
+        "lat": 34.156402,
+        "district": "2",
+        "id": "3969ddc6c57287cac18c"
+      },
+      {
+        "label": "1 Boardwalk Ave",
+        "city": "Thousand Oaks",
+        "zip": "91360",
+        "lon": -118.8731859,
+        "lat": 34.180013,
+        "district": "3",
+        "id": "a832b9018fdd16328bd3"
+      },
+      {
+        "label": "1 Amgen Center Dr",
+        "city": "Thousand Oaks",
+        "zip": "91320",
+        "lon": -118.9196956,
+        "lat": 34.1920201,
+        "district": "4",
+        "id": "9879e017de4430e050d7"
+      },
+      {
+        "label": "1 Alice Ann",
+        "city": "Thousand Oaks",
+        "zip": "91320",
+        "lon": -118.9267977,
+        "lat": 34.1705464,
+        "district": "5",
+        "id": "ccd3bc9c6ff5b9a56f56"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "2700 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9364273,
+      "lat": 34.1608171,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2200 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9250975,
+      "lat": 34.1584593,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2400 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9281113,
+      "lat": 34.1605987,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2600 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9341133,
+      "lat": 34.1607418,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2300 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9245608,
+      "lat": 34.1613992,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2040 Erbes Rd",
+      "city": "Thousand Oaks",
+      "zip": "91362",
+      "lon": -118.8361756,
+      "lat": 34.205809,
+      "district": "1",
+      "reason": "districtMismatch",
+      "comparisonDistrict": "2"
+    },
+    {
+      "label": "2417 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9276624,
+      "lat": 34.1576802,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "1112 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9344142,
+      "lat": 34.1581124,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2087 Erbes Rd",
+      "city": "Thousand Oaks",
+      "zip": "91362",
+      "lon": -118.8445218,
+      "lat": 34.2058801,
+      "district": "1",
+      "reason": "districtMismatch",
+      "comparisonDistrict": "2"
+    },
+    {
+      "label": "650 W Hillcrest Dr",
+      "city": "Thousand Oaks",
+      "zip": "91360",
+      "lon": -118.8936434,
+      "lat": 34.1849456,
+      "district": "4",
+      "reason": "districtMismatch",
+      "comparisonDistrict": "3"
+    },
+    {
+      "label": "2800 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9369294,
+      "lat": 34.1584617,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    },
+    {
+      "label": "2069 Erbes Rd",
+      "city": "Thousand Oaks",
+      "zip": "91362",
+      "lon": -118.8445218,
+      "lat": 34.2058801,
+      "district": "1",
+      "reason": "districtMismatch",
+      "comparisonDistrict": "2"
+    },
+    {
+      "label": "2500 White Stallion Rd",
+      "city": "Thousand Oaks",
+      "lon": -118.9315229,
+      "lat": 34.1607055,
+      "reason": "Address in comparison source but outside selected agency map",
+      "comparisonDistrict": "5"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "comparisonType": "Agency-linked adopted map versus county election divisions",
+    "comparison": [
+      {
+        "district": "5",
+        "iou": 0.9683702706953675,
+        "symmetricDifferenceM2": 981028.9282894142
+      },
+      {
+        "district": "1",
+        "iou": 0.9960568451086509,
+        "symmetricDifferenceM2": 106424.90735336397
+      },
+      {
+        "district": "3",
+        "iou": 0.9951805438525366,
+        "symmetricDifferenceM2": 56251.16771471658
+      },
+      {
+        "district": "4",
+        "iou": 0.9818748958982736,
+        "symmetricDifferenceM2": 656922.4937929842
+      },
+      {
+        "district": "2",
+        "iou": 0.9977940292530472,
+        "symmetricDifferenceM2": 124454.43235285327
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "conejo-recreation",
+      "id": "logo",
+      "path": "/branding/agencies/conejo-recreation.webp",
+      "source": "https://streamline.imgix.net/667ab652-a7be-4bc3-9ce9-a24f5760fea0/ab2a8025-f7d0-49fd-a13c-c6bb40fd8f41/CRPD_Combination_Green.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=12651ce0a8a89cafb8530f2737bb33a9",
+      "sourceSize": [
+        300,
+        133
+      ]
+    },
+    {
+      "agency": "conejo-recreation",
+      "id": "chuck-huffer",
+      "path": "/portraits/conejo-recreation/chuck-huffer.webp",
+      "source": "https://streamline.imgix.net/667ab652-a7be-4bc3-9ce9-a24f5760fea0/3463a0b8-aeb6-497d-b56e-30b5b593caf6/CRPD-Board-Chuck-Huffer-300w.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=2672beb62b387a3605bc84a3bd6325b4",
+      "sourceSize": [
+        300,
+        375
+      ]
+    },
+    {
+      "agency": "conejo-recreation",
+      "id": "doug-nickles",
+      "path": "/portraits/conejo-recreation/doug-nickles.webp",
+      "source": "https://streamline.imgix.net/667ab652-a7be-4bc3-9ce9-a24f5760fea0/a628b5e7-7f75-49d2-a4e2-1dd09993357b/CRPD-Board-Doug-Nickles-300w.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=b66ad0bc5ca95fc0e1b332384b5c7b03",
+      "sourceSize": [
+        300,
+        375
+      ]
+    },
+    {
+      "agency": "conejo-recreation",
+      "id": "nellie-cusworth",
+      "path": "/portraits/conejo-recreation/nellie-cusworth.webp",
+      "source": "https://streamline.imgix.net/667ab652-a7be-4bc3-9ce9-a24f5760fea0/e28b34ad-1ddf-47a2-9857-c963e1688b33/CRPD-Board-Nellie-Cusworth-300w.jpg?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=198fdac8d2c64e3b40184d7f94e86e7d",
+      "sourceSize": [
+        300,
+        375
+      ]
+    },
+    {
+      "agency": "conejo-recreation",
+      "id": "amy-buss",
+      "path": "/portraits/conejo-recreation/amy-buss.webp",
+      "source": "https://newschain-payload-prod-media.s3.us-east-1.amazonaws.com/788675419_122112494073433990_685229795334912887_n.jpg",
+      "sourceSize": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "agency": "conejo-recreation",
+      "id": "ashley-orozco",
+      "path": "/portraits/conejo-recreation/ashley-orozco.webp",
+      "source": "https://streamline.imgix.net/667ab652-a7be-4bc3-9ce9-a24f5760fea0/583e2ec1-c108-4c22-a1d2-c414c0b390a3/ashley-orozco-portrait-web.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=fdf5ff54a09aea4c0fefca2835d9715d",
+      "sourceSize": [
+        300,
+        375
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual 2027 chair and vice-chair titles.",
+    "Amy Buss direct district email and agency-approved portrait requested; interim campaign portrait used. Ashley Orozco detailed biography requested.",
+    "County election geometry follows the adopted Map 110 layout and is valid with no overlap. The published adopted webmap has interdivision overlaps; its four road-edge address disagreements and nine White Stallion Road addresses outside the county footprint are excluded from search pending agency confirmation. All 55,110 accepted addresses have the same division assignment in both sources."
+  ],
+  "portraitCredit": "Four portraits from individual district profiles; Amy Buss interim campaign portrait credited to her campaign Facebook by Conejo Valley View. Agency replacement/approval requested."
+}
