@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 194,
+      "Preview verified — incoming roster": 196,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -5309,6 +5309,36 @@
       "url": "https://wheresmydistrict.com/preview/arcadia",
       "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
       "issues": "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place. Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch. One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "lakewood",
+      "name": "City of Lakewood",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "lakewood",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/lakewood",
+      "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/88b656bad1274af5bf1acd3f1c5d071e/data",
+      "issues": "Agency approval of official portraits, prepared short biographies and shared council-office mailbox before public launch. The official adopted map contains 1,906.01 square meters of tiny shared strips. One CAMS address lies in an ambiguous strip and is withheld, rather than assigned to either district. No accepted address has multiple district matches; city exterior discrepancies contain no county address points.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "la-mirada",
+      "name": "City of La Mirada",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "la-mirada",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/la-mirada",
+      "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/12eae5601df645e785b3933f030ba0d8/data",
+      "issues": "Obtain five official portraits and the city logo; labeled photo-needed avatars are in place and listed for follow-up. Confirm rotating mayor / mayor pro tem titles, exact term-end months and prepared short biographies before public launch. Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

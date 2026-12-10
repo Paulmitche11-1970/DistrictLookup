@@ -4437,5 +4437,51 @@
     "previewDirectory": "/design-previews/arcadia",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "lakewood",
+    "name": "City of Lakewood",
+    "shortName": "Lakewood",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/lakewood",
+    "bounds": [
+      -118.1777162396331,
+      33.810052568491464,
+      -118.04893025872622,
+      33.87907860784107
+    ],
+    "logo": "/branding/agencies/lakewood.png",
+    "addressMode": "local",
+    "sampleAddress": "2001 Del Bay St",
+    "addressNote": "Search addresses within Lakewood boundaries.",
+    "previewDirectory": "/design-previews/lakewood",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "la-mirada",
+    "name": "City of La Mirada",
+    "shortName": "La Mirada",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/la-mirada",
+    "bounds": [
+      -118.04795459684202,
+      33.86319205352516,
+      -117.96649456004842,
+      33.93826775292572
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "12602 Burgess Ave",
+    "addressNote": "Search addresses within La Mirada boundaries.",
+    "previewDirectory": "/design-previews/la-mirada",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

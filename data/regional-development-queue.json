@@ -8431,6 +8431,72 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "lakewood",
+      "name": "City of Lakewood",
+      "category": "Cities",
+      "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/88b656bad1274af5bf1acd3f1c5d071e/data",
+      "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/88b656bad1274af5bf1acd3f1c5d071e/data",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/lakewood",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/88b656bad1274af5bf1acd3f1c5d071e/data",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval of official portraits, prepared short biographies and shared council-office mailbox before public launch.",
+        "The official adopted map contains 1,906.01 square meters of tiny shared strips. One CAMS address lies in an ambiguous strip and is withheld, rather than assigned to either district. No accepted address has multiple district matches; city exterior discrepancies contain no county address points."
+      ],
+      "nextSteps": [
+        "Agency approval of official portraits, prepared short biographies and shared council-office mailbox before public launch.",
+        "The official adopted map contains 1,906.01 square meters of tiny shared strips. One CAMS address lies in an ambiguous strip and is withheld, rather than assigned to either district. No accepted address has multiple district matches; city exterior discrepancies contain no county address points."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "la-mirada",
+      "name": "City of La Mirada",
+      "category": "Cities",
+      "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/12eae5601df645e785b3933f030ba0d8/data",
+      "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/12eae5601df645e785b3933f030ba0d8/data",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/la-mirada",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/12eae5601df645e785b3933f030ba0d8/data",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Obtain five official portraits and the city logo; labeled photo-needed avatars are in place and listed for follow-up.",
+        "Confirm rotating mayor / mayor pro tem titles, exact term-end months and prepared short biographies before public launch.",
+        "Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies."
+      ],
+      "nextSteps": [
+        "Obtain five official portraits and the city logo; labeled photo-needed avatars are in place and listed for follow-up.",
+        "Confirm rotating mayor / mayor pro tem titles, exact term-end months and prepared short biographies before public launch.",
+        "Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

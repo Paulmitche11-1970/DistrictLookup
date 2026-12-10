@@ -201,6 +201,8 @@ const prefixes: Record<string, string> = {
   'san-dimas': 'SANDIMAS',
   'la-verne': 'LAVERNE',
   'arcadia': 'ARCADIA',
+  'lakewood': 'LAKEWOOD',
+  'la-mirada': 'LAMIRADA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

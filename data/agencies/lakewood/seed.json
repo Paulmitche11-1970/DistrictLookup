@@ -1,0 +1,765 @@
+{
+  "agency": {
+    "name": "City of Lakewood",
+    "shortName": "Lakewood",
+    "state": "California",
+    "heading": "Find your councilmember",
+    "intro": "Enter your street address to find your council district and connect with the councilmember who represents you.",
+    "website": "https://www.lakewoodca.gov",
+    "contactEmail": "cityclerk@lakewoodca.gov",
+    "contactPhone": "(562) 866-9771 ext. 2103",
+    "accent": "#30688a",
+    "showMayor": true,
+    "showPhotos": true,
+    "photoAspectRatio": "1:1",
+    "showEmail": true,
+    "showPhone": true,
+    "showWebsite": true,
+    "showTerm": true,
+    "showBiographies": true,
+    "showStaff": true,
+    "lookupDesign": "classic",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "logo": "/branding/agencies/lakewood.png"
+  },
+  "officials": [
+    {
+      "id": "todd-rogers",
+      "name": "Todd Rogers",
+      "district": "1",
+      "title": "Councilmember",
+      "termEnd": "2030-07",
+      "email": "citycouncil@lakewoodca.gov",
+      "bio": "Todd Rogers represents District 1. A former Los Angeles County assistant sheriff, he became Rio Hondo College’s police chief in 2024. His community work includes co-founding the Lakewood Schools Committee and establishing the Lakewood Education Foundation. He holds degrees in history and sociology from CSU Dominguez Hills.",
+      "bioFormat": "text",
+      "website": "",
+      "selectionMethod": "elected",
+      "vacant": false,
+      "photo": "/portraits/lakewood/todd-rogers.webp",
+      "phone": "(562) 866-9771 ext. 2103",
+      "phoneLabel": "City Hall",
+      "staffName": "City Clerk’s Office",
+      "staffEmail": "cityclerk@lakewoodca.gov",
+      "staffPhone": "(562) 866-9771 ext. 2200"
+    },
+    {
+      "id": "rudy-villarreal",
+      "name": "Rudy Villarreal",
+      "district": "2",
+      "title": "Councilmember",
+      "termEnd": "2030-07",
+      "email": "citycouncil@lakewoodca.gov",
+      "bio": "Rudy Villarreal represents District 2 following his June 2026 election. A law-enforcement officer, helicopter pilot and Army Reserve veteran, he has served on the county Aviation Commission, a regional workforce board and Lakewood’s Measure L oversight committee. He also participates in local business and volunteer activities.",
+      "bioFormat": "text",
+      "website": "",
+      "selectionMethod": "elected",
+      "vacant": false,
+      "photo": "/portraits/lakewood/rudy-villarreal.webp",
+      "phone": "(562) 866-9771 ext. 2103",
+      "phoneLabel": "City Hall",
+      "staffName": "City Clerk’s Office",
+      "staffEmail": "cityclerk@lakewoodca.gov",
+      "staffPhone": "(562) 866-9771 ext. 2200"
+    },
+    {
+      "id": "jeff-wood",
+      "name": "Jeff Wood",
+      "district": "3",
+      "title": "Mayor",
+      "termEnd": "2028-03",
+      "email": "citycouncil@lakewoodca.gov",
+      "bio": "Jeff Wood represents District 3 and serves as mayor. Before joining the council in 2011, he served on the city’s recreation commission. His professional background includes emergency management, occupational safety and risk management. He is a CSU Long Beach graduate and serves on several regional public-service boards.",
+      "bioFormat": "text",
+      "website": "",
+      "selectionMethod": "elected",
+      "vacant": false,
+      "photo": "/portraits/lakewood/jeff-wood.webp",
+      "phone": "(562) 866-9771 ext. 2103",
+      "phoneLabel": "City Hall",
+      "staffName": "City Clerk’s Office",
+      "staffEmail": "cityclerk@lakewoodca.gov",
+      "staffPhone": "(562) 866-9771 ext. 2200"
+    },
+    {
+      "id": "david-arellano",
+      "name": "David Arellano",
+      "district": "4",
+      "title": "Vice Mayor",
+      "termEnd": "2028-03",
+      "email": "citycouncil@lakewoodca.gov",
+      "bio": "David Arellano represents District 4 and serves as vice mayor. A Lakewood High School graduate, he founded an auto collision-repair and restoration business. His community involvement includes the chamber of commerce, youth sports, the YMCA and the city’s Measure L oversight committee.",
+      "bioFormat": "text",
+      "website": "",
+      "selectionMethod": "elected",
+      "vacant": false,
+      "photo": "/portraits/lakewood/david-arellano.webp",
+      "phone": "(562) 866-9771 ext. 2103",
+      "phoneLabel": "City Hall",
+      "staffName": "City Clerk’s Office",
+      "staffEmail": "cityclerk@lakewoodca.gov",
+      "staffPhone": "(562) 866-9771 ext. 2200"
+    },
+    {
+      "id": "cassandra-chase",
+      "name": "Cassandra Chase",
+      "district": "5",
+      "title": "Councilmember",
+      "termEnd": "2030-07",
+      "email": "citycouncil@lakewoodca.gov",
+      "bio": "Cassandra Chase represents District 5. An educator and entrepreneur, she works on learning opportunities and community participation. She graduated from UC Irvine and has served in leadership roles with the League of California Cities. She served as Lakewood’s mayor from July 2025 to July 2026.",
+      "bioFormat": "text",
+      "website": "",
+      "selectionMethod": "elected",
+      "vacant": false,
+      "photo": "/portraits/lakewood/cassandra-chase.webp",
+      "phone": "(562) 866-9771 ext. 2103",
+      "phoneLabel": "City Hall",
+      "staffName": "City Clerk’s Office",
+      "staffEmail": "cityclerk@lakewoodca.gov",
+      "staffPhone": "(562) 866-9771 ext. 2200"
+    }
+  ],
+  "management": [],
+  "mapName": "City of Lakewood - adopted election districts",
+  "mapEffectiveDate": "2021-11-16",
+  "sourceUrl": "https://www.lakewoodca.gov/Government/Council-Members",
+  "dataReviewedAt": "2026-12-10",
+  "map": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "district": "1"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -118.14266222635901,
+                33.84669172432448
+              ],
+              [
+                -118.14271612527605,
+                33.83235835313372
+              ],
+              [
+                -118.14996552961888,
+                33.8323807392419
+              ],
+              [
+                -118.15105249111267,
+                33.82949288288668
+              ],
+              [
+                -118.15193284009112,
+                33.82897052118943
+              ],
+              [
+                -118.15411574623153,
+                33.82898544585364
+              ],
+              [
+                -118.15410676307869,
+                33.827515353917896
+              ],
+              [
+                -118.15595729256395,
+                33.827515353917896
+              ],
+              [
+                -118.15596627571679,
+                33.825142258778556
+              ],
+              [
+                -118.15793358618903,
+                33.825142258778556
+              ],
+              [
+                -118.16086209401527,
+                33.827582516029445
+              ],
+              [
+                -118.16405111327387,
+                33.82759744093596
+              ],
+              [
+                -118.16407806273239,
+                33.82303776081791
+              ],
+              [
+                -118.16465298451423,
+                33.82005256849146
+              ],
+              [
+                -118.16736589667227,
+                33.82006003160221
+              ],
+              [
+                -118.16737487982512,
+                33.82778400204755
+              ],
+              [
+                -118.16432060785912,
+                33.82780638935358
+              ],
+              [
+                -118.1643385741648,
+                33.84705730203703
+              ],
+              [
+                -118.16757250918764,
+                33.846945390658504
+              ],
+              [
+                -118.1677162396331,
+                33.854264086098716
+              ],
+              [
+                -118.16634181724838,
+                33.85425662597411
+              ],
+              [
+                -118.1643385741648,
+                33.85393583999957
+              ],
+              [
+                -118.1643385741648,
+                33.85435360754319
+              ],
+              [
+                -118.1461297233557,
+                33.85442074856497
+              ],
+              [
+                -118.1461297233557,
+                33.85377917664391
+              ],
+              [
+                -118.14240171492659,
+                33.853801557140876
+              ],
+              [
+                -118.1424466306908,
+                33.84669918510976
+              ],
+              [
+                -118.14266222635901,
+                33.84669172432448
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "district": "2"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -118.12670814691305,
+                33.84706476279038
+              ],
+              [
+                -118.13203515654786,
+                33.847079684295146
+              ],
+              [
+                -118.13203515654786,
+                33.8467215674617
+              ],
+              [
+                -118.13379585450474,
+                33.846669341964734
+              ],
+              [
+                -118.1424466306908,
+                33.84669918510976
+              ],
+              [
+                -118.14240171492659,
+                33.853801557140876
+              ],
+              [
+                -118.1461297233557,
+                33.85377917664391
+              ],
+              [
+                -118.1461297233557,
+                33.85442074856497
+              ],
+              [
+                -118.1555261012276,
+                33.85435360754319
+              ],
+              [
+                -118.15553508438043,
+                33.85747187929999
+              ],
+              [
+                -118.15698137198785,
+                33.85747187929999
+              ],
+              [
+                -118.15699933829353,
+                33.860187219381324
+              ],
+              [
+                -118.14660583045628,
+                33.860314032604485
+              ],
+              [
+                -118.14665972937333,
+                33.868944348793775
+              ],
+              [
+                -118.1251540614715,
+                33.86904131368245
+              ],
+              [
+                -118.12509117940161,
+                33.84705730203703
+              ],
+              [
+                -118.12670814691305,
+                33.84706476279038
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "district": "3"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -118.1183268653122,
+                33.83241804940918
+              ],
+              [
+                -118.12499236472036,
+                33.83244043550173
+              ],
+              [
+                -118.12488456688627,
+                33.846326145047655
+              ],
+              [
+                -118.12493846580331,
+                33.84705730203703
+              ],
+              [
+                -118.12509117940161,
+                33.84705730203703
+              ],
+              [
+                -118.1251540614715,
+                33.86904131368245
+              ],
+              [
+                -118.11742855002807,
+                33.869078607841075
+              ],
+              [
+                -118.11742855002807,
+                33.868974184155874
+              ],
+              [
+                -118.11432037914503,
+                33.868974184155874
+              ],
+              [
+                -118.11429342968651,
+                33.86558034485056
+              ],
+              [
+                -118.111436787083,
+                33.86558780398598
+              ],
+              [
+                -118.11137390501311,
+                33.86302928231354
+              ],
+              [
+                -118.11111339358072,
+                33.86241761271575
+              ],
+              [
+                -118.11101457889947,
+                33.85828499843528
+              ],
+              [
+                -118.11164339959834,
+                33.85828499843528
+              ],
+              [
+                -118.1116344164455,
+                33.85370457494498
+              ],
+              [
+                -118.10851726240962,
+                33.84798243048464
+              ],
+              [
+                -118.10830166674141,
+                33.84733334947728
+              ],
+              [
+                -118.10830166674141,
+                33.84700507674529
+              ],
+              [
+                -118.1087957401477,
+                33.847012537503204
+              ],
+              [
+                -118.10885862221758,
+                33.83601467308271
+              ],
+              [
+                -118.11648531897977,
+                33.836044519948906
+              ],
+              [
+                -118.11654820104965,
+                33.832410587377026
+              ],
+              [
+                -118.1183268653122,
+                33.83241804940918
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "district": "4"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -118.10832861619994,
+                33.85837451566517
+              ],
+              [
+                -118.10374720825092,
+                33.85868782523084
+              ],
+              [
+                -118.10373822509808,
+                33.85845657304347
+              ],
+              [
+                -118.10308245494069,
+                33.85840435472095
+              ],
+              [
+                -118.100405475394,
+                33.84860912470904
+              ],
+              [
+                -118.09921969921896,
+                33.84587849482313
+              ],
+              [
+                -118.0923116546841,
+                33.84593072080351
+              ],
+              [
+                -118.09227572207273,
+                33.845393537766476
+              ],
+              [
+                -118.08836805058682,
+                33.83866354187264
+              ],
+              [
+                -118.08676904938108,
+                33.83867846484453
+              ],
+              [
+                -118.08665226839413,
+                33.8373652333435
+              ],
+              [
+                -118.0862929422805,
+                33.836910074534835
+              ],
+              [
+                -118.08586175094413,
+                33.83682053481175
+              ],
+              [
+                -118.07972625755357,
+                33.83682799645892
+              ],
+              [
+                -118.07969930809506,
+                33.83401490930472
+              ],
+              [
+                -118.08186424792979,
+                33.8339925236245
+              ],
+              [
+                -118.08182831531842,
+                33.8312614266513
+              ],
+              [
+                -118.09344353194209,
+                33.83129127517726
+              ],
+              [
+                -118.09354234662334,
+                33.83202256080749
+              ],
+              [
+                -118.09748595072062,
+                33.83234342905834
+              ],
+              [
+                -118.11654820104965,
+                33.832410587377026
+              ],
+              [
+                -118.11648531897977,
+                33.836044519948906
+              ],
+              [
+                -118.10885862221758,
+                33.83601467308271
+              ],
+              [
+                -118.1087957401477,
+                33.847012537503204
+              ],
+              [
+                -118.10830166674141,
+                33.84700507674529
+              ],
+              [
+                -118.10830166674141,
+                33.84733334947728
+              ],
+              [
+                -118.10851726240962,
+                33.84798243048464
+              ],
+              [
+                -118.1116344164455,
+                33.85370457494498
+              ],
+              [
+                -118.11164339959834,
+                33.85828499843528
+              ],
+              [
+                -118.11101457889947,
+                33.85828499843528
+              ],
+              [
+                -118.11111339358072,
+                33.86241761271575
+              ],
+              [
+                -118.11137390501311,
+                33.86302928231354
+              ],
+              [
+                -118.111436787083,
+                33.86558780398598
+              ],
+              [
+                -118.10844539718687,
+                33.865595263120746
+              ],
+              [
+                -118.10832861619994,
+                33.85837451566517
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "district": "5"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -118.08638277380891,
+                33.84597548590415
+              ],
+              [
+                -118.08638277380891,
+                33.84963868381177
+              ],
+              [
+                -118.08203492783376,
+                33.849646144339694
+              ],
+              [
+                -118.08199001206955,
+                33.846012790136754
+              ],
+              [
+                -118.05893025872622,
+                33.84619931105549
+              ],
+              [
+                -118.05897517449043,
+                33.845497990288195
+              ],
+              [
+                -118.05956806257792,
+                33.844759359000605
+              ],
+              [
+                -118.06028671480523,
+                33.842946327859565
+              ],
+              [
+                -118.06096943442118,
+                33.83879784852583
+              ],
+              [
+                -118.05902009025463,
+                33.83885754030394
+              ],
+              [
+                -118.05900212394894,
+                33.835208803755556
+              ],
+              [
+                -118.05933450060407,
+                33.83492525533343
+              ],
+              [
+                -118.06069993983591,
+                33.83455962571644
+              ],
+              [
+                -118.06123892900641,
+                33.833320950491796
+              ],
+              [
+                -118.06772476535775,
+                33.833313488538465
+              ],
+              [
+                -118.06771578220491,
+                33.83244043550173
+              ],
+              [
+                -118.06877579424015,
+                33.83244043550173
+              ],
+              [
+                -118.06877579424015,
+                33.834708862483716
+              ],
+              [
+                -118.06768883274638,
+                33.834708862483716
+              ],
+              [
+                -118.06765290013503,
+                33.83799946698558
+              ],
+              [
+                -118.0720546450272,
+                33.83799946698558
+              ],
+              [
+                -118.07206362818003,
+                33.83873815670602
+              ],
+              [
+                -118.07885489172797,
+                33.83872323374456
+              ],
+              [
+                -118.07885489172797,
+                33.836910074534835
+              ],
+              [
+                -118.081172545161,
+                33.836813073163924
+              ],
+              [
+                -118.08586175094413,
+                33.83682053481175
+              ],
+              [
+                -118.0862929422805,
+                33.836910074534835
+              ],
+              [
+                -118.08665226839413,
+                33.8373652333435
+              ],
+              [
+                -118.08676904938108,
+                33.83867846484453
+              ],
+              [
+                -118.08836805058682,
+                33.83866354187264
+              ],
+              [
+                -118.09227572207273,
+                33.845393537766476
+              ],
+              [
+                -118.0923116546841,
+                33.84593072080351
+              ],
+              [
+                -118.08638277380891,
+                33.84597548590415
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "districtElections": {
+    "1": {
+      "status": "district"
+    },
+    "2": {
+      "status": "district"
+    },
+    "3": {
+      "status": "district"
+    },
+    "4": {
+      "status": "district"
+    },
+    "5": {
+      "status": "district"
+    }
+  }
+}

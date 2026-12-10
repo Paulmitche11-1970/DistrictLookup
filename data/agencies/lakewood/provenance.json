@@ -1,0 +1,211 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.lakewoodca.gov/Government/Council-Members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Current city council directory and individual biographies confirm Rudy Villarreal elected District 2 in June 2026, Todd Rogers (1) and Cassandra Chase (5) returned unopposed, all through July 2030. Mayor Jeff Wood (3) and Vice Mayor David Arellano (4) serve through March 2028. No at-large mayor. All five publish the same council mailbox.",
+  "profileSources": [
+    {
+      "name": "Todd Rogers",
+      "url": "https://www.lakewoodca.gov/Government/Council-Members/Council-Member-Todd-Rogers"
+    },
+    {
+      "name": "Rudy Villarreal",
+      "url": "https://www.lakewoodca.gov/Government/Council-Members/Council-Member-Rudy-Villarreal"
+    },
+    {
+      "name": "Jeff Wood",
+      "url": "https://www.lakewoodca.gov/Government/Council-Members/Mayor-Jeff-Wood"
+    },
+    {
+      "name": "David Arellano",
+      "url": "https://www.lakewoodca.gov/Government/Council-Members/Vice-Mayor-David-Arellano"
+    },
+    {
+      "name": "Cassandra Chase",
+      "url": "https://www.lakewoodca.gov/Government/Council-Members/Council-Member-Cassandra-Chase"
+    }
+  ],
+  "contactSource": "https://www.lakewoodca.gov/Government/City-Clerk",
+  "supplementalRosterSources": [
+    "https://www.lakewoodca.gov/Government/Elections/2026-City-Council-Election"
+  ],
+  "electionSource": "https://www.lakewoodca.gov/Government/Council-Members",
+  "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/88b656bad1274af5bf1acd3f1c5d071e/data",
+  "agencyComparisonSource": "https://www.lakewoodca.gov/files/assets/public/v/3/government/council-amp-committees/bydistrictdocs/ndc-104-adopted-districts-11_16_2021_w-rfs-rem.pdf",
+  "boundaryPage": "https://www.lakewoodca.gov/Government/City-Clerk/By-District-Elections",
+  "boundaryReview": "Official city page identifies adopted NDC 104, adopted November 16, 2021. The agency-linked webmap includes explicit NDC_104_Adopted layer. Preserve five valid original polygons. 99.569% county city-footprint IoU; no source addresses in exterior disagreements. One ambiguous source point in small native overlaps is withheld; all accepted addresses uniquely match a district.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "a": "4",
+        "b": "5",
+        "squareMeters": 338.95251906434555
+      },
+      {
+        "a": "1",
+        "b": "2",
+        "squareMeters": 1567.0622412151224
+      }
+    ],
+    "sourceAddressPointsInOverlap": 1
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 54854,
+    "acceptedCount": 28679,
+    "byDistrict": {
+      "2": 5970,
+      "4": 5599,
+      "5": 5176,
+      "1": 5940,
+      "3": 5994
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguousBoundary": 25644,
+      "invalidLabelOrAnomalousNumber": 518,
+      "deduplicated": 9,
+      "conflictingDuplicates": 4
+    },
+    "samples": [
+      {
+        "label": "2001 Del Bay St",
+        "city": "Lakewood",
+        "zip": "90712",
+        "lon": -118.1672425,
+        "lat": 33.8522719,
+        "district": "1",
+        "source": "la",
+        "id": "9d8ada3e7b5a5cdf484b"
+      },
+      {
+        "label": "1 Lakewood Center Mall",
+        "city": "Lakewood",
+        "zip": "90712",
+        "lon": -118.1402353,
+        "lat": 33.8522581,
+        "district": "2",
+        "source": "la",
+        "id": "3e4c69540fb537a8e065"
+      },
+      {
+        "label": "4110 San Anseline Ave",
+        "city": "Lakewood",
+        "zip": "90713",
+        "lon": -118.12054,
+        "lat": 33.832645,
+        "district": "3",
+        "source": "la",
+        "id": "54d576327a4711c14200"
+      },
+      {
+        "label": "11108 Del Amo Blvd",
+        "city": "Lakewood",
+        "zip": "90715",
+        "lon": -118.0971229,
+        "lat": 33.8456261,
+        "district": "4",
+        "source": "la",
+        "id": "1ecb2b9b430e88be0857"
+      },
+      {
+        "label": "11401 Chadwell St",
+        "city": "Lakewood",
+        "zip": "90715",
+        "lon": -118.089726,
+        "lat": 33.842132,
+        "district": "5",
+        "source": "la",
+        "id": "9f95399f51d676b9e57d"
+      }
+    ],
+    "sha256": "4ac5cb552f9651fe7696c461c26e9d5db3c59325fffdda6247ac9fc003cc8eec",
+    "sourceCoverage": {
+      "cityBoundingBox": [
+        -118.1677162396331,
+        33.82005256849146,
+        -118.05893025872622,
+        33.869078607841075
+      ],
+      "currentCountyPointCount": 54854,
+      "refreshedAll": true
+    },
+    "method": "Public county CAMS address points within exactly one agency-linked adopted council district. Invalid labels, ambiguous district intersections and conflicting duplicate locations are withheld. Postal city retained from county source; district assignment is geometric."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://www.arcgis.com/sharing/rest/content/items/88b656bad1274af5bf1acd3f1c5d071e/data",
+    "districtField": "DISTRICT",
+    "cityExteriorSource": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/19/query",
+    "intersectionOverUnion": 99.56899930250366,
+    "symmetricDifferenceSquareMeters": 105772.88827574064
+  },
+  "assets": [
+    {
+      "agency": "lakewood",
+      "id": "todd-rogers",
+      "path": "/portraits/lakewood/todd-rogers.webp",
+      "source": "https://www.lakewoodca.gov/Government/Council-Members/Council-Member-Todd-Rogers",
+      "imageUrl": "https://www.lakewoodca.gov/files/assets/public/v/1/government/council-amp-committees/images/rogers_web.jpg?dimension=pageimage&w=480",
+      "width": 480,
+      "height": 480,
+      "interim": false
+    },
+    {
+      "agency": "lakewood",
+      "id": "rudy-villarreal",
+      "path": "/portraits/lakewood/rudy-villarreal.webp",
+      "source": "https://www.lakewoodca.gov/Government/Council-Members/Council-Member-Rudy-Villarreal",
+      "imageUrl": "https://www.lakewoodca.gov/files/sharedassets/public/v/1/news-amp-events-images/rudyvillarreal2025-800x800.jpg?dimension=pageimage&w=480",
+      "width": 480,
+      "height": 480,
+      "interim": false
+    },
+    {
+      "agency": "lakewood",
+      "id": "jeff-wood",
+      "path": "/portraits/lakewood/jeff-wood.webp",
+      "source": "https://www.lakewoodca.gov/Government/Council-Members/Mayor-Jeff-Wood",
+      "imageUrl": "https://www.lakewoodca.gov/files/assets/public/v/1/government/council-amp-committees/images/wood_web.jpg?dimension=pageimage&w=480",
+      "width": 480,
+      "height": 480,
+      "interim": false
+    },
+    {
+      "agency": "lakewood",
+      "id": "david-arellano",
+      "path": "/portraits/lakewood/david-arellano.webp",
+      "source": "https://www.lakewoodca.gov/Government/Council-Members/Vice-Mayor-David-Arellano",
+      "imageUrl": "https://www.lakewoodca.gov/files/assets/public/v/2/government/council-amp-committees/images/arellano2024_web.jpg?dimension=pageimage&w=480",
+      "width": 480,
+      "height": 480,
+      "interim": false
+    },
+    {
+      "agency": "lakewood",
+      "id": "cassandra-chase",
+      "path": "/portraits/lakewood/cassandra-chase.webp",
+      "source": "https://www.lakewoodca.gov/Government/Council-Members/Council-Member-Cassandra-Chase",
+      "imageUrl": "https://www.lakewoodca.gov/files/assets/public/v/1/government/council-amp-committees/images/chasecassandra2022_web.jpg?dimension=pageimage&w=480",
+      "width": 480,
+      "height": 480,
+      "interim": false
+    },
+    {
+      "agency": "lakewood",
+      "id": "logo",
+      "path": "/branding/agencies/lakewood.png",
+      "source": "https://www.lakewoodca.gov",
+      "imageUrl": "https://www.lakewoodca.gov/files/templates/00000000-0000-0000-0000-000000000000/4de1a66e-f514-4f94-927f-04f985b8e7d3/v/253/print-header.png",
+      "width": 324,
+      "height": 64,
+      "interim": false
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval of official portraits, prepared short biographies and shared council-office mailbox before public launch.",
+    "The official adopted map contains 1,906.01 square meters of tiny shared strips. One CAMS address lies in an ambiguous strip and is withheld, rather than assigned to either district. No accepted address has multiple district matches; city exterior discrepancies contain no county address points."
+  ],
+  "portraitCredit": "All five portraits and city logo downloaded from the official city website; original aspect ratio retained. Shared council mailbox is labeled as council contact, not a personal address."
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "la-mirada",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "John Lewis",
+    "Michelle Velasquez Bean",
+    "Ed Eng",
+    "Steve De Ruse",
+    "Anthony A. Otero"
+  ],
+  "addressCount": 14038,
+  "pending": [
+    "Obtain five official portraits and the city logo; labeled photo-needed avatars are in place and listed for follow-up.",
+    "Confirm rotating mayor / mayor pro tem titles, exact term-end months and prepared short biographies before public launch.",
+    "Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

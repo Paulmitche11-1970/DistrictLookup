@@ -782,5 +782,13 @@
   "arcadia": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "lakewood": {
+    "ratio": 1,
+    "imageCount": 5
+  },
+  "la-mirada": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

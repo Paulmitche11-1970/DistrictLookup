@@ -2063,5 +2063,27 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "lakewood",
+    "name": "City of Lakewood",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lakewoodca.gov",
+    "logo": "/branding/agencies/lakewood.png",
+    "logoSource": "https://www.lakewoodca.gov",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "la-mirada",
+    "name": "City of La Mirada",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.lamirada.gov",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
   }
 ]
