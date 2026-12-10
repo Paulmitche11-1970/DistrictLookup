@@ -190,6 +190,8 @@ const prefixes: Record<string, string> = {
   'exeter': 'EXETER',
   'claremont': 'CLAREMONT',
   'reedley': 'REEDLEY',
+  'newport-beach': 'NEWPORT',
+  'orange-unified-school-district': 'OUSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

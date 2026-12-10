@@ -1,0 +1,28 @@
+{
+  "slug": "newport-beach",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 44479,
+  "pending": [
+    "Obtain higher-resolution portraits if desired and approve biographies and contact information before public launch. Council emails are sourced from the city legislative directory, with Noah Blom corroborated by the local Chamber of Commerce.",
+    "City elections use residence districts: all seven councilmembers represent every resident. Review this wording with the agency. Monitor the March 2027 special election for potential future election-system changes; this preview targets January 2027.",
+    "County election geometry is unchanged and visually consistent with the city adopted map and signed June 2026 election map. Zero address assignments conflict with the city parcel-display layer among 44,479 accepted addresses. The invalid parcel-display geometry is not used as district territory; no claim of exact PDF coordinate equivalence is made."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

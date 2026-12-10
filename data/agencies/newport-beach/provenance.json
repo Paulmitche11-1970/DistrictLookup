@@ -1,0 +1,225 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.newportbeachca.gov/government/city-council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "County final results verify re-election of Joe Stapleton, Erik Weigand, Robyn Grant and Lauren Kleiman for four-year terms. Michelle Barto, Noah Blom and Sara J. Weber continue through 2028. December 8: Noah Blom elected mayor; Sara J. Weber elected mayor pro tem. Leadership confirmation is reported by the December 9 Daily Pilot article; agency roster pages still show the prior leadership. Signed city 2026 election transmittal confirms citywide elections. Preview targets January 2027.",
+  "profileSources": [
+    {
+      "name": "Joe Stapleton",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-1"
+    },
+    {
+      "name": "Michelle Barto",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-2"
+    },
+    {
+      "name": "Erik Weigand",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-3"
+    },
+    {
+      "name": "Robyn Grant",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-4"
+    },
+    {
+      "name": "Noah Blom",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-5"
+    },
+    {
+      "name": "Lauren Kleiman",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-6"
+    },
+    {
+      "name": "Sara J. Weber",
+      "url": "https://www.newportbeachca.gov/government/city-council/find-your-council-district/district-7"
+    }
+  ],
+  "contactSource": "https://ocvote.gov/fileadmin/user_upload/media/2026nbsp/Newport_Beach_11_3_2026_Trasmittal-of-the-election-info-and-district-map.pdf",
+  "supplementalRosterSources": [
+    "https://ocvote.gov/fileadmin/user_upload/media/2026nbsp/Newport_Beach_11_3_2026_Trasmittal-of-the-election-info-and-district-map.pdf",
+    "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf",
+    "https://www.latimes.com/socal/daily-pilot/news/story/2026-12-09/newport-mayor-blom",
+    "https://newportbeach.legistar.com/People.aspx",
+    "https://www.cdmchamber.com/city-services-elected-officials/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
+  "agencyComparisonSource": "https://nbgis.newportbeachca.gov/gispub/MapCatalog/pdf_maps/council_districts_11X17.pdf",
+  "boundaryPage": "https://www.newportbeachca.gov/trending/community-issues/city-council-redistricting/council-redistricting-2021-2022-tentative-schedule",
+  "boundaryReview": "Selected Orange County City_Subdistrict election polygons, retained unchanged. Seven districts agree visually with Ordinance 2022-7 map effective April 21, 2022 and city-signed June 16, 2026 election transmittal. All 44,479 accepted public county address points have no conflicting assignment in the city parcel-display layer. The latter has invalid multipart geometry and incomplete road/water coverage, so it is not a replacement boundary. No overlaps in selected county polygons. Elections are citywide with district residence requirements.",
+  "topology": {
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0,
+    "method": "Original county election geometry retained unchanged; no repairs, dissolves or draw-order reassignment. Ambiguous source address points are excluded."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county situs address points contained in exactly one county election district; ambiguous duplicates excluded. Orange Unified points outside state CDE extent withheld pending agency review. No voter, owner or mailing records."
+    },
+    "acceptedCount": 44479,
+    "byDistrict": {
+      "7": 5439,
+      "1": 7981,
+      "2": 6950,
+      "6": 5609,
+      "4": 6071,
+      "5": 6377,
+      "3": 6052
+    },
+    "exclusions": {
+      "invalidLabel": 4,
+      "deduplicated": 0
+    },
+    "sha256": "a561ba52ca9316d5076d28b36c5652a9c0a6d3cde1014755cba36d8b7ba632d0",
+    "samples": [
+      {
+        "label": "1 Balboa Cvs",
+        "city": "Newport Beach",
+        "zip": "92663",
+        "lon": -117.9360597,
+        "lat": 33.6217083,
+        "district": "1",
+        "id": "4bc96e15b42e16746997"
+      },
+      {
+        "label": "1 Barlovento Ct",
+        "city": "Newport Beach",
+        "zip": "92663",
+        "lon": -117.9375132,
+        "lat": 33.6254565,
+        "district": "2",
+        "id": "ba6b32b3d564de20c135"
+      },
+      {
+        "label": "1 Cape Andover",
+        "city": "Newport Beach",
+        "zip": "92660",
+        "lon": -117.9050974,
+        "lat": 33.6208158,
+        "district": "3",
+        "id": "a3622819e48896f8938d"
+      },
+      {
+        "label": "1 Barrenger Ct",
+        "city": "Newport Beach",
+        "zip": "92660",
+        "lon": -117.8646317,
+        "lat": 33.6335014,
+        "district": "4",
+        "id": "d53aab25e2314a275dc3"
+      },
+      {
+        "label": "1 Bay Cove Ln",
+        "city": "Newport Beach",
+        "zip": "92660",
+        "lon": -117.8864203,
+        "lat": 33.6165941,
+        "district": "5",
+        "id": "3def4344d01479a255e4"
+      },
+      {
+        "label": "1 Avalon Vista",
+        "city": "Newport Beach",
+        "zip": "92657",
+        "lon": -117.8375496,
+        "lat": 33.5889769,
+        "district": "6",
+        "id": "5b8d96a50fa90d0c6873"
+      },
+      {
+        "label": "1 Alessandria",
+        "city": "Newport Beach",
+        "zip": "92657",
+        "lon": -117.8127525,
+        "lat": 33.604948,
+        "district": "7",
+        "id": "5fc5909d84c3a37ffda2"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
+    "comparisonSource": "https://nbgis.newportbeachca.gov/gispub/MapCatalog/pdf_maps/council_districts_11X17.pdf",
+    "signedCertification": "https://ocvote.gov/fileadmin/user_upload/media/2026nbsp/Newport_Beach_11_3_2026_Trasmittal-of-the-election-info-and-district-map.pdf",
+    "review": "Selected Orange County City_Subdistrict election polygons, retained unchanged. Seven districts agree visually with Ordinance 2022-7 map effective April 21, 2022 and city-signed June 16, 2026 election transmittal. All 44,479 accepted public county address points have no conflicting assignment in the city parcel-display layer. The latter has invalid multipart geometry and incomplete road/water coverage, so it is not a replacement boundary. No overlaps in selected county polygons. Elections are citywide with district residence requirements.",
+    "agencyParcelSource": "https://nbgis.newportbeachca.gov/arcgis/rest/services/PublicSiteGIS/MapServer/81",
+    "agencyParcelInvalidFeatures": 6,
+    "addressAssignmentConflicts": 0
+  },
+  "assets": [
+    {
+      "agency": "newport-beach",
+      "id": "joe-stapleton",
+      "path": "/portraits/newport-beach/joe-stapleton.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 209,
+      "height": 292
+    },
+    {
+      "agency": "newport-beach",
+      "id": "michelle-barto",
+      "path": "/portraits/newport-beach/michelle-barto.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 213,
+      "height": 298
+    },
+    {
+      "agency": "newport-beach",
+      "id": "erik-weigand",
+      "path": "/portraits/newport-beach/erik-weigand.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 210,
+      "height": 294
+    },
+    {
+      "agency": "newport-beach",
+      "id": "robyn-grant",
+      "path": "/portraits/newport-beach/robyn-grant.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 209,
+      "height": 293
+    },
+    {
+      "agency": "newport-beach",
+      "id": "noah-blom",
+      "path": "/portraits/newport-beach/noah-blom.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 209,
+      "height": 293
+    },
+    {
+      "agency": "newport-beach",
+      "id": "lauren-kleiman",
+      "path": "/portraits/newport-beach/lauren-kleiman.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 209,
+      "height": 317
+    },
+    {
+      "agency": "newport-beach",
+      "id": "sara-weber",
+      "path": "/portraits/newport-beach/sara-weber.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=26",
+      "width": 210,
+      "height": 294
+    },
+    {
+      "agency": "newport-beach",
+      "id": "logo",
+      "path": "/branding/agencies/newport-beach.webp",
+      "source": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=3",
+      "width": 682,
+      "height": 681
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain higher-resolution portraits if desired and approve biographies and contact information before public launch. Council emails are sourced from the city legislative directory, with Noah Blom corroborated by the local Chamber of Commerce.",
+    "City elections use residence districts: all seven councilmembers represent every resident. Review this wording with the agency. Monitor the March 2027 special election for potential future election-system changes; this preview targets January 2027.",
+    "County election geometry is unchanged and visually consistent with the city adopted map and signed June 2026 election map. Zero address assignments conflict with the city parcel-display layer among 44,479 accepted addresses. The invalid parcel-display geometry is not used as district territory; no claim of exact PDF coordinate equivalence is made."
+  ],
+  "portraitCredit": "Official city portraits extracted from the city annual financial report hosted by the Orange County Auditor. City seal rendered from the same report. Original portraits are about 210 pixels wide; higher-resolution originals remain optional follow-up."
+}

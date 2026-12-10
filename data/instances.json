@@ -4184,5 +4184,51 @@
     "previewDirectory": "/design-previews/reedley",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "newport-beach",
+    "name": "City of Newport Beach",
+    "shortName": "Newport Beach",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/newport-beach",
+    "bounds": [
+      -117.96748652484344,
+      33.554004331446755,
+      -117.77390746818133,
+      33.68175192886736
+    ],
+    "logo": "/branding/agencies/newport-beach.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Balboa Cvs",
+    "addressNote": "Search addresses within Newport Beach boundaries.",
+    "previewDirectory": "/design-previews/newport-beach",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "orange-unified-school-district",
+    "name": "Orange Unified School District",
+    "shortName": "Orange Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/orange-unified-school-district",
+    "bounds": [
+      -117.91645821899995,
+      33.67359750800005,
+      -117.43807695999998,
+      33.88872488000005
+    ],
+    "logo": "/branding/agencies/orange-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 N Avenida Cordoba",
+    "addressNote": "Search addresses within Orange Unified boundaries.",
+    "previewDirectory": "/design-previews/orange-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

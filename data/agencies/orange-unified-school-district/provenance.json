@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.orangeusd.org/departments/board-of-education",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "County final results confirm Andrea Yamasaki, Sara J. Pelly, Kris Erickson and Stephen Glass won full four-year terms in November 2026. Sierra Vane, Ana Martinez Goodlander and Matthew Thomas continue through 2028. The current district roster supplies the updated Goodlander name and email. Annual board officer roles are awaiting the December 14 reorganization, so all are labeled Board Member. Bylaw 9110 confirms seven residence areas and districtwide voting.",
+  "profileSources": [
+    {
+      "name": "Andrea Yamasaki",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    },
+    {
+      "name": "Sierra Vane, Ph.D.",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    },
+    {
+      "name": "Ana Martinez Goodlander",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    },
+    {
+      "name": "Sara J. Pelly",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    },
+    {
+      "name": "Kris Erickson, J.D.",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    },
+    {
+      "name": "Matthew Thomas",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    },
+    {
+      "name": "Stephen R. D. Glass, Ed.D.",
+      "url": "https://www.orangeusd.org/departments/board-of-education"
+    }
+  ],
+  "contactSource": "https://www.orangeusd.org/departments/superintendent/leadership-team",
+  "supplementalRosterSources": [
+    "https://www.orangeusd.org/uploaded/District/Departments/Board_of_Education/Board_Policies/9000/9110BBTermsofOffice.pdf",
+    "https://resources.finalsite.net/images/v1757369172/orangeusdorg/gifnmrz9hygr8pwtj9ko/TermofOffice2024-2028_1.pdf"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+  "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/Unified_School_Subdistrict.zip",
+  "agencyComparisonSource": "https://www.orangeusd.org/uploaded/District/Departments/Board_of_Education/TrusteeAreasMap201411.pdf",
+  "boundaryPage": "https://www.orangeusd.org/departments/board-of-education",
+  "boundaryReview": "Selected Orange County Unified_School_Subdistrict election polygons retained unchanged, visually compared with the seven-area November 24, 2014 map currently linked by Orange Unified. Internal boundaries and district numbers corroborated. Bylaw 9110 requires residence in an area but districtwide voting. The state CDE exterior differs from the election map, so no CA Official badge is claimed; four outside-CDE address records are withheld. Cross-county review includes Riverside address data; the one overlapping record is an unassigned parcel without a valid street address and is excluded. No overlaps in selected county polygons.",
+  "topology": {
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0,
+    "method": "Original county election geometry retained unchanged; no repairs, dissolves or draw-order reassignment. Ambiguous source address points are excluded."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0",
+      "sourceRecords": 1165670,
+      "method": "Public county situs address points contained in exactly one county election district; ambiguous duplicates excluded. Orange Unified points outside state CDE extent withheld pending agency review. No voter, owner or mailing records."
+    },
+    "acceptedCount": 72337,
+    "byDistrict": {
+      "1": 9976,
+      "3": 12082,
+      "5": 9529,
+      "4": 10309,
+      "2": 8322,
+      "7": 12346,
+      "6": 9773
+    },
+    "exclusions": {
+      "outsideStateExterior": 4,
+      "invalidLabel": 26,
+      "deduplicated": 0
+    },
+    "sha256": "98bb668ca606aab43f4f9631ac638d6bb6a7367d3d5d7b8b4b37511e0bbf5d5e",
+    "samples": [
+      {
+        "label": "100 N Avenida Cordoba",
+        "city": "Anaheim",
+        "zip": "92808",
+        "lon": -117.7681584,
+        "lat": 33.8607512,
+        "district": "1",
+        "id": "11e048a515d21d061e29"
+      },
+      {
+        "label": "11792 Beauxwood St",
+        "city": "Garden Grove",
+        "zip": "92868",
+        "lon": -117.9043923,
+        "lat": 33.7917181,
+        "district": "2",
+        "id": "367f49ce22202c71129b"
+      },
+      {
+        "label": "100 N Deseret Cir",
+        "city": "Anaheim",
+        "zip": "92807",
+        "lon": -117.811169,
+        "lat": 33.8509553,
+        "district": "3",
+        "id": "a8c83980b34d31f69b2a"
+      },
+      {
+        "label": "5415 E Full Moon Ct",
+        "city": "Anaheim",
+        "zip": "92807",
+        "lon": -117.7960883,
+        "lat": 33.8360093,
+        "district": "4",
+        "id": "779be72d7e094fb92da8"
+      },
+      {
+        "label": "1000 S Aspenwood Cir",
+        "city": "Anaheim",
+        "zip": "92807",
+        "lon": -117.7580569,
+        "lat": 33.8311135,
+        "district": "5",
+        "id": "65cd8b87c823b63531a4"
+      },
+      {
+        "label": "1 University Dr",
+        "city": "Orange",
+        "zip": "92866",
+        "lon": -117.8524664,
+        "lat": 33.793419,
+        "district": "6",
+        "id": "50280a918806e73ef102"
+      },
+      {
+        "label": "10261 Crawford Canyon Rd",
+        "city": "North Tustin",
+        "zip": "92705",
+        "lon": -117.7959579,
+        "lat": 33.7840329,
+        "district": "7",
+        "id": "35ce92f5c436a4e8db87"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "2890 N Main St",
+      "city": "Santa Ana",
+      "zip": "92705",
+      "lon": -117.8702703,
+      "lat": 33.7775491,
+      "district": "7"
+    },
+    {
+      "label": "2236 Vance Ln",
+      "city": "Tustin",
+      "zip": "92782",
+      "lon": -117.7612785,
+      "lat": 33.7714655,
+      "district": "5"
+    },
+    {
+      "label": "2800 N Main St Ste 2890",
+      "city": "Santa Ana",
+      "zip": "92705",
+      "lon": -117.8700267,
+      "lat": 33.777371,
+      "district": "7"
+    },
+    {
+      "label": "7625 Black Star Canyon Rd",
+      "city": "Orange County",
+      "zip": "92808",
+      "lon": -117.6542654,
+      "lat": 33.8500621,
+      "district": "5"
+    }
+  ],
+  "boundaryComparison": {
+    "cdeDifferenceM2": 4374942.03844305,
+    "otherCounties": {
+      "Riverside County": 3613.4200509952125
+    },
+    "strictCaOfficialBadge": false,
+    "method": "County election polygons visually compared with current district-published trustee map; CDE extent is a separate exterior check, not an internal trustee-area source.",
+    "agencyComparisonSource": "https://www.orangeusd.org/uploaded/District/Departments/Board_of_Education/TrusteeAreasMap201411.pdf",
+    "review": "Selected Orange County Unified_School_Subdistrict election polygons retained unchanged, visually compared with the seven-area November 24, 2014 map currently linked by Orange Unified. Internal boundaries and district numbers corroborated. Bylaw 9110 requires residence in an area but districtwide voting. The state CDE exterior differs from the election map, so no CA Official badge is claimed; four outside-CDE address records are withheld. Cross-county review includes Riverside address data; the one overlapping record is an unassigned parcel without a valid street address and is excluded. No overlaps in selected county polygons.",
+    "riversideFringeSource": "https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/ADDRESS/FeatureServer/8",
+    "riversideFringeSourceCount": 25505,
+    "riversideFringeValidAddressCount": 0,
+    "excludedUnassignedParcel": 766951
+  },
+  "assets": [
+    {
+      "agency": "orange-unified-school-district",
+      "id": "stephen-glass",
+      "path": "/portraits/orange-unified-school-district/stephen-glass.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734459689/orangeusdorg/paliglaznlsv0tqfeoqw/Stephen_Glass_sm.jpg",
+      "width": 800,
+      "height": 1069
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "andrea-yamasaki",
+      "path": "/portraits/orange-unified-school-district/andrea-yamasaki.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734459949/orangeusdorg/r9k377kakawlpkzys8xl/Andrea_Yamasaki_sm.jpg",
+      "width": 800,
+      "height": 1069
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "sara-pelly",
+      "path": "/portraits/orange-unified-school-district/sara-pelly.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734459936/orangeusdorg/avfssv8ziiimluvk6ebv/Sara_Pelly_sm.jpg",
+      "width": 800,
+      "height": 1069
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "kris-erickson",
+      "path": "/portraits/orange-unified-school-district/kris-erickson.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734459926/orangeusdorg/scmxfcvhtsqivmmvkfgf/Kris_Erickson_sm.jpg",
+      "width": 800,
+      "height": 1069
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "ana-martinez-goodlander",
+      "path": "/portraits/orange-unified-school-district/ana-martinez-goodlander.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734460211/orangeusdorg/sqkmtd34bwuqr7mi5niw/2024_Ana_Page_sm.png",
+      "width": 800,
+      "height": 1081
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "matthew-thomas",
+      "path": "/portraits/orange-unified-school-district/matthew-thomas.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734459864/orangeusdorg/jbnek3ag21ftnyn4fvbf/Matthew_Thomas_sm.jpg",
+      "width": 800,
+      "height": 1069
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "sierra-vane",
+      "path": "/portraits/orange-unified-school-district/sierra-vane.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1734459843/orangeusdorg/tjiqpclesrc4rc7anau7/Sierra_Vane_sm.jpg",
+      "width": 800,
+      "height": 1069
+    },
+    {
+      "agency": "orange-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/orange-unified-school-district.webp",
+      "source": "https://www.orangeusd.org/uploaded/themes/default_17/images/logo-district_2025.png",
+      "width": 379,
+      "height": 376
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm board officer titles after the December 14 reorganization. Approve biographies and contact information before public launch. All seven members represent residents districtwide; trustee areas are residence requirements.",
+    "The current district page links its November 2014 trustee map, which was compared visually with the county election polygons. The election extent differs from the state CDE school extent; no CA Official badge is claimed. Four public address records outside the CDE extent are withheld pending agency review.",
+    "The CDE exterior crosses a reference Riverside county line only within 5 meters (3,613 square meters total). A check of 25,505 Riverside address points in the fringe envelope found no valid street address within either district extent: one unassigned parcel placeholder lies only in the county election extent and is excluded. Full county election territory is preserved; reconcile the canyon fringe with agency GIS."
+  ],
+  "portraitCredit": "Official portraits from the district Board of Education page; official 2025 district logo from its website styling assets."
+}

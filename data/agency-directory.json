@@ -1942,5 +1942,27 @@
     "logo": "/branding/agencies/reedley.webp",
     "logoSource": "https://www.fresnolafco.org/files/154527241/FINAL_MSR_Reedley_08-18-25.pdf#page=14",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "newport-beach",
+    "name": "City of Newport Beach",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.newportbeachca.gov",
+    "logo": "/branding/agencies/newport-beach.webp",
+    "logoSource": "https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Newport-Beach.pdf#page=3",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "orange-unified-school-district",
+    "name": "Orange Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.orangeusd.org",
+    "logo": "/branding/agencies/orange-unified-school-district.webp",
+    "logoSource": "https://www.orangeusd.org/uploaded/themes/default_17/images/logo-district_2025.png",
+    "logoNote": "Official agency logo"
   }
 ]

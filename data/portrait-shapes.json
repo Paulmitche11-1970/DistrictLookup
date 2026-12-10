@@ -738,5 +738,13 @@
   "reedley": {
     "ratio": 0.79959,
     "imageCount": 2
+  },
+  "newport-beach": {
+    "ratio": 0.71429,
+    "imageCount": 7
+  },
+  "orange-unified-school-district": {
+    "ratio": 0.74718,
+    "imageCount": 7
   }
 }

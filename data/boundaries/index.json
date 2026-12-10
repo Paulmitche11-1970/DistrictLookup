@@ -5967,11 +5967,11 @@
       "name": "City of Newport Beach",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Orange County City_Subdistrict.zip",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
       "shapefile": "Orange County City_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Selected Orange County City_Subdistrict election polygons, retained unchanged. Seven districts agree visually with Ordinance 2022-7 map effective April 21, 2022 and city-signed June 16, 2026 election transmittal. All 44,479 accepted public county address points have no conflicting assignment in the city parcel-display layer. The latter has invalid multipart geometry and incomplete road/water coverage, so it is not a replacement boundary. No overlaps in selected county polygons. Elections are citywide with district residence requirements.",
       "districts": [
         "1",
         "2",
@@ -5985,12 +5985,13 @@
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "These are residence districts; councilmembers are elected citywide. All seven councilmembers must appear as representatives, with the residence district separately identified.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain higher-resolution portraits if desired and approve biographies and contact information before public launch. Council emails are sourced from the city legislative directory, with Noah Blom corroborated by the local Chamber of Commerce.",
+        "City elections use residence districts: all seven councilmembers represent every resident. Review this wording with the agency. Monitor the March 2027 special election for potential future election-system changes; this preview targets January 2027.",
+        "County election geometry is unchanged and visually consistent with the city adopted map and signed June 2026 election map. Zero address assignments conflict with the city parcel-display layer among 44,479 accepted addresses. The invalid parcel-display geometry is not used as district territory; no claim of exact PDF coordinate equivalence is made."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 2,
         "2": 2,
@@ -6008,7 +6009,8 @@
         33.56400433144675,
         -117.78390746818134,
         33.67175192886736
-      ]
+      ],
+      "previousSource": "Orange County City_Subdistrict.zip"
     },
     {
       "id": "orange",
@@ -7989,11 +7991,11 @@
       "name": "Orange Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "OC Unified_School_Subdistrict.zip",
+      "source": "https://ocvote.gov/bin/maps/shapefiles/Unified_School_Subdistrict.zip",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Selected Orange County Unified_School_Subdistrict election polygons retained unchanged, visually compared with the seven-area November 24, 2014 map currently linked by Orange Unified. Internal boundaries and district numbers corroborated. Bylaw 9110 requires residence in an area but districtwide voting. The state CDE exterior differs from the election map, so no CA Official badge is claimed; four outside-CDE address records are withheld. Cross-county review includes Riverside address data; the one overlapping record is an unassigned parcel without a valid street address and is excluded. No overlaps in selected county polygons.",
       "districts": [
         "1",
         "2",
@@ -8007,12 +8009,13 @@
       "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "CDE service-area screening found 0.528 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Confirm board officer titles after the December 14 reorganization. Approve biographies and contact information before public launch. All seven members represent residents districtwide; trustee areas are residence requirements.",
+        "The current district page links its November 2014 trustee map, which was compared visually with the county election polygons. The election extent differs from the state CDE school extent; no CA Official badge is claimed. Four public address records outside the CDE extent are withheld pending agency review.",
+        "The CDE exterior crosses a reference Riverside county line only within 5 meters (3,613 square meters total). A check of 25,505 Riverside address points in the fringe envelope found no valid street address within either district extent: one unassigned parcel placeholder lies only in the county election extent and is excluded. Full county election territory is preserved; reconcile the canyon fringe with agency GIS."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "parts": {
         "1": 1,
         "2": 1,
@@ -8051,7 +8054,8 @@
         "currentMapSha256": "71dd57aa09775235c88ee92757f8d88f9fc469a67969c61c9a9e7766953f8296",
         "stateBoundaryUpdateNote": "SY 2018-19 Boundary Adjustment/Correction",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "previousSource": "OC Unified_School_Subdistrict.zip"
     },
     {
       "id": "placentia-yorba-linda-unified-school-district",

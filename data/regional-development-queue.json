@@ -564,20 +564,24 @@
       "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "These are residence districts; councilmembers are elected citywide. All seven councilmembers must appear as representatives, with the residence district separately identified.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Obtain higher-resolution portraits if desired and approve biographies and contact information before public launch. Council emails are sourced from the city legislative directory, with Noah Blom corroborated by the local Chamber of Commerce.",
+        "City elections use residence districts: all seven councilmembers represent every resident. Review this wording with the agency. Monitor the March 2027 special election for potential future election-system changes; this preview targets January 2027.",
+        "County election geometry is unchanged and visually consistent with the city adopted map and signed June 2026 election map. Zero address assignments conflict with the city parcel-display layer among 44,479 accepted addresses. The invalid parcel-display geometry is not used as district territory; no claim of exact PDF coordinate equivalence is made."
       ],
-      "stage": "boundaries-prepared",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Obtain higher-resolution portraits if desired and approve biographies and contact information before public launch. Council emails are sourced from the city legislative directory, with Noah Blom corroborated by the local Chamber of Commerce.",
+        "City elections use residence districts: all seven councilmembers represent every resident. Review this wording with the agency. Monitor the March 2027 special election for potential future election-system changes; this preview targets January 2027.",
+        "County election geometry is unchanged and visually consistent with the city adopted map and signed June 2026 election map. Zero address assignments conflict with the city parcel-display layer among 44,479 accepted addresses. The invalid parcel-display geometry is not used as district territory; no claim of exact PDF coordinate equivalence is made."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/newport-beach",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/City_Subdistrict.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "orange",
@@ -2961,16 +2965,18 @@
         "otherCounties": {}
       },
       "warnings": [
-        "Trustees reside in seven areas but are elected districtwide; all seven represent every resident. Current single-district-representative model must be extended before this agency can be presented correctly.",
-        "Incoming winners in Areas 1, 4, 5 and 7 are Andrea Yamasaki, Sara Pelly, Kris Erickson and Stephen Glass. Continuing Area 3 member is Ana Martinez Goodlander (formerly Ana Page). Confirm updated titles and term lengths with agency.",
-        "CDE exterior comparison remains below the CA Official threshold; no star."
+        "Confirm board officer titles after the December 14 reorganization. Approve biographies and contact information before public launch. All seven members represent residents districtwide; trustee areas are residence requirements.",
+        "The current district page links its November 2014 trustee map, which was compared visually with the county election polygons. The election extent differs from the state CDE school extent; no CA Official badge is claimed. Four public address records outside the CDE extent are withheld pending agency review.",
+        "The CDE exterior crosses a reference Riverside county line only within 5 meters (3,613 square meters total). A check of 25,505 Riverside address points in the fringe envelope found no valid street address within either district extent: one unassigned parcel placeholder lies only in the county election extent and is excluded. Full county election territory is preserved; reconcile the canyon fringe with agency GIS."
       ],
-      "stage": "representation-model-review",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "nextSteps": [
-        "Support residence-area districts with districtwide representation, then complete boundary/roster/address and four-layout review."
+        "Confirm board officer titles after the December 14 reorganization. Approve biographies and contact information before public launch. All seven members represent residents districtwide; trustee areas are residence requirements.",
+        "The current district page links its November 2014 trustee map, which was compared visually with the county election polygons. The election extent differs from the state CDE school extent; no CA Official badge is claimed. Four public address records outside the CDE extent are withheld pending agency review.",
+        "The CDE exterior crosses a reference Riverside county line only within 5 meters (3,613 square meters total). A check of 25,505 Riverside address points in the fringe envelope found no valid street address within either district extent: one unassigned parcel placeholder lies only in the county election extent and is excluded. Full county election territory is preserved; reconcile the canyon fringe with agency GIS."
       ],
       "schoolExteriorReview": {
         "id": "orange-unified-school-district",
@@ -2996,7 +3002,12 @@
       "reviewSources": [
         "https://www.orangeusd.org/departments/board-of-education/",
         "https://ocvote.gov/results"
-      ]
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/orange-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://ocvote.gov/bin/maps/shapefiles/Unified_School_Subdistrict.zip",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "placentia-yorba-linda-unified-school-district",
