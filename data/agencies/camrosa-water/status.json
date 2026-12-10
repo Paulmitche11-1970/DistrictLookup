@@ -1,0 +1,28 @@
+{
+  "slug": "camrosa-water",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 11093,
+  "pending": [
+    "Confirm 2027 board president and vice president assignments after reorganization. Approve portraits, biographies and public contact details before launch; direct director emails are not published in the reviewed district directory.",
+    "The original five county election divisions visually match the current agency-linked division map, including the detached CSU Channel Islands area. No polygons were repaired or clipped. Visual PDF comparison does not establish exact coordinate identity; the district should approve the map before public launch.",
+    "All five directors are elected at large with division residence requirements. Review the full-board representation language with the agency. Twelve conflicting duplicate address records are withheld; 11,093 distinct street addresses are accepted."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

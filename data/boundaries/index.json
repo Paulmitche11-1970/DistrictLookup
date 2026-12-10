@@ -11723,6 +11723,52 @@
         "4": 1,
         "5": 1
       }
+    },
+    {
+      "id": "camrosa-water",
+      "name": "Camrosa Water District",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/3",
+      "category": "Special districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/3",
+      "districtField": "number_",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Unmodified Ventura County election layer: five valid, non-overlapping residence divisions. Compared visually with the Division Boundary Map currently linked from Camrosa About and 2026 election pages; district numbers, road boundaries and detached CSU Channel Islands area agree. No separate coordinate-level agency GIS was obtained, so no claim of exact coordinate equivalence. County address points clipped to the complete five-division union; conflicting duplicates and invalid labels excluded. All five directors are elected at large.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "b6ec700303d329b7db5fed8f91a1bc268af6b04b601d245c4be62f6438e88d0d",
+      "compressedBytes": 10067,
+      "bounds": [
+        -119.06045333326186,
+        34.15785713459235,
+        -118.8243417036205,
+        34.27788183577107
+      ],
+      "warnings": [
+        "Confirm 2027 board president and vice president assignments after reorganization. Approve portraits, biographies and public contact details before launch; direct director emails are not published in the reviewed district directory.",
+        "The original five county election divisions visually match the current agency-linked division map, including the detached CSU Channel Islands area. No polygons were repaired or clipped. Visual PDF comparison does not establish exact coordinate identity; the district should approve the map before public launch.",
+        "All five directors are elected at large with division residence requirements. Review the full-board representation language with the agency. Twelve conflicting duplicate address records are withheld; 11,093 distinct street addresses are accepted."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
     }
   ]
 }

@@ -1964,5 +1964,16 @@
     "logo": "/branding/agencies/orange-unified-school-district.webp",
     "logoSource": "https://www.orangeusd.org/uploaded/themes/default_17/images/logo-district_2025.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "camrosa-water",
+    "name": "Camrosa Water District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.camrosa.com/",
+    "logo": "/branding/agencies/camrosa-water.webp",
+    "logoSource": "https://www.camrosa.com/wp-content/uploads/2017/01/logo_camrosa.png",
+    "logoNote": "Official agency logo"
   }
 ]

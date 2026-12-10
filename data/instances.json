@@ -4230,5 +4230,28 @@
     "previewDirectory": "/design-previews/orange-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "camrosa-water",
+    "name": "Camrosa Water District",
+    "shortName": "Camrosa Water District",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/camrosa-water",
+    "bounds": [
+      -119.07045333326187,
+      34.14785713459235,
+      -118.8143417036205,
+      34.28788183577107
+    ],
+    "logo": "/branding/agencies/camrosa-water.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Christina Ave Unit 183",
+    "addressNote": "Search addresses within Camrosa Water District boundaries.",
+    "previewDirectory": "/design-previews/camrosa-water",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

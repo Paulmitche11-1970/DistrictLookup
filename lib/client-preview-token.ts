@@ -192,6 +192,7 @@ const prefixes: Record<string, string> = {
   'reedley': 'REEDLEY',
   'newport-beach': 'NEWPORT',
   'orange-unified-school-district': 'OUSD',
+  'camrosa-water': 'CAMROSA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

@@ -1,0 +1,182 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.camrosa.com/about/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Ventura County Board of Supervisors approved item 13 on September 22, 2026, 5-0. Exhibit 11 names Andrew Nelson, Jeffrey Brown and Terry L. Foreman for full terms December 4, 2026 through December 6, 2030. Continuing Hoag and West terms end in 2028. District elects all directors at large from residence divisions; all five represent residents. Annual officer titles are not carried forward without 2027 reorganization confirmation.",
+  "profileSources": [
+    {
+      "name": "Andrew F. Nelson",
+      "url": "https://www.camrosa.com/about/"
+    },
+    {
+      "name": "Jeffrey C. Brown",
+      "url": "https://www.camrosa.com/about/"
+    },
+    {
+      "name": "Timothy H. Hoag",
+      "url": "https://www.camrosa.com/about/"
+    },
+    {
+      "name": "Gene F. West",
+      "url": "https://www.camrosa.com/about/"
+    },
+    {
+      "name": "Terry L. Foreman",
+      "url": "https://www.camrosa.com/about/"
+    }
+  ],
+  "contactSource": "https://www.camrosa.com/about/",
+  "supplementalRosterSources": [
+    "https://ventura.primegov.com/api/portal/DownloadSystemItemAttachedDocToBrowser/388388",
+    "https://ventura.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=40699",
+    "https://www.camrosa.com/about/",
+    "https://www.camrosa.com/election/",
+    "https://www.camrosa.com/wp-content/uploads/2026/11/BM5-Annual-Comprehensive-Financial-Report-Final.pdf"
+  ],
+  "electionSource": "https://ventura.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=40873",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/3",
+  "agencyComparisonSource": "https://www.camrosa.com/wp-content/uploads/2022/05/ElectionMap.pdf",
+  "boundaryPage": "https://www.camrosa.com/about/",
+  "boundaryReview": "Unmodified Ventura County election layer: five valid, non-overlapping residence divisions. Compared visually with the Division Boundary Map currently linked from Camrosa About and 2026 election pages; district numbers, road boundaries and detached CSU Channel Islands area agree. No separate coordinate-level agency GIS was obtained, so no claim of exact coordinate equivalence. County address points clipped to the complete five-division union; conflicting duplicates and invalid labels excluded. All five directors are elected at large.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0,
+    "note": "Unmodified county election division geometry. Address overlap count will be checked during indexing."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 80701,
+      "method": "County public address points over full agency extent. Each accepted record must fall in exactly one county election division. County divisions compared visually with the map currently linked by the agency; no claim of independent coordinate agreement. Conflicting duplicate and invalid address labels excluded. No owner or voter data."
+    },
+    "acceptedCount": 11093,
+    "byDistrict": {
+      "2": 5227,
+      "1": 4214,
+      "5": 661,
+      "4": 661,
+      "3": 330
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 69531,
+      "invalidLabel": 33,
+      "deduplicated": 32,
+      "conflictingDuplicate": 12
+    },
+    "sha256": "7f60c6cf23898fb9b3f8f9e97e369d868d4291d2d6150a3167abeab6ca630f35",
+    "samples": [
+      {
+        "label": "1 Christina Ave Unit 183",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.9890391,
+        "lat": 34.1988424,
+        "district": "1",
+        "id": "11bfd8fe1b0c85fa04b9"
+      },
+      {
+        "label": "1 Calle Fronte Unit 211",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -119.0128483,
+        "lat": 34.2242014,
+        "district": "2",
+        "id": "af0eba525a64e70ed9ab"
+      },
+      {
+        "label": "11013 Red Barn Rd",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.9140837,
+        "lat": 34.2369128,
+        "district": "3",
+        "id": "84dad18e5117dcbfbc22"
+      },
+      {
+        "label": "10225 Presilla Rd",
+        "city": "Moorpark",
+        "zip": "93021",
+        "lon": -118.9300422,
+        "lat": 34.2562808,
+        "district": "4",
+        "id": "2d291b4e77e705958838"
+      },
+      {
+        "label": "10181 Churchman Ln",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.9301332,
+        "lat": 34.242966,
+        "district": "5",
+        "id": "30a26fc77d2d57d56ede"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/3",
+    "comparisonSource": "https://www.camrosa.com/wp-content/uploads/2022/05/ElectionMap.pdf",
+    "review": "Unmodified Ventura County election layer: five valid, non-overlapping residence divisions. Compared visually with the Division Boundary Map currently linked from Camrosa About and 2026 election pages; district numbers, road boundaries and detached CSU Channel Islands area agree. No separate coordinate-level agency GIS was obtained, so no claim of exact coordinate equivalence. County address points clipped to the complete five-division union; conflicting duplicates and invalid labels excluded. All five directors are elected at large.",
+    "method": "Visual comparison with current agency-linked PDF; unmodified county election GIS.",
+    "independentCoordinateComparison": false
+  },
+  "assets": [
+    {
+      "agency": "camrosa-water",
+      "id": "logo",
+      "source": "https://www.camrosa.com/wp-content/uploads/2017/01/logo_camrosa.png",
+      "path": "/branding/agencies/camrosa-water.webp",
+      "width": 560,
+      "height": 180
+    },
+    {
+      "agency": "camrosa-water",
+      "id": "andrew-nelson",
+      "source": "https://www.camrosa.com/wp-content/uploads/2022/12/bod-andy-nelson4.jpg",
+      "path": "/portraits/camrosa-water/andrew-nelson.webp",
+      "width": 500,
+      "height": 575
+    },
+    {
+      "agency": "camrosa-water",
+      "id": "jeffrey-brown",
+      "source": "https://www.camrosa.com/wp-content/uploads/2017/01/bod-jeffrey-brown.jpg",
+      "path": "/portraits/camrosa-water/jeffrey-brown.webp",
+      "width": 500,
+      "height": 575
+    },
+    {
+      "agency": "camrosa-water",
+      "id": "timothy-hoag",
+      "source": "https://www.camrosa.com/wp-content/uploads/2017/01/bod-timothy-hoag.jpg",
+      "path": "/portraits/camrosa-water/timothy-hoag.webp",
+      "width": 500,
+      "height": 575
+    },
+    {
+      "agency": "camrosa-water",
+      "id": "gene-west",
+      "source": "https://www.camrosa.com/wp-content/uploads/2017/01/bod-eugene-west.jpg",
+      "path": "/portraits/camrosa-water/gene-west.webp",
+      "width": 500,
+      "height": 575
+    },
+    {
+      "agency": "camrosa-water",
+      "id": "terry-foreman",
+      "source": "https://www.camrosa.com/wp-content/uploads/2017/01/bod-terry-foreman.jpg",
+      "path": "/portraits/camrosa-water/terry-foreman.webp",
+      "width": 500,
+      "height": 575
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm 2027 board president and vice president assignments after reorganization. Approve portraits, biographies and public contact details before launch; direct director emails are not published in the reviewed district directory.",
+    "The original five county election divisions visually match the current agency-linked division map, including the detached CSU Channel Islands area. No polygons were repaired or clipped. Visual PDF comparison does not establish exact coordinate identity; the district should approve the map before public launch.",
+    "All five directors are elected at large with division residence requirements. Review the full-board representation language with the agency. Twelve conflicting duplicate address records are withheld; 11,093 distinct street addresses are accepted."
+  ],
+  "portraitCredit": "All five portraits and logo are from the official district website. No generated portraits."
+}
