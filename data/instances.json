@@ -3402,5 +3402,51 @@
     "previewDirectory": "/design-previews/riverdale-joint-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "napa-county-board-of-education",
+    "name": "Napa County Board of Education",
+    "shortName": "Napa County Board of Education",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/napa-county-board-of-education",
+    "bounds": [
+      -122.76219763183356,
+      38.143698859254826,
+      -122.09358757666885,
+      38.8742949143041
+    ],
+    "logo": "/branding/agencies/napa-county-board-of-education.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 Tower Rd",
+    "addressNote": "Search addresses within Napa County Board of Education boundaries.",
+    "previewDirectory": "/design-previews/napa-county-board-of-education",
+    "districtCount": 7,
+    "officialCount": 6
+  },
+  {
+    "id": "napa-valley-community-college-district",
+    "name": "Napa Valley Community College District",
+    "shortName": "Napa Valley College",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/napa-valley-community-college-district",
+    "bounds": [
+      -122.76219763183356,
+      38.143698858353986,
+      -122.05138362354768,
+      38.8742949143041
+    ],
+    "logo": "/branding/agencies/napa-valley-community-college-district.svg",
+    "addressMode": "local",
+    "sampleAddress": "1661 Green Island Rd",
+    "addressNote": "Search addresses within Napa Valley College boundaries.",
+    "previewDirectory": "/design-previews/napa-valley-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

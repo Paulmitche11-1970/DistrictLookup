@@ -1,0 +1,1265 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.napavalley.edu/about/board-of-trustees/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board: Jennifer Baker (1), Jeff Dodd (2), Emily Pastula (3), Kyle Iverson (4), Lotte Cosca (5), Ines De Luna (6), Rafael Rios (7). Certified December 2 results confirm Dodd/Pastula/Iverson; Cosca is sole qualified 2026 candidate. Baker/De Luna/Rios continue through 2028. Sonoma extension is Area 7, which is not a 2026 contest. Neutral titles pending annual organization.",
+  "profileSources": [
+    {
+      "name": "Jennifer Baker",
+      "url": "https://www.napavalley.edu/about/board-of-trustees/"
+    },
+    {
+      "name": "Jeff Dodd",
+      "url": "https://www.napavalley.edu/about/board-of-trustees/"
+    },
+    {
+      "name": "Emily Pastula",
+      "url": "https://www.napacounty.gov/DocumentCenter/View/46041/November-3-2026---Napa-Valley-College-Area-3---Candidate-Statement---Emily-Pastula-PDF"
+    },
+    {
+      "name": "Kyle Iverson",
+      "url": "https://www.napavalley.edu/about/board-of-trustees/"
+    },
+    {
+      "name": "Lotte Cosca",
+      "url": "https://www.napavalley.edu/about/board-of-trustees/"
+    },
+    {
+      "name": "Ines De Luna",
+      "url": "https://www.napavalley.edu/about/board-of-trustees/"
+    },
+    {
+      "name": "Rafael Rios",
+      "url": "https://www.napavalley.edu/about/board-of-trustees/"
+    }
+  ],
+  "contactSource": "https://www.napavalley.edu/about/office-of-the-president/",
+  "supplementalRosterSources": [
+    "https://www.napavalley.edu/about/board-of-trustees/",
+    "https://www.napacounty.gov/DocumentCenter/View/46087/November-3-2026---List-of-Qualified-Candidates",
+    "https://www.napacounty.gov/DocumentCenter/View/47051/Final-Certified-Election-Results---November-3-2026-General-Election-PDF",
+    "https://www.napavalley.edu/about/board-of-trustees/terms-and-appointments.html"
+  ],
+  "electionSource": "https://www.napacounty.gov/DocumentCenter/View/47051/Final-Certified-Election-Results---November-3-2026-General-Election-PDF",
+  "selectedBoundarySource": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_Valley_Community_College_Trustee_Areas_2022/FeatureServer/0",
+  "agencyComparisonSource": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_Valley_Community_College_Trustee_Areas_2022/FeatureServer/0",
+  "boundaryPage": "https://www.napavalley.edu/about/board-of-trustees/",
+  "boundaryReview": "Current county GIS linked directly from the agency board page; all seven areas match a fresh December 9 download. Retains Sonoma Area 7. The archived RP map differs and is preserved in research provenance; it is not substituted for the current published plan. Numerical shared-edge strips under 0.5 square metre removed from display; accepted addresses agree with the original polygons. FSUSD context feature excluded from NCOE because it is not one of its seven trustee areas.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0.4502583340224827,
+    "method": "Retain the selected current agency polygons; remove only sub-2m² numerical shared-edge slivers within 5cm of an edge.",
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1
+    },
+    "checkedAt": "2026-12-08"
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": [
+      "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Addresses_All/FeatureServer/0",
+      "https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0",
+      "https://services2.arcgis.com/SCn6czzcqKAFwdGU/ArcGIS/rest/services/Address_Points/FeatureServer/0"
+    ],
+    "sourceCounts": {
+      "Napa": 64740,
+      "Sonoma": 36079,
+      "Solano": 181255,
+      "Yolo": 102817
+    },
+    "acceptedCount": 64960,
+    "byDistrict": {
+      "4": 12231,
+      "3": 6505,
+      "1": 8090,
+      "7": 10385,
+      "5": 8617,
+      "6": 9461,
+      "2": 9671
+    },
+    "byCounty": {
+      "Napa": 64592,
+      "Sonoma": 368
+    },
+    "crossCountyByDistrict": {
+      "Sonoma Area 7": 368
+    },
+    "exclusions": {
+      "invalidNapaLabel": 1,
+      "countyEdgeExtentReview": 76,
+      "deduplicated": 62,
+      "conflictingDuplicate": 72
+    },
+    "samples": [
+      {
+        "label": "1661 Green Island Rd",
+        "city": "American Canyon",
+        "zip": "94503",
+        "lon": -122.28215787097834,
+        "lat": 38.19366035759233,
+        "sourceCounty": "Napa",
+        "district": "1",
+        "id": "b866999954f04fd66bf0"
+      },
+      {
+        "label": "1 Financial Plz",
+        "city": "Napa",
+        "zip": "94558",
+        "lon": -122.28883557669461,
+        "lat": 38.323530572017944,
+        "sourceCounty": "Napa",
+        "district": "2",
+        "id": "49987d7f3e08e6e00f12"
+      },
+      {
+        "label": "1 Corbin Dr",
+        "city": "American Canyon",
+        "zip": "94503",
+        "lon": -122.25443849696747,
+        "lat": 38.15932792019062,
+        "sourceCounty": "Napa",
+        "district": "3",
+        "id": "023405f96e1b16063b35"
+      },
+      {
+        "label": "1 Capri Ct",
+        "city": "American Canyon",
+        "zip": "94503",
+        "lon": -122.24510757483877,
+        "lat": 38.181015813061535,
+        "sourceCounty": "Napa",
+        "district": "4",
+        "id": "c649e39065d55f4b0e05"
+      },
+      {
+        "label": "1 Abbey Ct",
+        "city": "Napa",
+        "zip": "94558",
+        "lon": -122.32806425865209,
+        "lat": 38.30990355183136,
+        "sourceCounty": "Napa",
+        "district": "5",
+        "id": "ce2a9f56dd18e1564355"
+      },
+      {
+        "label": "1 Big Leaf Ct",
+        "city": "Napa",
+        "zip": "94558",
+        "lon": -122.29755983776586,
+        "lat": 38.32723830104934,
+        "sourceCounty": "Napa",
+        "district": "6",
+        "id": "59b8fbb9fd6bfd688e4e"
+      },
+      {
+        "label": "1 Angwin Plz",
+        "city": "Angwin",
+        "zip": "94508",
+        "lon": -122.44302550316377,
+        "lat": 38.57052249562819,
+        "sourceCounty": "Napa",
+        "district": "7",
+        "id": "83b6de5f95d2601d5796"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "10000 Franz Valley School Rd",
+        "city": "Calistoga",
+        "zip": "94515",
+        "lon": -122.6334156454285,
+        "lat": 38.58003393233258,
+        "sourceCounty": "Sonoma",
+        "district": "7",
+        "id": "603dba14d0a34c57f39a"
+      }
+    ],
+    "sha256": "179f55ae4976de2d19a69177f6c1042b7cea04e1eb517bebfaa090f59a982f2a",
+    "method": "Public address points from Napa and Sonoma, with existing checked Solano/Yolo points screened along county edges. Solano/Yolo-only source points outside documented Napa/Sonoma extent withheld for agency review. Exact-one-area agreement between the current agency-linked GIS and display geometry; inactive Napa points and distant/cross-area duplicate addresses excluded. Complete selected geography retained. No owner/voter records."
+  },
+  "addressDisagreements": [
+    {
+      "id": "solano-county-46625",
+      "label": "413 Donegal Dr",
+      "city": "Vallejo",
+      "lon": -122.23534940497724,
+      "lat": 38.155104926383906,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46641",
+      "label": "470 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.2386856003787,
+      "lat": 38.15511863541446,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46643",
+      "label": "420 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.23956993659725,
+      "lat": 38.15512225009434,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46644",
+      "label": "430 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.2393944706569,
+      "lat": 38.15512011168544,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46645",
+      "label": "440 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.23921585593561,
+      "lat": 38.15511970471622,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46646",
+      "label": "450 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.2390496345301,
+      "lat": 38.15511889877002,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46647",
+      "label": "460 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.23887881288555,
+      "lat": 38.15512900894247,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46648",
+      "label": "410 Notre Dame Dr",
+      "city": "Vallejo",
+      "lon": -122.23749718292545,
+      "lat": 38.15512788191406,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46649",
+      "label": "415 Notre Dame Dr",
+      "city": "Vallejo",
+      "lon": -122.23805108020909,
+      "lat": 38.1551386245584,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46650",
+      "label": "410 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.23974508907042,
+      "lat": 38.15512378530707,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46651",
+      "label": "400 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.23992581216287,
+      "lat": 38.15512555367685,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46652",
+      "label": "360 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24010054717876,
+      "lat": 38.15512848015935,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46653",
+      "label": "300 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24063119194172,
+      "lat": 38.15511663448907,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46654",
+      "label": "330 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24031116747904,
+      "lat": 38.15512892343412,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46655",
+      "label": "280 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24077927733603,
+      "lat": 38.15513125487284,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46656",
+      "label": "270 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24094306045495,
+      "lat": 38.15513232377647,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46657",
+      "label": "230 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24173225528483,
+      "lat": 38.15513714436383,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46658",
+      "label": "260 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24115903960559,
+      "lat": 38.15513380379249,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46659",
+      "label": "220 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24190975075886,
+      "lat": 38.15513718222611,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46660",
+      "label": "240 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24155579820298,
+      "lat": 38.15513715990225,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46661",
+      "label": "250 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24137725076953,
+      "lat": 38.15513608680095,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46663",
+      "label": "210 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24209202892601,
+      "lat": 38.15513724218597,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46664",
+      "label": "200 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24226870920269,
+      "lat": 38.15514149457016,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46665",
+      "label": "150 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24244372493192,
+      "lat": 38.155138315323924,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46668",
+      "label": "100 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24335423219081,
+      "lat": 38.15516704308029,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46669",
+      "label": "140 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24262064072971,
+      "lat": 38.155142032456915,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46670",
+      "label": "130 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.2427894701112,
+      "lat": 38.15514513576886,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46671",
+      "label": "110 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.2431643896702,
+      "lat": 38.15515683660461,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-46672",
+      "label": "120 Sandstone Dr",
+      "city": "Vallejo",
+      "lon": -122.24296453751012,
+      "lat": 38.155143405118636,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47168",
+      "label": "740 Echo Summit Rd",
+      "city": "Vallejo",
+      "lon": -122.26090285377488,
+      "lat": 38.15528880622436,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47774",
+      "label": "1706 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26396226225859,
+      "lat": 38.15525502579091,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47790",
+      "label": "1415 Jack London Dr",
+      "city": "Vallejo",
+      "lon": -122.26464370816487,
+      "lat": 38.15531876848875,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47796",
+      "label": "1664 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26530258282301,
+      "lat": 38.15524368754389,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47801",
+      "label": "1658 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.2654921510799,
+      "lat": 38.15524419001797,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47804",
+      "label": "1650 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.2656815906794,
+      "lat": 38.15524507084181,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47807",
+      "label": "1642 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26587422972719,
+      "lat": 38.15524605296802,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47815",
+      "label": "1634 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26606539132933,
+      "lat": 38.15524795977615,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47818",
+      "label": "1626 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26625354945303,
+      "lat": 38.15525030473129,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47821",
+      "label": "1608 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26663931337627,
+      "lat": 38.15525189446316,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47824",
+      "label": "1616 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26644157058932,
+      "lat": 38.15525262447154,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47828",
+      "label": "1600 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26683384616423,
+      "lat": 38.155256816401874,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47830",
+      "label": "1590 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26702087387315,
+      "lat": 38.155256751097205,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47832",
+      "label": "1582 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26720995025916,
+      "lat": 38.15526148866986,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47834",
+      "label": "1576 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26740173645749,
+      "lat": 38.1552586154013,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47836",
+      "label": "1572 Severus Dr",
+      "city": "Vallejo",
+      "lon": -122.26760511263122,
+      "lat": 38.15525350503412,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47837",
+      "label": "184 Dutch Flat Rd",
+      "city": "Vallejo",
+      "lon": -122.26785890707777,
+      "lat": 38.15524684009289,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47846",
+      "label": "172 Dutch Flat Road",
+      "city": "Vallejo",
+      "lon": -122.26812432562782,
+      "lat": 38.15530907029506,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47849",
+      "label": "298 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.26972833225966,
+      "lat": 38.15524510919562,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47851",
+      "label": "160 Dutch Flat Rd",
+      "city": "Vallejo",
+      "lon": -122.26829906187852,
+      "lat": 38.15526761319536,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47854",
+      "label": "284 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.26992731000145,
+      "lat": 38.15525301538278,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47856",
+      "label": "270 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.27011718239883,
+      "lat": 38.15526427941503,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47858",
+      "label": "136 Dutch Flat Road",
+      "city": "Vallejo",
+      "lon": -122.2686843033915,
+      "lat": 38.15527162873641,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47860",
+      "label": "148 Dutch Flat Rd",
+      "city": "Vallejo",
+      "lon": -122.26849270887986,
+      "lat": 38.15526596615975,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47864",
+      "label": "124 Dutch Flat Road",
+      "city": "Vallejo",
+      "lon": -122.26887708278565,
+      "lat": 38.15526709939779,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47867",
+      "label": "256 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.27030593761512,
+      "lat": 38.15527213056348,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47870",
+      "label": "112 Dutch Flat Road",
+      "city": "Vallejo",
+      "lon": -122.26906689653394,
+      "lat": 38.15527127726221,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47873",
+      "label": "100 Dutch Flat Road",
+      "city": "Vallejo",
+      "lon": -122.26926604050938,
+      "lat": 38.155266020706144,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47874",
+      "label": "242 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.27049502428427,
+      "lat": 38.155273469142074,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47877",
+      "label": "228 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.27069577939777,
+      "lat": 38.155277663648555,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47883",
+      "label": "214 Dutch Flat Court",
+      "city": "Vallejo",
+      "lon": -122.2709513987915,
+      "lat": 38.15533104673349,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47889",
+      "label": "200 Dutch Flat Ct",
+      "city": "Vallejo",
+      "lon": -122.27118170655075,
+      "lat": 38.15519632166997,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47892",
+      "label": "190 Heron Ct",
+      "city": "Vallejo",
+      "lon": -122.27153620011573,
+      "lat": 38.155213423972526,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47895",
+      "label": "195 Heron Court",
+      "city": "Vallejo",
+      "lon": -122.27177601984361,
+      "lat": 38.155325597182674,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47897",
+      "label": "155 Heron Court",
+      "city": "Vallejo",
+      "lon": -122.27197856340948,
+      "lat": 38.15530883641915,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-47901",
+      "label": "306 Catalina Way",
+      "city": "Vallejo",
+      "lon": -122.27232257258547,
+      "lat": 38.155282564410754,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-48932",
+      "label": "312 Catalina Way",
+      "city": "Vallejo",
+      "lon": -122.27264049715475,
+      "lat": 38.1552868989363,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-48936",
+      "label": "318 Catalina Way",
+      "city": "Vallejo",
+      "lon": -122.27280724031719,
+      "lat": 38.15529385671663,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "1",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-157058",
+      "label": "2441 Broadway Unit 133",
+      "city": "Vallejo",
+      "lon": -122.25266600342027,
+      "lat": 38.15520667083543,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-157059",
+      "label": "2441 Broadway Unit 134",
+      "city": "Vallejo",
+      "lon": -122.25267262701512,
+      "lat": 38.1552635758706,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-157060",
+      "label": "2441 Broadway Unit 122",
+      "city": "Vallejo",
+      "lon": -122.25238851423336,
+      "lat": 38.15524785569636,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-157061",
+      "label": "2441 Broadway Unit 123",
+      "city": "Vallejo",
+      "lon": -122.25238797842839,
+      "lat": 38.15529857757103,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-157062",
+      "label": "2441 Broadway Unit 121",
+      "city": "Vallejo",
+      "lon": -122.25238331414754,
+      "lat": 38.1551898205374,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-157099",
+      "label": "2441 Broadway",
+      "city": "Vallejo",
+      "lon": -122.25248648712646,
+      "lat": 38.15518359266115,
+      "district": "1",
+      "zip": "94589",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "3",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-176001",
+      "label": "6921 Blue Ridge Road",
+      "city": "American Canyon",
+      "lon": -122.10032970868676,
+      "lat": 38.39550431187508,
+      "district": "4",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "4",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-180944",
+      "label": "6961 Blue Ridge Road",
+      "city": "Vacaville",
+      "lon": -122.10616959299824,
+      "lat": 38.40057194039125,
+      "district": "4",
+      "zip": "95688",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "4",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    },
+    {
+      "id": "solano-county-180946",
+      "label": "6971 Blue Ridge Road",
+      "city": "Vacaville",
+      "lon": -122.10308619772862,
+      "lat": 38.39818194091201,
+      "district": "4",
+      "zip": "95688",
+      "sourceCounty": "Solano",
+      "selectedDistrict": "4",
+      "reason": "Outside documented Napa/Sonoma extent; county-edge GIS discrepancy requires agency review."
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-08",
+    "selected": "Current agency-owned GIS election districts",
+    "previous": "RP archived final submission",
+    "comparison": [
+      {
+        "district": "1",
+        "iouPercent": 94.14181881687604,
+        "differenceM2": 6229430.440446278,
+        "hausdorffMeters": 1313.793451756429
+      },
+      {
+        "district": "2",
+        "iouPercent": 99.29579158196775,
+        "differenceM2": 49220.0807291563,
+        "hausdorffMeters": 85.72049609397828
+      },
+      {
+        "district": "3",
+        "iouPercent": 98.0521589038593,
+        "differenceM2": 346981.1589280087,
+        "hausdorffMeters": 199.10495666594537
+      },
+      {
+        "district": "4",
+        "iouPercent": 98.35964060639249,
+        "differenceM2": 5252793.018498455,
+        "hausdorffMeters": 670.4216076390776
+      },
+      {
+        "district": "5",
+        "iouPercent": 99.41690217417052,
+        "differenceM2": 67752.29689476916,
+        "hausdorffMeters": 85.72049609397828
+      },
+      {
+        "district": "6",
+        "iouPercent": 99.58599432068199,
+        "differenceM2": 374276.6323875181,
+        "hausdorffMeters": 121.03250942936049
+      },
+      {
+        "district": "7",
+        "iouPercent": 98.86220039137868,
+        "differenceM2": 18265319.440018874,
+        "hausdorffMeters": 1133.9819459908645
+      }
+    ],
+    "crossCountyFootprint": [
+      {
+        "county": "Yolo County",
+        "areaKm2": 0.045594353986718086,
+        "bounds": [
+          -122.39531199978579,
+          38.51336200032574,
+          -122.10360355178828,
+          38.8639990266191
+        ]
+      },
+      {
+        "county": "Napa County",
+        "areaKm2": 2051.8472022026494,
+        "bounds": [
+          -122.64661599965719,
+          38.154932999909356,
+          -122.06139700039876,
+          38.86429042206098
+        ]
+      },
+      {
+        "county": "Sonoma County",
+        "areaKm2": 95.68648385099141,
+        "bounds": [
+          -122.75219763183355,
+          38.153698858353984,
+          -122.34956400036798,
+          38.67153300519213
+        ]
+      },
+      {
+        "county": "Solano County",
+        "areaKm2": 1.4835645051350128,
+        "bounds": [
+          -122.40682334532252,
+          38.153704034589964,
+          -122.06138362354768,
+          38.51336253328567
+        ]
+      }
+    ],
+    "excludedFeatures": []
+  },
+  "assets": [
+    {
+      "agency": "napa-valley-community-college-district",
+      "id": "jennifer-baker",
+      "path": "/portraits/napa-valley-community-college-district/jennifer-baker.webp",
+      "source": "Official agency board directory",
+      "url": "https://www.napavalley.edu/_resources/images/Jennifer-Baker-600px.jpg",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "napa-valley-community-college-district",
+      "id": "jeff-dodd",
+      "path": "/portraits/napa-valley-community-college-district/jeff-dodd.webp",
+      "source": "Official agency board directory",
+      "url": "https://www.napavalley.edu/_resources/images/Dodd-Jeff.jpg",
+      "sourceSize": [
+        180,
+        225
+      ]
+    },
+    {
+      "agency": "napa-valley-community-college-district",
+      "id": "kyle-iverson",
+      "path": "/portraits/napa-valley-community-college-district/kyle-iverson.webp",
+      "source": "Official agency board directory",
+      "url": "https://www.napavalley.edu/_resources/images/Iverson-Kyle-600px.jpg",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "napa-valley-community-college-district",
+      "id": "ines-de-luna",
+      "path": "/portraits/napa-valley-community-college-district/ines-de-luna.webp",
+      "source": "Official agency board directory",
+      "url": "https://www.napavalley.edu/_resources/images/De-Luna-Ines-600px.jpg",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "napa-valley-community-college-district",
+      "id": "rafael-rios",
+      "path": "/portraits/napa-valley-community-college-district/rafael-rios.webp",
+      "source": "Official agency board directory",
+      "url": "https://www.napavalley.edu/_resources/images/Rios-Rafael-600px.jpg",
+      "sourceSize": [
+        600,
+        750
+      ]
+    },
+    {
+      "agency": "napa-valley-community-college-district",
+      "id": "logo",
+      "path": "/branding/agencies/napa-valley-community-college-district.svg",
+      "url": "https://www.napavalley.edu/_resources/images/napa-valley-college-logo-square.svg",
+      "source": "Official Napa Valley College website"
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+    "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+    "76 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+    "Local search includes 64,960 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+    "Obtain agency-approved portraits for Emily Pastula and Lotte Cosca, and a district-issued email for Emily. Labeled grayscale avatars are provided.",
+    "Certified December 2 county results confirm Dodd (2), Pastula (3), Iverson (4); Iverson won by 11 votes. Confirm that no later recount changes the certified result before public launch. Cosca (5) is sole qualified candidate; confirm formal incoming term dates."
+  ],
+  "portraitCredit": "Official agency portraits and logo. Missing portraits use labeled grayscale avatars; vacant seats are identified separately."
+}

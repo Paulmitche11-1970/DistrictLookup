@@ -1,0 +1,31 @@
+{
+  "slug": "napa-county-board-of-education",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 1,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 6,
+  "portraitCount": 6,
+  "missingPortraits": [],
+  "addressCount": 64843,
+  "pending": [
+    "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+    "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+    "73 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+    "Local search includes 64,843 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+    "Area 3 is shown vacant for the incoming-board preview. The official board page advertises a vacancy with applications due January 6, 2027. Confirm the vacancy effective date and appointed successor before public launch; the older directory still shows Sindy Biederman.",
+    "Areas 1, 2 and 4 have sole qualified candidates on the official 2026 list; confirm formal seating and 2030 term-end dates."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

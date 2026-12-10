@@ -1568,5 +1568,27 @@
     "logo": "/branding/agencies/riverdale-joint-unified-school-district.webp",
     "logoSource": "Official district LCAP hosted by Fresno County Superintendent of Schools, page 4",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "napa-county-board-of-education",
+    "name": "Napa County Board of Education",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://napacoe.org/",
+    "logo": "/branding/agencies/napa-county-board-of-education.webp",
+    "logoSource": "Official agency board directory",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "napa-valley-community-college-district",
+    "name": "Napa Valley Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.napavalley.edu/",
+    "logo": "/branding/agencies/napa-valley-community-college-district.svg",
+    "logoSource": "Official Napa Valley College website",
+    "logoNote": "Official agency logo"
   }
 ]

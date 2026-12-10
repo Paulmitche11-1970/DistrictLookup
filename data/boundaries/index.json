@@ -762,11 +762,11 @@
       "id": "napa-county-board-of-education",
       "name": "Napa County Board of Education",
       "category": "County education boards",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Napa County BOE/Final Plan Submission/Napa County BOE Final Plan.shp",
+      "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_County_Board_of_Education_Trustee_Areas_2022/FeatureServer/0",
       "shapefile": "Napa County BOE Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Current county GIS linked directly from the agency board page; all seven areas match a fresh December 9 download. Retains Sonoma Area 7. The archived RP map differs and is preserved in research provenance; it is not substituted for the current published plan. Numerical shared-edge strips under 0.5 square metre removed from display; accepted addresses agree with the original polygons. FSUSD context feature excluded from NCOE because it is not one of its seven trustee areas.",
       "districts": [
         "1",
         "2",
@@ -776,21 +776,25 @@
         "6",
         "7"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "district",
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup."
+        "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+        "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+        "73 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+        "Local search includes 64,843 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+        "Area 3 is shown vacant for the incoming-board preview. The official board page advertises a vacancy with applications due January 6, 2027. Confirm the vacancy effective date and appointed successor before public launch; the older directory still shows Sindy Biederman.",
+        "Areas 1, 2 and 4 have sole qualified candidates on the official 2026 list; confirm formal seating and 2030 term-end dates."
       ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
-        -122.752211,
-        38.142957,
-        -122.061379,
-        38.864245
+        -122.75219763183355,
+        38.153698859254824,
+        -122.10358757666886,
+        38.864294914304104
       ],
       "parts": {
         "1": 1,
@@ -802,8 +806,9 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "1d05ce21e02006a879b7269694ba729472e7eb0fd63a282ee3044d7216b5ba7b",
-      "compressedBytes": 90986
+      "mapSha256": "bda94181ec4303f93939e802b63af3ea5c314162165f6322ee9f658f5c72a054",
+      "compressedBytes": 321103,
+      "previousSource": "Napa County BOE/Final Plan Submission/Napa County BOE Final Plan.shp"
     },
     {
       "id": "orange-county-office-of-education",
@@ -1524,11 +1529,11 @@
       "id": "napa-valley-community-college-district",
       "name": "Napa Valley Community College District",
       "category": "Community colleges",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "Napa County NVC/Napa NVC Final Plan Folder/Napa NVC Final Plan.shp",
+      "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_Valley_Community_College_Trustee_Areas_2022/FeatureServer/0",
       "shapefile": "Napa NVC Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Current county GIS linked directly from the agency board page; all seven areas match a fresh December 9 download. Retains Sonoma Area 7. The archived RP map differs and is preserved in research provenance; it is not substituted for the current published plan. Numerical shared-edge strips under 0.5 square metre removed from display; accepted addresses agree with the original polygons. FSUSD context feature excluded from NCOE because it is not one of its seven trustee areas.",
       "districts": [
         "1",
         "2",
@@ -1538,21 +1543,25 @@
         "6",
         "7"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "district",
       "sourceRecords": 8,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map.",
-        "The source has population in an unassigned feature. Resolve coverage before address lookup."
+        "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+        "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+        "76 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+        "Local search includes 64,960 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+        "Obtain agency-approved portraits for Emily Pastula and Lotte Cosca, and a district-issued email for Emily. Labeled grayscale avatars are provided.",
+        "Certified December 2 county results confirm Dodd (2), Pastula (3), Iverson (4); Iverson won by 11 votes. Confirm that no later recount changes the certified result before public launch. Cosca (5) is sole qualified candidate; confirm formal incoming term dates."
       ],
-      "localRosterCount": 6,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
-        -122.752211,
-        38.142957,
-        -122.061379,
-        38.864245
+        -122.75219763183355,
+        38.153698858353984,
+        -122.06138362354768,
+        38.864294914304104
       ],
       "parts": {
         "1": 1,
@@ -1564,8 +1573,9 @@
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "40dd016538875c5a831d44d168201f3b985408d45e47e8a4d1e28274f91147b3",
-      "compressedBytes": 93801
+      "mapSha256": "185c82cb2e02419c9ef373e2b5ecf3f3c270a81e0726177c7096884f53c14665",
+      "compressedBytes": 346197,
+      "previousSource": "Napa County NVC/Napa NVC Final Plan Folder/Napa NVC Final Plan.shp"
     },
     {
       "id": "pasadena-area-community-college-district",

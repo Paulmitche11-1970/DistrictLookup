@@ -34,7 +34,9 @@ void test('TOTP encryption, enrollment code replay, and recovery code replay', (
   const encrypted = encrypt(secret);
   assert.equal(decrypt(encrypted), secret);
   assert.notEqual(encrypted, secret);
-  assert.throws(() => decrypt(encrypted.slice(0, -2) + '00'));
+  const tampered = encrypted.slice(0, -2) +
+    (Number.parseInt(encrypted.slice(-2), 16) ^ 1).toString(16).padStart(2, '0');
+  assert.throws(() => decrypt(tampered));
   const admin: Admin = {
     id: 'test',
     email: 'test@example.invalid',

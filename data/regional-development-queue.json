@@ -6761,7 +6761,7 @@
       "checkedAt": "2026-12-09",
       "warnings": [
         "Agency approval before public launch; incoming roster prepared for January 2027 outreach.",
-        "Confirm seating and officer titles after the December 16 special organizational meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
+        "Confirm seating and officer titles after the December 16 special meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
         "Obtain approved portraits and district-issued individual contact information for all seven trustees. Labeled grayscale avatars and published board-office contact are provided.",
         "Seven public situs addresses disagree between adopted RP and county election copies; 48 parcels span area boundaries, one lies outside CDE footprint, and two duplicate records conflict. These records are withheld from search.",
         "Retain the full adopted plan including Kings County. The selected map does not pass the strict CDE exterior alignment check (96.99927% overlap; maximum separation 6.789 km). No CA Official star is claimed. Agency should reconcile exterior differences before public launch.",
@@ -6769,11 +6769,95 @@
       ],
       "nextSteps": [
         "Agency approval before public launch; incoming roster prepared for January 2027 outreach.",
-        "Confirm seating and officer titles after the December 16 special organizational meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
+        "Confirm seating and officer titles after the December 16 special meeting. Areas 1, 2, 3 and 5 have sole qualified candidates in the county 2026 uncontested list; neutral Trustee titles are used.",
         "Obtain approved portraits and district-issued individual contact information for all seven trustees. Labeled grayscale avatars and published board-office contact are provided.",
         "Seven public situs addresses disagree between adopted RP and county election copies; 48 parcels span area boundaries, one lies outside CDE footprint, and two duplicate records conflict. These records are withheld from search.",
         "Retain the full adopted plan including Kings County. The selected map does not pass the strict CDE exterior alignment check (96.99927% overlap; maximum separation 6.789 km). No CA Official star is claimed. Agency should reconcile exterior differences before public launch.",
         "Local search has 2,204 accepted public situs/address records, including 50 in Kings County; it does not guarantee every residence is indexed."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "napa-county-board-of-education",
+      "name": "Napa County Board of Education",
+      "category": "School districts",
+      "sourceFile": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_County_Board_of_Education_Trustee_Areas_2022/FeatureServer/0",
+      "sourceUrl": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_County_Board_of_Education_Trustee_Areas_2022/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/napa-county-board-of-education",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_County_Board_of_Education_Trustee_Areas_2022/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+        "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+        "73 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+        "Local search includes 64,843 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+        "Area 3 is shown vacant for the incoming-board preview. The official board page advertises a vacancy with applications due January 6, 2027. Confirm the vacancy effective date and appointed successor before public launch; the older directory still shows Sindy Biederman.",
+        "Areas 1, 2 and 4 have sole qualified candidates on the official 2026 list; confirm formal seating and 2030 term-end dates."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+        "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+        "73 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+        "Local search includes 64,843 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+        "Area 3 is shown vacant for the incoming-board preview. The official board page advertises a vacancy with applications due January 6, 2027. Confirm the vacancy effective date and appointed successor before public launch; the older directory still shows Sindy Biederman.",
+        "Areas 1, 2 and 4 have sole qualified candidates on the official 2026 list; confirm formal seating and 2030 term-end dates."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "napa-valley-community-college-district",
+      "name": "Napa Valley Community College District",
+      "category": "Community college districts",
+      "sourceFile": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_Valley_Community_College_Trustee_Areas_2022/FeatureServer/0",
+      "sourceUrl": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_Valley_Community_College_Trustee_Areas_2022/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/napa-valley-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Napa_Valley_Community_College_Trustee_Areas_2022/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+        "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+        "76 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+        "Local search includes 64,960 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+        "Obtain agency-approved portraits for Emily Pastula and Lotte Cosca, and a district-issued email for Emily. Labeled grayscale avatars are provided.",
+        "Certified December 2 county results confirm Dodd (2), Pastula (3), Iverson (4); Iverson won by 11 votes. Confirm that no later recount changes the certified result before public launch. Cosca (5) is sole qualified candidate; confirm formal incoming term dates."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; roster prepared for January 2027 outreach. Confirm seating dates and annual board officer appointments; neutral Trustee titles are used.",
+        "Current agency-linked GIS is used instead of the differing RP archive. Full Sonoma County Area 7 extension retained, with 368 accepted Sonoma addresses. No CA Official badge applies to this county/college board.",
+        "76 Solano-source county-edge addresses fall within the GIS map but outside the documented Napa/Sonoma service extent. These are withheld for agency review; the published map geometry is preserved. 72 conflicting duplicate records are also excluded.",
+        "Local search includes 64,960 checked public address records. Confirm coverage and small county-edge differences before public launch.",
+        "Obtain agency-approved portraits for Emily Pastula and Lotte Cosca, and a district-issued email for Emily. Labeled grayscale avatars are provided.",
+        "Certified December 2 county results confirm Dodd (2), Pastula (3), Iverson (4); Iverson won by 11 votes. Confirm that no later recount changes the certified result before public launch. Cosca (5) is sole qualified candidate; confirm formal incoming term dates."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
