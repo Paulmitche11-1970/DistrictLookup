@@ -3494,5 +3494,28 @@
     "previewDirectory": "/design-previews/los-alamitos-unified-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "ventura",
+    "name": "City of Ventura",
+    "shortName": "Ventura",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/ventura",
+    "bounds": [
+      -119.33214011602426,
+      34.22592601080172,
+      -119.13537318128931,
+      34.38149366068033
+    ],
+    "logo": "/branding/agencies/ventura.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Mission Plaza Dr",
+    "addressNote": "Search addresses within Ventura boundaries.",
+    "previewDirectory": "/design-previews/ventura",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

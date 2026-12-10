@@ -1,0 +1,337 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.cityofventura.ca.gov/712/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 council: November 2026 winners Liz Campos (1), Jeannette Sánchez-Palacios (4), Vernon Alstot (5), Karba Eckley (6), plus 2024 winners Doug Halter (2), Ryyn Schumacher (3), Alex Mangone (7). The updated city directory lists Halter as Mayor and Schumacher as Deputy Mayor; both remain district representatives. Ignore stale 2020–2024 term text in the Halter profile; the city 2024 election declaration confirms his December 2028 term.",
+  "profileSources": [
+    {
+      "name": "Liz Campos",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=459"
+    },
+    {
+      "name": "Doug Halter",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=395"
+    },
+    {
+      "name": "Ryyn Schumacher",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=515"
+    },
+    {
+      "name": "Dr. Jeannette Sánchez-Palacios",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=409"
+    },
+    {
+      "name": "Vernon Alstot",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=545"
+    },
+    {
+      "name": "Karba Eckley",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=544"
+    },
+    {
+      "name": "Alex Mangone",
+      "url": "https://www.cityofventura.ca.gov/m/directory/employee?eid=516"
+    }
+  ],
+  "contactSource": "https://www.cityofventura.ca.gov/150/City-Clerks-Office",
+  "supplementalRosterSources": [
+    "https://www.cityofventura.ca.gov/DocumentCenter/View/53217/12082026-Staff-PowerPoints",
+    "https://www.cityofventura.ca.gov/DocumentCenter/View/42847/10",
+    "https://www.cityofventura.ca.gov/712/City-Council"
+  ],
+  "electionSource": "https://www.cityofventura.ca.gov/DocumentCenter/View/53217/12082026-Staff-PowerPoints",
+  "selectedBoundarySource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+  "agencyComparisonSource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+  "boundaryPage": "https://map.cityofventura.net/java/ccvd/",
+  "boundaryReview": "Seven valid, non-overlapping city-published council districts, using exactly the current CCVD-1 through CCVD-7 features linked from the city council page. Exclude archived CCVD features ending x/xx. The city records August 2026 limit corrections; county election polygons are compared independently and conflicting address records are withheld. March 21, 2022 adoption confirmed by city news release.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use current city-published election polygons without modifying them."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/15",
+      "sourceRecords": 55424,
+      "method": "Active city address points; one city district, one matching county election district and matching published VOTINGDIST. Conflicts excluded; no voter or owner data."
+    },
+    "acceptedCount": 55418,
+    "byDistrict": {
+      "4": 7742,
+      "6": 9154,
+      "2": 8115,
+      "3": 7707,
+      "1": 6933,
+      "5": 6134,
+      "7": 9633
+    },
+    "exclusions": {
+      "countyCityAssignmentDisagreement": 6,
+      "deduplicated": 0
+    },
+    "sha256": "dc10176ee1db29703094d2b1836ee3146b2939d1313fabd08994daf366dc3f5d",
+    "samples": [
+      {
+        "label": "1 Mission Plaza Dr",
+        "city": "Ventura",
+        "zip": "93001",
+        "lon": -119.3000268,
+        "lat": 34.2811844,
+        "district": "1",
+        "id": "dc0f4db3e178f6a33fd3"
+      },
+      {
+        "label": "1 College Dr",
+        "city": "Ventura",
+        "zip": "93003",
+        "lon": -119.2432283,
+        "lat": 34.2735704,
+        "district": "2",
+        "id": "b2269a3a3faffefeaf52"
+      },
+      {
+        "label": "1 Copland Ci",
+        "city": "Ventura",
+        "zip": "93003",
+        "lon": -119.2324942,
+        "lat": 34.2637955,
+        "district": "3",
+        "id": "12878451122f7f277572"
+      },
+      {
+        "label": "1 Blackburn Pl",
+        "city": "Ventura",
+        "zip": "93004",
+        "lon": -119.1613719,
+        "lat": 34.2872295,
+        "district": "4",
+        "id": "33455a9f796c19782a6a"
+      },
+      {
+        "label": "10 Banner Av",
+        "city": "Ventura",
+        "zip": "93004",
+        "lon": -119.1874733,
+        "lat": 34.2815465,
+        "district": "5",
+        "id": "35cafbf388402a18d620"
+      },
+      {
+        "label": "1 Chickadee Ln S",
+        "city": "Ventura",
+        "zip": "93003",
+        "lon": -119.2000636,
+        "lat": 34.2654264,
+        "district": "6",
+        "id": "91e74a326fc63ae6bb85"
+      },
+      {
+        "label": "100 Fir St S",
+        "city": "Ventura",
+        "zip": "93001",
+        "lon": -119.2898512,
+        "lat": 34.2793478,
+        "district": "7",
+        "id": "d4d3237d76043360ae7f"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "3915 Telegraph Rd",
+      "city": "Ventura",
+      "zip": "93003",
+      "lon": -119.242152,
+      "lat": 34.2742108,
+      "district": "3",
+      "sourceDistrict": "3",
+      "reason": "countyCityAssignmentDisagreement"
+    },
+    {
+      "label": "350 Summit Dr",
+      "city": "Ventura",
+      "zip": "93001",
+      "lon": -119.2932292,
+      "lat": 34.2875393,
+      "district": "2",
+      "sourceDistrict": "2",
+      "reason": "countyCityAssignmentDisagreement"
+    },
+    {
+      "label": "388 Harbor Bl #Us",
+      "city": "Ventura",
+      "zip": "93001",
+      "lon": -119.294603,
+      "lat": 34.2757905,
+      "district": "1",
+      "sourceDistrict": "1",
+      "reason": "countyCityAssignmentDisagreement"
+    },
+    {
+      "label": "9961 Telegraph Rd #Us",
+      "city": "Ventura",
+      "zip": "93004",
+      "lon": -119.1754352,
+      "lat": 34.2866735,
+      "district": "4",
+      "sourceDistrict": "4",
+      "reason": "countyCityAssignmentDisagreement"
+    },
+    {
+      "label": "301 Summit Dr #Tow",
+      "city": "Ventura",
+      "zip": "93001",
+      "lon": -119.29408,
+      "lat": 34.2864695,
+      "district": "2",
+      "sourceDistrict": "2",
+      "reason": "countyCityAssignmentDisagreement"
+    },
+    {
+      "label": "301 Summit Dr",
+      "city": "Ventura",
+      "zip": "93001",
+      "lon": -119.2941655,
+      "lat": 34.2864329,
+      "district": "2",
+      "sourceDistrict": "2",
+      "reason": "countyCityAssignmentDisagreement"
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedSource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+    "selectedFilter": "STUDYID LIKE 'CCVD-%' AND STUDYID NOT LIKE '%x'",
+    "adoptionSource": "https://www.cityofventura.ca.gov/ArchiveCenter/ViewFile/Item/2923",
+    "adoptedDate": "2022-03-21",
+    "comparisonSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/17",
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 0.9911798412914163,
+        "hausdorffM": 414.805643847727
+      },
+      {
+        "district": "2",
+        "iou": 0.9939960590752593,
+        "hausdorffM": 50.1045460417133
+      },
+      {
+        "district": "3",
+        "iou": 0.9910618962246917,
+        "hausdorffM": 299.6789466942281
+      },
+      {
+        "district": "4",
+        "iou": 0.9963998363965397,
+        "hausdorffM": 398.11097762163837
+      },
+      {
+        "district": "5",
+        "iou": 0.9907239487671181,
+        "hausdorffM": 698.4155510946172
+      },
+      {
+        "district": "6",
+        "iou": 0.9876267361603297,
+        "hausdorffM": 89.01513551019816
+      },
+      {
+        "district": "7",
+        "iou": 0.9669895209799293,
+        "hausdorffM": 258.9719355387245
+      }
+    ],
+    "method": "Seven valid, non-overlapping city-published council districts, using exactly the current CCVD-1 through CCVD-7 features linked from the city council page. Exclude archived CCVD features ending x/xx. The city records August 2026 limit corrections; county election polygons are compared independently and conflicting address records are withheld. March 21, 2022 adoption confirmed by city news release."
+  },
+  "assets": [
+    {
+      "agency": "ventura",
+      "id": "logo",
+      "path": "/branding/agencies/ventura.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=34693",
+      "sourceSize": [
+        300,
+        85
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "liz-campos",
+      "path": "/portraits/ventura/liz-campos.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=34787",
+      "sourceSize": [
+        300,
+        381
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "doug-halter",
+      "path": "/portraits/ventura/doug-halter.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=24433",
+      "sourceSize": [
+        300,
+        382
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "ryyn-schumacher",
+      "path": "/portraits/ventura/ryyn-schumacher.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=42975",
+      "sourceSize": [
+        300,
+        382
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "jeannette-sanchez-palacios",
+      "path": "/portraits/ventura/jeannette-sanchez-palacios.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=26139",
+      "sourceSize": [
+        300,
+        382
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "vernon-alstot",
+      "path": "/portraits/ventura/vernon-alstot.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=53227",
+      "sourceSize": [
+        300,
+        380
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "karba-eckley",
+      "path": "/portraits/ventura/karba-eckley.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=53226",
+      "sourceSize": [
+        300,
+        380
+      ]
+    },
+    {
+      "agency": "ventura",
+      "id": "alex-mangone",
+      "path": "/portraits/ventura/alex-mangone.webp",
+      "source": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=42977",
+      "sourceSize": [
+        300,
+        382
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions.",
+    "City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review.",
+    "The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor."
+  ],
+  "portraitCredit": "All seven portraits and the city wordmark come from the official city website. Biography summaries are based on official profiles; new members have election-based introductions."
+}

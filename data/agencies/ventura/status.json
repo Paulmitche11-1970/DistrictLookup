@@ -1,0 +1,28 @@
+{
+  "slug": "ventura",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 55418,
+  "pending": [
+    "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions.",
+    "City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review.",
+    "The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

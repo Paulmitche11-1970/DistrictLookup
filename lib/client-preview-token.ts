@@ -160,6 +160,7 @@ const prefixes: Record<string, string> = {
   'napa-valley-community-college-district': 'NVC',
   'chula-vista': 'CHULA',
   'los-alamitos-unified-school-district': 'LOSALUSD',
+  'ventura': 'VENTURA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

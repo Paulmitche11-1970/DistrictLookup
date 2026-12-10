@@ -610,5 +610,17 @@
   "napa-valley-community-college-district": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "chula-vista": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "los-alamitos-unified-school-district": {
+    "ratio": 0.82417,
+    "imageCount": 4
+  },
+  "ventura": {
+    "ratio": 0.78682,
+    "imageCount": 7
   }
 }

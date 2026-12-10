@@ -17,10 +17,10 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 153,
+      "Preview verified — incoming roster": 154,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
-      "Candidate files — source review": 4,
+      "Candidate files — source review": 3,
       "Prepared geometry — adoption review": 18,
       "Hold — wrong-jurisdiction source": 1,
       "Hold — boundary and roster review": 1,
@@ -32,6 +32,7 @@
       "Hold — cross-county boundary reconciliation": 1,
       "Hold — incoming roster succession": 1,
       "Hold — conflicting published trustee map": 1,
+      "Hold — overlapping adopted source geometry": 1,
       "Confirmed boundaries — roster/address preparation": 1,
       "Hold — boundary reconciliation": 1,
       "Hold — boundary review": 1,
@@ -3668,7 +3669,7 @@
       "instanceId": "",
       "name": "San Mateo County Community College District",
       "category": "Community colleges",
-      "stage": "Candidate files — source review",
+      "stage": "Hold — overlapping adopted source geometry",
       "districtCount": "",
       "districtLabels": "",
       "rpProjectFiles": "Project/reference folder only",
@@ -3680,10 +3681,16 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Found under a project/support folder. This does not establish that the agency was an RP client; confirm adoption and current boundaries. At least one candidate has geometry defects; repair and compare before import.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "Agency-linked Google My Maps export agrees closely with the archived 2018 trustee file, but both contain shared polygons. The Area 3/4 overlap is about 4,500 square meters, with smaller overlaps elsewhere. The old RP copy is not a clean replacement. Incoming Guingona reelection verified; Holober is the sole qualified Area 4 filer but appointment/term renewal requires confirmation.",
+      "nextStep": "Request clean trustee polygons or official clarification of overlapping strips; then complete county address index and incoming roster review.",
       "folders": "Maptitude Files",
-      "filePaths": "Candidate_Final_Plan_Packages/Maptitude Files/Maptitude for Redistricting 2017/SMCCCD_ApprovedTrusteeAreas_modified.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Maptitude Files/Maptitude for Redistricting 2017/SMCCCD_ApprovedTrusteeAreas_modified.shp",
+      "reviewSources": [
+        "https://smccd.edu/boardoftrustees/notice-hearing-by-trustee-area-elections.php",
+        "https://www.google.com/maps/d/viewer?mid=12HzwsE7kqq7elg2LgfJTpqzHsFwFTwXR",
+        "https://smcacre.gov/elections/november-3-2026-election-results"
+      ],
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "shasta-tehama-trinity-joint-community-college-district",
@@ -4629,6 +4636,21 @@
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
       "instanceId": "oakland-unified-school-district",
       "url": "https://wheresmydistrict.com/preview/oakland-unified-school-district"
+    },
+    {
+      "id": "ventura",
+      "name": "City of Ventura",
+      "category": "Cities",
+      "districtCount": 7,
+      "source": "Current city-linked council district GIS and official adoption release",
+      "instanceId": "ventura",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/ventura",
+      "selectedSource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+      "issues": "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions. City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review. The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],
   "excluded": [

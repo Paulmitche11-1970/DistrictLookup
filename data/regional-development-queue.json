@@ -6895,6 +6895,61 @@
         "https://services.arcgis.com/3cDaASn8aoVfZbmy/arcgis/rest/services/Political_Divisions_2026/FeatureServer/0",
         "https://imperialid.granicus.com/GeneratedAgendaViewer.php?clip_id=1945&view_id=9"
       ]
+    },
+    {
+      "id": "ventura",
+      "name": "City of Ventura",
+      "category": "Cities",
+      "sourceFile": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+      "sourceUrl": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/ventura",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions.",
+        "City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review.",
+        "The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions.",
+        "City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review.",
+        "The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "san-mateo-county-community-college-district",
+      "name": "San Mateo County Community College District",
+      "category": "Community college districts",
+      "stage": "boundary-and-roster-review",
+      "readyForClientPreview": false,
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency-linked Google My Maps export agrees closely with the archived 2018 trustee file, but both contain shared polygons. The Area 3/4 overlap is about 4,500 square meters, with smaller overlaps elsewhere. The old RP copy is not a clean replacement. Incoming Guingona reelection verified; Holober is the sole qualified Area 4 filer but appointment/term renewal requires confirmation."
+      ],
+      "nextSteps": [
+        "Request clean trustee polygons or official clarification of overlapping strips; then complete county address index and incoming roster review."
+      ],
+      "reviewSources": [
+        "https://smccd.edu/boardoftrustees/notice-hearing-by-trustee-area-elections.php",
+        "https://www.google.com/maps/d/viewer?mid=12HzwsE7kqq7elg2LgfJTpqzHsFwFTwXR",
+        "https://smcacre.gov/elections/november-3-2026-election-results"
+      ]
     }
   ]
 }

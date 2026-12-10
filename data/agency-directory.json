@@ -1612,5 +1612,16 @@
     "logo": "/branding/agencies/los-alamitos-unified-school-district.webp",
     "logoSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1792086286/losalorg/sbgsapdhwnrbx5l6ot0f/Circular_LosAl_Unified_logo.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "ventura",
+    "name": "City of Ventura",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofventura.ca.gov/",
+    "logo": "/branding/agencies/ventura.webp",
+    "logoSource": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=34693",
+    "logoNote": "Official agency logo"
   }
 ]

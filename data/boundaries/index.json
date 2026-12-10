@@ -9426,6 +9426,56 @@
       "outputCrs": "EPSG:4326",
       "sourceRecords": 5,
       "excludedRecords": 0
+    },
+    {
+      "id": "ventura",
+      "name": "City of Ventura",
+      "source": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
+      "districtField": "STUDYID",
+      "sourceCrs": "EPSG:4326",
+      "status": "imported",
+      "selectionNote": "Seven valid, non-overlapping city-published council districts, using exactly the current CCVD-1 through CCVD-7 features linked from the city council page. Exclude archived CCVD features ending x/xx. The city records August 2026 limit corrections; county election polygons are compared independently and conflicting address records are withheld. March 21, 2022 adoption confirmed by city news release.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 7,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "mapSha256": "89cb7debb4332f490f29d3eba00bd3b4fb0fee384a63f5a9012e4e5cddc5080f",
+      "compressedBytes": 111708,
+      "bounds": [
+        -119.32214011602426,
+        34.23592601080172,
+        -119.14537318128932,
+        34.37149366068033
+      ],
+      "warnings": [
+        "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions.",
+        "City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review.",
+        "The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      },
+      "sourceRecords": 7,
+      "excludedRecords": 0
     }
   ]
 }
