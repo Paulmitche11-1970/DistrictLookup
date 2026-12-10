@@ -4092,5 +4092,28 @@
     "previewDirectory": "/design-previews/siskiyou-joint-community-college-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "nevada-irrigation-district",
+    "name": "Nevada Irrigation District",
+    "shortName": "Nevada Irrigation District",
+    "kind": "special",
+    "districtLabel": "Division",
+    "bodyName": "Board of Directors",
+    "memberName": "director",
+    "seedDirectory": "agencies/nevada-irrigation-district",
+    "bounds": [
+      -121.36856719526972,
+      38.85088511920663,
+      -120.84265216208576,
+      39.3516357265344
+    ],
+    "logo": "/branding/agencies/nevada-irrigation-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 Juan Way",
+    "addressNote": "Search addresses within Nevada Irrigation District boundaries.",
+    "previewDirectory": "/design-previews/nevada-irrigation-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

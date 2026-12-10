@@ -7756,17 +7756,26 @@
       "name": "Nevada Irrigation District",
       "category": "Special districts",
       "districtCount": 5,
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
-      "currentAdoptionVerified": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "currentAdoptionVerified": true,
       "checkedAt": "2026-12-10",
       "sourceUrl": "https://www.nidwater.com/nid-division-map",
       "warnings": [
-        "Current agency board page and December 9 oath agenda confirm Terence K. McAteer replacing Ricki Heck in Division 1; Bierwagen 2, Fowler 3, Stephens 4, Johansen 5. All five agency photos located. Current agency GIS differs materially from RP final plan, and native geometry has overlaps of 714.94, 158.85 and 109.17 square meters; largest overlap about eight meters wide. Preserve both Nevada and Placer portions."
+        "Confirm January 2027 Board President and Vice President selections from the December 9 reorganization before public launch. Director membership and term ends are verified.",
+        "Review ten parcel records where the current agency GIS and older RP final plan assign different divisions; these are excluded from search pending clarification. Full Nevada and Placer county footprint retained.",
+        "Address markers are parcel interior points, not rooftop locations. Parcels crossing boundaries or touching source overlap strips, non-address records and conflicting duplicates are excluded; some addresses will require board-office assistance."
       ],
       "nextSteps": [
-        "Resolve current GIS overlaps with authoritative source/address evidence; verify full two-county address coverage and annual officers."
-      ]
+        "Confirm January 2027 Board President and Vice President selections from the December 9 reorganization before public launch. Director membership and term ends are verified.",
+        "Review ten parcel records where the current agency GIS and older RP final plan assign different divisions; these are excluded from search pending clarification. Full Nevada and Placer county footprint retained.",
+        "Address markers are parcel interior points, not rooftop locations. Parcels crossing boundaries or touching source overlap strips, non-address records and conflicting duplicates are excluded; some addresses will require board-office assistance."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/nevada-irrigation-district",
+      "selectedBoundarySource": "https://services6.arcgis.com/pSOMhX19wQ1oYk08/arcgis/rest/services/NID_Director_Divisions/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "modesto-irrigation-district",

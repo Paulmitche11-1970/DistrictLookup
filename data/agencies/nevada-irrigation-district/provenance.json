@@ -1,0 +1,501 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.nidwater.com/board-of-directors",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster verified against the district directory updated for December 2026 terms and the December 9 oath-of-office agenda. McAteer, Bierwagen and Stephens have terms to December 2030; Fowler and Johansen to December 2028. Agenda item 6.D elects officers effective January 1; results not yet posted, so all are shown as Director pending confirmation.",
+  "profileSources": [
+    {
+      "name": "Terence K. McAteer",
+      "url": "https://www.nidwater.com/terence-k-mcateer"
+    },
+    {
+      "name": "Chris Bierwagen",
+      "url": "https://www.nidwater.com/chris-bierwagen-president"
+    },
+    {
+      "name": "Brad Fowler",
+      "url": "https://www.nidwater.com/brad-fowler-vice-president"
+    },
+    {
+      "name": "Earl Stephens",
+      "url": "https://www.nidwater.com/earl-stephens"
+    },
+    {
+      "name": "Rich Johansen",
+      "url": "https://www.nidwater.com/rich-johansen"
+    }
+  ],
+  "contactSource": "https://www.nidwater.com/management",
+  "supplementalRosterSources": [
+    "https://www.nidwater.com/2026-12-09-board-of-directors-meeting",
+    "https://www.nidwater.com/board-of-directors"
+  ],
+  "electionSource": "https://www.nidwater.com/2026-12-09-board-of-directors-meeting",
+  "selectedBoundarySource": "https://services6.arcgis.com/pSOMhX19wQ1oYk08/arcgis/rest/services/NID_Director_Divisions/FeatureServer/0",
+  "agencyComparisonSource": "Nevada Irrigation District/NID final plan submission folder/NID_Plan_E_Modified_20220908.shp",
+  "boundaryPage": "https://www.nidwater.com/nid-division-map",
+  "boundaryReview": "Current agency-published director-division layer linked by NID is authoritative for this preview. Resolution 2022-12 adopted Map E on March 9, 2022. Compared with RP September 8, 2022 final submission; full Nevada and Placer footprint retained. Five valid polygons preserved without topology alteration. Thin overlaps total approximately 983 square meters with zero source parcel interior points. All overlap-intersecting and boundary-crossing parcels excluded, along with ten records whose RP/current district labels differ. Clarification records are retained for agency review.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "sourceGeometryChanged": false,
+    "overlaps": [
+      {
+        "districts": [
+          "3",
+          "4"
+        ],
+        "squareMeters": 715.0765881909913,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.32139419549753,
+          38.91579533768559,
+          -121.09824015382092,
+          38.98492712656463
+        ]
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 109.2017632894005,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.27964419934428,
+          39.07068314334955,
+          -121.15277418259016,
+          39.101131148630934
+        ]
+      },
+      {
+        "districts": [
+          "1",
+          "5"
+        ],
+        "squareMeters": 158.86128990719422,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.08530718786284,
+          39.18072616393174,
+          -121.04724317673501,
+          39.30207967721256
+        ]
+      },
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 0.17609725317008829,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.05078419288702,
+          39.18056116427273,
+          -120.94900159450441,
+          39.236791176893476
+        ]
+      }
+    ],
+    "sourceParcelPointsInOverlap": 0,
+    "acceptedParcelsTouchingOverlap": 0,
+    "excludedParcelsTouchingOverlap": 1,
+    "note": "Five valid agency-published polygons retained unchanged. Approximately 983 square meters of thin overlap strips; no source parcel interior points fall in those strips. Every parcel intersecting an overlap is excluded, as are parcels crossing district boundaries."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 47387,
+    "sourceRecords": 246627,
+    "sources": [
+      "https://maps.nevadacountyca.gov/arcgis/rest/services/web_public/Open_Data_Layers_Nevada_County/FeatureServer/100",
+      "https://services9.arcgis.com/NENkjkswKTzMfG3A/ArcGIS/rest/services/County_Parcels_-_Public_View/FeatureServer/0"
+    ],
+    "sourceNote": "County situs parcel polygons, not rooftop points. Each accepted parcel lies wholly within one published division and does not overlap a source overlap strip. Full address-ID download for Nevada County and supplemented northern Placer coverage. County-provided postal city labels used. Ten source records with conflicting RP/current division assignment withheld.",
+    "exclusions": {
+      "outsideCurrent": 193622,
+      "parcelCrossesBoundary": 1848,
+      "currentMapOnly": 89,
+      "changedDistrict": 10,
+      "parcelTouchesOverlap": 1,
+      "invalidAddress": 1504,
+      "noVerifiedPostalCity": 886,
+      "deduplicated": 810,
+      "conflictingDuplicate": 559
+    },
+    "byDistrict": {
+      "1": 9294,
+      "5": 10142,
+      "4": 8985,
+      "3": 9236,
+      "2": 9730
+    },
+    "byCounty": {
+      "Nevada": 35432,
+      "Placer": 11955
+    },
+    "sha256": "8cc2d0dcca0ee7b98f946ba69908487428b9439e3fc2c0c57a2bb17e77be81b0",
+    "samples": [
+      {
+        "label": "1 Juan Way",
+        "city": "Grass Valley",
+        "zip": "95945",
+        "lon": -121.0785475,
+        "lat": 39.2100813,
+        "district": "1",
+        "id": "9d3915f56c87bb4451ca"
+      },
+      {
+        "label": "10000 Kenwood Drive",
+        "city": "Grass Valley",
+        "zip": "95949",
+        "lon": -121.0638478,
+        "lat": 39.1558353,
+        "district": "2",
+        "id": "2d8dd8cd0ed6cc2ee9e8"
+      },
+      {
+        "label": "100 Serene Estates Ln",
+        "city": "Lincoln",
+        "zip": "95648",
+        "lon": -121.2860396,
+        "lat": 38.9880618,
+        "district": "3",
+        "id": "1e364501c5c336104e8b"
+      },
+      {
+        "label": "100 Ascent Ct",
+        "city": "Lincoln",
+        "zip": "95648",
+        "lon": -121.2644551,
+        "lat": 38.8782265,
+        "district": "4",
+        "id": "b465f38b494243b39d0b"
+      },
+      {
+        "label": "10 Carrie Ann Lane",
+        "city": "Penn Valley",
+        "zip": "95946",
+        "lon": -121.1781483,
+        "lat": 39.198614,
+        "district": "5",
+        "id": "de4c7d72f87bcb7f13c8"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "17513 Derby Way",
+        "city": "Penn Valley",
+        "zip": "95946",
+        "lon": -121.2135229,
+        "lat": 39.2816315,
+        "district": "5",
+        "id": "85ecd652c3cf09fd9a40"
+      },
+      {
+        "label": "2388 Bean Rd",
+        "city": "Auburn",
+        "zip": "95603",
+        "lon": -121.1007197,
+        "lat": 38.9259072,
+        "district": "4",
+        "id": "44039d5fb0c8e159895b"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "sourceId": 194520190,
+      "label": "11265 BUTLER ROAD",
+      "city": "Grass Valley",
+      "zip": "95945",
+      "lon": -121.08298189444811,
+      "lat": 39.213956030611044,
+      "county": "Nevada",
+      "currentDistrict": "1",
+      "rpDistrict": "5"
+    },
+    {
+      "sourceId": 194520191,
+      "label": "11267 BUTLER ROAD",
+      "city": "Grass Valley",
+      "zip": "95945",
+      "lon": -121.08298189444811,
+      "lat": 39.213956030611044,
+      "county": "Nevada",
+      "currentDistrict": "1",
+      "rpDistrict": "5"
+    },
+    {
+      "sourceId": 194525096,
+      "label": "N/A",
+      "city": "Grass Valley",
+      "zip": "95945",
+      "lon": -120.99976190275176,
+      "lat": 39.22236029635103,
+      "county": "Nevada",
+      "currentDistrict": "2",
+      "rpDistrict": "1"
+    },
+    {
+      "sourceId": 194542397,
+      "label": "12220 CEMENT HILL ROAD",
+      "city": "Nevada City",
+      "zip": "95959",
+      "lon": -121.0572210908141,
+      "lat": 39.285501843006884,
+      "county": "Nevada",
+      "currentDistrict": "1",
+      "rpDistrict": "5"
+    },
+    {
+      "sourceId": 194542603,
+      "label": "18636 EXCELSIOR DITCH CAMP ROAD",
+      "city": "Nevada City",
+      "zip": "95959",
+      "lon": -121.0791954971124,
+      "lat": 39.303875854230924,
+      "county": "Nevada",
+      "currentDistrict": "1",
+      "rpDistrict": "5"
+    },
+    {
+      "sourceId": 194543729,
+      "label": "17346 EXCELSIOR DITCH CAMP ROAD",
+      "city": "Nevada City",
+      "zip": "95959",
+      "lon": -121.05747527857896,
+      "lat": 39.29560868250582,
+      "county": "Nevada",
+      "currentDistrict": "5",
+      "rpDistrict": "1"
+    },
+    {
+      "sourceId": 194549121,
+      "label": "17536 EXCELSIOR DITCH CAMP ROAD",
+      "city": "Nevada City",
+      "zip": "95959",
+      "lon": -121.0614647819396,
+      "lat": 39.29711361402326,
+      "county": "Nevada",
+      "currentDistrict": "1",
+      "rpDistrict": "5"
+    },
+    {
+      "sourceId": 24348312,
+      "label": "",
+      "city": "",
+      "zip": "",
+      "lon": -121.17727197264263,
+      "lat": 38.91700087155925,
+      "county": "Placer",
+      "currentDistrict": "3",
+      "rpDistrict": "4"
+    },
+    {
+      "sourceId": 24351038,
+      "label": "4800 WISE RD",
+      "city": "LIN",
+      "zip": "95658",
+      "lon": -121.21051779658073,
+      "lat": 38.92745287792985,
+      "county": "Placer",
+      "currentDistrict": "3",
+      "rpDistrict": "4"
+    },
+    {
+      "sourceId": 24354574,
+      "label": "2945 FICKETT RD",
+      "city": "LIN",
+      "zip": "95648",
+      "lon": -121.20510160262805,
+      "lat": 38.92279563069175,
+      "county": "Placer",
+      "currentDistrict": "3",
+      "rpDistrict": "4"
+    }
+  ],
+  "boundaryComparison": {
+    "id": "nevada-irrigation-district",
+    "sourceRecords": 246627,
+    "topologyRepairs": [
+      {
+        "district": "4",
+        "sourceValid": true,
+        "areaDifferenceDegrees": 0.0
+      },
+      {
+        "district": "3",
+        "sourceValid": true,
+        "areaDifferenceDegrees": 0.0
+      },
+      {
+        "district": "5",
+        "sourceValid": true,
+        "areaDifferenceDegrees": 0.0
+      },
+      {
+        "district": "2",
+        "sourceValid": true,
+        "areaDifferenceDegrees": 0.0
+      },
+      {
+        "district": "1",
+        "sourceValid": true,
+        "areaDifferenceDegrees": 0.0
+      }
+    ],
+    "overlaps": [
+      {
+        "districts": [
+          "3",
+          "4"
+        ],
+        "squareMeters": 715.0765881909913,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.32139419549753,
+          38.91579533768559,
+          -121.09824015382092,
+          38.98492712656463
+        ]
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 109.2017632894005,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.27964419934428,
+          39.07068314334955,
+          -121.15277418259016,
+          39.101131148630934
+        ]
+      },
+      {
+        "districts": [
+          "1",
+          "5"
+        ],
+        "squareMeters": 158.86128990719422,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.08530718786284,
+          39.18072616393174,
+          -121.04724317673501,
+          39.30207967721256
+        ]
+      },
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 0.17609725317008829,
+        "addressCount": 0,
+        "addresses": [],
+        "bounds": [
+          -121.05078419288702,
+          39.18056116427273,
+          -120.94900159450441,
+          39.236791176893476
+        ]
+      }
+    ],
+    "comparisonCounts": {
+      "outsideCurrent": 193622,
+      "parcelCrossesBoundary": 1848,
+      "currentMapOnly": 89,
+      "changedDistrict": 10,
+      "parcelTouchesOverlap": 1
+    },
+    "candidateAddresses": 51146,
+    "counties": {
+      "Nevada": 37287,
+      "Placer": 13859
+    },
+    "byDistrict": {
+      "5": 10480,
+      "2": 10190,
+      "1": 10194,
+      "3": 9878,
+      "4": 10404
+    }
+  },
+  "assets": [
+    {
+      "agency": "nevada-irrigation-district",
+      "id": "logo",
+      "path": "/branding/agencies/nevada-irrigation-district.webp",
+      "source": "https://d2blwilx4xw5sk.cloudfront.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/4a5c4a0d-344d-4ff5-b4ed-5a495b7e237e/NID_HORZ_COLOR.png?response-content-disposition=attachment%3B%20filename%3D%22NID_HORZ_COLOR.png%22%3B%20filename%2A%3DUTF-8%27%27NID_HORZ_COLOR.png&response-content-type=image%2Fpng&Expires=2147483647&Signature=eGrjdiAVJjM8vxQuq-7GNnL8DTkCwYwPnNnfXhGev8IDi7ghrq3y78J0oLyzEPqn9ODfRFp3LI~SxVT8ZtdYwyF31oTd3JNcF3b1~~lkIIieq-wtU1v9EYPywPrz0tq9UzEc0gkzRjzQssishFVYEknA1lJBzf8NTFV4ei7QoPOGmPSSULvVuLbw5Uufpl2bzPH7otq0vWoYcZRZ~Uob93YIiDZ1SsK4spJm6GDQQV5FvgrEQkeLAAIfrz~6cCZWf1NehRr6H2kiwhadUhBw-3n-~lAp5LNnJX11FuZcAunc0R8bArj~vcGhY5jrWEwN2kRGlKYACf2hy0OGCFtehA__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+      "sourceSize": [
+        9636,
+        3837
+      ]
+    },
+    {
+      "agency": "nevada-irrigation-district",
+      "id": "terence-k-mcateer",
+      "path": "/portraits/nevada-irrigation-district/terence-k-mcateer.webp",
+      "source": "https://streamline.imgix.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/f76f5673-03c8-40d9-b94c-26835ddbe075/McAteer%2C%20Terry%20crop.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=873e416d3c11414995de643757fc97eb",
+      "sourceSize": [
+        215,
+        266
+      ]
+    },
+    {
+      "agency": "nevada-irrigation-district",
+      "id": "chris-bierwagen-president",
+      "path": "/portraits/nevada-irrigation-district/chris-bierwagen-president.webp",
+      "source": "https://streamline.imgix.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/578e2a57-ed4e-4ab0-952e-bb74e16d70c1/Chris%20Beirwagen_edit.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=61db7bb78dead5d2748e61278b1ef4d7",
+      "sourceSize": [
+        581,
+        720
+      ]
+    },
+    {
+      "agency": "nevada-irrigation-district",
+      "id": "brad-fowler-vice-president",
+      "path": "/portraits/nevada-irrigation-district/brad-fowler-vice-president.webp",
+      "source": "https://streamline.imgix.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/c5bb9f52-8612-4c77-b060-7de164c0051f/Brad%20Fowler%202024_cu.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=0ffa2e88c00042267b9c7cc718f9190e",
+      "sourceSize": [
+        629,
+        720
+      ]
+    },
+    {
+      "agency": "nevada-irrigation-district",
+      "id": "earl-stephens",
+      "path": "/portraits/nevada-irrigation-district/earl-stephens.webp",
+      "source": "https://streamline.imgix.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/d37bd7c5-106f-4b5b-bb91-ee6fdb19a722/Stephens%2C%20E.jpg?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=070f581a7e84d18742a48f6fa03163b3",
+      "sourceSize": [
+        657,
+        720
+      ]
+    },
+    {
+      "agency": "nevada-irrigation-district",
+      "id": "rich-johansen",
+      "path": "/portraits/nevada-irrigation-district/rich-johansen.webp",
+      "source": "https://streamline.imgix.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/1316279a-8470-4ac2-9b27-c9b61a8bc05c/Screenshot%202026-09-29%20130514-crop.png?ixlib=rb-1.1.0&or=0&w=720&h=720&fit=max&auto=format%2Ccompress&s=c9a4cb8b7308caff518bb36d7dbf2802",
+      "sourceSize": [
+        344,
+        406
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm January 2027 Board President and Vice President selections from the December 9 reorganization before public launch. Director membership and term ends are verified.",
+    "Review ten parcel records where the current agency GIS and older RP final plan assign different divisions; these are excluded from search pending clarification. Full Nevada and Placer county footprint retained.",
+    "Address markers are parcel interior points, not rooftop locations. Parcels crossing boundaries or touching source overlap strips, non-address records and conflicting duplicates are excluded; some addresses will require board-office assistance."
+  ],
+  "portraitCredit": "All five director portraits and the district logo are from the official Nevada Irrigation District board directory. Source dimensions recorded; a common automatic aspect ratio is used."
+}

@@ -1898,5 +1898,16 @@
     "logo": "/branding/agencies/siskiyou-joint-community-college-district.webp",
     "logoSource": "https://www.siskiyous.edu/images/logos/COS_logo2.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "nevada-irrigation-district",
+    "name": "Nevada Irrigation District",
+    "type": "special",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.nidwater.com/",
+    "logo": "/branding/agencies/nevada-irrigation-district.webp",
+    "logoSource": "https://d2blwilx4xw5sk.cloudfront.net/0ed7ff4e-f9cd-4b58-91d0-b5a66d57def9/4a5c4a0d-344d-4ff5-b4ed-5a495b7e237e/NID_HORZ_COLOR.png?response-content-disposition=attachment%3B%20filename%3D%22NID_HORZ_COLOR.png%22%3B%20filename%2A%3DUTF-8%27%27NID_HORZ_COLOR.png&response-content-type=image%2Fpng&Expires=2147483647&Signature=eGrjdiAVJjM8vxQuq-7GNnL8DTkCwYwPnNnfXhGev8IDi7ghrq3y78J0oLyzEPqn9ODfRFp3LI~SxVT8ZtdYwyF31oTd3JNcF3b1~~lkIIieq-wtU1v9EYPywPrz0tq9UzEc0gkzRjzQssishFVYEknA1lJBzf8NTFV4ei7QoPOGmPSSULvVuLbw5Uufpl2bzPH7otq0vWoYcZRZ~Uob93YIiDZ1SsK4spJm6GDQQV5FvgrEQkeLAAIfrz~6cCZWf1NehRr6H2kiwhadUhBw-3n-~lAp5LNnJX11FuZcAunc0R8bArj~vcGhY5jrWEwN2kRGlKYACf2hy0OGCFtehA__&Key-Pair-Id=APKAJ5IHCXOL4TBJNRUA&DO-NOT-COPY-THIS-URL",
+    "logoNote": "Official agency logo"
   }
 ]

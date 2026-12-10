@@ -186,6 +186,7 @@ const prefixes: Record<string, string> = {
   'dinuba-unified-school-district': 'DINUBAUSD',
   'dinuba': 'DINUBA',
   'siskiyou-joint-community-college-district': 'SJCCD',
+  'nevada-irrigation-district': 'NID',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

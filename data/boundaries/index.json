@@ -2765,9 +2765,9 @@
       "category": "Special districts",
       "status": "imported",
       "mapAvailable": true,
-      "source": "Nevada Irrigation District/NID final plan submission folder/NID_Plan_E_Modified_20220908.shp",
+      "source": "https://services6.arcgis.com/pSOMhX19wQ1oYk08/arcgis/rest/services/NID_Director_Divisions/FeatureServer/0",
       "shapefile": "NID_Plan_E_Modified_20220908.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Current agency-published director-division layer linked by NID is authoritative for this preview. Resolution 2022-12 adopted Map E on March 9, 2022. Compared with RP September 8, 2022 final submission; full Nevada and Placer footprint retained. Five valid polygons preserved without topology alteration. Thin overlaps total approximately 983 square meters with zero source parcel interior points. All overlap-intersecting and boundary-crossing parcels excluded, along with ten records whose RP/current district labels differ. Clarification records are retained for agency review.",
       "districts": [
         "1",
         "2",
@@ -2775,29 +2775,95 @@
         "4",
         "5"
       ],
-      "districtField": "DISTRICT",
+      "districtField": "FN_Division",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4326",
+      "warnings": [
+        "Confirm January 2027 Board President and Vice President selections from the December 9 reorganization before public launch. Director membership and term ends are verified.",
+        "Review ten parcel records where the current agency GIS and older RP final plan assign different divisions; these are excluded from search pending clarification. Full Nevada and Placer county footprint retained.",
+        "Address markers are parcel interior points, not rooftop locations. Parcels crossing boundaries or touching source overlap strips, non-address records and conflicting duplicates are excluded; some addresses will require board-office assistance."
+      ],
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:3857",
       "bounds": [
-        -121.35855399999994,
-        38.860880000000044,
-        -120.85263899999997,
-        39.34197499999998
+        -121.35856719526971,
+        38.86088511920663,
+        -120.85265216208576,
+        39.3416357265344
       ],
       "parts": {
-        "1": 4,
+        "1": 3,
         "2": 1,
-        "3": 3,
+        "3": 2,
         "4": 1,
-        "5": 26
+        "5": 1
       },
-      "overlaps": [],
-      "mapSha256": "7e47d133eac331e240a8494009643685ded57d48c46f56941672a22dc8cf1fe8",
-      "compressedBytes": 126192
+      "overlaps": [
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 715.0765881909913,
+          "addressCount": 0,
+          "addresses": [],
+          "bounds": [
+            -121.32139419549753,
+            38.91579533768559,
+            -121.09824015382092,
+            38.98492712656463
+          ]
+        },
+        {
+          "districts": [
+            "3",
+            "5"
+          ],
+          "squareMeters": 109.2017632894005,
+          "addressCount": 0,
+          "addresses": [],
+          "bounds": [
+            -121.27964419934428,
+            39.07068314334955,
+            -121.15277418259016,
+            39.101131148630934
+          ]
+        },
+        {
+          "districts": [
+            "1",
+            "5"
+          ],
+          "squareMeters": 158.86128990719422,
+          "addressCount": 0,
+          "addresses": [],
+          "bounds": [
+            -121.08530718786284,
+            39.18072616393174,
+            -121.04724317673501,
+            39.30207967721256
+          ]
+        },
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 0.17609725317008829,
+          "addressCount": 0,
+          "addresses": [],
+          "bounds": [
+            -121.05078419288702,
+            39.18056116427273,
+            -120.94900159450441,
+            39.236791176893476
+          ]
+        }
+      ],
+      "mapSha256": "fe35e7c1bbb868459a6a8d12de0e324b164e91a5a62d7975f252c7c3540478ae",
+      "compressedBytes": 206951,
+      "previousSource": "Nevada Irrigation District/NID final plan submission folder/NID_Plan_E_Modified_20220908.shp"
     },
     {
       "id": "north-coast-county-water-district",
