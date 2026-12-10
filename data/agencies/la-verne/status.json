@@ -1,0 +1,35 @@
+{
+  "slug": "la-verne",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Thomas Allison",
+    "Rick Crosby",
+    "Meshal “Kash” Kashifalghita",
+    "Tim Hepburn",
+    "Wendy M. Lau"
+  ],
+  "addressCount": 8976,
+  "pending": [
+    "Obtain all five official portraits and the city logo; official website downloads currently return HTTP 404. Generic photo-needed avatars identify the missing images.",
+    "Confirm the incoming Thomas Allison email and approve prepared short biographies, existing emails and contact details before public launch.",
+    "The agency-linked adopted Council-Approved NDC 103 map has 99.234% footprint overlap with current county city limits. Six Ramona Avenue unit points fall 1.43–6.42 meters outside this generalized published map and are withheld from lookup pending city verification. No district geometry is invented or moved.",
+    "Native shared strips total 4,193.16 square meters and contain zero county address points. Invalid/conflicting duplicate locations remain excluded. City staff should verify the six documented edge addresses before public launch."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

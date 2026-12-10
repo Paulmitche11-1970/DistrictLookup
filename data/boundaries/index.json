@@ -12,7 +12,7 @@
   "summary": {
     "Cities": {
       "imported-needs-review": 5,
-      "imported": 79,
+      "imported": 80,
       "needs-source-review": 6
     },
     "Community colleges": {
@@ -12118,6 +12118,75 @@
         "2": 1,
         "3": 1,
         "4": 1
+      }
+    },
+    {
+      "id": "la-verne",
+      "name": "City of La Verne",
+      "source": "https://www.arcgis.com/sharing/rest/content/items/83a4f9bd97af437b9ca89cc636980cab/data",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://www.arcgis.com/sharing/rest/content/items/83a4f9bd97af437b9ca89cc636980cab/data",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Official city FAQ links this NDC ArcGIS app, whose Council-Approved NDC 103 layer matches the city-adopted five-district plan. Ordinance 1107 adopted December 6, 2021. Valid source polygons preserved; no filled or reassigned gaps. Six county city address points lie just outside the published exterior, 1.43–6.42m, and are withheld. Zero source points in shared strips. Agency review requested for exact edge-address coverage.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "4d37bfdcaf08723304664731030ec1e8d04c7072a276d7a63a9d41240ba743d8",
+      "compressedBytes": 3850,
+      "bounds": [
+        -117.80144614883903,
+        34.086174249020445,
+        -117.74769994539018,
+        34.16537111280189
+      ],
+      "warnings": [
+        "Obtain all five official portraits and the city logo; official website downloads currently return HTTP 404. Generic photo-needed avatars identify the missing images.",
+        "Confirm the incoming Thomas Allison email and approve prepared short biographies, existing emails and contact details before public launch.",
+        "The agency-linked adopted Council-Approved NDC 103 map has 99.234% footprint overlap with current county city limits. Six Ramona Avenue unit points fall 1.43–6.42 meters outside this generalized published map and are withheld from lookup pending city verification. No district geometry is invented or moved.",
+        "Native shared strips total 4,193.16 square meters and contain zero county address points. Invalid/conflicting duplicate locations remain excluded. City staff should verify the six documented edge addresses before public launch."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "5"
+          ],
+          "squareMeters": 916.3925462347222
+        },
+        {
+          "districts": [
+            "2",
+            "4"
+          ],
+          "squareMeters": 768.5188267393338
+        },
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 2508.247506801821
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
       }
     }
   ]

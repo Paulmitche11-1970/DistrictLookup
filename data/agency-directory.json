@@ -2041,5 +2041,16 @@
     "logo": "/branding/agencies/san-dimas.webp",
     "logoSource": "https://files.sandimasca.gov",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "la-verne",
+    "name": "City of La Verne",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.laverneca.gov",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
   }
 ]

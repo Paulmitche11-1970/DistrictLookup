@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 192,
+      "Preview verified — incoming roster": 193,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -5279,6 +5279,21 @@
       "url": "https://wheresmydistrict.com/preview/san-dimas",
       "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
       "issues": "City staff should approve the prepared biographies, photographs and contact details before public launch. County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld. The official adopted map has narrow shared strips totaling 7,030.48 square meters and a 99.647% footprint match with current county city limits. Zero county address points fall in the shared strips or exterior differences. Original geometry retained. The city confirms the 2026 unopposed appointments for Mayor Badar and Districts 2 and 4. Term dates follow current city profiles; annual Mayor Pro Tem title follows the updated council and district-information pages.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "la-verne",
+      "name": "City of La Verne",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "la-verne",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/la-verne",
+      "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/83a4f9bd97af437b9ca89cc636980cab/data",
+      "issues": "Obtain all five official portraits and the city logo; official website downloads currently return HTTP 404. Generic photo-needed avatars identify the missing images. Confirm the incoming Thomas Allison email and approve prepared short biographies, existing emails and contact details before public launch. The agency-linked adopted Council-Approved NDC 103 map has 99.234% footprint overlap with current county city limits. Six Ramona Avenue unit points fall 1.43–6.42 meters outside this generalized published map and are withheld from lookup pending city verification. No district geometry is invented or moved. Native shared strips total 4,193.16 square meters and contain zero county address points. Invalid/conflicting duplicate locations remain excluded. City staff should verify the six documented edge addresses before public launch.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

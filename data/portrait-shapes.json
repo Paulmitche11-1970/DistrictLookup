@@ -774,5 +774,9 @@
   "san-dimas": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "la-verne": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

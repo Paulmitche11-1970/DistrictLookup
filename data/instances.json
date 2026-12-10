@@ -4391,5 +4391,28 @@
     "previewDirectory": "/design-previews/san-dimas",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "la-verne",
+    "name": "City of La Verne",
+    "shortName": "La Verne",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/la-verne",
+    "bounds": [
+      -117.81144614883904,
+      34.07617424902045,
+      -117.73769994539018,
+      34.17537111280189
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "1400 Foothill Blvd",
+    "addressNote": "Search addresses within La Verne boundaries.",
+    "previewDirectory": "/design-previews/la-verne",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

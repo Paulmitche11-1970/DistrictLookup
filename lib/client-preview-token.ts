@@ -199,6 +199,7 @@ const prefixes: Record<string, string> = {
   'santa-maria-joint-union-high-school-district': 'SMJUHSD',
   'glendora': 'GLENDORA',
   'san-dimas': 'SANDIMAS',
+  'la-verne': 'LAVERNE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
