@@ -197,6 +197,8 @@ const prefixes: Record<string, string> = {
   'riverside-county-board-of-education': 'RCOE',
   'santa-barbara-unified-school-district': 'SBUSD',
   'santa-maria-joint-union-high-school-district': 'SMJUHSD',
+  'glendora': 'GLENDORA',
+  'san-dimas': 'SANDIMAS',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

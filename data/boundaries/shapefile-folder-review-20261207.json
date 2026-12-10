@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 190,
+      "Preview verified — incoming roster": 192,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -41,7 +41,8 @@
       "Hold — boundary or representation review": 2,
       "Hold — full boundary review": 1,
       "Hold — current boundary comparison": 1,
-      "Hold — boundary/address reconciliation": 4
+      "Hold — boundary/address reconciliation": 4,
+      "Hold — missing Royal Oaks annexation": 1
     },
     "stateExteriorRecords": 936,
     "notes": [
@@ -5235,6 +5236,49 @@
       "url": "https://wheresmydistrict.com/preview/santa-maria-joint-union-high-school-district",
       "selectedSource": "Agency-linked NDC ArcGIS adopted Purple trustee-area feature collection",
       "issues": "Confirm the organizational meeting officer assignments, incoming trustee emails and formal seating record for unopposed Area 2 incumbent Feliciano Aguilar before public launch. January 2027 preview uses Board Member titles and the reported incoming 2026 winners. Two incoming portraits use candidate-submitted public profiles/interviews; obtain agency approval or replacement official headshots. Direct emails for Diana Perez and Joe Dana remain blank rather than guessed. Agency-linked adopted election polygons include offshore territory absent from the CDE exterior and native shared strips totaling 33,238 square meters. All 52,462 source address points were checked: zero in shared strips, zero CDE-only points and zero election-only points beyond 5m of the state exterior. Retain adopted geometry; no CA Official star. Border review found no accepted San Luis Obispo County addresses in the map. Distant or cross-district duplicate address records are withheld.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "duarte",
+      "name": "City of Duarte",
+      "category": "Cities",
+      "districtCount": 7,
+      "source": "RP archive contains NDC adopted-map file; folder presence does not establish RP client relationship",
+      "stage": "Hold — missing Royal Oaks annexation",
+      "mapConfirmed": false,
+      "preview": false,
+      "issues": "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed.",
+      "nextStep": "Obtain the updated election district map including Royal Oaks / Annexation 2023-07; then verify lookup coverage, official portraits and December officer assignments.",
+      "selectedSource": "Agency-linked 2022 adopted map plus 2025 county annexation source pending reconciliation"
+    },
+    {
+      "id": "glendora",
+      "name": "City of Glendora",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "glendora",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/glendora",
+      "selectedSource": "https://services2.arcgis.com/NQC8oBejgXkIxQpu/arcgis/rest/services/Glendora_Precincts/FeatureServer/0",
+      "issues": "City staff should approve the prepared biographies, photographs and contact details before public launch. County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld. The incoming November 2026 members are verified in the current city directory. The 2027 mayor designation requires confirmation from the December 8 organizational minutes; David Fredendall is shown as Councilmember rather than carrying his outgoing mayor title into January. Shaunna Elias is listed as Mayor Pro Tem in the updated official directory.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "san-dimas",
+      "name": "City of San Dimas",
+      "category": "Cities",
+      "districtCount": 4,
+      "source": "Official agency election district GIS",
+      "instanceId": "san-dimas",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/san-dimas",
+      "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
+      "issues": "City staff should approve the prepared biographies, photographs and contact details before public launch. County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld. The official adopted map has narrow shared strips totaling 7,030.48 square meters and a 99.647% footprint match with current county city limits. Zero county address points fall in the shared strips or exterior differences. Original geometry retained. The city confirms the 2026 unopposed appointments for Mayor Badar and Districts 2 and 4. Term dates follow current city profiles; annual Mayor Pro Tem title follows the updated council and district-information pages.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

@@ -1,0 +1,28 @@
+{
+  "slug": "glendora",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 15218,
+  "pending": [
+    "City staff should approve the prepared biographies, photographs and contact details before public launch.",
+    "County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld.",
+    "The incoming November 2026 members are verified in the current city directory. The 2027 mayor designation requires confirmation from the December 8 organizational minutes; David Fredendall is shown as Councilmember rather than carrying his outgoing mayor title into January. Shaunna Elias is listed as Mayor Pro Tem in the updated official directory."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

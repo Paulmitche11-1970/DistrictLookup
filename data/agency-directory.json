@@ -2019,5 +2019,27 @@
     "logo": "/branding/agencies/santa-maria-joint-union-high-school-district.webp",
     "logoSource": "https://www.smjuhsd.org/",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "glendora",
+    "name": "City of Glendora",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofglendora.gov",
+    "logo": "/branding/agencies/glendora.svg",
+    "logoSource": "https://www.cityofglendora.gov",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "san-dimas",
+    "name": "City of San Dimas",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://sandimasca.gov",
+    "logo": "/branding/agencies/san-dimas.webp",
+    "logoSource": "https://files.sandimasca.gov",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -4345,5 +4345,51 @@
     "previewDirectory": "/design-previews/santa-maria-joint-union-high-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "glendora",
+    "name": "City of Glendora",
+    "shortName": "Glendora",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/glendora",
+    "bounds": [
+      -117.900086359525,
+      34.095609428044604,
+      -117.783854536919,
+      34.189666942097695
+    ],
+    "logo": "/branding/agencies/glendora.svg",
+    "addressMode": "local",
+    "sampleAddress": "1000 Foothill Blvd",
+    "addressNote": "Search addresses within Glendora boundaries.",
+    "previewDirectory": "/design-previews/glendora",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "san-dimas",
+    "name": "City of San Dimas",
+    "shortName": "San Dimas",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/san-dimas",
+    "bounds": [
+      -117.86397962665434,
+      34.05366584029057,
+      -117.76226886841083,
+      34.1751852915579
+    ],
+    "logo": "/branding/agencies/san-dimas.webp",
+    "addressMode": "local",
+    "sampleAddress": "1001 Avenida Loma Vista",
+    "addressNote": "Search addresses within San Dimas boundaries.",
+    "previewDirectory": "/design-previews/san-dimas",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

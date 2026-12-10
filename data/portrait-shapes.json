@@ -766,5 +766,13 @@
   "santa-maria-joint-union-high-school-district": {
     "ratio": 1,
     "imageCount": 5
+  },
+  "glendora": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "san-dimas": {
+    "ratio": 0.8,
+    "imageCount": 5
   }
 }

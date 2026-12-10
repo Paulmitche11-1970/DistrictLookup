@@ -1,0 +1,203 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://files.sandimasca.gov/city_council/index.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming roster verified against updated official city council profiles. The city confirms the 2026 unopposed appointments for Mayor Badar and Districts 2 and 4. Term dates follow current city profiles; annual Mayor Pro Tem title follows the updated council and district-information pages.",
+  "profileSources": [
+    {
+      "name": "Emmett G. Badar",
+      "url": "https://files.sandimasca.gov/city_council/mayor.php"
+    },
+    {
+      "name": "Eric Weber",
+      "url": "https://files.sandimasca.gov/city_council/eric_weber.php"
+    },
+    {
+      "name": "Eric Nakano",
+      "url": "https://files.sandimasca.gov/city_council/eric_nakano.php"
+    },
+    {
+      "name": "Rachel Bratakos",
+      "url": "https://files.sandimasca.gov/city_council/rachel_bratakos.php"
+    },
+    {
+      "name": "Ryan A. Vienna",
+      "url": "https://files.sandimasca.gov/city_council/ryan_vienna.php"
+    }
+  ],
+  "contactSource": "https://files.sandimasca.gov/departments/city_managers_office/city_clerk/election_information/index.php",
+  "supplementalRosterSources": [
+    "https://files.sandimasca.gov/departments/city_managers_office/city_clerk/city_district_information.php",
+    "https://files.sandimasca.gov/departments/city_managers_office/city_clerk/election_information/index.php"
+  ],
+  "electionSource": "https://files.sandimasca.gov/departments/city_managers_office/city_clerk/election_information/index.php",
+  "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
+  "boundaryPage": "https://files.sandimasca.gov/departments/city_managers_office/city_clerk/city_district_information.php",
+  "boundaryReview": "Agency-linked current official district GIS. District labels read from DISTRICT. 4 valid district polygons. Zero address disagreements with current county city footprint; no county address points in native overlap strips. Original district geometry retained; no county clipping or invented district assignments.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "2",
+        "squareMeters": 791.1014965724653
+      },
+      {
+        "a": "2",
+        "b": "3",
+        "squareMeters": 6239.37404105975
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 26285,
+    "acceptedCount": 9871,
+    "byDistrict": {
+      "4": 2793,
+      "3": 2447,
+      "2": 1689,
+      "1": 2942
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguousBoundary": 16333,
+      "invalidLabelOrAnomalousNumber": 7,
+      "deduplicated": 43,
+      "conflictingDuplicates": 31
+    },
+    "samples": [
+      {
+        "label": "1001 Avenida Loma Vista",
+        "city": "San Dimas",
+        "zip": "91773",
+        "lon": -117.8274102,
+        "lat": 34.087424,
+        "district": "1",
+        "source": "la",
+        "id": "183e9a11f2d5906a694c"
+      },
+      {
+        "label": "100 W Via Vaquero",
+        "city": "San Dimas",
+        "zip": "91773",
+        "lon": -117.8074379,
+        "lat": 34.1000263,
+        "district": "2",
+        "source": "la",
+        "id": "4f18462483e561025e60"
+      },
+      {
+        "label": "100 W Bonita Ave",
+        "city": "San Dimas",
+        "zip": "91773",
+        "lon": -117.8073759,
+        "lat": 34.1063886,
+        "district": "3",
+        "source": "la",
+        "id": "b748b0176aa82b30a8bd"
+      },
+      {
+        "label": "100 E Foothill Blvd",
+        "city": "San Dimas",
+        "zip": "91773",
+        "lon": -117.8062455,
+        "lat": 34.1242225,
+        "district": "4",
+        "source": "la",
+        "id": "48c4b5d8d9a14ba48a47"
+      }
+    ],
+    "sha256": "22ad5da448ae7ea93ab8e1bdc05c655b0cda88304b5627f1d920d329fccc0cc3",
+    "sourceCoverage": {
+      "cityBoundingBox": [
+        -117.85397962665434,
+        34.06366584029057,
+        -117.77226886841083,
+        34.165185291557904
+      ],
+      "currentCountyPointCount": 26285,
+      "refreshedAll": true
+    },
+    "method": "Public county CAMS address points within exactly one agency-linked adopted council district. Invalid labels, ambiguous district intersections and conflicting duplicate locations are withheld. Postal city retained from county source; district assignment is geometric."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "source": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
+    "districtField": "DISTRICT",
+    "cityExteriorSource": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/19/query",
+    "intersectionOverUnion": 99.64714766240654,
+    "symmetricDifferenceSquareMeters": 141139.92791563735
+  },
+  "assets": [
+    {
+      "agency": "san-dimas",
+      "id": "emmett-badar",
+      "path": "/portraits/san-dimas/emmett-badar.webp",
+      "source": "https://files.sandimasca.gov/city_council/mayor.php",
+      "imageUrl": "https://files.sandimasca.gov/Images/Residents/City Council/Headshots/Emmett Badar.jpg",
+      "width": 800,
+      "height": 1000,
+      "interim": false
+    },
+    {
+      "agency": "san-dimas",
+      "id": "eric-weber",
+      "path": "/portraits/san-dimas/eric-weber.webp",
+      "source": "https://files.sandimasca.gov/city_council/eric_weber.php",
+      "imageUrl": "https://files.sandimasca.gov/Images/Residents/City Council/Headshots/Eric Weber.jpg",
+      "width": 800,
+      "height": 1000,
+      "interim": false
+    },
+    {
+      "agency": "san-dimas",
+      "id": "eric-nakano",
+      "path": "/portraits/san-dimas/eric-nakano.webp",
+      "source": "https://files.sandimasca.gov/city_council/eric_nakano.php",
+      "imageUrl": "https://files.sandimasca.gov/Images/Residents/City Council/Headshots/Eric Nakano.jpg",
+      "width": 800,
+      "height": 1000,
+      "interim": false
+    },
+    {
+      "agency": "san-dimas",
+      "id": "rachel-bratakos",
+      "path": "/portraits/san-dimas/rachel-bratakos.webp",
+      "source": "https://files.sandimasca.gov/city_council/rachel_bratakos.php",
+      "imageUrl": "https://files.sandimasca.gov/Images/Residents/City Council/Headshots/Rachel Bratakos - Copy.jpg",
+      "width": 714,
+      "height": 1000,
+      "interim": false
+    },
+    {
+      "agency": "san-dimas",
+      "id": "ryan-vienna",
+      "path": "/portraits/san-dimas/ryan-vienna.webp",
+      "source": "https://files.sandimasca.gov/city_council/ryan_vienna.php",
+      "imageUrl": "https://files.sandimasca.gov/Images/Residents/City Council/Headshots/Ryan Vienna .jpg",
+      "width": 800,
+      "height": 1000,
+      "interim": false
+    },
+    {
+      "agency": "san-dimas",
+      "id": "logo",
+      "path": "/branding/agencies/san-dimas.webp",
+      "source": "https://files.sandimasca.gov",
+      "imageUrl": "https://files.sandimasca.gov/_assets_/images/logo.png",
+      "width": 196,
+      "height": 268,
+      "interim": false
+    }
+  ],
+  "publicLaunchChecks": [
+    "City staff should approve the prepared biographies, photographs and contact details before public launch.",
+    "County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld.",
+    "The official adopted map has narrow shared strips totaling 7,030.48 square meters and a 99.647% footprint match with current county city limits. Zero county address points fall in the shared strips or exterior differences. Original geometry retained.",
+    "The city confirms the 2026 unopposed appointments for Mayor Badar and Districts 2 and 4. Term dates follow current city profiles; annual Mayor Pro Tem title follows the updated council and district-information pages."
+  ],
+  "portraitCredit": "Five official council portraits and city logo sourced from the agency website."
+}

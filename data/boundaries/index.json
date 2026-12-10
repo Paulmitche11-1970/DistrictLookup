@@ -11,29 +11,28 @@
   ],
   "summary": {
     "Cities": {
-      "imported-needs-review": 6,
-      "imported": 62,
-      "needs-source-review": 7
-    },
-    "Counties": {
-      "imported": 12
-    },
-    "School districts": {
-      "imported": 27,
-      "imported-needs-review": 6,
-      "needs-source-review": 5
-    },
-    "County education boards": {
-      "imported": 6,
-      "imported-needs-review": 2
+      "imported-needs-review": 5,
+      "imported": 79,
+      "needs-source-review": 6
     },
     "Community colleges": {
-      "imported-needs-review": 6,
-      "imported": 23,
+      "imported-needs-review": 5,
+      "imported": 24,
       "needs-source-review": 1
     },
+    "Counties": {
+      "imported": 13
+    },
+    "County education boards": {
+      "imported": 8
+    },
+    "School districts": {
+      "imported": 40,
+      "imported-needs-review": 4,
+      "needs-source-review": 5
+    },
     "Special districts": {
-      "imported": 25,
+      "imported": 31,
       "imported-needs-review": 1
     }
   },
@@ -3713,7 +3712,7 @@
       "mapAvailable": true,
       "source": "City of Duarte/Base Data/Duarte-Adopted-Map-Files-for-Registrar.zip :: Duarte Adopted Map.shp",
       "shapefile": "Duarte-Adopted-Map-Files-for-Registrar.zip :: Duarte Adopted Map.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed.",
       "districts": [
         "1",
         "2",
@@ -3726,7 +3725,9 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "December 10: agency-linked adopted 2022 map omits the 2025 Royal Oaks annexation at 1763 Royal Oaks Drive North. County official annexation GIS DUAR0015 (effective March 17, 2025) supplies the 76,399-square-meter polygon. City planning record identifies Council District 4, but overlay with the generalized election map overlaps existing Districts 4 and 5 by about 539 and 540 square meters. Obtain or reconcile the current adopted District 4 boundary before enabling lookup; do not exclude these newly annexed residents or arbitrarily reassign the shared strips. Existing archived and published 2022 maps agree on all 8,099 queried address points, but both miss Royal Oaks. 5,894 accepted addresses prepared, not released. Incoming council roster and primary City Clerk contact verified; portraits still needed."
+      ],
       "localRosterCount": 7,
       "currentAdoptionVerified": false,
       "sourceCrs": "EPSG:4269",
@@ -12011,6 +12012,112 @@
         "3": 1,
         "4": 1,
         "5": 1
+      }
+    },
+    {
+      "id": "glendora",
+      "name": "City of Glendora",
+      "source": "https://services2.arcgis.com/NQC8oBejgXkIxQpu/arcgis/rest/services/Glendora_Precincts/FeatureServer/0",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://services2.arcgis.com/NQC8oBejgXkIxQpu/arcgis/rest/services/Glendora_Precincts/FeatureServer/0",
+      "districtField": "DIV_CITY",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Agency-linked current official district GIS. District labels read from DIV_CITY. 5 valid district polygons. Zero address disagreements with current county city footprint; no county address points in native overlap strips. Original district geometry retained; no county clipping or invented district assignments.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "936cc1526c4ea570e632dac29a48b7b36ea87c60cea676c58a803fc4efb24e45",
+      "compressedBytes": 32375,
+      "bounds": [
+        -117.890086359525,
+        34.1056094280446,
+        -117.793854536919,
+        34.1796669420977
+      ],
+      "warnings": [
+        "City staff should approve the prepared biographies, photographs and contact details before public launch.",
+        "County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld.",
+        "The incoming November 2026 members are verified in the current city directory. The 2027 mayor designation requires confirmation from the December 8 organizational minutes; David Fredendall is shown as Councilmember rather than carrying his outgoing mayor title into January. Shaunna Elias is listed as Mayor Pro Tem in the updated official directory."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "san-dimas",
+      "name": "City of San Dimas",
+      "source": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://www.arcgis.com/sharing/rest/content/items/a2bb56470b9846d3a05f28c4ce6f5c94/data",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 4,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Agency-linked current official district GIS. District labels read from DISTRICT. 4 valid district polygons. Zero address disagreements with current county city footprint; no county address points in native overlap strips. Original district geometry retained; no county clipping or invented district assignments.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "mapSha256": "288666b732b93f488a32b33863b8c08b26f09619c331ee2f205e62a2e70f271f",
+      "compressedBytes": 4748,
+      "bounds": [
+        -117.85397962665434,
+        34.06366584029057,
+        -117.77226886841083,
+        34.165185291557904
+      ],
+      "warnings": [
+        "City staff should approve the prepared biographies, photographs and contact details before public launch.",
+        "County address data may omit new construction or units; invalid labels, ambiguous locations and conflicting duplicate addresses are withheld.",
+        "The official adopted map has narrow shared strips totaling 7,030.48 square meters and a 99.647% footprint match with current county city limits. Zero county address points fall in the shared strips or exterior differences. Original geometry retained.",
+        "The city confirms the 2026 unopposed appointments for Mayor Badar and Districts 2 and 4. Term dates follow current city profiles; annual Mayor Pro Tem title follows the updated council and district-information pages."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 791.1014965724653
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 6239.37404105975
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
       }
     }
   ]
