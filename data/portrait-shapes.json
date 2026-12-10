@@ -558,5 +558,9 @@
   "modesto": {
     "ratio": 0.66779,
     "imageCount": 7
+  },
+  "oakland": {
+    "ratio": 1,
+    "imageCount": 9
   }
 }

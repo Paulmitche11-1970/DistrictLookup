@@ -45,16 +45,16 @@
     "logoAlt": "City of Berkeley"
   },
   {
-    "name": "Oakland",
+    "name": "City of Oakland",
     "type": "cities",
     "website": "https://www.oaklandca.gov/",
     "state": "CA",
     "id": "oakland",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "https://www.oaklandca.gov/files/sharedassets/city/v/3/photos/oakland-sunset.jpg?dimension=homepagefeaturecontent",
+    "status": "in-progress",
+    "logo": "/branding/agencies/oakland.svg",
+    "logoSource": "https://www.oaklandca.gov/",
     "logoAlt": "",
-    "logoNote": "Downloaded candidate was not the agency brand; logo pending verification"
+    "logoNote": "Official agency logo"
   },
   {
     "name": "Bakersfield",

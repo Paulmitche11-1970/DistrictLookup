@@ -1,0 +1,677 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members",
+  "rosterTargetDate": "2027-01-04",
+  "rosterNote": "Certified November 25 results: Barbara Lee, Charlene Wang, Janani Ramachandran and Kevin Jenkins won majorities in the first round. Other seats continue to January 2029 per city reorganization notice. Incoming terms run to January 2031. Do not reuse outgoing official metadata from the GIS layer.",
+  "profileSources": [
+    {
+      "name": "Barbara Lee",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Leadership/Office-of-the-Mayor"
+    },
+    {
+      "name": "Rowena Brown",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/Councilmember-At-Large"
+    },
+    {
+      "name": "Zac Unger",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-1"
+    },
+    {
+      "name": "Charlene Wang",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-2"
+    },
+    {
+      "name": "Carroll Fife",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-3"
+    },
+    {
+      "name": "Janani Ramachandran",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-4"
+    },
+    {
+      "name": "Noel Gallo",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-5"
+    },
+    {
+      "name": "Kevin Jenkins",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-6"
+    },
+    {
+      "name": "Ken Houston",
+      "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-7"
+    }
+  ],
+  "contactSource": "https://www.oaklandca.gov/Government/Departments/City-Clerk",
+  "supplementalRosterSources": [
+    "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members",
+    "https://www.oaklandca.gov/files/assets/city/v/1/city-clerk/documents/city-council-information/notice-of-reorganization-city-of-oakland-may-2025.pdf",
+    "https://www.oaklandcityattorney.org/wp-content/uploads/2024/11/2024.11.27-Special-Elections-and-Succession-mayor-recall.pdf"
+  ],
+  "electionSource": "https://www.alamedacountyca.gov/rovresults/260/",
+  "selectedBoundarySource": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+  "agencyComparisonSource": "https://gisapps1.mapoakland.com/oakgis/rest/services/Prod/CouncilDistricts2022/MapServer/0",
+  "boundaryPage": "https://www.oaklandca.gov/Government/Boards-Commissions/Redistricting-Commission/Final-District-Map-Plan",
+  "boundaryReview": "RP adopted Final Plan F5, seven valid non-overlapping districts. Official city adoption page links the RP PDF and interactive map and records Resolution 22-004 on February 23, 2022. Current city GIS agrees at 99.67–99.88% intersection/union with 5.7–70.0 m maximum edge differences. 132,432 accepted county address points agree in both sources; 29 discrepancies withheld. City GIS official names are historical and were not used for the incoming roster.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "acceptedCount": 132432,
+    "byDistrict": {
+      "2": 17414,
+      "3": 22258,
+      "4": 23302,
+      "7": 16187,
+      "6": 18397,
+      "1": 22475,
+      "5": 12399
+    },
+    "sourceRecordCount": 637953,
+    "source": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0",
+    "exclusions": {
+      "invalidLabel": 80,
+      "unconfirmedCity": 244,
+      "deduplicated": 46,
+      "conflictingDuplicate": 18
+    },
+    "sourceDisagreements": 29,
+    "samples": [
+      {
+        "id": "oakland-573790",
+        "label": "1 Beechwood Dr",
+        "city": "Oakland",
+        "zip": "94618",
+        "lon": -122.24172452127539,
+        "lat": 37.843102522992496,
+        "district": "1"
+      },
+      {
+        "id": "oakland-598445",
+        "label": "1 5Th Ave",
+        "city": "Oakland",
+        "zip": "94606",
+        "lon": -122.26314100443578,
+        "lat": 37.78850249897175,
+        "district": "2"
+      },
+      {
+        "id": "oakland-353129",
+        "label": "1 8Th St",
+        "city": "Oakland",
+        "zip": "94607",
+        "lon": -122.27921721433621,
+        "lat": 37.8021472568558,
+        "district": "3"
+      },
+      {
+        "id": "oakland-541280",
+        "label": "1 Abbott Dr",
+        "city": "Oakland",
+        "zip": "94611",
+        "lon": -122.21371691382244,
+        "lat": 37.839775899784065,
+        "district": "4"
+      },
+      {
+        "id": "oakland-134531",
+        "label": "10 Channel Way",
+        "city": "Oakland",
+        "zip": "94601",
+        "lon": -122.233168258637,
+        "lat": 37.77130915052859,
+        "district": "5"
+      },
+      {
+        "id": "oakland-426606",
+        "label": "1 Barmied Pl",
+        "city": "Oakland",
+        "zip": "94619",
+        "lon": -122.14410639687898,
+        "lat": 37.78271066858382,
+        "district": "6"
+      },
+      {
+        "id": "oakland-409862",
+        "label": "1 Airport Dr",
+        "city": "Oakland",
+        "zip": "94621",
+        "lon": -122.21383273271371,
+        "lat": 37.71265128961655,
+        "district": "7"
+      }
+    ],
+    "sha256": "55bd171cb735d53182efd70b7249fa1a7fecc32459999d93597987f74adb2040",
+    "method": "Reuse December 8 full-county public address-point download; select Oakland-labeled addresses only when the adopted RP map and city 2022 GIS assign the point to the same single council district. Exclude disagreement points and ambiguous duplicates. Points and unit coverage reflect county GIS, not rooftop guarantees."
+  },
+  "addressDisagreements": [
+    {
+      "id": "oakland-51349",
+      "label": "3140 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25312597120079,
+      "lat": 37.852314862823384,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-58601",
+      "label": "3610 Peralta St 501",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28060669697666,
+      "lat": 37.82763329497378,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-77250",
+      "label": "3132 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25315150042285,
+      "lat": 37.852591038130505,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-122139",
+      "label": "1920 Woolsey St",
+      "city": "Oakland",
+      "zip": "94703",
+      "lon": -122.268729405852,
+      "lat": 37.85166956169211,
+      "district": "0",
+      "cityGisDistrict": "1",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-130325",
+      "label": "2645 Cherokee Ave",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15540425128921,
+      "lat": 37.75135256845294,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-165683",
+      "label": "3610 Peralta St 301",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28061493003626,
+      "lat": 37.82761562239165,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-169767",
+      "label": "3610 Peralta St 303",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28043480973695,
+      "lat": 37.82756569397163,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-172421",
+      "label": "1749 Trestle Glen Rd",
+      "city": "Oakland",
+      "zip": "94610",
+      "lon": -122.22007234893051,
+      "lat": 37.813203943948835,
+      "district": "2",
+      "cityGisDistrict": "4",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-184030",
+      "label": "1555 Park Ave Unit J",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.29037660871673,
+      "lat": 37.82992048602908,
+      "district": "3",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-185453",
+      "label": "3610 Peralta St 404",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28031986580476,
+      "lat": 37.82754606374271,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-200203",
+      "label": "3136 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25313271754858,
+      "lat": 37.85247740492087,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-212992",
+      "label": "3610 Peralta St 402",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28052123395547,
+      "lat": 37.827599487384994,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-236589",
+      "label": "3144 College Ave",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.25310662777777,
+      "lat": 37.85219367365588,
+      "district": "1",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-272360",
+      "label": "1555 Park Ave Unit K",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.29046279578004,
+      "lat": 37.82991341352635,
+      "district": "3",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-285913",
+      "label": "3610 Peralta St 401",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28061032437377,
+      "lat": 37.82762408510896,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-346739",
+      "label": "2611 98Th Ave",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15540425128921,
+      "lat": 37.75135256845294,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-354712",
+      "label": "3610 Peralta St 505",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28020706615116,
+      "lat": 37.8275355589499,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-363592",
+      "label": "1122 36Th St",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.27931735223589,
+      "lat": 37.827306766248604,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-386631",
+      "label": "284 Alvarado Rd",
+      "city": "Oakland",
+      "zip": "94705",
+      "lon": -122.23756014721388,
+      "lat": 37.85760854668753,
+      "district": "4",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-393858",
+      "label": "3610 Peralta St 502",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28051760655835,
+      "lat": 37.827608698672,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-399425",
+      "label": "1555 Park Ave Unit L",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.29054521800398,
+      "lat": 37.829892372684746,
+      "district": "3",
+      "cityGisDistrict": "0",
+      "matches": 1,
+      "cityMatches": 0
+    },
+    {
+      "id": "oakland-434624",
+      "label": "3610 Peralta St 405",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28021069354828,
+      "lat": 37.82752634836332,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-462333",
+      "label": "3610 Peralta St 302",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28052583961795,
+      "lat": 37.82759102537442,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-480277",
+      "label": "9798 Macarthur Blvd",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15864740841673,
+      "lat": 37.75004701792178,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-513539",
+      "label": "3610 Peralta St 305",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28021529921072,
+      "lat": 37.8275178856348,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-520163",
+      "label": "9796 Lawlor St",
+      "city": "Oakland",
+      "zip": "94605",
+      "lon": -122.15659140368324,
+      "lat": 37.75093188525669,
+      "district": "6",
+      "cityGisDistrict": "7",
+      "matches": 1,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-552074",
+      "label": "3610 Peralta St 504",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28031623930596,
+      "lat": 37.82755527503633,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-573395",
+      "label": "3610 Peralta St 503",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28042657577905,
+      "lat": 37.82758336656571,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    },
+    {
+      "id": "oakland-584246",
+      "label": "3610 Peralta St 403",
+      "city": "Oakland",
+      "zip": "94608",
+      "lon": -122.28043020227786,
+      "lat": 37.82757415598516,
+      "district": "0",
+      "cityGisDistrict": "3",
+      "matches": 0,
+      "cityMatches": 1
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\City of Oakland\\City of Oakland Final Plan\\Oakland Final Plan.shp",
+    "sourceCrs": "EPSG:4269",
+    "rawSha256": "96e436382da918278f38e29bd9b768befa9993de857b89f1a58fbf91f1fc450e",
+    "citySource": "https://gisapps1.mapoakland.com/oakgis/rest/services/Prod/CouncilDistricts2022/MapServer/0",
+    "comparisons": [
+      {
+        "district": "1",
+        "valid": true,
+        "iou": 99.82154164827392,
+        "edgeMeters": 57.790191885545326,
+        "rpOnlyM2": 9541.324247553935,
+        "cityOnlyM2": 14072.401908363987
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "iou": 99.8363915565094,
+        "edgeMeters": 6.733042133728648,
+        "rpOnlyM2": 8008.21221785196,
+        "cityOnlyM2": 9098.9280511145
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "iou": 99.72837648682447,
+        "edgeMeters": 47.62552386713083,
+        "rpOnlyM2": 37875.60714924984,
+        "cityOnlyM2": 52511.68463872047
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "iou": 99.86680814019688,
+        "edgeMeters": 45.803109795837614,
+        "rpOnlyM2": 15918.30955330686,
+        "cityOnlyM2": 26944.75639612683
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "iou": 99.87303046101582,
+        "edgeMeters": 7.162223888689156,
+        "rpOnlyM2": 5694.170560139465,
+        "cityOnlyM2": 6565.380222102015
+      },
+      {
+        "district": "6",
+        "valid": true,
+        "iou": 99.88073494731645,
+        "edgeMeters": 5.7348032857636255,
+        "rpOnlyM2": 14114.478172807556,
+        "cityOnlyM2": 14222.091120429373
+      },
+      {
+        "district": "7",
+        "valid": true,
+        "iou": 99.67435346556438,
+        "edgeMeters": 69.95148767216584,
+        "rpOnlyM2": 216733.8502563648,
+        "cityOnlyM2": 42388.97568655099
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "oakland",
+      "id": "barbara-lee",
+      "path": "/portraits/oakland/barbara-lee.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/1/official-mayor/mayor-lee/images/mayor-barbara-lee-sq.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Leadership/Office-of-the-Mayor",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "rowena-brown",
+      "path": "/portraits/oakland/rowena-brown.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/2/city-council/images/at-large/rb-headshot-2025b.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/Councilmember-At-Large",
+      "sourceSize": [
+        473,
+        473
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "zac-unger",
+      "path": "/portraits/oakland/zac-unger.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/2/city-administrator/images/leadership/zac-unger.jpeg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-1",
+      "sourceSize": [
+        850,
+        720
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "charlene-wang",
+      "path": "/portraits/oakland/charlene-wang.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/2/city-council/documents/district-2/charlene-wang/images/charlene-wang-photo.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-2",
+      "sourceSize": [
+        2471,
+        2633
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "carroll-fife",
+      "path": "/portraits/oakland/carroll-fife.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/1/city-administrator/images/leadership/carroll-fife.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-3",
+      "sourceSize": [
+        3544,
+        3301
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "janani-ramachandran",
+      "path": "/portraits/oakland/janani-ramachandran.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/2/city-administrator/images/leadership/janani-ramachandran.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-4",
+      "sourceSize": [
+        607,
+        511
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "noel-gallo",
+      "path": "/portraits/oakland/noel-gallo.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/2/city-administrator/images/leadership/noel-gallo.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-5",
+      "sourceSize": [
+        800,
+        800
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "kevin-jenkins",
+      "path": "/portraits/oakland/kevin-jenkins.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/1/city-administrator/images/leadership/screenshot-2025-06-24-at-12.57.45 pm.png",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-6",
+      "sourceSize": [
+        1310,
+        1532
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "ken-houston",
+      "path": "/portraits/oakland/ken-houston.webp",
+      "url": "https://www.oaklandca.gov/files/assets/city/v/2/city-administrator/images/leadership/ken-houston-crop.jpg",
+      "source": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-7",
+      "sourceSize": [
+        530,
+        650
+      ]
+    },
+    {
+      "agency": "oakland",
+      "id": "logo",
+      "path": "/branding/agencies/oakland.svg",
+      "url": "https://www.oaklandca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/4783e518-fcf9-4929-bbfd-7896e2ac0b30/v/205/logo.svg?t=639311626786630848",
+      "source": "https://www.oaklandca.gov/"
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch. Prepared for January 4, 2027 with the reelected mayor and Districts 2, 4 and 6; confirm 2027 council president and committee assignments. District members use Councilmember pending reorganization.",
+    "Oakland has a separately elected executive mayor and an at-large councilmember. Both are shown with district results, with distinct titles; the mayor is not counted as a voting council seat.",
+    "The selected RP Final Plan F5 was adopted February 23, 2022. The current city GIS has small geometric differences (99.67–99.88% per-district overlap); 29 conflicting address points are withheld for city GIS review. No map was silently merged or altered.",
+    "County address-point locations and unit coverage are used as published. New construction and points withheld for conflicting maps, city labels or ambiguous duplicates may require agency follow-up."
+  ],
+  "portraitCredit": "All nine portraits and the city masthead logo are from the City of Oakland website."
+}

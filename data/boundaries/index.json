@@ -4112,7 +4112,7 @@
       "mapAvailable": true,
       "source": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
       "shapefile": "Oakland Final Plan.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "RP adopted Final Plan F5, seven valid non-overlapping districts. Official city adoption page links the RP PDF and interactive map and records Resolution 22-004 on February 23, 2022. Current city GIS agrees at 99.67–99.88% intersection/union with 5.7–70.0 m maximum edge differences. 132,432 accepted county address points agree in both sources; 29 discrepancies withheld. City GIS official names are historical and were not used for the incoming roster.",
       "districts": [
         "1",
         "2",
@@ -4125,9 +4125,14 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 8,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Agency approval before public launch. Prepared for January 4, 2027 with the reelected mayor and Districts 2, 4 and 6; confirm 2027 council president and committee assignments. District members use Councilmember pending reorganization.",
+        "Oakland has a separately elected executive mayor and an at-large councilmember. Both are shown with district results, with distinct titles; the mayor is not counted as a voting council seat.",
+        "The selected RP Final Plan F5 was adopted February 23, 2022. The current city GIS has small geometric differences (99.67–99.88% per-district overlap); 29 conflicting address points are withheld for city GIS review. No map was silently merged or altered.",
+        "County address-point locations and unit coverage are used as published. New construction and points withheld for conflicting maps, city labels or ambiguous duplicates may require agency follow-up."
+      ],
+      "localRosterCount": 9,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.355881,
@@ -4146,7 +4151,9 @@
       },
       "overlaps": [],
       "mapSha256": "eecaa1fef1600f1dc1788bbda82f2aab5ceb1c5311e34f96ddfc5229e8789412",
-      "compressedBytes": 39411
+      "compressedBytes": 39411,
+      "previousSource": "City of Oakland/City of Oakland Final Plan/Oakland Final Plan.shp",
+      "outputCrs": "EPSG:4326"
     },
     {
       "id": "ojai",

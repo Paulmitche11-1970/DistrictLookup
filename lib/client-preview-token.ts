@@ -145,6 +145,7 @@ const prefixes: Record<string, string> = {
   'glenn-county': 'GLENN',
   'long-beach': 'LONGBEACH',
   'modesto': 'MODESTO',
+  'oakland': 'OAKLAND',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

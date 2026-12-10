@@ -3149,5 +3149,28 @@
     "previewDirectory": "/design-previews/modesto",
     "districtCount": 6,
     "officialCount": 7
+  },
+  {
+    "id": "oakland",
+    "name": "City of Oakland",
+    "shortName": "Oakland",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/oakland",
+    "bounds": [
+      -122.365881,
+      37.621714000000004,
+      -122.104793,
+      37.895354999999995
+    ],
+    "logo": "/branding/agencies/oakland.svg",
+    "addressMode": "local",
+    "sampleAddress": "1 Beechwood Dr",
+    "addressNote": "Search addresses within Oakland boundaries.",
+    "previewDirectory": "/design-previews/oakland",
+    "districtCount": 7,
+    "officialCount": 9
   }
 ]

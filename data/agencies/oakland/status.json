@@ -1,0 +1,29 @@
+{
+  "slug": "oakland",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-04",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 9,
+  "portraitCount": 9,
+  "missingPortraits": [],
+  "addressCount": 132432,
+  "pending": [
+    "Agency approval before public launch. Prepared for January 4, 2027 with the reelected mayor and Districts 2, 4 and 6; confirm 2027 council president and committee assignments. District members use Councilmember pending reorganization.",
+    "Oakland has a separately elected executive mayor and an at-large councilmember. Both are shown with district results, with distinct titles; the mayor is not counted as a voting council seat.",
+    "The selected RP Final Plan F5 was adopted February 23, 2022. The current city GIS has small geometric differences (99.67–99.88% per-district overlap); 29 conflicting address points are withheld for city GIS review. No map was silently merged or altered.",
+    "County address-point locations and unit coverage are used as published. New construction and points withheld for conflicting maps, city labels or ambiguous duplicates may require agency follow-up."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
