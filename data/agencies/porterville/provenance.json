@@ -1,0 +1,185 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.ci.porterville.ca.us/government/city_council/council_member_profiles.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Certified November 30 county final results confirm Paul D. Vera (1) and Taha Saleh (2) as 2026 winners for four-year terms. Official city profiles confirm Darrin Crowell appointed September 17, 2026 in District 3, Ed McKervey (4) and Stan Green (5), all through 2028. Ignore obsolete representative names in the geometry layer and outgoing Districts 1/2 profiles. Conflicting secondary accounts of December 7 mayoral rotation remain unverified; all five are labeled Councilmember until official confirmation.",
+  "profileSources": [
+    {
+      "name": "Paul D. Vera",
+      "url": "https://www.votepaulvera.com/"
+    },
+    {
+      "name": "Taha Saleh",
+      "url": "https://www.portervillechamber.org/board-of-directors/"
+    },
+    {
+      "name": "Darrin Crowell",
+      "url": "https://www.ci.porterville.ca.us/government/city_council/council_member_profiles.php"
+    },
+    {
+      "name": "Ed McKervey",
+      "url": "https://www.ci.porterville.ca.us/government/city_council/council_member_profiles.php"
+    },
+    {
+      "name": "Stan Green",
+      "url": "https://www.ci.porterville.ca.us/government/city_council/council_member_profiles.php"
+    }
+  ],
+  "contactSource": "https://www.ci.porterville.ca.us/government/city_clerk/index.php",
+  "supplementalRosterSources": [
+    "https://www.ci.porterville.ca.us/government/city_council/council_member_profiles.php",
+    "https://www.ci.porterville.ca.us/government/city_council/index.php",
+    "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report"
+  ],
+  "electionSource": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+  "selectedBoundarySource": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/PortervilleDistricts/FeatureServer/0",
+  "agencyComparisonSource": "https://experience.arcgis.com/experience/04e9d8f9a68d4521a696280089e1909e",
+  "boundaryPage": "https://www.ci.porterville.ca.us/government/city_council/council_district_map.php",
+  "boundaryReview": "Current official city election map linked from council district page to ArcGIS Experience 04e9d8f9a68d4521a696280089e1909e, webmap 2f75322b85844a9ea954c35cce9ce941. Five valid non-overlapping districts. Representative attributes are obsolete and replaced from certified elections and city profiles. No geometry repair or independent-source comparison claimed.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Preserve original city GIS polygons; only points contained by exactly one district are accepted. Visalia imported from original Esri JSON to preserve hole rings; its GeoJSON export misclassifies holes. No polygon repair or reshaping. Published sub-square-meter slivers fall below the existing application one-square-meter import threshold."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/AddressPoint/FeatureServer/0",
+      "sourceRecords": 25099,
+      "method": "City public address points, accepted only inside exactly one current city council district. No owner or voter data; no independent adopted-geometry comparison claimed."
+    },
+    "acceptedCount": 21781,
+    "byDistrict": {
+      "5": 4509,
+      "2": 4348,
+      "3": 4216,
+      "1": 4541,
+      "4": 4167
+    },
+    "exclusions": {
+      "outsideAgencyOrAmbiguous": 2914,
+      "inactiveAddress": 375,
+      "invalidAddress": 10,
+      "deduplicated": 19
+    },
+    "sourceStatuses": {
+      "Current": 21216,
+      "None": 3094,
+      "Other": 414,
+      "Pending": 365,
+      "Retired": 10
+    },
+    "sha256": "3102d8733ad3516467083ead3503ab45eaafb41a0f7e3d9218e16a8a85f2bd7e",
+    "samples": [
+      {
+        "label": "100 N Mathew St",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.0616193,
+        "lat": 36.067518,
+        "district": "1",
+        "id": "411e63475b08ee92a207"
+      },
+      {
+        "label": "10 E Danner Ave",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.0160403,
+        "lat": 36.0789202,
+        "district": "2",
+        "id": "f0e1cef8d8d7386140b9"
+      },
+      {
+        "label": "100 E College Ave",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.0162138,
+        "lat": 36.0488983,
+        "district": "3",
+        "id": "6ab0370765bc8283825b"
+      },
+      {
+        "label": "1000 N Belmont St",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.0576233,
+        "lat": 36.0843868,
+        "district": "4",
+        "id": "bfdc5f378b6dc1bab9c0"
+      },
+      {
+        "label": "1 W Morton Ave",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.0164528,
+        "lat": 36.0727739,
+        "district": "5",
+        "id": "4c15aa40b5ee630eb59f"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/PortervilleDistricts/FeatureServer/0",
+    "comparisonSource": "https://experience.arcgis.com/experience/04e9d8f9a68d4521a696280089e1909e",
+    "independentGeometryComparison": false,
+    "method": "Current official city election map linked from council district page to ArcGIS Experience 04e9d8f9a68d4521a696280089e1909e, webmap 2f75322b85844a9ea954c35cce9ce941. Five valid non-overlapping districts. Representative attributes are obsolete and replaced from certified elections and city profiles. No geometry repair or independent-source comparison claimed.",
+    "topology": {
+      "valid": true,
+      "overlaps": [],
+      "overlapRemovedM2": 0,
+      "method": "Preserve original city GIS polygons; only points contained by exactly one district are accepted. Visalia imported from original Esri JSON to preserve hole rings; its GeoJSON export misclassifies holes. No polygon repair or reshaping. Published sub-square-meter slivers fall below the existing application one-square-meter import threshold."
+    }
+  },
+  "assets": [
+    {
+      "agency": "porterville",
+      "id": "paul-vera",
+      "path": "/portraits/porterville/paul-vera.webp",
+      "source": "https://www.votepaulvera.com/assets/paul_vera_headshot.jpg",
+      "sourceSize": [
+        800,
+        800
+      ]
+    },
+    {
+      "agency": "porterville",
+      "id": "taha-saleh",
+      "path": "/portraits/porterville/taha-saleh.webp",
+      "source": "https://edge.growthzonecms.com/sites/729/2023/04/taha-dd0dd92d-fd8e-405e-b385-c28f93429c77.jpeg",
+      "sourceSize": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "agency": "porterville",
+      "id": "ed-mckervey",
+      "path": "/portraits/porterville/ed-mckervey.webp",
+      "source": "https://porterville.maps.arcgis.com/sharing/rest/content/items/c55494516deb499aa979a683f8778965/data",
+      "sourceSize": [
+        447,
+        559
+      ]
+    },
+    {
+      "agency": "porterville",
+      "id": "stan-green",
+      "path": "/portraits/porterville/stan-green.webp",
+      "source": "https://porterville.maps.arcgis.com/sharing/rest/content/items/39110c0f54b84e169fe7bc319acf6f3a/data",
+      "sourceSize": [
+        447,
+        559
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm December 7 mayor and vice mayor selections. Secondary accounts conflict, so no unverified leadership designation is shown.",
+    "Approve interim Paul Vera campaign and Taha Saleh Chamber of Commerce portraits; provide direct email contacts for incoming members.",
+    "City-linked current five-district GIS is valid and non-overlapping. Earlier adoption date is not yet independently established; current city publication is the source. Pending, retired and out-of-boundary addresses are excluded.",
+    "Request approved Darrin Crowell portrait and city logo; agency media host returned access errors. Grayscale Photo needed avatar and city initials are used."
+  ],
+  "portraitCredit": "Ed McKervey and Stan Green portraits are separately published image items linked by the official city GIS. Paul Vera campaign and Taha Saleh Chamber portraits are interim. Darrin Crowell photo and city logo are pending."
+}

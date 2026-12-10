@@ -1,0 +1,28 @@
+{
+  "slug": "visalia",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 57208,
+  "pending": [
+    "Agency approval before public launch; confirm any further leadership changes and direct office contact preferences.",
+    "Use original Esri JSON to preserve unincorporated holes, which the source GeoJSON export incorrectly represents as extra filled polygons. Native geometry is valid; one 0.0106-square-meter source sliver is retained without repair. Ambiguous addresses are excluded.",
+    "Current city GIS includes subsequent annexations; the 2022 adopted PDF is a visual reference, not an independent machine-readable comparison."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

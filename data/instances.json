@@ -3701,5 +3701,51 @@
     "previewDirectory": "/design-previews/rancho-simi-recreation",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "visalia",
+    "name": "City of Visalia",
+    "shortName": "Visalia",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/visalia",
+    "bounds": [
+      -119.48472159070137,
+      36.25952001181199,
+      -119.22370573882347,
+      36.38105686903683
+    ],
+    "logo": "/branding/agencies/visalia.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 W Club Dr",
+    "addressNote": "Search addresses within Visalia boundaries.",
+    "previewDirectory": "/design-previews/visalia",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "porterville",
+    "name": "City of Porterville",
+    "shortName": "Porterville",
+    "kind": "city",
+    "districtLabel": "District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/porterville",
+    "bounds": [
+      -119.108170439518,
+      35.9977171815612,
+      -118.953867638557,
+      36.1263660362609
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "100 N Mathew St",
+    "addressNote": "Search addresses within Porterville boundaries.",
+    "previewDirectory": "/design-previews/porterville",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

@@ -1,0 +1,214 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.visalia.gov/173/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Current official council roster and profiles confirm Wynn as Mayor, Poochigian as Vice Mayor, and incoming Perez replacing Nelsen. December 3 staff report confirms certified 2026 winners Hernandez Soto (4), Perez (5), and Poochigian (3) appointed unopposed for full four-year terms. California Secretary of State 2024 city election report confirms Wynn (1) and Taylor (2) four-year terms.",
+  "profileSources": [
+    {
+      "name": "Liz Wynn",
+      "url": "https://www.visalia.gov/894/District-1---Mayor-Liz-Wynn"
+    },
+    {
+      "name": "Brett Taylor",
+      "url": "https://www.visalia.gov/893/District-2---Council-Member-Brett-Taylor"
+    },
+    {
+      "name": "Brian Poochigian",
+      "url": "https://www.visalia.gov/908/District-3---Vice-Mayor-Brian-Poochigian"
+    },
+    {
+      "name": "Emmanuel Hernandez Soto",
+      "url": "https://www.visalia.gov/906/District-4---Council-Member-Emmanuel-Her"
+    },
+    {
+      "name": "Esther Perez",
+      "url": "https://www.visalia.gov/909/District-5---Council-Member-Esther-Perez"
+    }
+  ],
+  "contactSource": "https://visalia.legistar.com/LegislationDetail.aspx?FullText=1&GUID=90033D62-A51F-4BF8-B964-AEFF12807AF7&ID=8336797&Options=&Search=",
+  "supplementalRosterSources": [
+    "https://visalia.legistar.com/LegislationDetail.aspx?FullText=1&GUID=90033D62-A51F-4BF8-B964-AEFF12807AF7&ID=8336797&Options=&Search=",
+    "https://elections.cdn.sos.ca.gov/county-city-school-district-election-results/2024/city.pdf#page=174"
+  ],
+  "electionSource": "https://tc-web.widen.net/s/s2cmwk7kqt/tulare-county-final-official-election-results-report",
+  "selectedBoundarySource": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Visalia_City_Council_Districts/FeatureServer/0",
+  "agencyComparisonSource": "https://ca-visalia.civicplus.com/DocumentCenter/View/1703",
+  "boundaryPage": "https://www.visalia.gov/173/City-Council",
+  "boundaryReview": "Current city-linked council districts imported from original Esri JSON in EPSG:2228, preserving hole rings. Five valid polygons; one 0.0106 m² source sliver is below the application 1 m² tolerance. No repairs or reshaping. Only unambiguous city address assignments accepted. Adopted February 22, 2022 PDF visually checked; current city GIS preserves subsequent annexations.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "3"
+        ],
+        "squareMeters": 0.010564521406028149
+      }
+    ],
+    "overlapRemovedM2": 0,
+    "method": "Preserve original city GIS polygons; only points contained by exactly one district are accepted. Visalia imported from original Esri JSON to preserve hole rings; its GeoJSON export misclassifies holes. No polygon repair or reshaping. Published sub-square-meter slivers fall below the existing application one-square-meter import threshold."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": {
+      "url": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Public_Addresses/FeatureServer/0",
+      "sourceRecords": 57208,
+      "method": "City public address points, accepted only inside exactly one current city council district. No owner or voter data; no independent adopted-geometry comparison claimed."
+    },
+    "acceptedCount": 57208,
+    "byDistrict": {
+      "3": 12515,
+      "1": 10850,
+      "2": 12338,
+      "5": 11662,
+      "4": 9843
+    },
+    "exclusions": {
+      "deduplicated": 0
+    },
+    "sourceStatuses": {
+      "Current": 56970,
+      "Occupied NC": 237,
+      "Vacant NC": 1
+    },
+    "sha256": "3d433f2244e2c743527f15f88754adf69a7c79c523977e7b89adaa0d91eb212e",
+    "samples": [
+      {
+        "label": "1 W Club Dr",
+        "city": "Visalia",
+        "zip": "93291",
+        "lon": -119.3157255,
+        "lat": 36.3337936,
+        "district": "1",
+        "id": "97461a1239be1fda129a"
+      },
+      {
+        "label": "100 E Caldwell Ave",
+        "city": "Visalia",
+        "zip": "93277",
+        "lon": -119.2912516,
+        "lat": 36.298704,
+        "district": "2",
+        "id": "0a14a97c8d29982437ad"
+      },
+      {
+        "label": "1 Molenstraat",
+        "city": "Visalia",
+        "zip": "93277",
+        "lon": -119.3570925,
+        "lat": 36.3203161,
+        "district": "3",
+        "id": "dfd12e7b86af6b0bc8a6"
+      },
+      {
+        "label": "100 N Stevenson St",
+        "city": "Visalia",
+        "zip": "93291",
+        "lon": -119.2998274,
+        "lat": 36.3302971,
+        "district": "4",
+        "id": "c54ef3ca92639cb0c05e"
+      },
+      {
+        "label": "100 E Center Ave",
+        "city": "Visalia",
+        "zip": "93291",
+        "lon": -119.2916605,
+        "lat": 36.3312544,
+        "district": "5",
+        "id": "ecaaf5423003accb6d2c"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-10",
+    "selectedSource": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Visalia_City_Council_Districts/FeatureServer/0",
+    "comparisonSource": "https://ca-visalia.civicplus.com/DocumentCenter/View/1703",
+    "independentGeometryComparison": false,
+    "method": "Current city-linked council districts imported from original Esri JSON in EPSG:2228, preserving hole rings. Five valid polygons; one 0.0106 m² source sliver is below the application 1 m² tolerance. No repairs or reshaping. Only unambiguous city address assignments accepted. Adopted February 22, 2022 PDF visually checked; current city GIS preserves subsequent annexations.",
+    "topology": {
+      "valid": true,
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "3"
+          ],
+          "squareMeters": 0.010564521406028149
+        }
+      ],
+      "overlapRemovedM2": 0,
+      "method": "Preserve original city GIS polygons; only points contained by exactly one district are accepted. Visalia imported from original Esri JSON to preserve hole rings; its GeoJSON export misclassifies holes. No polygon repair or reshaping. Published sub-square-meter slivers fall below the existing application one-square-meter import threshold."
+    }
+  },
+  "assets": [
+    {
+      "agency": "visalia",
+      "id": "logo",
+      "path": "/branding/agencies/visalia.webp",
+      "source": "https://www.visalia.gov/ImageRepository/Document?documentID=95",
+      "sourceSize": [
+        946,
+        400
+      ]
+    },
+    {
+      "agency": "visalia",
+      "id": "liz-wynn",
+      "path": "/portraits/visalia/liz-wynn.webp",
+      "source": "https://www.visalia.gov/ImageRepository/Document?documentID=1714",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "visalia",
+      "id": "brett-taylor",
+      "path": "/portraits/visalia/brett-taylor.webp",
+      "source": "https://www.visalia.gov/ImageRepository/Document?documentID=1713",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "visalia",
+      "id": "brian-poochigian",
+      "path": "/portraits/visalia/brian-poochigian.webp",
+      "source": "https://www.visalia.gov/ImageRepository/Document?documentID=1716",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "visalia",
+      "id": "emmanuel-hernandez-soto",
+      "path": "/portraits/visalia/emmanuel-hernandez-soto.webp",
+      "source": "https://www.visalia.gov/ImageRepository/Document?documentID=1712",
+      "sourceSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "visalia",
+      "id": "esther-perez",
+      "path": "/portraits/visalia/esther-perez.webp",
+      "source": "https://www.visalia.gov/ImageRepository/Document?documentID=5147",
+      "sourceSize": [
+        1282,
+        1506
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm any further leadership changes and direct office contact preferences.",
+    "Use original Esri JSON to preserve unincorporated holes, which the source GeoJSON export incorrectly represents as extra filled polygons. Native geometry is valid; one 0.0106-square-meter source sliver is retained without repair. Ambiguous addresses are excluded.",
+    "Current city GIS includes subsequent annexations; the 2022 adopted PDF is a visual reference, not an independent machine-readable comparison."
+  ],
+  "portraitCredit": "All five portraits and city logo are from the official Visalia website, including the new Esther Perez profile."
+}

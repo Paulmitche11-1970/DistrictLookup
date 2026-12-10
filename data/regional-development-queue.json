@@ -7218,6 +7218,76 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "visalia",
+      "name": "City of Visalia",
+      "category": "Cities",
+      "sourceFile": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Visalia_City_Council_Districts/FeatureServer/0",
+      "sourceUrl": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Visalia_City_Council_Districts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/visalia",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Visalia_City_Council_Districts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm any further leadership changes and direct office contact preferences.",
+        "Use original Esri JSON to preserve unincorporated holes, which the source GeoJSON export incorrectly represents as extra filled polygons. Native geometry is valid; one 0.0106-square-meter source sliver is retained without repair. Ambiguous addresses are excluded.",
+        "Current city GIS includes subsequent annexations; the 2022 adopted PDF is a visual reference, not an independent machine-readable comparison."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm any further leadership changes and direct office contact preferences.",
+        "Use original Esri JSON to preserve unincorporated holes, which the source GeoJSON export incorrectly represents as extra filled polygons. Native geometry is valid; one 0.0106-square-meter source sliver is retained without repair. Ambiguous addresses are excluded.",
+        "Current city GIS includes subsequent annexations; the 2022 adopted PDF is a visual reference, not an independent machine-readable comparison."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "porterville",
+      "name": "City of Porterville",
+      "category": "Cities",
+      "sourceFile": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/PortervilleDistricts/FeatureServer/0",
+      "sourceUrl": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/PortervilleDistricts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/porterville",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/PortervilleDistricts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval before public launch; confirm December 7 mayor and vice mayor selections. Secondary accounts conflict, so no unverified leadership designation is shown.",
+        "Approve interim Paul Vera campaign and Taha Saleh Chamber of Commerce portraits; provide direct email contacts for incoming members.",
+        "City-linked current five-district GIS is valid and non-overlapping. Earlier adoption date is not yet independently established; current city publication is the source. Pending, retired and out-of-boundary addresses are excluded.",
+        "Request approved Darrin Crowell portrait and city logo; agency media host returned access errors. Grayscale Photo needed avatar and city initials are used."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm December 7 mayor and vice mayor selections. Secondary accounts conflict, so no unverified leadership designation is shown.",
+        "Approve interim Paul Vera campaign and Taha Saleh Chamber of Commerce portraits; provide direct email contacts for incoming members.",
+        "City-linked current five-district GIS is valid and non-overlapping. Earlier adoption date is not yet independently established; current city publication is the source. Pending, retired and out-of-boundary addresses are excluded.",
+        "Request approved Darrin Crowell portrait and city logo; agency media host returned access errors. Grayscale Photo needed avatar and city initials are used."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

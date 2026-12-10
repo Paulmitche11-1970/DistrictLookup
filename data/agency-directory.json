@@ -1711,5 +1711,27 @@
     "logo": "/branding/agencies/rancho-simi-recreation.webp",
     "logoSource": "https://www.rsrpd.org/RSRPD%20Logo%20-%20Word%20Mark%20Tagline.jpg?t=202502210906320",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "visalia",
+    "name": "City of Visalia",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.visalia.gov/",
+    "logo": "/branding/agencies/visalia.webp",
+    "logoSource": "https://www.visalia.gov/ImageRepository/Document?documentID=95",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "porterville",
+    "name": "City of Porterville",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.ci.porterville.ca.us/",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
   }
 ]

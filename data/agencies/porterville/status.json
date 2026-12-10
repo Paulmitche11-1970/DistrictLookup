@@ -1,0 +1,31 @@
+{
+  "slug": "porterville",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Darrin Crowell"
+  ],
+  "addressCount": 21781,
+  "pending": [
+    "Agency approval before public launch; confirm December 7 mayor and vice mayor selections. Secondary accounts conflict, so no unverified leadership designation is shown.",
+    "Approve interim Paul Vera campaign and Taha Saleh Chamber of Commerce portraits; provide direct email contacts for incoming members.",
+    "City-linked current five-district GIS is valid and non-overlapping. Earlier adoption date is not yet independently established; current city publication is the source. Pending, retired and out-of-boundary addresses are excluded.",
+    "Request approved Darrin Crowell portrait and city logo; agency media host returned access errors. Grayscale Photo needed avatar and city initials are used."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

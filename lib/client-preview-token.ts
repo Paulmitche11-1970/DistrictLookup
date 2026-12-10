@@ -169,6 +169,8 @@ const prefixes: Record<string, string> = {
   'calleguas-water': 'CALLEGUAS',
   'pleasant-valley-recreation': 'PVRPD',
   'rancho-simi-recreation': 'RSRPD',
+  'visalia': 'VISALIA',
+  'porterville': 'PORTERVILLE',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

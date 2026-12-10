@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 162,
+      "Preview verified — incoming roster": 164,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -4770,6 +4770,36 @@
       "url": "https://wheresmydistrict.com/preview/rancho-simi-recreation",
       "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/SpecialDistrictBoardDivisions/FeatureServer/10",
       "issues": "Agency approval before public launch; confirm annual 2027 chair/vice-chair rotation and approve Dawn Smollen’s interim portrait. Direct member emails are not published; shared district office contact is supplied. Confirm the Division 3 short-term end date against county election records before public launch. County geometry and agency adopted Map Tan B III Mod 2 have 99.81–99.92% district overlap. Preserve Oak Park and unincorporated areas. Withhold any disputed address assignments and conflicting duplicates.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "visalia",
+      "name": "City of Visalia",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official city-linked election district GIS",
+      "instanceId": "visalia",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/visalia",
+      "selectedSource": "https://services7.arcgis.com/q3SI94vj8qWDxwBr/arcgis/rest/services/Visalia_City_Council_Districts/FeatureServer/0",
+      "issues": "Agency approval before public launch; confirm any further leadership changes and direct office contact preferences. Use original Esri JSON to preserve unincorporated holes, which the source GeoJSON export incorrectly represents as extra filled polygons. Native geometry is valid; one 0.0106-square-meter source sliver is retained without repair. Ambiguous addresses are excluded. Current city GIS includes subsequent annexations; the 2022 adopted PDF is a visual reference, not an independent machine-readable comparison.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "porterville",
+      "name": "City of Porterville",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official city-linked election district GIS",
+      "instanceId": "porterville",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/porterville",
+      "selectedSource": "https://services6.arcgis.com/KUb9MOaWQkVh1cNC/arcgis/rest/services/PortervilleDistricts/FeatureServer/0",
+      "issues": "Agency approval before public launch; confirm December 7 mayor and vice mayor selections. Secondary accounts conflict, so no unverified leadership designation is shown. Approve interim Paul Vera campaign and Taha Saleh Chamber of Commerce portraits; provide direct email contacts for incoming members. City-linked current five-district GIS is valid and non-overlapping. Earlier adoption date is not yet independently established; current city publication is the source. Pending, retired and out-of-boundary addresses are excluded. Request approved Darrin Crowell portrait and city logo; agency media host returned access errors. Grayscale Photo needed avatar and city initials are used.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],
