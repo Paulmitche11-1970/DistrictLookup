@@ -9983,5 +9983,53 @@
       ],
       "dataReviewedAt": "2026-12-09"
     }
+  },
+  "duarte": {
+    "before": {
+      "officials": [
+        {
+          "id": "margaret-finlay",
+          "name": "Margaret Finlay",
+          "district": "1",
+          "title": "Councilmember",
+          "termEnd": "2030",
+          "email": "",
+          "bio": "Margaret Finlay represents Council District 1. Her public service includes the Duarte City Council, Los Angeles LAFCO, and regional government organizations. She holds a business degree from Saint Mary’s College and a master’s degree in public administration from CSU Long Beach.",
+          "bioFormat": "text",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photo": "",
+          "phone": "(626) 357-7931 ext. 223",
+          "phoneLabel": "Council office",
+          "staffName": "Frances Jimenez, City Clerk",
+          "staffEmail": "fjimenez@cityofduarte.ca.gov",
+          "staffPhone": "(626) 357-7931 ext. 221"
+        }
+      ]
+    },
+    "after": {
+      "officials": [
+        {
+          "id": "margaret-finlay",
+          "name": "Margaret Finlay",
+          "district": "1",
+          "title": "Councilmember",
+          "termEnd": "2030",
+          "email": "",
+          "bio": "Margaret Finlay represents Council District 1. Her public service includes the Duarte City Council, Los Angeles LAFCO, and regional government organizations. She holds a business degree from Saint Mary’s College and a master’s degree in public administration from CSU Long Beach.",
+          "bioFormat": "text",
+          "website": "",
+          "selectionMethod": "elected",
+          "vacant": false,
+          "photo": "/portraits/duarte/margaret-finlay.webp",
+          "phone": "(626) 357-7931 ext. 223",
+          "phoneLabel": "Council office",
+          "staffName": "Frances Jimenez, City Clerk",
+          "staffEmail": "fjimenez@cityofduarte.ca.gov",
+          "staffPhone": "(626) 357-7931 ext. 221"
+        }
+      ]
+    }
   }
 }

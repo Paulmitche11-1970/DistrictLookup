@@ -296,12 +296,23 @@
         111,
         150
       ]
+    },
+    {
+      "agency": "duarte",
+      "id": "margaret-finlay",
+      "source": "https://sp.scag.ca.gov/sites/default/files/styles/memeber_image/public/2024-08/margaretfinlay.jpg?itok=uOgQcipP",
+      "profileSource": "https://sp.scag.ca.gov/profile/hon-margaret-e-finlay",
+      "path": "/portraits/duarte/margaret-finlay.webp",
+      "size": [
+        390,
+        460
+      ]
     }
   ],
   "publicLaunchChecks": [
     "Confirm the December 8, 2026 mayor and mayor-pro-tem selections before public launch. All seven incoming council seats and new terms are verified; generic Councilmember titles avoid carrying expired officer roles forward.",
-    "Seven official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided.",
+    "Six official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided. Margaret Finlay’s portrait is supplied by SCAG’s official profile.",
     "Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld."
   ],
-  "portraitCredit": "Official city biography sources were reviewed. Portrait downloads are blocked by the city website; clearly labeled grayscale placeholders are used pending agency photos. No email addresses inferred."
+  "portraitCredit": "Margaret Finlay portrait: Southern California Association of Governments official member profile. Six remaining city portrait downloads are blocked; labeled placeholders remain pending agency images."
 }
