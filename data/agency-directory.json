@@ -1590,5 +1590,16 @@
     "logo": "/branding/agencies/napa-valley-community-college-district.svg",
     "logoSource": "Official Napa Valley College website",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "chula-vista",
+    "name": "City of Chula Vista",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.chulavistaca.gov/",
+    "logo": "/branding/agencies/chula-vista.webp",
+    "logoSource": "https://cvgis.maps.arcgis.com/sharing/rest/content/items/1c8196b3864b45bfb1f7850f597e89b2/data",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -1,0 +1,269 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.chulavistaca.gov/1120/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster: John McCann, Carolina Chavez (1) and Jose Preciado (2) won November 2026 reelection for terms through 2030. Michael Inzunza (3) and Cesar Fernandez (4) were elected to four-year terms in November 2024 and continue through 2028. Use neutral Councilmember titles pending annual deputy-mayor selection. Mayor is elected citywide and represents residents alongside their district member.",
+  "profileSources": [
+    {
+      "name": "John McCann",
+      "url": "https://www.chulavistaca.gov/m/directory/employee?eid=59"
+    },
+    {
+      "name": "Carolina Chavez",
+      "url": "https://www.chulavistaca.gov/m/directory/employee?eid=56"
+    },
+    {
+      "name": "Jose Preciado",
+      "url": "https://www.chulavistaca.gov/m/directory/employee?eid=60"
+    },
+    {
+      "name": "Michael Inzunza",
+      "url": "https://www.chulavistaca.gov/m/directory/employee?eid=58"
+    },
+    {
+      "name": "Cesar Fernandez",
+      "url": "https://www.chulavistaca.gov/m/directory/employee?eid=57"
+    }
+  ],
+  "contactSource": "https://www.sdvote.com/content/dam/rov/en/election/directory-of-public-officials.pdf",
+  "supplementalRosterSources": [
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.chulavistaca.gov/1120/City-Council",
+    "https://pub-chulavista.escribemeetings.com/filestream.ashx?DocumentId=48485",
+    "https://www.chulavistaca.gov/Home/Components/News/News/3864/"
+  ],
+  "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+  "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/b6e07bac44b245bcba1077e0f48587db/data?f=json",
+  "agencyComparisonSource": "https://services2.arcgis.com/2nV1ORz8qFa0iiF2/arcgis/rest/services/Chula_Vista_Council_District_Data/FeatureServer/18",
+  "boundaryPage": "https://www.chulavistaca.gov/204/2020-Redistricting-Commission",
+  "boundaryReview": "Agency-linked NDC Recommended_Map 2021-11-18, selected using DISTRICT rather than a name field; four valid contiguous polygons without overlaps. City commission approved November 18 and Council approved December 7, 2021. Current city GIS and 2026 precincts are separately compared; only addresses with matching unambiguous assignments are accepted. Source differences are retained as public-launch review items, not silently repaired.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "sources": {
+      "sandag-ng911": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0"
+    },
+    "method": "Public address points strictly inside one city council district and agreeing with exactly one current city GIS district and the current SANDAG 2026 election precinct assignment. No owner or voter records.",
+    "acceptedCount": 77624,
+    "byDistrict": {
+      "1": 20466,
+      "2": 17287,
+      "3": 22680,
+      "4": 17191
+    },
+    "bySource": {
+      "sandag-ng911": 77624
+    },
+    "exclusions": {
+      "invalidLabel": 2843,
+      "boundarySourceDisagreement": 2,
+      "deduplicated": 331,
+      "conflictingDuplicate": 314
+    },
+    "sha256": "a7e0feb2777da5fd00397196fd7452ccd132a50896a21d37769c28e1999d2fc7",
+    "samples": [
+      {
+        "label": "1000 Acero Street",
+        "city": "Chula Vista",
+        "zip": "91910",
+        "lon": -117.02420893851212,
+        "lat": 32.64999465015783,
+        "district": "1",
+        "source": "sandag-ng911",
+        "id": "b498a107e953738271d2"
+      },
+      {
+        "label": "1 North 2Nd Avenue",
+        "city": "Chula Vista",
+        "zip": "91910",
+        "lon": -117.0796847241855,
+        "lat": 32.65297969428364,
+        "district": "2",
+        "source": "sandag-ng911",
+        "id": "aaf719021c01f9511a72"
+      },
+      {
+        "label": "1000 Bellflower Court",
+        "city": "Chula Vista",
+        "zip": "91913",
+        "lon": -117.01337607751746,
+        "lat": 32.621627618727146,
+        "district": "3",
+        "source": "sandag-ng911",
+        "id": "da713dd1c44be34295a1"
+      },
+      {
+        "label": "1 Kingswood Drive",
+        "city": "Chula Vista",
+        "zip": "91911",
+        "lon": -117.05197880845971,
+        "lat": 32.603959877413864,
+        "district": "4",
+        "source": "sandag-ng911",
+        "id": "051a1efcaf837264d5ed"
+      }
+    ],
+    "crossCountySamples": [],
+    "citySpellingCorrections": {
+      "Chul;A Vista": 1
+    }
+  },
+  "addressDisagreements": [
+    {
+      "label": "855 Otay Valley Road",
+      "city": "San Diego",
+      "zip": "92154",
+      "lon": -117.00012576119072,
+      "lat": 32.57954217487379,
+      "district": "3",
+      "source": "sandag-ng911",
+      "countyDistricts": [],
+      "agencyDistricts": []
+    },
+    {
+      "label": "657 East Naples Street",
+      "city": "Chula Vista",
+      "zip": "91911",
+      "lon": -117.03446059428498,
+      "lat": 32.62493192383269,
+      "district": "4",
+      "source": "sandag-ng911",
+      "countyDistricts": [
+        "3"
+      ],
+      "agencyDistricts": [
+        "4"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/b6e07bac44b245bcba1077e0f48587db/data?f=json",
+    "selectedLayer": "Recommended_Map 2021-11-18",
+    "adoptedDate": "2021-12-07",
+    "currentCitySource": "https://services2.arcgis.com/2nV1ORz8qFa0iiF2/arcgis/rest/services/Chula_Vista_Council_District_Data/FeatureServer/18",
+    "currentCityComparison": [
+      {
+        "district": "1",
+        "iou": 0.9863074409604448,
+        "differenceM2": 560746.2892047926,
+        "hausdorffM": 146.58654265223493
+      },
+      {
+        "district": "2",
+        "iou": 0.992482312526918,
+        "differenceM2": 183180.78445395356,
+        "hausdorffM": 88.70331163142836
+      },
+      {
+        "district": "3",
+        "iou": 0.9979149266699691,
+        "differenceM2": 90379.91473597698,
+        "hausdorffM": 39.78470018631209
+      },
+      {
+        "district": "4",
+        "iou": 0.9961622505299741,
+        "differenceM2": 102863.47754465695,
+        "hausdorffM": 38.65487326741606
+      }
+    ],
+    "method": "Use the adopted recommended plan rather than invent a district assignment within overlapping current GIS polygons. Require accepted addresses to agree with current agency GIS and election precinct assignments.",
+    "precinctComparison": [
+      {
+        "district": "1",
+        "iou": 0.9917489725108507,
+        "differenceM2": 335837.73482686206
+      },
+      {
+        "district": "2",
+        "iou": 0.9885351259610913,
+        "differenceM2": 280292.3400842602
+      },
+      {
+        "district": "3",
+        "iou": 0.9959680137611773,
+        "differenceM2": 174797.11348628267
+      },
+      {
+        "district": "4",
+        "iou": 0.9915616557716866,
+        "differenceM2": 226940.7557847492
+      }
+    ],
+    "precinctSource": "https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0"
+  },
+  "assets": [
+    {
+      "agency": "chula-vista",
+      "id": "john-mccann",
+      "path": "/portraits/chula-vista/john-mccann.webp",
+      "url": "https://www.chulavistaca.gov/ImageRepository/Document?documentID=4914",
+      "source": "https://www.chulavistaca.gov/m/directory/employee?eid=59",
+      "width": 900,
+      "height": 1125
+    },
+    {
+      "agency": "chula-vista",
+      "id": "carolina-chavez",
+      "path": "/portraits/chula-vista/carolina-chavez.webp",
+      "url": "https://www.chulavistaca.gov/ImageRepository/Document?documentID=4912",
+      "source": "https://www.chulavistaca.gov/m/directory/employee?eid=56",
+      "width": 900,
+      "height": 1125
+    },
+    {
+      "agency": "chula-vista",
+      "id": "jose-preciado",
+      "path": "/portraits/chula-vista/jose-preciado.webp",
+      "url": "https://www.chulavistaca.gov/ImageRepository/Document?documentID=4915",
+      "source": "https://www.chulavistaca.gov/m/directory/employee?eid=60",
+      "width": 900,
+      "height": 1125
+    },
+    {
+      "agency": "chula-vista",
+      "id": "michael-inzunza",
+      "path": "/portraits/chula-vista/michael-inzunza.webp",
+      "url": "https://www.chulavistaca.gov/ImageRepository/Document?documentID=4916",
+      "source": "https://www.chulavistaca.gov/m/directory/employee?eid=58",
+      "width": 900,
+      "height": 1125
+    },
+    {
+      "agency": "chula-vista",
+      "id": "cesar-fernandez",
+      "path": "/portraits/chula-vista/cesar-fernandez.webp",
+      "url": "https://www.chulavistaca.gov/ImageRepository/Document?documentID=4913",
+      "source": "https://www.chulavistaca.gov/m/directory/employee?eid=57",
+      "width": 900,
+      "height": 1125
+    },
+    {
+      "agency": "chula-vista",
+      "id": "logo",
+      "path": "/branding/agencies/chula-vista.webp",
+      "url": "https://cvgis.maps.arcgis.com/sharing/rest/content/items/1c8196b3864b45bfb1f7850f597e89b2/data",
+      "source": "Official city GIS lookup application branding",
+      "width": 100,
+      "height": 100
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch. Confirm 2026 swearing-in dates and the annual deputy-mayor appointment; neutral Councilmember titles are used.",
+    "Selected the clean November 18, 2021 recommended plan in the city-linked NDC viewer, adopted December 7, 2021. Current city GIS differs along some edges and has an 18.4-square-metre overlap. Accepted addresses agree with the selected plan, current city GIS and 2026 election precincts; two conflicting assignments are withheld. Agency review is required for edge differences and later annexations before public launch.",
+    "Local search includes 77,624 checked public addresses. Conflicting duplicate address records are excluded; confirm address completeness before public launch.",
+    "All five official portraits are included. The mayor profile offers a contact form rather than a published direct email; no email was invented. City Clerk office contact is provided."
+  ],
+  "portraitCredit": "Official city portraits and city GIS logo; concise biographies summarize official city profiles.",
+  "adoptionSource": "https://www.chulavistaca.gov/Home/Components/News/News/3391/3175?arch=1&npage=15&os=ios"
+}

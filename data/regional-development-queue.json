@@ -3779,23 +3779,29 @@
         "3",
         "4"
       ],
-      "sourceCrs": "EPSG:2230",
+      "sourceCrs": "EPSG:3857",
       "coverageReview": null,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
-        "District polygons overlap; resolve before import."
+        "Agency approval before public launch. Confirm 2026 swearing-in dates and the annual deputy-mayor appointment; neutral Councilmember titles are used.",
+        "Selected the clean November 18, 2021 recommended plan in the city-linked NDC viewer, adopted December 7, 2021. Current city GIS differs along some edges and has an 18.4-square-metre overlap. Accepted addresses agree with the selected plan, current city GIS and 2026 election precincts; two conflicting assignments are withheld. Agency review is required for edge differences and later annexations before public launch.",
+        "Local search includes 77,624 checked public addresses. Conflicting duplicate address records are excluded; confirm address completeness before public launch.",
+        "All five official portraits are included. The mayor profile offers a contact form rather than a published direct email; no email was invented. City Clerk office contact is provided."
       ],
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
-      ]
+        "Agency approval before public launch. Confirm 2026 swearing-in dates and the annual deputy-mayor appointment; neutral Councilmember titles are used.",
+        "Selected the clean November 18, 2021 recommended plan in the city-linked NDC viewer, adopted December 7, 2021. Current city GIS differs along some edges and has an 18.4-square-metre overlap. Accepted addresses agree with the selected plan, current city GIS and 2026 election precincts; two conflicting assignments are withheld. Agency review is required for edge differences and later annexations before public launch.",
+        "Local search includes 77,624 checked public addresses. Conflicting duplicate address records are excluded; confirm address completeness before public launch.",
+        "All five official portraits are included. The mayor profile offers a contact form rather than a published direct email; no email was invented. City Clerk office contact is provided."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/chula-vista",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/b6e07bac44b245bcba1077e0f48587db/data?f=json",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "escondido",

@@ -3448,5 +3448,28 @@
     "previewDirectory": "/design-previews/napa-valley-community-college-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "chula-vista",
+    "name": "City of Chula Vista",
+    "shortName": "Chula Vista",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/chula-vista",
+    "bounds": [
+      -117.13400593183296,
+      32.56797009422274,
+      -116.91772673719869,
+      32.69561744924676
+    ],
+    "logo": "/branding/agencies/chula-vista.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Acero Street",
+    "addressNote": "Search addresses within Chula Vista boundaries.",
+    "previewDirectory": "/design-previews/chula-vista",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

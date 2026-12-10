@@ -158,6 +158,7 @@ const prefixes: Record<string, string> = {
   'riverdale-joint-unified-school-district': 'RIVERDALE',
   'napa-county-board-of-education': 'NCOE',
   'napa-valley-community-college-district': 'NVC',
+  'chula-vista': 'CHULA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

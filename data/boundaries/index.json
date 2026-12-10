@@ -8741,11 +8741,11 @@
       "name": "City of Chula Vista",
       "category": "Cities",
       "state": "CA",
-      "status": "needs-source-review",
-      "mapAvailable": false,
-      "source": "San Diego Council_Districts_shapefile.zip",
-      "shapefile": "San Diego Council_Districts_shapefile.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "status": "imported",
+      "mapAvailable": true,
+      "source": "https://www.arcgis.com/sharing/rest/content/items/b6e07bac44b245bcba1077e0f48587db/data?f=json",
+      "shapefile": "Recommended_Map 2021-11-18 (city-linked adopted plan)",
+      "selectionNote": "Agency-linked NDC Recommended_Map 2021-11-18, selected using DISTRICT rather than a name field; four valid contiguous polygons without overlaps. City commission approved November 18 and Council approved December 7, 2021. Current city GIS and 2026 precincts are separately compared; only addresses with matching unambiguous assignments are accepted. Source differences are retained as public-launch review items, not silently repaired.",
       "districts": [
         "1",
         "2",
@@ -8756,26 +8756,29 @@
       "sourceRecords": 4,
       "excludedRecords": 0,
       "warnings": [
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
-        "District polygons overlap; resolve before import."
+        "Agency approval before public launch. Confirm 2026 swearing-in dates and the annual deputy-mayor appointment; neutral Councilmember titles are used.",
+        "Selected the clean November 18, 2021 recommended plan in the city-linked NDC viewer, adopted December 7, 2021. Current city GIS differs along some edges and has an 18.4-square-metre overlap. Accepted addresses agree with the selected plan, current city GIS and 2026 election precincts; two conflicting assignments are withheld. Agency review is required for edge differences and later annexations before public launch.",
+        "Local search includes 77,624 checked public addresses. Conflicting duplicate address records are excluded; confirm address completeness before public launch.",
+        "All five official portraits are included. The mayor profile offers a contact form rather than a published direct email; no email was invented. City Clerk office contact is provided."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:2230",
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:3857",
       "parts": {
         "1": 1,
         "2": 1,
         "3": 1,
         "4": 1
       },
-      "overlaps": [
-        {
-          "districts": [
-            "2",
-            "1"
-          ],
-          "squareMeters": 18.40456128678256
-        }
+      "overlaps": [],
+      "previousSource": "San Diego Council_Districts_shapefile.zip",
+      "mapSha256": "9cbd725520352b1e782783cec35efd3b2a2f4bb72a5ab459d4429396ff60444b",
+      "compressedBytes": 53298,
+      "bounds": [
+        -117.12400593183295,
+        32.577970094222735,
+        -116.9277267371987,
+        32.68561744924676
       ]
     },
     {
