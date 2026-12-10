@@ -1,0 +1,34 @@
+{
+  "slug": "arcadia",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "David Fu",
+    "Sharon Kwan",
+    "John Han",
+    "Paul P. Cheng",
+    "Steve Rhee"
+  ],
+  "addressCount": 16269,
+  "pending": [
+    "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place.",
+    "Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch.",
+    "One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

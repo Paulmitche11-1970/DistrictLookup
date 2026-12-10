@@ -2052,5 +2052,16 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "arcadia",
+    "name": "City of Arcadia",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.arcadiaca.gov",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
   }
 ]

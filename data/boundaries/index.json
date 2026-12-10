@@ -12,7 +12,7 @@
   "summary": {
     "Cities": {
       "imported-needs-review": 5,
-      "imported": 80,
+      "imported": 81,
       "needs-source-review": 6
     },
     "Community colleges": {
@@ -12179,6 +12179,60 @@
             "4"
           ],
           "squareMeters": 2508.247506801821
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "arcadia",
+      "name": "City of Arcadia",
+      "source": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "The city redistricting page links the ArcGIS webmap containing 2022 Adopted Map 115 v5. Only that adopted layer is used; draft and superseded versions are excluded. Ordinance 2386 adopted April 11, 2022. Five valid original polygons retained. County city footprint comparison 99.604% IoU; one 6.90-meter edge address discrepancy is withheld. Native shared strip 1.39 square meters contains zero county address points.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "f80281d43938d52f8ce37c515ca401435ea2ea767bd8b29f2a44f4ce12d99ca7",
+      "compressedBytes": 3365,
+      "bounds": [
+        -118.06920698557654,
+        34.087267893676795,
+        -117.99220339942181,
+        34.17945517244724
+      ],
+      "warnings": [
+        "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place.",
+        "Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch.",
+        "One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "4",
+            "5"
+          ],
+          "squareMeters": 1.3881245075032467
         }
       ],
       "parts": {

@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 193,
+      "Preview verified — incoming roster": 194,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Candidate files — source review": 3,
       "Hold — wrong-jurisdiction source": 1,
@@ -5294,6 +5294,21 @@
       "url": "https://wheresmydistrict.com/preview/la-verne",
       "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/83a4f9bd97af437b9ca89cc636980cab/data",
       "issues": "Obtain all five official portraits and the city logo; official website downloads currently return HTTP 404. Generic photo-needed avatars identify the missing images. Confirm the incoming Thomas Allison email and approve prepared short biographies, existing emails and contact details before public launch. The agency-linked adopted Council-Approved NDC 103 map has 99.234% footprint overlap with current county city limits. Six Ramona Avenue unit points fall 1.43–6.42 meters outside this generalized published map and are withheld from lookup pending city verification. No district geometry is invented or moved. Native shared strips total 4,193.16 square meters and contain zero county address points. Invalid/conflicting duplicate locations remain excluded. City staff should verify the six documented edge addresses before public launch.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "arcadia",
+      "name": "City of Arcadia",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "arcadia",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/arcadia",
+      "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
+      "issues": "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place. Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch. One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

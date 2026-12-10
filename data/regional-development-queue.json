@@ -8397,6 +8397,40 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "arcadia",
+      "name": "City of Arcadia",
+      "category": "Cities",
+      "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
+      "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/arcadia",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/2cb5ef88496a4084bb9bf199d12f63f7/data",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place.",
+        "Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch.",
+        "One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points."
+      ],
+      "nextSteps": [
+        "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place.",
+        "Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch.",
+        "One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

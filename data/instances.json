@@ -4414,5 +4414,28 @@
     "previewDirectory": "/design-previews/la-verne",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "arcadia",
+    "name": "City of Arcadia",
+    "shortName": "Arcadia",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/arcadia",
+    "bounds": [
+      -118.07920698557655,
+      34.0772678936768,
+      -117.9822033994218,
+      34.18945517244724
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "1 E Foothill Blvd",
+    "addressNote": "Search addresses within Arcadia boundaries.",
+    "previewDirectory": "/design-previews/arcadia",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]
