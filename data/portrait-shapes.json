@@ -546,5 +546,9 @@
   "central-unified-school-district": {
     "ratio": 1.35593,
     "imageCount": 3
+  },
+  "glenn-county": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

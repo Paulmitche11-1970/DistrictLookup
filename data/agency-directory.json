@@ -475,10 +475,10 @@
     "website": "https://www.countyofglenn.net/",
     "state": "CA",
     "id": "glenn-county",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "",
-    "logoNote": "HTTPError"
+    "status": "in-progress",
+    "logo": "/branding/agencies/glenn-county.webp",
+    "logoSource": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9",
+    "logoNote": "Official agency logo"
   },
   {
     "name": "Humboldt County",

@@ -3080,5 +3080,28 @@
     "previewDirectory": "/design-previews/central-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "glenn-county",
+    "name": "Glenn County",
+    "shortName": "Glenn County",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/glenn-county",
+    "bounds": [
+      -122.948413,
+      39.372946,
+      -121.846381,
+      39.810561
+    ],
+    "logo": "/branding/agencies/glenn-county.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Heritage Ct",
+    "addressNote": "Search addresses within Glenn County boundaries.",
+    "previewDirectory": "/design-previews/glenn-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

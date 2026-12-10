@@ -1,0 +1,189 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+  "rosterTargetDate": "2027-01-04",
+  "rosterNote": "July 28, 2026 board minutes accept the certified June 2 election canvass, which confirms Monica Rossman (2) and James I. Yoder (4) won reelection. Continuing members Grant Carmon (1), Tony Arendt (3), Jake Withrow (5) confirmed by official 2024 election data and 2026 board minutes. Term months use the normal January county term cycle; confirm local oath dates and 2027 leadership before public launch.",
+  "profileSources": [
+    {
+      "name": "Grant Carmon",
+      "url": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9"
+    },
+    {
+      "name": "Monica Rossman",
+      "url": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9"
+    },
+    {
+      "name": "Tony Arendt",
+      "url": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9"
+    },
+    {
+      "name": "Jim Yoder",
+      "url": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9"
+    },
+    {
+      "name": "Jake Withrow",
+      "url": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9"
+    }
+  ],
+  "contactSource": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9",
+  "supplementalRosterSources": [
+    "https://elections.cdn.sos.ca.gov/county-city-school-district-election-results/2024/county.pdf",
+    "https://www.countyofglenn.net/sites/default/files/resources/June%202%2C%202026%20Candidate%20Guide.pdf",
+    "https://www.countyofglenn.net/government/departments/board-supervisors/about-board"
+  ],
+  "electionSource": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9",
+  "selectedBoundarySource": "Glenn County/Glenn County Final Plan Submission Folder/Glenn County Final Plan from Plan 1.shp",
+  "agencyComparisonSource": "https://services3.arcgis.com/GUHJKBhKMcD5JjTe/ArcGIS/rest/services/Board_of_Supervisor_Districts_2022_WFL1/FeatureServer/2",
+  "boundaryPage": "https://www.countyofglenn.net/government/departments/board-supervisors/redistricting-process",
+  "boundaryReview": "RP final Plan 1 districts corroborated against the county-published 2022 Board of Supervisor Districts GIS. All five footprints agree at 99.81–99.99% IoU; maximum edge differences 1.28–3.99 m. Preserved RP geometry has valid, non-overlapping districts. County GIS sub-square-meter overlaps are not imported. All 8,250 retained parcel locations agree across both maps.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://services3.arcgis.com/GUHJKBhKMcD5JjTe/ArcGIS/rest/services/Zoning_Finder/FeatureServer/0",
+    "sourceCount": 15099,
+    "acceptedCount": 8250,
+    "byDistrict": {
+      "3": 1706,
+      "5": 1690,
+      "2": 1688,
+      "1": 1446,
+      "4": 1720
+    },
+    "byCity": {
+      "Glenn County": 4187,
+      "Willows": 1875,
+      "Orland": 2188
+    },
+    "exclusions": {
+      "missingOrAmbiguousStreet": 6227,
+      "parcelCrossesDistrictEdge": 80,
+      "deduplicated": 57,
+      "distantOrCrossDistrictDuplicate": 485
+    },
+    "samples": [
+      {
+        "id": "glenn-parcel-9211",
+        "label": "10 Heritage Ct",
+        "city": "Orland",
+        "zip": "",
+        "lon": -122.20107212258901,
+        "lat": 39.7505865184789,
+        "district": "1"
+      },
+      {
+        "id": "glenn-parcel-12588",
+        "label": "10 Country Dr",
+        "city": "Orland",
+        "zip": "",
+        "lon": -122.18673050006198,
+        "lat": 39.738449743424695,
+        "district": "2"
+      },
+      {
+        "id": "glenn-parcel-4685",
+        "label": "1 Colbert St",
+        "city": "Glenn County",
+        "zip": "",
+        "lon": -122.53919138314843,
+        "lat": 39.6020701170992,
+        "district": "3"
+      },
+      {
+        "id": "glenn-parcel-12690",
+        "label": "100 E County Road 53",
+        "city": "Willows",
+        "zip": "",
+        "lon": -122.19327140324414,
+        "lat": 39.5092182695495,
+        "district": "4"
+      },
+      {
+        "id": "glenn-parcel-3002",
+        "label": "1 Mc Dougall St",
+        "city": "Glenn County",
+        "zip": "",
+        "lon": -121.98843800834695,
+        "lat": 39.4642201028055,
+        "district": "5"
+      }
+    ],
+    "sha256": "4067d090e1931a2dd66ea82255f0aaba0c88c8c35e5b4a85917d3359b7b44b0a",
+    "method": "Public county parcel situs addresses; no owner or mailing fields. A point inside each parcel is accepted only when RP and county 2022 supervisor maps agree. Cross-district parcels, conflicting situs fields, ambiguous street addresses and distant duplicates are withheld. Orland and Willows labels are incorporated jurisdictions; unincorporated locations display Glenn County, not an inferred postal city. No ZIP codes were supplied. These are parcel locations, not rooftop geocoding, and coverage is partial."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 0.9994150115115856,
+        "edgeMeters": 1.2841017536156578,
+        "differentSquareMeters": 16725.222634298112
+      },
+      {
+        "district": "2",
+        "iou": 0.9992378849473639,
+        "edgeMeters": 1.2832536904505651,
+        "differentSquareMeters": 19485.71729820952
+      },
+      {
+        "district": "3",
+        "iou": 0.999925512508769,
+        "edgeMeters": 3.9903493418517257,
+        "differentSquareMeters": 206105.43279007715
+      },
+      {
+        "district": "4",
+        "iou": 0.9980794380802364,
+        "edgeMeters": 3.9903493418517257,
+        "differentSquareMeters": 13177.898060251864
+      },
+      {
+        "district": "5",
+        "iou": 0.9997215181538459,
+        "edgeMeters": 1.2836759853507769,
+        "differentSquareMeters": 169613.87614485502
+      }
+    ],
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "3",
+        "squareMeters": 0.21100416074159584
+      },
+      {
+        "a": "3",
+        "b": "5",
+        "squareMeters": 0.5197872570444968
+      },
+      {
+        "a": "3",
+        "b": "2",
+        "squareMeters": 0.16794654992391897
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "glenn-county",
+      "id": "logo",
+      "path": "/branding/agencies/glenn-county.webp",
+      "url": "https://s3.amazonaws.com/granicus-production-webcontent/content/glenncounty/images/agenda_and_minutes/glenn_county_seal.jpg",
+      "source": "https://glenncounty.granicus.com/MinutesViewer.php?clip_id=2614&view_id=9",
+      "sourceSize": [
+        360,
+        326
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; incoming terms for Districts 2 and 4 begin in January 2027.",
+    "Confirm the 2027 board chair and vice chair after the organizational meeting; all members currently use the neutral title Supervisor.",
+    "Obtain official portraits for all five supervisors. The county website blocked automated image retrieval; labeled grayscale avatars are displayed.",
+    "Verify individual official inboxes; the published Clerk of the Board contact is provided for all districts.",
+    "Local search includes 8,250 unambiguous public parcel situs addresses, not complete rooftop coverage. Unincorporated addresses use the jurisdiction label Glenn County; no ZIP codes are inferred."
+  ],
+  "portraitCredit": "Official county seal from county-published meeting minutes. All five supervisors use labeled Photo needed avatars pending agency photographs."
+}

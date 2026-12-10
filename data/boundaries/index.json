@@ -4780,7 +4780,7 @@
       "mapAvailable": true,
       "source": "Glenn County/Glenn County Final Plan Submission Folder/Glenn County Final Plan from Plan 1.shp",
       "shapefile": "Glenn County Final Plan from Plan 1.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "RP final Plan 1 districts corroborated against the county-published 2022 Board of Supervisor Districts GIS. All five footprints agree at 99.81–99.99% IoU; maximum edge differences 1.28–3.99 m. Preserved RP geometry has valid, non-overlapping districts. County GIS sub-square-meter overlaps are not imported. All 8,250 retained parcel locations agree across both maps.",
       "districts": [
         "1",
         "2",
@@ -4791,9 +4791,15 @@
       "districtField": "DISTRICT",
       "sourceRecords": 5,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Agency approval before public launch; incoming terms for Districts 2 and 4 begin in January 2027.",
+        "Confirm the 2027 board chair and vice chair after the organizational meeting; all members currently use the neutral title Supervisor.",
+        "Obtain official portraits for all five supervisors. The county website blocked automated image retrieval; labeled grayscale avatars are displayed.",
+        "Verify individual official inboxes; the published Clerk of the Board contact is provided for all districts.",
+        "Local search includes 8,250 unambiguous public parcel situs addresses, not complete rooftop coverage. Unincorporated addresses use the jurisdiction label Glenn County; no ZIP codes are inferred."
+      ],
       "localRosterCount": 5,
-      "currentAdoptionVerified": false,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -122.938413,
@@ -4803,14 +4809,15 @@
       ],
       "parts": {
         "1": 1,
+        "2": 1,
         "3": 1,
-        "5": 1,
         "4": 1,
-        "2": 1
+        "5": 1
       },
       "overlaps": [],
       "mapSha256": "a6d6264ee6813463d4d377582d53ee496123f363ee96bc9cd9373aae8c5b0681",
-      "compressedBytes": 25603
+      "compressedBytes": 25603,
+      "previousSource": "Glenn County/Glenn County Final Plan Submission Folder/Glenn County Final Plan from Plan 1.shp"
     },
     {
       "id": "humboldt-county",

@@ -5887,6 +5887,44 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "glenn-county",
+      "name": "Glenn County",
+      "category": "Counties",
+      "sourceFile": "Glenn County/Glenn County Final Plan Submission Folder/Glenn County Final Plan from Plan 1.shp",
+      "sourceUrl": "Glenn County/Glenn County Final Plan Submission Folder/Glenn County Final Plan from Plan 1.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/glenn-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Glenn County/Glenn County Final Plan Submission Folder/Glenn County Final Plan from Plan 1.shp",
+      "rosterTargetDate": "2027-01-04",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; incoming terms for Districts 2 and 4 begin in January 2027.",
+        "Confirm the 2027 board chair and vice chair after the organizational meeting; all members currently use the neutral title Supervisor.",
+        "Obtain official portraits for all five supervisors. The county website blocked automated image retrieval; labeled grayscale avatars are displayed.",
+        "Verify individual official inboxes; the published Clerk of the Board contact is provided for all districts.",
+        "Local search includes 8,250 unambiguous public parcel situs addresses, not complete rooftop coverage. Unincorporated addresses use the jurisdiction label Glenn County; no ZIP codes are inferred."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; incoming terms for Districts 2 and 4 begin in January 2027.",
+        "Confirm the 2027 board chair and vice chair after the organizational meeting; all members currently use the neutral title Supervisor.",
+        "Obtain official portraits for all five supervisors. The county website blocked automated image retrieval; labeled grayscale avatars are displayed.",
+        "Verify individual official inboxes; the published Clerk of the Board contact is provided for all districts.",
+        "Local search includes 8,250 unambiguous public parcel situs addresses, not complete rooftop coverage. Unincorporated addresses use the jurisdiction label Glenn County; no ZIP codes are inferred."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }
