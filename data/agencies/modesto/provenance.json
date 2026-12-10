@@ -1,0 +1,444 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.modestogov.com/706/Council-Members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Stanislaus County official November 25, 2026 results: District 2 Eric E. Alvarez 2,685; District 4 Nick Bavaro 7,274; District 5 Jeremiah Williams 6,360. All three elected to four-year terms ending 2030. Mayor Zwahlen and Districts 1, 3, 6 continue through 2028 per the official city directory. Annual vice mayor is not inferred from the outgoing leadership designation.",
+  "profileSources": [
+    {
+      "name": "Sue Zwahlen",
+      "url": "https://www.modestogov.com/717/Mayor---Sue-Zwahlen"
+    },
+    {
+      "name": "Rosa Escutia-Braaton",
+      "url": "https://www.modestogov.com/719/District-1---Rosa-Escutia-Braaton"
+    },
+    {
+      "name": "Eric E. Alvarez",
+      "url": "https://www.modestogov.com/724/District-2---Eric-E-Alvarez"
+    },
+    {
+      "name": "Chris Ricci",
+      "url": "https://www.modestogov.com/730/District-3---Chris-Ricci"
+    },
+    {
+      "name": "Nick Bavaro",
+      "url": "https://www.modestogov.com/731/District-4---Nick-Bavaro"
+    },
+    {
+      "name": "Jeremiah Williams",
+      "url": "https://www.modestogov.com/734/District-5---Vice-Mayor-Jeremiah-William"
+    },
+    {
+      "name": "David Wright",
+      "url": "https://www.modestogov.com/739/District-6---David-Wright"
+    }
+  ],
+  "contactSource": "https://www.modestogov.com/706/Council-Members",
+  "supplementalRosterSources": [
+    "https://www.modestogov.com/ArchiveCenter/ViewFile/Item/4996",
+    "https://www.modestogov.com/706/Council-Members",
+    "https://www.stanvote.gov/past-results/11-03-2026-results.htm"
+  ],
+  "electionSource": "https://www.stanvote.gov/past-results/11-03-2026-results.htm",
+  "selectedBoundarySource": "City of Modesto/Annex 11-2025/Modesto Annexation 2025/Shapefiles/City of Modesto Update 11-2025.shp",
+  "agencyComparisonSource": "https://www.modestogov.com/ArchiveCenter/ViewFile/Item/4996",
+  "boundaryPage": "https://www.modestogov.com/667/Council-District-Locations",
+  "boundaryReview": "Selected updated RP 11/2025 DISTRICT 1–6 shapefile, corroborated by the city’s March 3, 2026 Resolution 2026-55. The official Exhibit A contains the same RP map vector paths (under 0.001 PDF point coordinate difference) as the local final annexation PDF. Six valid non-overlapping dissolved districts. Current city GIS includes annexation but differs in boundary detail and District 2 exterior; the city-linked older lookup layer is outdated. Accept only parcels assigned to the same single district in the adopted RP map and current city GIS; source disagreements are withheld. 61297 accepted parcel situs addresses.",
+  "topology": {
+    "valid": true,
+    "overlaps": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://gis.modestogov.com/hosting/rest/services/ExternalServices/County_Parcels_Offline_External/FeatureServer/0",
+    "sourceCount": 94491,
+    "acceptedCount": 61297,
+    "byDistrict": {
+      "4": 11154,
+      "2": 7784,
+      "3": 10867,
+      "5": 10759,
+      "6": 10610,
+      "1": 10123
+    },
+    "exclusions": {
+      "outsideCityJurisdiction": 29988,
+      "missingOrAmbiguousAddress": 2535,
+      "crossBoundaryParcel": 344,
+      "outsideAdoptedMap": 2,
+      "unconfirmedCityLabel": 4,
+      "deduplicated": 41,
+      "ambiguousDuplicate": 280
+    },
+    "samples": [
+      {
+        "id": "modesto-parcel-125400",
+        "label": "1300 Blakely Ln",
+        "city": "Modesto",
+        "zip": "95356",
+        "lon": -121.01417617672561,
+        "lat": 37.696786576894624,
+        "district": "1"
+      },
+      {
+        "id": "modesto-parcel-139151",
+        "label": "100 Emerald Ave",
+        "city": "Modesto",
+        "zip": "95351",
+        "lon": -121.02066000480718,
+        "lat": 37.63926851080293,
+        "district": "2"
+      },
+      {
+        "id": "modesto-parcel-46375",
+        "label": "100 Mc Henry Ave",
+        "city": "Modesto",
+        "zip": "95354",
+        "lon": -120.99334434330288,
+        "lat": 37.645891992076045,
+        "district": "3"
+      },
+      {
+        "id": "modesto-parcel-42294",
+        "label": "100 Bonita Cir",
+        "city": "Modesto",
+        "zip": "95354",
+        "lon": -120.98173561824291,
+        "lat": 37.640526981668515,
+        "district": "4"
+      },
+      {
+        "id": "modesto-parcel-71909",
+        "label": "1000 Academy Ave",
+        "city": "Modesto",
+        "zip": "95350",
+        "lon": -121.00718549545576,
+        "lat": 37.684728796255484,
+        "district": "5"
+      },
+      {
+        "id": "modesto-parcel-94590",
+        "label": "1000 Copper Bridge Ct",
+        "city": "Modesto",
+        "zip": "95355",
+        "lon": -120.91709392205811,
+        "lat": 37.658623317683634,
+        "district": "6"
+      }
+    ],
+    "sha256": "f6411c06cc0878f43372556527bddde9874d1596bfd8575e2baabf931526422b",
+    "method": "Public county parcel situs records published by City GIS; no owner, tax values or mailing addresses. Require MODESTO jurisdiction and postal city, a valid street label and a parcel-interior point in the same single district in the RP adopted 2026 map and current city GIS. Withhold cross-boundary parcels, map conflicts and ambiguous duplicate locations. Parcel locations are not rooftop geocoding; unit/new-development coverage may be incomplete."
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "selectedSource": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\City of Modesto\\Annex 11-2025\\Modesto Annexation 2025\\Shapefiles\\City of Modesto Update 11-2025.shp",
+    "sourceCrs": "EPSG:4269",
+    "comparison": {
+      "map-current": [
+        {
+          "district": "6",
+          "valid": true,
+          "iou": 99.41580172073938,
+          "edgeMeters": 25.568329012541394,
+          "rpOnlyM2": 17337.72753704733,
+          "cityOnlyM2": 72920.01306740804
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 99.02965144312816,
+          "edgeMeters": 71.02041916597511,
+          "rpOnlyM2": 25318.0558208496,
+          "cityOnlyM2": 127247.76355699827
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 99.49029010314709,
+          "edgeMeters": 23.848764877282253,
+          "rpOnlyM2": 51453.80678203389,
+          "cityOnlyM2": 24850.25945101431
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 99.25188892903888,
+          "edgeMeters": 46.70363585410562,
+          "rpOnlyM2": 27135.14662594837,
+          "cityOnlyM2": 101198.90493717279
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 96.76442042345276,
+          "edgeMeters": 3527.457820187298,
+          "rpOnlyM2": 743636.3753721319,
+          "cityOnlyM2": 574828.8999265624
+        },
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 99.29223102045806,
+          "edgeMeters": 31.0117506886257,
+          "rpOnlyM2": 40305.36000873799,
+          "cityOnlyM2": 65241.079489738586
+        }
+      ],
+      "map-other": [
+        {
+          "district": "6",
+          "valid": true,
+          "iou": 99.41580172073938,
+          "edgeMeters": 25.568329012541394,
+          "rpOnlyM2": 17337.72753704733,
+          "cityOnlyM2": 72920.01306740804
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 99.02965144312816,
+          "edgeMeters": 71.02041916597511,
+          "rpOnlyM2": 25318.0558208496,
+          "cityOnlyM2": 127247.76355699827
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 99.49029010314709,
+          "edgeMeters": 23.848764877282253,
+          "rpOnlyM2": 51453.80678203389,
+          "cityOnlyM2": 24850.25945101431
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 99.25188892903888,
+          "edgeMeters": 46.70363585410562,
+          "rpOnlyM2": 27135.14662594837,
+          "cityOnlyM2": 101198.90493717279
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 96.76442042345276,
+          "edgeMeters": 3527.457820187298,
+          "rpOnlyM2": 743636.3753721319,
+          "cityOnlyM2": 574828.8999265624
+        },
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 99.29223102045806,
+          "edgeMeters": 31.0117506886257,
+          "rpOnlyM2": 40305.36000873799,
+          "cityOnlyM2": 65241.079489738586
+        }
+      ],
+      "map-live-lookup": [
+        {
+          "district": "6",
+          "valid": true,
+          "iou": 99.4158017208374,
+          "edgeMeters": 25.568329010118756,
+          "rpOnlyM2": 17337.727542960747,
+          "cityOnlyM2": 72920.01304620656
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 93.57724176951851,
+          "edgeMeters": 1159.819115287434,
+          "rpOnlyM2": 946737.3023149043,
+          "cityOnlyM2": 58696.28290640396
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 97.35315952570235,
+          "edgeMeters": 786.8312869734178,
+          "rpOnlyM2": 50332.36969083411,
+          "cityOnlyM2": 354630.9878701637
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 99.25192750231626,
+          "edgeMeters": 46.70363587690783,
+          "rpOnlyM2": 27115.478287693804,
+          "cityOnlyM2": 101212.05462591656
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 91.2727031224331,
+          "edgeMeters": 3527.457820179261,
+          "rpOnlyM2": 709393.8845200259,
+          "cityOnlyM2": 3064138.97858162
+        },
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 99.29222930576447,
+          "edgeMeters": 31.011750648303007,
+          "rpOnlyM2": 40305.35997268489,
+          "cityOnlyM2": 65241.337053357114
+        }
+      ]
+    },
+    "adoptionProof": {
+      "resolution": "2026-55, adopted March 3, 2026",
+      "officialPage": 5,
+      "localDocument": "City of Modesto/Annex 11-2025/City of Modesto Annex Update 11-2025.pdf",
+      "matchingDistrictPaths": [
+        {
+          "items": 183,
+          "maxPdfCoordinateDelta": 0.0
+        },
+        {
+          "items": 1080,
+          "maxPdfCoordinateDelta": 0.0
+        },
+        {
+          "items": 1345,
+          "maxPdfCoordinateDelta": 3.0517578125e-05
+        },
+        {
+          "items": 7,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 5,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 420,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 257,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 5,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 6,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 4,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 206,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        },
+        {
+          "items": 232,
+          "maxPdfCoordinateDelta": 1.52587890625e-05
+        }
+      ],
+      "selectedShapefile": "City of Modesto/Annex 11-2025/Modesto Annexation 2025/Shapefiles/City of Modesto Update 11-2025.shp",
+      "note": "Official Exhibit A is the RP November 2025 annexation map. District 5 includes Founders Point East. Selected shapefile comes from the same RP final delivery package; unrelated historical files are preserved."
+    }
+  },
+  "assets": [
+    {
+      "agency": "modesto",
+      "id": "sue-zwahlen",
+      "path": "/portraits/modesto/sue-zwahlen.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=23493",
+      "source": "https://www.modestogov.com/717/Mayor---Sue-Zwahlen",
+      "sourceSize": [
+        1743,
+        2600
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "rosa-escutia-braaton",
+      "path": "/portraits/modesto/rosa-escutia-braaton.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=16878",
+      "source": "https://www.modestogov.com/719/District-1---Rosa-Escutia-Braaton",
+      "sourceSize": [
+        143,
+        214
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "eric-alvarez",
+      "path": "/portraits/modesto/eric-alvarez.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=20889",
+      "source": "https://www.modestogov.com/724/District-2---Eric-E-Alvarez",
+      "sourceSize": [
+        143,
+        214
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "chris-ricci",
+      "path": "/portraits/modesto/chris-ricci.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=16876",
+      "source": "https://www.modestogov.com/730/District-3---Chris-Ricci",
+      "sourceSize": [
+        143,
+        214
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "nick-bavaro",
+      "path": "/portraits/modesto/nick-bavaro.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=22997",
+      "source": "https://www.modestogov.com/731/District-4---Nick-Bavaro",
+      "sourceSize": [
+        1734,
+        2600
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "jeremiah-williams",
+      "path": "/portraits/modesto/jeremiah-williams.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=22998",
+      "source": "https://www.modestogov.com/734/District-5---Vice-Mayor-Jeremiah-William",
+      "sourceSize": [
+        1734,
+        2600
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "david-wright",
+      "path": "/portraits/modesto/david-wright.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=16877",
+      "source": "https://www.modestogov.com/739/District-6---David-Wright",
+      "sourceSize": [
+        143,
+        214
+      ]
+    },
+    {
+      "agency": "modesto",
+      "id": "logo",
+      "path": "/branding/agencies/modesto.webp",
+      "url": "https://www.modestogov.com/ImageRepository/Document?documentID=22610",
+      "source": "https://www.modestogov.com/",
+      "sourceSize": [
+        218,
+        188
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; prepared for the incoming 2027 council. Eric Alvarez, Nick Bavaro and Jeremiah Williams won new four-year terms in November 2026. Confirm the city’s effective start/end dates; years are shown without guessed months.",
+    "Confirm the 2027 vice mayor and annual committee assignments; district members use Councilmember pending reorganization.",
+    "The selected RP November 2025 annexation shapefile is from the delivery package reproduced in Exhibit A of Resolution 2026-55 (March 3, 2026), including Founders Point East in District 5. The older live lookup copy has an unlabeled extra polygon and omits that annexation from labeled District 5. Preserve the adopted map and verify source conflicts with city GIS before public launch.",
+    "Parcel situs locations are used, not rooftop geocodes. Map disagreements, exterior-fringe parcels, parcels crossing district lines and ambiguous duplicate locations are withheld; new construction and individual unit coverage may be incomplete.",
+    "Request larger official portrait originals for Rosa Escutia-Braaton, Eric E. Alvarez, Chris Ricci and David Wright; the city publishes 143 × 214 pixel images for these members."
+  ],
+  "portraitCredit": "All seven portraits and the city wordmark are from the City of Modesto website."
+}

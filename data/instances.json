@@ -3126,5 +3126,28 @@
     "previewDirectory": "/design-previews/long-beach",
     "districtCount": 9,
     "officialCount": 10
+  },
+  {
+    "id": "modesto",
+    "name": "City of Modesto",
+    "shortName": "Modesto",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/modesto",
+    "bounds": [
+      -121.123039,
+      37.438922000000005,
+      -120.891239,
+      37.721821
+    ],
+    "logo": "/branding/agencies/modesto.webp",
+    "addressMode": "local",
+    "sampleAddress": "1300 Blakely Ln",
+    "addressNote": "Search addresses within Modesto boundaries.",
+    "previewDirectory": "/design-previews/modesto",
+    "districtCount": 6,
+    "officialCount": 7
   }
 ]

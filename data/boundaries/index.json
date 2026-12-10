@@ -3953,9 +3953,9 @@
       "state": "CA",
       "status": "imported",
       "mapAvailable": true,
-      "source": "City of Modesto/Final Redistricting Materials/Updated Modesto Map with Annexations/Modesto Final Plan from B3 with Lodi and S. Carpenter Annexes.shp",
-      "shapefile": "Modesto Final Plan from B3 with Lodi and S. Carpenter Annexes.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "source": "City of Modesto/Annex 11-2025/Modesto Annexation 2025/Shapefiles/City of Modesto Update 11-2025.shp",
+      "shapefile": "City of Modesto Update 11-2025.shp",
+      "selectionNote": "Selected updated RP 11/2025 DISTRICT 1–6 shapefile, corroborated by the city’s March 3, 2026 Resolution 2026-55. The official Exhibit A contains the same RP map vector paths (under 0.001 PDF point coordinate difference) as the local final annexation PDF. Six valid non-overlapping dissolved districts. Current city GIS includes annexation but differs in boundary detail and District 2 exterior; the city-linked older lookup layer is outdated. Accept only parcels assigned to the same single district in the adopted RP map and current city GIS; source disagreements are withheld. 61297 accepted parcel situs addresses.",
       "districts": [
         "1",
         "2",
@@ -3967,27 +3967,34 @@
       "districtField": "DISTRICT",
       "sourceRecords": 6,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Agency approval before public launch; prepared for the incoming 2027 council. Eric Alvarez, Nick Bavaro and Jeremiah Williams won new four-year terms in November 2026. Confirm the city’s effective start/end dates; years are shown without guessed months.",
+        "Confirm the 2027 vice mayor and annual committee assignments; district members use Councilmember pending reorganization.",
+        "The selected RP November 2025 annexation shapefile is from the delivery package reproduced in Exhibit A of Resolution 2026-55 (March 3, 2026), including Founders Point East in District 5. The older live lookup copy has an unlabeled extra polygon and omits that annexation from labeled District 5. Preserve the adopted map and verify source conflicts with city GIS before public launch.",
+        "Parcel situs locations are used, not rooftop geocodes. Map disagreements, exterior-fringe parcels, parcels crossing district lines and ambiguous duplicate locations are withheld; new construction and individual unit coverage may be incomplete."
+      ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:3857",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4269",
       "bounds": [
-        -121.11303899999999,
-        37.478840999999996,
-        -120.90123899999998,
-        37.71182099999999
+        -121.113039,
+        37.448922,
+        -120.901239,
+        37.711821
       ],
       "parts": {
-        "4": 4,
-        "3": 1,
-        "6": 1,
-        "5": 1,
+        "1": 1,
         "2": 4,
-        "1": 1
+        "3": 1,
+        "4": 4,
+        "5": 1,
+        "6": 1
       },
       "overlaps": [],
-      "mapSha256": "b4c4b80232ad135142131a914031ba15c213f73b4d9023d38ac15827a4e8aff3",
-      "compressedBytes": 23653
+      "mapSha256": "a2bc1900626b89831b8cda37349c8229ad462c14516ca1dd3e922f2f61155a2d",
+      "compressedBytes": 22986,
+      "previousSource": "City of Modesto/Final Redistricting Materials/Updated Modesto Map with Annexations/Modesto Final Plan from B3 with Lodi and S. Carpenter Annexes.shp",
+      "outputCrs": "EPSG:4326"
     },
     {
       "id": "monterey",

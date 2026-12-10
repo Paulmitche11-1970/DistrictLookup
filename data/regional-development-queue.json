@@ -5971,6 +5971,45 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "modesto",
+      "name": "City of Modesto",
+      "category": "Cities",
+      "sourceFile": "City of Modesto/Annex 11-2025/Modesto Annexation 2025/Shapefiles/City of Modesto Update 11-2025.shp",
+      "sourceUrl": "City of Modesto/Annex 11-2025/Modesto Annexation 2025/Shapefiles/City of Modesto Update 11-2025.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/modesto",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "City of Modesto/Annex 11-2025/Modesto Annexation 2025/Shapefiles/City of Modesto Update 11-2025.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; prepared for the incoming 2027 council. Eric Alvarez, Nick Bavaro and Jeremiah Williams won new four-year terms in November 2026. Confirm the city’s effective start/end dates; years are shown without guessed months.",
+        "Confirm the 2027 vice mayor and annual committee assignments; district members use Councilmember pending reorganization.",
+        "The selected RP November 2025 annexation shapefile is from the delivery package reproduced in Exhibit A of Resolution 2026-55 (March 3, 2026), including Founders Point East in District 5. The older live lookup copy has an unlabeled extra polygon and omits that annexation from labeled District 5. Preserve the adopted map and verify source conflicts with city GIS before public launch.",
+        "Parcel situs locations are used, not rooftop geocodes. Map disagreements, exterior-fringe parcels, parcels crossing district lines and ambiguous duplicate locations are withheld; new construction and individual unit coverage may be incomplete.",
+        "Request larger official portrait originals for Rosa Escutia-Braaton, Eric E. Alvarez, Chris Ricci and David Wright; the city publishes 143 × 214 pixel images for these members."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; prepared for the incoming 2027 council. Eric Alvarez, Nick Bavaro and Jeremiah Williams won new four-year terms in November 2026. Confirm the city’s effective start/end dates; years are shown without guessed months.",
+        "Confirm the 2027 vice mayor and annual committee assignments; district members use Councilmember pending reorganization.",
+        "The selected RP November 2025 annexation shapefile is from the delivery package reproduced in Exhibit A of Resolution 2026-55 (March 3, 2026), including Founders Point East in District 5. The older live lookup copy has an unlabeled extra polygon and omits that annexation from labeled District 5. Preserve the adopted map and verify source conflicts with city GIS before public launch.",
+        "Parcel situs locations are used, not rooftop geocodes. Map disagreements, exterior-fringe parcels, parcels crossing district lines and ambiguous duplicate locations are withheld; new construction and individual unit coverage may be incomplete.",
+        "Request larger official portrait originals for Rosa Escutia-Braaton, Eric E. Alvarez, Chris Ricci and David Wright; the city publishes 143 × 214 pixel images for these members."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

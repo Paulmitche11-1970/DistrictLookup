@@ -221,15 +221,15 @@
     "logoAlt": "City of Monterey Logo Homepage"
   },
   {
-    "name": "Modesto",
+    "name": "City of Modesto",
     "type": "cities",
     "website": "https://www.modestogov.com/",
     "state": "CA",
     "id": "modesto",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "",
-    "logoNote": "HTTPError"
+    "status": "in-progress",
+    "logo": "/branding/agencies/modesto.webp",
+    "logoSource": "https://www.modestogov.com/",
+    "logoNote": "Official agency logo"
   },
   {
     "name": "Martinez",

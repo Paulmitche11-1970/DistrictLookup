@@ -554,5 +554,9 @@
   "long-beach": {
     "ratio": 0.79957,
     "imageCount": 10
+  },
+  "modesto": {
+    "ratio": 0.66779,
+    "imageCount": 7
   }
 }

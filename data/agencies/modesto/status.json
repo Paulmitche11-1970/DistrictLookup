@@ -1,0 +1,30 @@
+{
+  "slug": "modesto",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 6,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 61297,
+  "pending": [
+    "Agency approval before public launch; prepared for the incoming 2027 council. Eric Alvarez, Nick Bavaro and Jeremiah Williams won new four-year terms in November 2026. Confirm the city’s effective start/end dates; years are shown without guessed months.",
+    "Confirm the 2027 vice mayor and annual committee assignments; district members use Councilmember pending reorganization.",
+    "The selected RP November 2025 annexation shapefile is from the delivery package reproduced in Exhibit A of Resolution 2026-55 (March 3, 2026), including Founders Point East in District 5. The older live lookup copy has an unlabeled extra polygon and omits that annexation from labeled District 5. Preserve the adopted map and verify source conflicts with city GIS before public launch.",
+    "Parcel situs locations are used, not rooftop geocodes. Map disagreements, exterior-fringe parcels, parcels crossing district lines and ambiguous duplicate locations are withheld; new construction and individual unit coverage may be incomplete.",
+    "Request larger official portrait originals for Rosa Escutia-Braaton, Eric E. Alvarez, Chris Ricci and David Wright; the city publishes 143 × 214 pixel images for these members."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
