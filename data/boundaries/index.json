@@ -10947,6 +10947,211 @@
         "currentMapSha256": "740c1233ba02b05b154dea5b5ca56908611367e524f4f51a261307c9a9fafd9c",
         "reason": "Official agency trustee map selected and compared with county election areas at address level; strict CDE exterior criterion not met. Full agency geometry retained; no CA Official badge."
       }
+    },
+    {
+      "id": "fresno-unified-school-district",
+      "name": "Fresno Unified School District",
+      "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "districtField": "CD_TRSTEDIST, filtered by NM_USCHLDIST = Fresno Unified",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 7,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Fresno County election GIS selected by school-district name and CD_TRSTEDIST. Compared with the signed January 12, 2022 adopted Angeles de la Vivienda map, NDC registrar shapefile and current agency trustee-area PDF. Seven valid polygons and tiny source overlap slivers retained unchanged; zero source address points lie in the overlaps. Address index includes only addresses assigned to the same area by both county and adopted maps. Full current county footprint and holes retained. CDE exterior criterion not met; no CA Official badge.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 7,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "mapSha256": "40830c780c0cadb6d9313f2a5f58fb0c2f142c52334197f478103ed79a6909b1",
+      "compressedBytes": 89151,
+      "bounds": [
+        -119.88082306651272,
+        36.69234902615792,
+        -119.68209594875098,
+        36.862307938401194
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual board officer titles and incoming official email addresses.",
+        "Karen Steed portrait still needed. Six named official-source portraits are included; a labeled generic avatar is used for Karen. Brief biographies are editable.",
+        "Current county election geometry is retained without edits. Signed January 12, 2022 adopted plan and agency current trustee PDF corroborate the seven-area arrangement. Small source overlaps total 11.03 square meters and contain no source address points. All 221,795 accepted addresses have the same district in both current county and adopted maps. Twenty-four source records with map disagreements are excluded. CDE exterior differences remain documented; no CA Official badge."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "4"
+          ],
+          "squareMeters": 0.026680784773962952
+        },
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 5.021546059706573
+        },
+        {
+          "districts": [
+            "4",
+            "6"
+          ],
+          "squareMeters": 0.046504000811023086
+        },
+        {
+          "districts": [
+            "4",
+            "5"
+          ],
+          "squareMeters": 0.024249907649887853
+        },
+        {
+          "districts": [
+            "6",
+            "7"
+          ],
+          "squareMeters": 0.00790433858971216
+        },
+        {
+          "districts": [
+            "2",
+            "4"
+          ],
+          "squareMeters": 5.845267788781162
+        },
+        {
+          "districts": [
+            "2",
+            "3"
+          ],
+          "squareMeters": 0.0278086096003203
+        },
+        {
+          "districts": [
+            "3",
+            "6"
+          ],
+          "squareMeters": 0.023885597725791328
+        },
+        {
+          "districts": [
+            "5",
+            "7"
+          ],
+          "squareMeters": 0.0085876459197591
+        }
+      ],
+      "parts": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2
+      },
+      "schoolExteriorReview": {
+        "id": "fresno-unified-school-district",
+        "stateName": "Fresno Unified",
+        "stateMetadata": {
+          "Year": "2025-26",
+          "FedID": "0614550",
+          "CDCode": "1062166",
+          "CDSCode": "10621660000000",
+          "CountyName": "Fresno",
+          "DistrictNa": "Fresno Unified",
+          "DistrictTy": "Unified",
+          "GradeLow": "PK",
+          "GradeHigh": "12",
+          "GradeLowCe": "KG",
+          "GradeHighC": "12",
+          "AssistStat": "Differentiated, Year 2",
+          "UpdateNote": "",
+          "EnrollTota": 70163,
+          "EnrollChar": 3339,
+          "EnrollNonC": 66824,
+          "AAcount": 5065,
+          "AApct": 7.2,
+          "AIcount": 523,
+          "AIpct": 0.7,
+          "AScount": 7541,
+          "ASpct": 10.7,
+          "FIcount": 237,
+          "FIpct": 0.3,
+          "HIcount": 48741,
+          "HIpct": 69.5,
+          "PIcount": 309,
+          "PIpct": 0.4,
+          "WHcount": 5350,
+          "WHpct": 7.6,
+          "MRcount": 2383,
+          "MRpct": 3.4,
+          "NRcount": 14,
+          "NRpct": 0.0,
+          "ELcount": 11669,
+          "ELpct": 16.6,
+          "FOScount": 592,
+          "FOSpct": 0.8,
+          "HOMcount": 650,
+          "HOMpct": 0.9,
+          "MIGcount": 1230,
+          "MIGpct": 1.8,
+          "SWDcount": 10740,
+          "SWDpct": 15.3,
+          "SEDcount": 61796,
+          "SEDpct": 88.1,
+          "DistrctAre": 76.0316042471,
+          "LocaleCode": "11",
+          "LocaleDesc": "11 - City, Large"
+        },
+        "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+        "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+        "overlapPercent": 99.43185749081951,
+        "maxBoundarySeparationMeters": 5006.690204905003,
+        "differenceBeyondToleranceSquareMeters": 905055.6032601852,
+        "verified": false,
+        "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+        "checkedAt": "2026-12-10",
+        "counties": [
+          {
+            "county": "Fresno County",
+            "areaM2": 198572039.74412632
+          },
+          {
+            "county": "Madera County",
+            "areaM2": 37614.462676627285
+          }
+        ],
+        "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+        "selectedMapCounties": [
+          {
+            "county": "Fresno County",
+            "areaM2": 197809165.81856894
+          },
+          {
+            "county": "Madera County",
+            "areaM2": 71032.37996057193
+          }
+        ],
+        "adoptionComparison": "Signed resolution 21-16, adopted January 12 2022 Angeles de la Vivienda plan in NDC registrar package. All accepted address results agree with the adopted shapefile. Current county geometry retained; CDE differences not clipped.",
+        "name": "Fresno Unified School District",
+        "status": "needs-review",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "currentMapSha256": "40830c780c0cadb6d9313f2a5f58fb0c2f142c52334197f478103ed79a6909b1",
+        "reason": "County election geometry independently compared with signed adopted trustee plan and current agency map. Strict CDE exterior criterion not met; full geometry retained. No CA Official badge."
+      }
     }
   ]
 }

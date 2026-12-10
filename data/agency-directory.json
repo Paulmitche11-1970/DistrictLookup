@@ -1854,5 +1854,16 @@
     "logo": "/branding/agencies/washington-unified-school-district-fresno.webp",
     "logoSource": "https://www.washingtonunified.org/wp-content/uploads/2020/05/42873-Washington-Unified_Refresh-logo_FINAL-no-background.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "fresno-unified-school-district",
+    "name": "Fresno Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fresnounified.org/",
+    "logo": "/branding/agencies/fresno-unified-school-district.webp",
+    "logoSource": "https://resources.finalsite.net/images/v1784927616/fresnouorg/vz6pzknjxftwi2vfzvog/FUSDDeepBlue_PrimaryLogoandSlogan_1.png",
+    "logoNote": "Official agency logo"
   }
 ]

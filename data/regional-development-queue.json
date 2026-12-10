@@ -7808,17 +7808,26 @@
       "name": "Fresno Unified School District",
       "category": "School districts",
       "districtCount": 7,
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
-      "currentAdoptionVerified": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "currentAdoptionVerified": true,
       "checkedAt": "2026-12-10",
       "sourceUrl": "https://www.fresnounified.org/departments/board-of-education/about-the-board/trustee-area-map",
       "warnings": [
-        "Final November 30 results confirm Miguel Arias Area 1, Riley Talford Area 3, Karen Steed Area 4; unopposed list confirms Susan Wittrup Area 7. Current agency map visually matches county areas. Two source overlaps about 5–6 square meters contain no checked address points. Exterior comparison found 419 unique source labels in differences, mostly southern Church/Drummond neighborhoods; raw address index still requires unit normalization. Signed-resolution link redirects to a homepage and was NOT verified."
+        "Agency approval before public launch; confirm annual board officer titles and incoming official email addresses.",
+        "Karen Steed portrait still needed. Six named official-source portraits are included; a labeled generic avatar is used for Karen. Brief biographies are editable.",
+        "Current county election geometry is retained without edits. Signed January 12, 2022 adopted plan and agency current trustee PDF corroborate the seven-area arrangement. Small source overlaps total 11.03 square meters and contain no source address points. All 221,795 accepted addresses have the same district in both current county and adopted maps. Twenty-four source records with map disagreements are excluded. CDE exterior differences remain documented; no CA Official badge."
       ],
       "nextSteps": [
-        "Resolve exterior/address discrepancies and normalize unit labels before building; official continuing portraits and Arias/Talford portrait sources located."
-      ]
+        "Agency approval before public launch; confirm annual board officer titles and incoming official email addresses.",
+        "Karen Steed portrait still needed. Six named official-source portraits are included; a labeled generic avatar is used for Karen. Brief biographies are editable.",
+        "Current county election geometry is retained without edits. Signed January 12, 2022 adopted plan and agency current trustee PDF corroborate the seven-area arrangement. Small source overlaps total 11.03 square meters and contain no source address points. All 221,795 accepted addresses have the same district in both current county and adopted maps. Twenty-four source records with map disagreements are excluded. CDE exterior differences remain documented; no CA Official badge."
+      ],
+      "sendingLink": "https://wheresmydistrict.com/preview/fresno-unified-school-district",
+      "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "fowler-unified-school-district",

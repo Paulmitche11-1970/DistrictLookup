@@ -706,5 +706,9 @@
   "washington-unified-school-district-fresno": {
     "ratio": 0.66738,
     "imageCount": 7
+  },
+  "fresno-unified-school-district": {
+    "ratio": 0.66667,
+    "imageCount": 6
   }
 }

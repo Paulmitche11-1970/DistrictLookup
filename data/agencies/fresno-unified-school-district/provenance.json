@@ -1,0 +1,3959 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.fresnounified.org/departments/board-of-education/about-the-board/board-members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster. Final November 30 county results confirm Miguel Arias (1), Riley Talford (3) and Karen Steed (4). Final county off-ballot list confirms Susan K. Wittrup (7) unopposed. Jonasson Rosas (2), Levine (5) and Cazares (6) continue from the 2024 election. Annual board officer assignments and incoming official email addresses are not projected.",
+  "profileSources": [
+    {
+      "name": "Miguel Arias",
+      "url": "https://www.fresno.gov/citycouncil/district-3/biography/"
+    },
+    {
+      "name": "Elizabeth Jonasson Rosas",
+      "url": "https://www.fresnounified.org/departments/board-of-education/about-the-board/board-members/elizabeth-jonasson-rosas"
+    },
+    {
+      "name": "Riley Talford",
+      "url": "https://fcera.community.diligentoneplatform.com/portal/members.aspx?id=20"
+    },
+    {
+      "name": "Karen Steed",
+      "url": "https://steed4fusd.com/about"
+    },
+    {
+      "name": "Andy Levine",
+      "url": "https://www.fresnounified.org/departments/board-of-education/about-the-board/board-members/andy-levine"
+    },
+    {
+      "name": "Claudia Cazares",
+      "url": "https://www.fresnounified.org/departments/board-of-education/about-the-board/board-members/claudia-cazares"
+    },
+    {
+      "name": "Susan Wittrup",
+      "url": "https://www.fresnounified.org/departments/board-of-education/about-the-board/board-members"
+    }
+  ],
+  "contactSource": "https://www.fresnounified.org/departments/communications/staff-directory",
+  "supplementalRosterSources": [
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+    "https://www2.fresnocountyca.gov/2850/post/2024Nov/CandidateList.pdf",
+    "https://www.fresnounified.org/departments/board-of-education/about-the-board/board-members"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+  "agencyComparisonSource": "https://www.ndcresearch.com/wp-content/uploads/2022/02/Fresno-USD-Registrar-Files.zip",
+  "boundaryPage": "https://www.fresnounified.org/departments/board-of-education/about-the-board/trustee-area-map",
+  "boundaryReview": "Current Fresno County election GIS selected by school-district name and CD_TRSTEDIST. Compared with the signed January 12, 2022 adopted Angeles de la Vivienda map, NDC registrar shapefile and current agency trustee-area PDF. Seven valid polygons and tiny source overlap slivers retained unchanged; zero source address points lie in the overlaps. Address index includes only addresses assigned to the same area by both county and adopted maps. Full current county footprint and holes retained. CDE exterior criterion not met; no CA Official badge.",
+  "topology": {
+    "valid": true,
+    "districtCount": 7,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "4"
+        ],
+        "squareMeters": 0.026680784773962952
+      },
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 5.021546059706573
+      },
+      {
+        "districts": [
+          "4",
+          "6"
+        ],
+        "squareMeters": 0.046504000811023086
+      },
+      {
+        "districts": [
+          "4",
+          "5"
+        ],
+        "squareMeters": 0.024249907649887853
+      },
+      {
+        "districts": [
+          "6",
+          "7"
+        ],
+        "squareMeters": 0.00790433858971216
+      },
+      {
+        "districts": [
+          "2",
+          "4"
+        ],
+        "squareMeters": 5.845267788781162
+      },
+      {
+        "districts": [
+          "2",
+          "3"
+        ],
+        "squareMeters": 0.0278086096003203
+      },
+      {
+        "districts": [
+          "3",
+          "6"
+        ],
+        "squareMeters": 0.023885597725791328
+      },
+      {
+        "districts": [
+          "5",
+          "7"
+        ],
+        "squareMeters": 0.0085876459197591
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "sourceAddressPointsChecked": 498689,
+    "overlapReview": "All source polygons retained unchanged. Zero actual address points in tiny source overlap slivers."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 221795,
+    "sourceRecords": 498689,
+    "sources": [
+      "https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/Addresses_GIS_Hub/FeatureServer/7",
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0"
+    ],
+    "exclusions": {
+      "outside": 179361,
+      "countyAdoptedDisagreement": 24,
+      "invalidAddress": 2001,
+      "deduplicated": 95440,
+      "conflictingLocationDuplicate": 60,
+      "conflictingDistrictDuplicate": 8
+    },
+    "byDistrict": {
+      "1": 34903,
+      "5": 29750,
+      "3": 29779,
+      "6": 33074,
+      "2": 27522,
+      "7": 39326,
+      "4": 27441
+    },
+    "sha256": "37bb39615d196460280f2353701267dfd9901308ea43acdf306dfa270af62b78",
+    "samples": [
+      {
+        "label": "1 E Dorothy Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.7947415,
+        "lat": 36.7043898,
+        "district": "1",
+        "id": "b4f87cc9776d737cba96"
+      },
+      {
+        "label": "100 M St",
+        "city": "Fresno",
+        "zip": "93721",
+        "lon": -119.7771189,
+        "lat": 36.7271325,
+        "district": "2",
+        "id": "86721e3af970d93677c7"
+      },
+      {
+        "label": "10 S Rogers Ln Apt 101",
+        "city": "Fresno",
+        "zip": "93727",
+        "lon": -119.7015121,
+        "lat": 36.7429397,
+        "district": "3",
+        "id": "90ce6fd93ebffe7fc4ab"
+      },
+      {
+        "label": "1000 N 1St St",
+        "city": "Fresno",
+        "zip": "93702",
+        "lon": -119.772255,
+        "lat": 36.7561471,
+        "district": "4",
+        "id": "f3de1ac1a201ffa5c0e2"
+      },
+      {
+        "label": "10 E Bellaire Way",
+        "city": "Fresno",
+        "zip": "93704",
+        "lon": -119.8128279,
+        "lat": 36.7914893,
+        "district": "5",
+        "id": "9d6825aa2fe8393e7cb2"
+      },
+      {
+        "label": "100 E Barstow Ave L/S",
+        "city": "Fresno",
+        "zip": "93710",
+        "lon": -119.788784,
+        "lat": 36.8158649,
+        "district": "6",
+        "id": "9984b3d7348750d2e104"
+      },
+      {
+        "label": "100 W Bullard Ave",
+        "city": "Fresno",
+        "zip": "93704",
+        "lon": -119.7928962,
+        "lat": 36.823148,
+        "district": "7",
+        "id": "6387efbd35167df0c21b"
+      }
+    ]
+  },
+  "addressDisagreements": [
+    {
+      "label": "1100 W Ashlan Ave L/S",
+      "city": "Fresno",
+      "zip": "93705",
+      "lon": -119.8242893,
+      "lat": 36.7937154,
+      "source": "Fresno city address point",
+      "district": "5",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "7"
+      ]
+    },
+    {
+      "label": "1255 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93704",
+      "lon": -119.7955976,
+      "lat": 36.7650031,
+      "source": "Fresno city address point",
+      "district": "5",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2322 S LEE AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.80434685044112,
+      "lat": 36.717220569947415,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2368 S Elm Ave",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7916625,
+      "lat": 36.7151976,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 101+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79725039774466,
+      "lat": 36.713812174209686,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2330 E KAVILAND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.78338923371415,
+      "lat": 36.70833851975408,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1243 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79556766557941,
+      "lat": 36.70615129826808,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1233 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79576557051182,
+      "lat": 36.70616333400267,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1223 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79595089471664,
+      "lat": 36.70617381766759,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1215 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79616649123764,
+      "lat": 36.70618861314191,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1207 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79636547595948,
+      "lat": 36.70616321429892,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1151 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79658209897438,
+      "lat": 36.70617019407983,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1141 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79677433640602,
+      "lat": 36.706177036267306,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1131 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79697009774664,
+      "lat": 36.70617490737963,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1121 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79717942339818,
+      "lat": 36.706167241496864,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1111 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79737017685625,
+      "lat": 36.70617778490286,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2451 S MINNEWAWA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7066925992633,
+      "lat": 36.71294281806752,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2655 S EAST AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7724374466851,
+      "lat": 36.7044492902725,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 101",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7972839135498,
+      "lat": 36.71372279355937,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 102",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79731528926666,
+      "lat": 36.7138814751667,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 103",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79719328640093,
+      "lat": 36.713888071836124,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 104",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79721405640744,
+      "lat": 36.713737714046275,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 105",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79702424285674,
+      "lat": 36.7138047392004,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 106",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79700753672155,
+      "lat": 36.71389242043232,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 107",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7968622732111,
+      "lat": 36.71390639807218,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 108",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7968793296847,
+      "lat": 36.71381956706565,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 109",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.796668537776,
+      "lat": 36.7139049794771,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 110",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79657150146211,
+      "lat": 36.71389551053197,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 111",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79654800547841,
+      "lat": 36.71374933267118,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 112",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79666360534428,
+      "lat": 36.713731216908165,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 113",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7966707445968,
+      "lat": 36.713581828927886,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 114",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79656836100028,
+      "lat": 36.713576008643216,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 115",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79659428925699,
+      "lat": 36.71341208936103,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 116",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79668520803776,
+      "lat": 36.71340291166483,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 202",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7972967971603,
+      "lat": 36.71387256594631,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 203",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79718097260904,
+      "lat": 36.71386900433183,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 204",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79719649181654,
+      "lat": 36.713731688790034,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 206",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79698821400078,
+      "lat": 36.713890019840434,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 207",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79682928654738,
+      "lat": 36.71388457755101,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 208",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79680436129324,
+      "lat": 36.713817539067996,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 209",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79664925973161,
+      "lat": 36.71390691424989,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 210",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79655221597216,
+      "lat": 36.71389672256896,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 211",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79653734729243,
+      "lat": 36.7137602426865,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 212",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79665263449363,
+      "lat": 36.71371177899585,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 213",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79665463342498,
+      "lat": 36.71358627224628,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 214",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79655209349747,
+      "lat": 36.71356527752762,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 215",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79657887964065,
+      "lat": 36.71341476341662,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 216",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7966553639064,
+      "lat": 36.71339925470959,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 301",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7972663862174,
+      "lat": 36.713720381913916,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 302",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79728066472634,
+      "lat": 36.713874841181266,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 303",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79715914235327,
+      "lat": 36.71384096670032,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 304",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79717221443039,
+      "lat": 36.713727515316805,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 305",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79699239814408,
+      "lat": 36.71380737171757,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 306",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79697363164057,
+      "lat": 36.713883583501335,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 308",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79677096470178,
+      "lat": 36.71382328115097,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 309",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79663716265365,
+      "lat": 36.713912779000424,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 310",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7965391612646,
+      "lat": 36.713889819963946,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 311",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79651990132119,
+      "lat": 36.71376007710295,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 312",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79663361383766,
+      "lat": 36.713726522738,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 313",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79663451824217,
+      "lat": 36.713584628498666,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 314",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79653813344916,
+      "lat": 36.71356034740677,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 315",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79655014079634,
+      "lat": 36.71341495532891,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 316",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79662932975396,
+      "lat": 36.713403712926954,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5433 E AIRWAYS BLVD L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70862837175073,
+      "lat": 36.77945795652286,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1789 W Clinton Ave L/S",
+      "city": "Fresno",
+      "zip": "93705",
+      "lon": -119.832034,
+      "lat": 36.7719636,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "4 E HERNDON AVE",
+      "city": "FRESNO",
+      "zip": "93720",
+      "lon": -119.78991076547199,
+      "lat": 36.83731749093716,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2476 S Chestnut Ave L/S",
+      "city": "Fresno",
+      "zip": "93725",
+      "lon": -119.7365158,
+      "lat": 36.711037,
+      "source": "Fresno city address point",
+      "district": "3",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "2764 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.8428603,
+      "lat": 36.8082731,
+      "source": "Fresno city address point",
+      "district": "7",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 201",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79731482922793,
+      "lat": 36.71371788981775,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 113+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79661763948008,
+      "lat": 36.71349142730042,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 117+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79665227312445,
+      "lat": 36.71301942099234,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 105+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79691379687915,
+      "lat": 36.71384927858427,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 205",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79700956016544,
+      "lat": 36.713807680619155,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 307",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79680244326597,
+      "lat": 36.71388874200813,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 109+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79663732846824,
+      "lat": 36.71379426256217,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 121+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79658862574578,
+      "lat": 36.712733937346535,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 125+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79666068337174,
+      "lat": 36.712418576215896,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 129+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7974056482821,
+      "lat": 36.71257736810519,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 133+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7973723959919,
+      "lat": 36.71283801471709,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE BLDG 137+",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79736192743255,
+      "lat": 36.713079061809516,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE S/A",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701915340692,
+      "lat": 36.713232490827494,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1420 E JENSEN AVE L/S",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79354275965675,
+      "lat": 36.70687319366324,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1475 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93704",
+      "lon": -119.793491,
+      "lat": 36.7650395,
+      "source": "Fresno city address point",
+      "district": "5",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "1550 E Jensen Ave L/S",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.7920773,
+      "lat": 36.7068718,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "1575 E Mckinley Ave L/S",
+      "city": "Fresno",
+      "zip": "93728",
+      "lon": -119.7923958,
+      "lat": 36.7650366,
+      "source": "Fresno city address point",
+      "district": "5",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "1817 E JENSEN AVE L/S",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7894063753899,
+      "lat": 36.706856543455814,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1914 E JENSEN AVE L/S",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.78823501453857,
+      "lat": 36.706866705434074,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2259 E HERNDON AVE L/S",
+      "city": "FRESNO",
+      "zip": "93720",
+      "lon": -119.74939734067503,
+      "lat": 36.83744389800691,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2771 E HERNDON AVE L/S",
+      "city": "FRESNO",
+      "zip": "93720",
+      "lon": -119.73941761275744,
+      "lat": 36.83760086692779,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 125",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79673949219436,
+      "lat": 36.71246244433343,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 126",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7965391655559,
+      "lat": 36.71245443577344,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 127",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79652949711799,
+      "lat": 36.71236103949897,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 128",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79676159961073,
+      "lat": 36.71235481661365,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 121",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79666765927993,
+      "lat": 36.71265303245628,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 122",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79666901736378,
+      "lat": 36.712784842398044,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 123",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79654123822306,
+      "lat": 36.71278569573243,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 124",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79654770080217,
+      "lat": 36.71263775779161,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 129",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79738540370958,
+      "lat": 36.712634248998995,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 130",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79739572449861,
+      "lat": 36.71247342494474,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 131",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79749639512664,
+      "lat": 36.712470662929974,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 132",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7974701013576,
+      "lat": 36.71263159468351,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 133",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79726565139623,
+      "lat": 36.712789985398516,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 134",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79747879224007,
+      "lat": 36.712779975708976,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 135",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79749313761855,
+      "lat": 36.71287859919625,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 136",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79725056631548,
+      "lat": 36.712878074912844,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 137",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79745999305622,
+      "lat": 36.713024754542616,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 138",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79728945305568,
+      "lat": 36.71303018609887,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 139",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79747709199943,
+      "lat": 36.71313194363917,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 140",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79724511470299,
+      "lat": 36.71312491027242,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 117",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7967647046452,
+      "lat": 36.71306588351906,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 118",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79654869893429,
+      "lat": 36.71305659543535,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 119",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79654765990962,
+      "lat": 36.71295573721092,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE APT 120",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79676639780689,
+      "lat": 36.712971445285454,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1119 N Clovis Ave L/S",
+      "city": "Fresno",
+      "zip": "93727",
+      "lon": -119.7003824,
+      "lat": 36.7559732,
+      "source": "Fresno city address point",
+      "district": "3",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "1112 E Clinton Ave M/C",
+      "city": "Fresno",
+      "zip": "93704",
+      "lon": -119.7969242,
+      "lat": 36.7721362,
+      "source": "Fresno city address point",
+      "district": "4",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "2363 S MINNEWAWA AVE L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7092644209728,
+      "lat": 36.71632520262739,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2441 S MINNEWAWA AVE S/A",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70860441097796,
+      "lat": 36.71283344807803,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5449 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7067566329972,
+      "lat": 36.713814757919074,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5455 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70655130335254,
+      "lat": 36.71380809417457,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5461 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70634661312891,
+      "lat": 36.7138018228197,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5467 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70614500587482,
+      "lat": 36.71379520662814,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5473 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70594007802838,
+      "lat": 36.71380421767605,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5479 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7057315386234,
+      "lat": 36.71380140613365,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5485 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70553140151561,
+      "lat": 36.71380832348055,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5491 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70533025853993,
+      "lat": 36.71382204150665,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5458 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70639332095489,
+      "lat": 36.713412953031245,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5452 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7065991926414,
+      "lat": 36.71340922927167,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5446 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70680515100308,
+      "lat": 36.71341131559863,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5440 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.707127191866,
+      "lat": 36.71334750515895,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5423 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7077112917352,
+      "lat": 36.71312624027832,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5429 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70750944162272,
+      "lat": 36.71311847250047,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5435 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70730566458086,
+      "lat": 36.713126183151715,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5441 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70710192327924,
+      "lat": 36.713121404373695,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5447 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70688860156196,
+      "lat": 36.713121043843685,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5453 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70668842959367,
+      "lat": 36.71312639435621,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5459 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70648449420618,
+      "lat": 36.71311163935867,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2454 S BETTE AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70839882051423,
+      "lat": 36.712933423918784,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2450 S BETTE AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70830645917073,
+      "lat": 36.71305386212102,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5417 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70825146132542,
+      "lat": 36.713232808902234,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5421 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70812423579326,
+      "lat": 36.71336374388568,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5425 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70795106916187,
+      "lat": 36.713494193480344,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5429 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7077852516227,
+      "lat": 36.71360984201534,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5433 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70757774501133,
+      "lat": 36.71366443239031,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5437 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70737348884518,
+      "lat": 36.713697500428786,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5441 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70718797504762,
+      "lat": 36.713787349933106,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5445 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70696855854965,
+      "lat": 36.71382344417084,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5411 E BURNS AVE L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7084454253004,
+      "lat": 36.7128391796045,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1940 N CLOVIS AVE P/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.69618100482026,
+      "lat": 36.76811693708502,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2192 S FRUIT AVE L/S",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.8179874539134,
+      "lat": 36.71967041312767,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2294 S Delno Ave M/C",
+      "city": "Fresno",
+      "zip": "93706",
+      "lon": -119.8199819,
+      "lat": 36.7190943,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "2448 N Marks Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.8443307,
+      "lat": 36.7728219,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "2498 N Marks Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.8443581,
+      "lat": 36.7737274,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "2546 N Marks Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.8443718,
+      "lat": 36.7746045,
+      "source": "Fresno city address point",
+      "district": "1",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": []
+    },
+    {
+      "label": "237 S CLOVIS AVE L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70005977170092,
+      "lat": 36.74157518859499,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "176 N CLOVIS AVE L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.700057438396,
+      "lat": 36.74455981348029,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2204 N Chestnut Ave L/S",
+      "city": "Fresno",
+      "zip": "93703",
+      "lon": -119.7363435,
+      "lat": 36.7709675,
+      "source": "Fresno city address point",
+      "district": "3",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "2325 S ELM AVE L/S",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79072636498351,
+      "lat": 36.716836351136365,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2371 S ELM AVE L/S",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79075281976003,
+      "lat": 36.715368230687154,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2604 N CLOVIS AVE L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70023887648787,
+      "lat": 36.773968672544974,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2350 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.834079,
+      "lat": 36.8082624,
+      "source": "Fresno city address point",
+      "district": "7",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "4834 4842 W JACQUELYN AVE UTDCK",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.8807279293394,
+      "lat": 36.8154870086201,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "3349 N WEBER AVE",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.8492233761699,
+      "lat": 36.78558566080839,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "3369 N WEBER AVE",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.84953070471934,
+      "lat": 36.78558347452952,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "3640 N Chestnut Ave L/S",
+      "city": "Fresno",
+      "zip": "93726",
+      "lon": -119.7362916,
+      "lat": 36.7837514,
+      "source": "Fresno city address point",
+      "district": "3",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "4"
+      ]
+    },
+    {
+      "label": "1565 N CLOVIS AVE L/S",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70026830903856,
+      "lat": 36.764234370606985,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1311 S Chestnut Ave",
+      "city": "Fresno",
+      "zip": "93702",
+      "lon": -119.736413,
+      "lat": 36.7297786,
+      "source": "Fresno city address point",
+      "district": "3",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "2"
+      ]
+    },
+    {
+      "label": "4314 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.8694168,
+      "lat": 36.808253,
+      "source": "Fresno city address point",
+      "district": "7",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "3496 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.8556304,
+      "lat": 36.8082664,
+      "source": "Fresno city address point",
+      "district": "7",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "3727 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93711",
+      "lon": -119.8600569,
+      "lat": 36.8082748,
+      "source": "Fresno city address point",
+      "district": "7",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "6246 N Blackstone Ave L/S",
+      "city": "Fresno",
+      "zip": "93710",
+      "lon": -119.7903371,
+      "lat": 36.8273012,
+      "source": "Fresno city address point",
+      "district": "6",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "7"
+      ]
+    },
+    {
+      "label": "4236 W Shaw Ave L/S",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.8672723,
+      "lat": 36.8082564,
+      "source": "Fresno city address point",
+      "district": "7",
+      "reason": "Adopted NDC map and current county election map disagree",
+      "adoptedDistricts": [
+        "5"
+      ]
+    },
+    {
+      "label": "3475 N WEBER AVE",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.85490590105417,
+      "lat": 36.788662743566555,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.7971531815333,
+      "lat": 36.713446827468374,
+      "source": "Fresno city address point",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 158",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 161",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 138",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 121",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 230",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 101",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 164",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1233 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79575113,
+      "lat": 36.70618221,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 227",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 141",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 270",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 204",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 144",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 135",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 264",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 207",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 110",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 113",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 173",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 176",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 236",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 239",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 130",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 133",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5440 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7072036,
+      "lat": 36.71336324,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5435 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70728858,
+      "lat": 36.71312948,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 115",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5467 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70611999,
+      "lat": 36.71381299,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 196",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 259",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 193",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 153",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 216",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 226",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "3475 N WEBER AVE",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.85346378,
+      "lat": 36.78785888,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 163",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 166",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5421 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70814544,
+      "lat": 36.71339509,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 120",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 186",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 249",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 123",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 183",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 140",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 269",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 118",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 143",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 206",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 214",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1151 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79655944,
+      "lat": 36.70619037,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5433 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70757609,
+      "lat": 36.7136876,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 103",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5445 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70695976,
+      "lat": 36.71381945,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 137",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 229",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 203",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 200",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 263",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 266",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 223",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5459 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70646659,
+      "lat": 36.71312233,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 160",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 220",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2454 S BETTE AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70841927,
+      "lat": 36.71290901,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 157",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 180",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 243",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 114",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5491 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70529287,
+      "lat": 36.7138107,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 117",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 246",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 131",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 134",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 194",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 197",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 257",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 260",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 217",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 154",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 151",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1121 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79716479,
+      "lat": 36.70618774,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 237",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 111",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 177",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 240",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5446 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70678602,
+      "lat": 36.71339979,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 174",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1243 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79553377,
+      "lat": 36.7061814,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2450 S BETTE AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70834572,
+      "lat": 36.71306838,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5425 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70798135,
+      "lat": 36.71352784,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 125",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 128",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 188",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 191",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 254",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5452 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70658078,
+      "lat": 36.7133991,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 211",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 231",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5441 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70717587,
+      "lat": 36.71379498,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 171",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 221",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 105",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 234",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 168",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 148",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 119",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 122",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 185",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 248",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 251",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "2655 S EAST AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.77242223,
+      "lat": 36.70444204,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 268",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 271",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 205",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 208",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 102",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 225",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5415 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70827334,
+      "lat": 36.71323692,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 165",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5429 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70778629,
+      "lat": 36.71362977,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 162",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 228",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 145",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1223 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79595331,
+      "lat": 36.7061882,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 142",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 116",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 179",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 182",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 242",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 245",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 136",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 139",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 199",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 202",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 265",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 159",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 222",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5423 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70773904,
+      "lat": 36.7131217,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5441 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70708308,
+      "lat": 36.71312769,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 262",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 108",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5473 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70591449,
+      "lat": 36.71381166,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 219",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5455 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70653101,
+      "lat": 36.71381563,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 241",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 244",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 272",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 232",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 235",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 169",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1215 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79615575,
+      "lat": 36.7061918,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1141 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79676122,
+      "lat": 36.70618949,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 106",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 146",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 212",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 209",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 149",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 192",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 126",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 189",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 255",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 129",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 252",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 152",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 155",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 215",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 218",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 238",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "3349 N WEBER AVE",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.84913138,
+      "lat": 36.78521361,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 109",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 172",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 175",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1111 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79737098,
+      "lat": 36.70618675,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5479 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70570898,
+      "lat": 36.71381034,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 112",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5461 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7063255,
+      "lat": 36.71381431,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 132",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 198",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 261",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 195",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 104",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 258",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5429 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70749408,
+      "lat": 36.71313126,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 167",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1207 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79635766,
+      "lat": 36.70619124,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1131 E DRUMMOND AVE",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.796963,
+      "lat": 36.70618862,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 107",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 170",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 233",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5458 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70637528,
+      "lat": 36.71339731,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 124",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 127",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 178",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 181",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 147",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 210",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 150",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 273",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 213",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 256",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5437 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70737089,
+      "lat": 36.71373726,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 190",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 253",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5449 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70673655,
+      "lat": 36.71381689,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5485 E EUGENIA AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.7055102,
+      "lat": 36.71380898,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5453 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70667209,
+      "lat": 36.71312412,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "3369 N WEBER AVE",
+      "city": "FRESNO",
+      "zip": "93722",
+      "lon": -119.84913138,
+      "lat": 36.78521361,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 156",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 267",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 201",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "5447 E BURNS AVE",
+      "city": "FRESNO",
+      "zip": "93727",
+      "lon": -119.70687759,
+      "lat": 36.7131259,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 224",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 247",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 250",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 187",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    },
+    {
+      "label": "1160 E CHURCH AVE 184",
+      "city": "FRESNO",
+      "zip": "93706",
+      "lon": -119.79701463,
+      "lat": 36.71314085,
+      "source": "Fresno county parcel situs",
+      "reason": "CDE exterior only; outside current county election map"
+    }
+  ],
+  "boundaryComparison": {
+    "id": "fresno-unified-school-district",
+    "stateName": "Fresno Unified",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0614550",
+      "CDCode": "1062166",
+      "CDSCode": "10621660000000",
+      "CountyName": "Fresno",
+      "DistrictNa": "Fresno Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 70163,
+      "EnrollChar": 3339,
+      "EnrollNonC": 66824,
+      "AAcount": 5065,
+      "AApct": 7.2,
+      "AIcount": 523,
+      "AIpct": 0.7,
+      "AScount": 7541,
+      "ASpct": 10.7,
+      "FIcount": 237,
+      "FIpct": 0.3,
+      "HIcount": 48741,
+      "HIpct": 69.5,
+      "PIcount": 309,
+      "PIpct": 0.4,
+      "WHcount": 5350,
+      "WHpct": 7.6,
+      "MRcount": 2383,
+      "MRpct": 3.4,
+      "NRcount": 14,
+      "NRpct": 0.0,
+      "ELcount": 11669,
+      "ELpct": 16.6,
+      "FOScount": 592,
+      "FOSpct": 0.8,
+      "HOMcount": 650,
+      "HOMpct": 0.9,
+      "MIGcount": 1230,
+      "MIGpct": 1.8,
+      "SWDcount": 10740,
+      "SWDpct": 15.3,
+      "SEDcount": 61796,
+      "SEDpct": 88.1,
+      "DistrctAre": 76.0316042471,
+      "LocaleCode": "11",
+      "LocaleDesc": "11 - City, Large"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 99.43185749081951,
+    "maxBoundarySeparationMeters": 5006.690204905003,
+    "differenceBeyondToleranceSquareMeters": 905055.6032601852,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Fresno County",
+        "areaM2": 198572039.74412632
+      },
+      {
+        "county": "Madera County",
+        "areaM2": 37614.462676627285
+      }
+    ],
+    "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+    "selectedMapCounties": [
+      {
+        "county": "Fresno County",
+        "areaM2": 197809165.81856894
+      },
+      {
+        "county": "Madera County",
+        "areaM2": 71032.37996057193
+      }
+    ],
+    "adoptionComparison": "Signed resolution 21-16, adopted January 12 2022 Angeles de la Vivienda plan in NDC registrar package. All accepted address results agree with the adopted shapefile. Current county geometry retained; CDE differences not clipped."
+  },
+  "assets": [
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/fresno-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/v1784927616/fresnouorg/vz6pzknjxftwi2vfzvog/FUSDDeepBlue_PrimaryLogoandSlogan_1.png",
+      "sourceSize": [
+        1778,
+        1172
+      ]
+    },
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "miguel-arias",
+      "path": "/portraits/fresno-unified-school-district/miguel-arias.webp",
+      "source": "https://www.fresno.gov/wp-content/uploads/2023/03/Miguel-Arias-896x1024.jpg",
+      "sourceSize": [
+        896,
+        1024
+      ]
+    },
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "elizabeth-jonasson-rosas",
+      "path": "/portraits/fresno-unified-school-district/elizabeth-jonasson-rosas.webp",
+      "source": "https://resources.finalsite.net/images/v1749079526/fresnouorg/rlw8j6gvwvklpianetge/Elizabeth-Jonasson-Rosas_2022-200x300.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "riley-talford",
+      "path": "/portraits/fresno-unified-school-district/riley-talford.webp",
+      "source": "https://fcera.community.diligentoneplatform.com/FileStorage/content/UserImages/user-25.jpg",
+      "sourceSize": [
+        172,
+        215
+      ]
+    },
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "andy-levine",
+      "path": "/portraits/fresno-unified-school-district/andy-levine.webp",
+      "source": "https://resources.finalsite.net/images/v1749079646/fresnouorg/urdbptifjka6i1wvqiei/Trustee-Andrew-Levine-200px-1.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "claudia-cazares",
+      "path": "/portraits/fresno-unified-school-district/claudia-cazares.webp",
+      "source": "https://resources.finalsite.net/images/v1749079772/fresnouorg/dkd90skehizvtd2nnqfp/Claudia-Cazares_2022-1-200x300.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "fresno-unified-school-district",
+      "id": "susan-wittrup",
+      "path": "/portraits/fresno-unified-school-district/susan-wittrup.webp",
+      "source": "https://resources.finalsite.net/images/v1749079910/fresnouorg/ql56im3gdlnsap0nzscs/Board-Trustee-Susan-Wittrup_2022-200x300.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual board officer titles and incoming official email addresses.",
+    "Karen Steed portrait still needed. Six named official-source portraits are included; a labeled generic avatar is used for Karen. Brief biographies are editable.",
+    "Current county election geometry is retained without edits. Signed January 12, 2022 adopted plan and agency current trustee PDF corroborate the seven-area arrangement. Small source overlaps total 11.03 square meters and contain no source address points. All 221,795 accepted addresses have the same district in both current county and adopted maps. Twenty-four source records with map disagreements are excluded. CDE exterior differences remain documented; no CA Official badge."
+  ],
+  "portraitCredit": "Four continuing-trustee portraits and agency logo from Fresno Unified; Miguel Arias portrait from the City of Fresno; Riley Talford portrait from the Fresno County Employees Retirement Association. Karen Steed uses the labeled generic photo placeholder pending an approved headshot."
+}

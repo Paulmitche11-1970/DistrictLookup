@@ -4000,5 +4000,28 @@
     "previewDirectory": "/design-previews/washington-unified-school-district-fresno",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "fresno-unified-school-district",
+    "name": "Fresno Unified School District",
+    "shortName": "Fresno Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/fresno-unified-school-district",
+    "bounds": [
+      -119.89082306651272,
+      36.68234902615792,
+      -119.67209594875098,
+      36.87230793840119
+    ],
+    "logo": "/branding/agencies/fresno-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1 E Dorothy Ave",
+    "addressNote": "Search addresses within Fresno Unified boundaries.",
+    "previewDirectory": "/design-previews/fresno-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]
