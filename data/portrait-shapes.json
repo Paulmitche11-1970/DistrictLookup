@@ -542,5 +542,9 @@
   "fresno": {
     "ratio": 1,
     "imageCount": 8
+  },
+  "central-unified-school-district": {
+    "ratio": 1.35593,
+    "imageCount": 3
   }
 }

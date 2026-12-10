@@ -109,7 +109,7 @@
       "mapAvailable": true,
       "source": "Central Unified School District/Base Data/CUSD_TrusteeArea_ApprovedBlocks.shp",
       "shapefile": "CUSD_TrusteeArea_ApprovedBlocks.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP approved trustee-area shapefile corroborated against all seven georeferenced vector district fills in the agency-published Board Approved Trustee Area Map Feb 2022 (Public 104.1 Central Together, 2/5/2022). Maximum RP-to-PDF edge differences are 2.38–3.02 m at printed-map precision. County election layer differs up to 508 m and is used only as an address cross-check, not as the adopted map. Existing RP geometry and CA Official exterior-verification hash are preserved. Two conflicting address assignments withheld.",
       "districts": [
         "1",
         "2",
@@ -122,9 +122,15 @@
       "districtField": "DistrictNu",
       "sourceRecords": 988,
       "excludedRecords": 0,
-      "warnings": [],
-      "localRosterCount": 8,
-      "currentAdoptionVerified": false,
+      "warnings": [
+        "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+        "Confirm board officer titles following the December 15 organizational meeting; incoming members currently use the neutral title Trustee.",
+        "Obtain official portraits for John Nale, Aimee T. Diener, Carmen Flores and Diljot Singh Rai; labeled grayscale avatars are displayed in the meantime.",
+        "Obtain district-issued contact details for incoming trustees; do not substitute campaign contacts.",
+        "Local address coverage uses public parcel situs locations, not rooftop geocoding. Ambiguous, cross-boundary and conflicting addresses are withheld; district browsing remains available."
+      ],
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -120.0338289999084,
@@ -133,12 +139,12 @@
         36.858548999636696
       ],
       "parts": {
-        "6": 1,
         "1": 1,
         "2": 1,
         "3": 1,
-        "5": 1,
         "4": 1,
+        "5": 1,
+        "6": 1,
         "7": 1
       },
       "overlaps": [],
@@ -164,7 +170,8 @@
         "currentMapSha256": "dfb708f5d4fa66c575e4a0c134d5a557c901281ea8b6a2b3f968760f50497680",
         "stateBoundaryUpdateNote": "",
         "reason": "Full exterior aligns within five meters and at least 99.9% area overlap."
-      }
+      },
+      "previousSource": "Central Unified School District/Base Data/CUSD_TrusteeArea_ApprovedBlocks.shp"
     },
     {
       "id": "clay-joint-elementary-school-district",

@@ -5847,6 +5847,46 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "central-unified-school-district",
+      "name": "Central Unified School District",
+      "category": "School districts",
+      "sourceFile": "Central Unified School District/Base Data/CUSD_TrusteeArea_ApprovedBlocks.shp",
+      "sourceUrl": "Central Unified School District/Base Data/CUSD_TrusteeArea_ApprovedBlocks.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sourceCrs": "EPSG:4269",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/central-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Central Unified School District/Base Data/CUSD_TrusteeArea_ApprovedBlocks.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+        "Confirm board officer titles following the December 15 organizational meeting; incoming members currently use the neutral title Trustee.",
+        "Obtain official portraits for John Nale, Aimee T. Diener, Carmen Flores and Diljot Singh Rai; labeled grayscale avatars are displayed in the meantime.",
+        "Obtain district-issued contact details for incoming trustees; do not substitute campaign contacts.",
+        "Local address coverage uses public parcel situs locations, not rooftop geocoding. Ambiguous, cross-boundary and conflicting addresses are withheld; district browsing remains available."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+        "Confirm board officer titles following the December 15 organizational meeting; incoming members currently use the neutral title Trustee.",
+        "Obtain official portraits for John Nale, Aimee T. Diener, Carmen Flores and Diljot Singh Rai; labeled grayscale avatars are displayed in the meantime.",
+        "Obtain district-issued contact details for incoming trustees; do not substitute campaign contacts.",
+        "Local address coverage uses public parcel situs locations, not rooftop geocoding. Ambiguous, cross-boundary and conflicting addresses are withheld; district browsing remains available."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

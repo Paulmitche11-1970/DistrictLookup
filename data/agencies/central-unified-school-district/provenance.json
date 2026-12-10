@@ -1,0 +1,319 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.centralunified.org/about-us/board-of-trustees",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming 2026 winners: John Nale (1), Aimee T. Diener (2, sole qualified candidate on official uncontested list), Harman Singh (3, short term through 2028), Carmen Flores (4), and Diljot Singh Rai (7). Continuing: Jaspreet Sidhu (5), Karla Kirk (6). No outgoing officers carried over. Target January 1, 2027.",
+  "profileSources": [
+    {
+      "name": "John Nale",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+    },
+    {
+      "name": "Aimee T. Diener",
+      "url": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf"
+    },
+    {
+      "name": "Harman Singh",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+    },
+    {
+      "name": "Carmen Flores",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+    },
+    {
+      "name": "Jaspreet Sidhu",
+      "url": "https://www.centralunified.org/about-us/board-of-trustees"
+    },
+    {
+      "name": "Karla Kirk",
+      "url": "https://www.centralunified.org/about-us/board-of-trustees"
+    },
+    {
+      "name": "Diljot Singh Rai",
+      "url": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION"
+    }
+  ],
+  "contactSource": "https://www.centralunified.org/about-us/contact-us",
+  "supplementalRosterSources": [
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+    "https://www.centralunified.org/about-us/board-of-trustees"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/Elections/Election-Results/2026/RESULTS-FOR-NOVEMBER-3-2026-CONSOLIDATED-STATEWIDE-GENERAL-ELECTION",
+  "selectedBoundarySource": "Central Unified School District/Base Data/CUSD_TrusteeArea_ApprovedBlocks.shp",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/v1750939411/centralunifiedorg/efcnynlpszga8dbgsudw/b2b3bfab-e160-41b6-b276-7d1fc25c6e0c.pdf",
+  "boundaryPage": "https://www.centralunified.org/about-us/board-of-trustees/board-of-trustees-area-maps-descriptions",
+  "boundaryReview": "RP approved trustee-area shapefile corroborated against all seven georeferenced vector district fills in the agency-published Board Approved Trustee Area Map Feb 2022 (Public 104.1 Central Together, 2/5/2022). Maximum RP-to-PDF edge differences are 2.38–3.02 m at printed-map precision. County election layer differs up to 508 m and is used only as an address cross-check, not as the adopted map. Existing RP geometry and CA Official exterior-verification hash are preserved. Two conflicting address assignments withheld.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "precisionSliversNormalized": []
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "sourceCount": 64417,
+    "acceptedCount": 28256,
+    "byDistrict": {
+      "1": 3743,
+      "6": 3250,
+      "4": 5731,
+      "7": 3386,
+      "5": 3941,
+      "2": 4429,
+      "3": 3776
+    },
+    "byCity": {
+      "Fresno": 27877,
+      "Biola": 358,
+      "Kerman": 21
+    },
+    "exclusions": {
+      "outsideSelectedMap": 31306,
+      "missingStreetOrCoordinate": 4279,
+      "notActive": 404,
+      "parcelCrossesDistrictEdge": 80,
+      "unconfirmedPostalLocality": 56,
+      "mapDisagreement": 2,
+      "deduplicated": 15,
+      "distantOrCrossDistrictDuplicate": 19
+    },
+    "samples": [
+      {
+        "id": "fresno-parcel-8976",
+        "label": "10015 W Mckinley Ave",
+        "city": "Fresno",
+        "zip": "93723",
+        "lon": -119.97224666,
+        "lat": 36.76225319,
+        "district": "1"
+      },
+      {
+        "id": "fresno-parcel-368938",
+        "label": "4610 W Birch Ave",
+        "city": "Fresno",
+        "zip": "93722",
+        "lon": -119.87488312,
+        "lat": 36.8410886,
+        "district": "2"
+      },
+      {
+        "id": "fresno-parcel-370374",
+        "label": "5302 W Herndon Ave",
+        "city": "Fresno",
+        "zip": "93722",
+        "lon": -119.88768559,
+        "lat": 36.83778618,
+        "district": "3"
+      },
+      {
+        "id": "fresno-parcel-271179",
+        "label": "1415 N Marty Ave",
+        "city": "Fresno",
+        "zip": "93722",
+        "lon": -119.85799487,
+        "lat": 36.75770836,
+        "district": "4"
+      },
+      {
+        "id": "fresno-parcel-389325",
+        "label": "3461 N Gilroy Ave",
+        "city": "Fresno",
+        "zip": "93722",
+        "lon": -119.87878933,
+        "lat": 36.78735453,
+        "district": "5"
+      },
+      {
+        "id": "fresno-parcel-102406",
+        "label": "1015 S Blythe Ave",
+        "city": "Fresno",
+        "zip": "93706",
+        "lon": -119.87385054,
+        "lat": 36.72001333,
+        "district": "6"
+      },
+      {
+        "id": "fresno-parcel-256029",
+        "label": "2401 N Marty Ave",
+        "city": "Fresno",
+        "zip": "93722",
+        "lon": -119.85735954,
+        "lat": 36.77206662,
+        "district": "7"
+      }
+    ],
+    "sha256": "1e1a2efbcd7b9f520c31415bb30fcc7d0414032fcffaab8e2758b634f0745ade",
+    "method": "Active public parcel situs addresses, no owner or mailing fields. Retained parcel points agree with the RP adopted map, agency GeoPDF and county election layer; conflicts, cross-district parcels and distant duplicates withheld. Parcel locations are not rooftop geocoding. Coverage is partial where situs records are missing or ambiguous."
+  },
+  "addressDisagreements": [
+    {
+      "id": "fresno-parcel-368574",
+      "label": "7171 N Mccaffrey Ave",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.889362,
+      "lat": 36.83934825,
+      "district": "3",
+      "comparisonDistricts": {
+        "county": "3",
+        "pdf": "2"
+      }
+    },
+    {
+      "id": "fresno-parcel-382643",
+      "label": "5526 N Barcus Ave",
+      "city": "Fresno",
+      "zip": "93722",
+      "lon": -119.88498902,
+      "lat": 36.81726101,
+      "district": "2",
+      "comparisonDistricts": {
+        "county": "3",
+        "pdf": "2"
+      }
+    }
+  ],
+  "boundaryComparison": {
+    "controlResidualFeet": 0.3384523871354759,
+    "districts": {
+      "1": {
+        "rp-map": {
+          "iou": 0.9994809263692994,
+          "maxEdgeM": 2.793850508940174,
+          "deltaM2": 51951.43467748119
+        },
+        "county-map": {
+          "iou": 0.983385110198532,
+          "maxEdgeM": 505.41945036587,
+          "deltaM2": 1673912.4653913358
+        }
+      },
+      "2": {
+        "rp-map": {
+          "iou": 0.9973345070196699,
+          "maxEdgeM": 3.013949527632799,
+          "deltaM2": 17318.32466651042
+        },
+        "county-map": {
+          "iou": 0.965805523716929,
+          "maxEdgeM": 133.42562909226464,
+          "deltaM2": 226915.26989732517
+        }
+      },
+      "3": {
+        "rp-map": {
+          "iou": 0.9983824298053072,
+          "maxEdgeM": 3.013949527632799,
+          "deltaM2": 14299.967410515388
+        },
+        "county-map": {
+          "iou": 0.9511239536877444,
+          "maxEdgeM": 505.4194515050869,
+          "deltaM2": 436146.02287344733
+        }
+      },
+      "4": {
+        "rp-map": {
+          "iou": 0.996856855684471,
+          "maxEdgeM": 2.7188929759183296,
+          "deltaM2": 20774.408114527105
+        },
+        "county-map": {
+          "iou": 0.9422639686119012,
+          "maxEdgeM": 211.26424195271392,
+          "deltaM2": 403123.93917599035
+        }
+      },
+      "5": {
+        "rp-map": {
+          "iou": 0.9976758358083574,
+          "maxEdgeM": 2.632324632044271,
+          "deltaM2": 11266.70262760259
+        },
+        "county-map": {
+          "iou": 0.9908325136703505,
+          "maxEdgeM": 35.26920108319989,
+          "deltaM2": 44726.0905751041
+        }
+      },
+      "6": {
+        "rp-map": {
+          "iou": 0.9993643335822526,
+          "maxEdgeM": 2.7188929759183296,
+          "deltaM2": 55832.59554396483
+        },
+        "county-map": {
+          "iou": 0.9956651461193177,
+          "maxEdgeM": 76.23813293370443,
+          "deltaM2": 381813.7081133775
+        }
+      },
+      "7": {
+        "rp-map": {
+          "iou": 0.9980753113427393,
+          "maxEdgeM": 2.3793055476482636,
+          "deltaM2": 18405.96740747706
+        },
+        "county-map": {
+          "iou": 0.9942861470574524,
+          "maxEdgeM": 16.581682800783618,
+          "deltaM2": 54775.862871430174
+        }
+      }
+    }
+  },
+  "assets": [
+    {
+      "agency": "central-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/central-unified-school-district.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto/v1745932838/centralunifiedorg/lfac7erxzyzzjv0drwfa/CentralUnifiedSchoolDistrictPrimaryLogoImage.png",
+      "source": "https://www.centralunified.org/about-us/board-of-trustees",
+      "sourceSize": [
+        300,
+        300
+      ]
+    },
+    {
+      "agency": "central-unified-school-district",
+      "id": "harman-singh",
+      "path": "/portraits/central-unified-school-district/harman-singh-20261209.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1785953532/centralunifiedorg/b65fs8lfljigznryyfwa/697A98591.jpg",
+      "source": "https://www.centralunified.org/about-us/board-of-trustees",
+      "sourceSize": [
+        800,
+        590
+      ]
+    },
+    {
+      "agency": "central-unified-school-district",
+      "id": "jaspreet-sidhu",
+      "path": "/portraits/central-unified-school-district/jaspreet-sidhu-20261209.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1760474466/centralunifiedorg/pd6uvbguevhb2aqm0dyt/Boardmembers-2.jpg",
+      "source": "https://www.centralunified.org/about-us/board-of-trustees",
+      "sourceSize": [
+        800,
+        668
+      ]
+    },
+    {
+      "agency": "central-unified-school-district",
+      "id": "karla-kirk",
+      "path": "/portraits/central-unified-school-district/karla-kirk-20261209.webp",
+      "url": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1760474242/centralunifiedorg/qv295x6ovxlulsjrrsva/Boardmembers-4.jpg",
+      "source": "https://www.centralunified.org/about-us/board-of-trustees",
+      "sourceSize": [
+        800,
+        562
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; incoming roster prepared for outreach after mid-December 2026 / January 2027.",
+    "Confirm board officer titles following the December 15 organizational meeting; incoming members currently use the neutral title Trustee.",
+    "Obtain official portraits for John Nale, Aimee T. Diener, Carmen Flores and Diljot Singh Rai; labeled grayscale avatars are displayed in the meantime.",
+    "Obtain district-issued contact details for incoming trustees; do not substitute campaign contacts.",
+    "Local address coverage uses public parcel situs locations, not rooftop geocoding. Ambiguous, cross-boundary and conflicting addresses are withheld; district browsing remains available."
+  ],
+  "portraitCredit": "Official Central Unified School District portraits and logo. Four incoming trustees use labeled grayscale placeholders pending official photographs."
+}

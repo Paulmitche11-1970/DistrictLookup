@@ -1468,5 +1468,16 @@
     "logo": "/branding/agencies/fresno-20261209.svg",
     "logoSource": "https://www.fresno.gov/",
     "logoNote": "Official city wordmark and seal"
+  },
+  {
+    "id": "central-unified-school-district",
+    "name": "Central Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.centralunified.org/",
+    "logo": "/branding/agencies/central-unified-school-district.webp",
+    "logoSource": "https://www.centralunified.org/about-us/board-of-trustees",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -3057,5 +3057,28 @@
     "previewDirectory": "/design-previews/fresno",
     "districtCount": 7,
     "officialCount": 8
+  },
+  {
+    "id": "central-unified-school-district",
+    "name": "Central Unified School District",
+    "shortName": "Central Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/central-unified-school-district",
+    "bounds": [
+      -120.0438289999084,
+      36.65248499988291,
+      -119.82551499981734,
+      36.868548999636694
+    ],
+    "logo": "/branding/agencies/central-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "10015 W Mckinley Ave",
+    "addressNote": "Search addresses within Central Unified boundaries.",
+    "previewDirectory": "/design-previews/central-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]
