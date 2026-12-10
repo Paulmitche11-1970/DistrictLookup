@@ -1,0 +1,246 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://cityofexeter.ca.gov/city-council/",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming roster verified with December 8 staff report accepting certified November 30 election results: Frankie Alves 386, Brittney Shull 333, District C. The report confirms August 18 appointments of Alexander Workman in A and Vicki Riddle in D in lieu of election. Main city council directory now lists Alex Workman and shows Jeff Wilson as Mayor and Vicki Riddle as Mayor Pro Tem; the detailed older biography page still lists outgoing Jacob Johnson, so it was not used for current membership. County incumbent list embedded in the May 12 packet verifies B and E terms through December 2028.",
+  "profileSources": [
+    {
+      "name": "Alexander Workman",
+      "url": "https://cityofexeter.ca.gov/wp-content/uploads/2026/12/december-8-2026-regular-meeting-of-the-exeter-city-council-agenda-packet.pdf"
+    },
+    {
+      "name": "Jeff Wilson",
+      "url": "https://cityofexeter.ca.gov/city-council/city-councilmembers/"
+    },
+    {
+      "name": "Frankie Alves",
+      "url": "https://cityofexeter.ca.gov/wp-content/uploads/2026/12/december-8-2026-regular-meeting-of-the-exeter-city-council-agenda-packet.pdf"
+    },
+    {
+      "name": "Vicki Riddle",
+      "url": "https://cityofexeter.ca.gov/city-council/city-councilmembers/"
+    },
+    {
+      "name": "Bobby Lentz",
+      "url": "https://cityofexeter.ca.gov/city-council/city-councilmembers/"
+    }
+  ],
+  "contactSource": "https://cityofexeter.ca.gov/departments/administration/city-clerk/",
+  "supplementalRosterSources": [
+    "https://cityofexeter.ca.gov/city-council/city-councilmembers/",
+    "https://cityofexeter.ca.gov/wp-content/uploads/2026/05/may-12-2026-regular-meeting-of-the-exeter-city-council-agenda-packet-1.pdf#page=73"
+  ],
+  "electionSource": "https://cityofexeter.ca.gov/wp-content/uploads/2026/12/december-8-2026-regular-meeting-of-the-exeter-city-council-agenda-packet.pdf",
+  "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/40a79cc598cc496899e55fc7215751e1/data?f=json",
+  "agencyComparisonSource": "https://cityofexeter.ca.gov/wp-content/uploads/2025/06/exeter-district-map-1.pdf",
+  "boundaryPage": "https://draw.cityofexeter.ca.gov/draft-maps/",
+  "boundaryReview": "Five valid A-E districts from the city-linked NDC 106 layer. City redistricting page explicitly marks 106 Final and Adopted 2022. Current city PDF names Adopted 106 and matches labels and internal boundaries. Original layer coordinates are quantized to whole Web Mercator meters and have thin shared-edge overlap strips totaling approximately 3,351 square meters; none of the 171,064 county address points is inside an overlap. All geometry retained unchanged, including the detached District B portion.",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "districts": [
+          "A",
+          "B"
+        ],
+        "squareMeters": 1105.142315318467,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 1.1428296554019077
+      },
+      {
+        "districts": [
+          "A",
+          "C"
+        ],
+        "squareMeters": 358.88336403253675,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 0.34752082157644604
+      },
+      {
+        "districts": [
+          "A",
+          "D"
+        ],
+        "squareMeters": 766.9769244752683,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 2.3025920717683177
+      },
+      {
+        "districts": [
+          "B",
+          "E"
+        ],
+        "squareMeters": 53.021974158613524,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 0.07807663962236643
+      },
+      {
+        "districts": [
+          "C",
+          "D"
+        ],
+        "squareMeters": 583.4605658409321,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 0.38004306304263824
+      },
+      {
+        "districts": [
+          "C",
+          "E"
+        ],
+        "squareMeters": 244.58411480047343,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 1.892274464152004
+      },
+      {
+        "districts": [
+          "D",
+          "E"
+        ],
+        "squareMeters": 239.07027893741352,
+        "addressCount": 0,
+        "areaPerimeterWidthEstimateM": 0.13916845402165237
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0,
+    "sourceGeometryChanged": false
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 3873,
+    "sourceRecords": 171064,
+    "sources": [
+      "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Site_Structure_Address_Points/FeatureServer/0"
+    ],
+    "sourceNote": "Tulare County public address points, exact containment against adopted NDC 106. No district inferred from candidate residence. Unique address labels only. No source addresses fall inside the narrow GIS overlap strips.",
+    "exclusions": {
+      "outside": 167162,
+      "deduplicated": 27,
+      "conflictingDuplicate": 2
+    },
+    "byDistrict": {
+      "E": 736,
+      "B": 688,
+      "D": 845,
+      "C": 808,
+      "A": 796
+    },
+    "sha256": "e54dc495e53565c4ab7fe6916e2bc3851f3bc06b3c5b984244de10770df55829",
+    "samples": [
+      {
+        "label": "104 N Orange Ave",
+        "city": "Exeter",
+        "zip": "93221",
+        "lon": -119.148096,
+        "lat": 36.295005,
+        "district": "A",
+        "id": "ed9b85d63feec60b79e8"
+      },
+      {
+        "label": "100 Albert Ave",
+        "city": "Exeter",
+        "zip": "93221",
+        "lon": -119.150569,
+        "lat": 36.2938615,
+        "district": "B",
+        "id": "f87cd6047487ec530b7b"
+      },
+      {
+        "label": "101 Atwood Ave",
+        "city": "Exeter",
+        "zip": "93221",
+        "lon": -119.1443239,
+        "lat": 36.3051519,
+        "district": "C",
+        "id": "1144a023c045543927b0"
+      },
+      {
+        "label": "100 E Pine St",
+        "city": "Exeter",
+        "zip": "93221",
+        "lon": -119.141747,
+        "lat": 36.295768,
+        "district": "D",
+        "id": "15b8d0c10d03933fbbb2"
+      },
+      {
+        "label": "100 3Rd St",
+        "city": "Exeter",
+        "zip": "93221",
+        "lon": -119.1296449,
+        "lat": 36.2962418,
+        "district": "E",
+        "id": "ee02c528d0edacc6e978"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "readyForLookup": true,
+    "sourceRecords": 5,
+    "districtField": "DISTRICT",
+    "sourceCrs": "EPSG:3857",
+    "source": "City-linked NDC web map layer NDC 106",
+    "pdf": "https://cityofexeter.ca.gov/wp-content/uploads/2025/06/exeter-district-map-1.pdf",
+    "comparison": "Visually compared all A-E labels and street-boundary arrangement with current city PDF, explicitly labeled Adopted 106. Original ArcGIS embedded geometries retained; detached District B territory preserved. No arbitrary geometry repairs."
+  },
+  "assets": [
+    {
+      "agency": "exeter",
+      "id": "logo",
+      "path": "/branding/agencies/exeter.webp",
+      "source": "https://cityofexeter.ca.gov/wp-content/uploads/2019/01/Logo-Motto-150.png",
+      "sourceSize": [
+        168,
+        150
+      ]
+    },
+    {
+      "agency": "exeter",
+      "id": "jeff-wilson",
+      "path": "/portraits/exeter/jeff-wilson.webp",
+      "source": "https://cityofexeter.ca.gov/wp-content/uploads/2025/05/jeff-wilson.webp",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "exeter",
+      "id": "frankie-alves",
+      "path": "/portraits/exeter/frankie-alves.webp",
+      "source": "https://cityofexeter.ca.gov/wp-content/uploads/2019/01/F_Alves_Headshot.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "exeter",
+      "id": "vicki-riddle",
+      "path": "/portraits/exeter/vicki-riddle.webp",
+      "source": "https://cityofexeter.ca.gov/wp-content/uploads/2023/08/vicki-riddle-200x300-1.jpg",
+      "sourceSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "exeter",
+      "id": "bobby-lentz",
+      "path": "/portraits/exeter/bobby-lentz.webp",
+      "source": "https://cityofexeter.ca.gov/wp-content/uploads/2025/05/bobby-lentz.webp",
+      "sourceSize": [
+        200,
+        300
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Obtain Alexander Workman portrait, biography and official council email; labeled Photo needed avatar and City Clerk contact supplied.",
+    "City detailed biography page still lists outgoing Jacob Johnson and old officer titles. This preview uses the updated main council page and December 8 election report; agency should approve copy before public launch.",
+    "Adopted NDC map has thin sub-street-width overlap strips from its whole-meter coordinates; no source county address points fall in them. Geometry is retained unchanged and all accepted addresses resolve to exactly one district."
+  ],
+  "portraitCredit": "City logo and four continuing councilmember portraits from the official city council page. Alexander Workman has a labeled Photo needed avatar pending a city-approved image."
+}

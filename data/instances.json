@@ -4115,5 +4115,28 @@
     "previewDirectory": "/design-previews/nevada-irrigation-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "exeter",
+    "name": "City of Exeter",
+    "shortName": "Exeter",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/exeter",
+    "bounds": [
+      -119.17748725194109,
+      36.25842952057435,
+      -119.11788951421708,
+      36.317103231578116
+    ],
+    "logo": "/branding/agencies/exeter.webp",
+    "addressMode": "local",
+    "sampleAddress": "104 N Orange Ave",
+    "addressNote": "Search addresses within Exeter boundaries.",
+    "previewDirectory": "/design-previews/exeter",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

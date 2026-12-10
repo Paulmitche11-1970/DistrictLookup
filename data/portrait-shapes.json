@@ -726,5 +726,9 @@
   "nevada-irrigation-district": {
     "ratio": 0.80761,
     "imageCount": 5
+  },
+  "exeter": {
+    "ratio": 0.66667,
+    "imageCount": 4
   }
 }

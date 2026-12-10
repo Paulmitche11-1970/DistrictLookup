@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 180,
+      "Preview verified — incoming roster": 181,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -5189,6 +5189,21 @@
       "url": "https://wheresmydistrict.com/preview/dinuba-unified-school-district",
       "selectedSource": "https://www.ndcresearch.com/wp-content/uploads/2022/02/Dinuba-USD-Registrar-Files.zip",
       "issues": "Confirm annual board officer titles and agency approval before public launch. Approved headshots and official email addresses needed for incoming Jarrod Mills and Felipe Martinez; generic labeled avatars are included. Biographies can be supplied in the editor. Full adopted Green Map and 9,066 searchable addresses retained across Tulare and Fresno counties, including 24 Fresno County addresses. Eleven county address points fall inside the agency-adopted map but outside the CDE exterior; retained and flagged for district review. No CA Official badge. Five conflicting duplicate address records excluded.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "exeter",
+      "name": "City of Exeter",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "exeter",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/exeter",
+      "selectedSource": "https://www.arcgis.com/sharing/rest/content/items/40a79cc598cc496899e55fc7215751e1/data?f=json",
+      "issues": "Obtain Alexander Workman portrait, biography and official council email; labeled Photo needed avatar and City Clerk contact supplied. City detailed biography page still lists outgoing Jacob Johnson and old officer titles. This preview uses the updated main council page and December 8 election report; agency should approve copy before public launch. Adopted NDC map has thin sub-street-width overlap strips from its whole-meter coordinates; no source county address points fall in them. Geometry is retained unchanged and all accepted addresses resolve to exactly one district.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

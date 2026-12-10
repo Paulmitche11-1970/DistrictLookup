@@ -1,0 +1,30 @@
+{
+  "slug": "exeter",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Alexander Workman"
+  ],
+  "addressCount": 3873,
+  "pending": [
+    "Obtain Alexander Workman portrait, biography and official council email; labeled Photo needed avatar and City Clerk contact supplied.",
+    "City detailed biography page still lists outgoing Jacob Johnson and old officer titles. This preview uses the updated main council page and December 8 election report; agency should approve copy before public launch.",
+    "Adopted NDC map has thin sub-street-width overlap strips from its whole-meter coordinates; no source county address points fall in them. Geometry is retained unchanged and all accepted addresses resolve to exactly one district."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -8061,6 +8061,40 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "exeter",
+      "name": "City of Exeter",
+      "category": "Cities",
+      "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/40a79cc598cc496899e55fc7215751e1/data?f=json",
+      "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/40a79cc598cc496899e55fc7215751e1/data?f=json",
+      "districts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/exeter",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/40a79cc598cc496899e55fc7215751e1/data?f=json",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Obtain Alexander Workman portrait, biography and official council email; labeled Photo needed avatar and City Clerk contact supplied.",
+        "City detailed biography page still lists outgoing Jacob Johnson and old officer titles. This preview uses the updated main council page and December 8 election report; agency should approve copy before public launch.",
+        "Adopted NDC map has thin sub-street-width overlap strips from its whole-meter coordinates; no source county address points fall in them. Geometry is retained unchanged and all accepted addresses resolve to exactly one district."
+      ],
+      "nextSteps": [
+        "Obtain Alexander Workman portrait, biography and official council email; labeled Photo needed avatar and City Clerk contact supplied.",
+        "City detailed biography page still lists outgoing Jacob Johnson and old officer titles. This preview uses the updated main council page and December 8 election report; agency should approve copy before public launch.",
+        "Adopted NDC map has thin sub-street-width overlap strips from its whole-meter coordinates; no source county address points fall in them. Geometry is retained unchanged and all accepted addresses resolve to exactly one district."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }
