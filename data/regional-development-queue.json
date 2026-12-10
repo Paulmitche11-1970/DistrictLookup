@@ -6950,6 +6950,71 @@
         "https://www.google.com/maps/d/viewer?mid=12HzwsE7kqq7elg2LgfJTpqzHsFwFTwXR",
         "https://smcacre.gov/elections/november-3-2026-election-results"
       ]
+    },
+    {
+      "id": "camarillo",
+      "name": "City of Camarillo",
+      "category": "Cities",
+      "sourceFile": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+      "sourceUrl": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/camarillo",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; confirm leadership labels and approve profile photos and text.",
+        "Twenty-three conflicting duplicate address records are withheld. County points outside city boundaries are excluded; search coverage is not a claim of every deliverable address."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm leadership labels and approve profile photos and text.",
+        "Twenty-three conflicting duplicate address records are withheld. County points outside city boundaries are excluded; search coverage is not a claim of every deliverable address."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "moorpark",
+      "name": "City of Moorpark",
+      "category": "Cities",
+      "sourceFile": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+      "sourceUrl": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/moorpark",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives.",
+        "Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor.",
+        "Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives.",
+        "Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor.",
+        "Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

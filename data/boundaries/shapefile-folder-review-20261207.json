@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 154,
+      "Preview verified — incoming roster": 156,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -4650,6 +4650,36 @@
       "url": "https://wheresmydistrict.com/preview/ventura",
       "selectedSource": "https://map.cityofventura.net/arcgis/rest/services/WMAS/searchpublicWMAS/MapServer/0",
       "issues": "Agency approval before public launch; review the December 2026 leadership designations and optional biography additions. City-maintained district polygons include 2026 city-limit corrections. County polygons differ along edges; conflicting address assignments are withheld for GIS review. The two new councilmember profiles have verified election introductions; the city can add longer biographies in the editor.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "camarillo",
+      "name": "City of Camarillo",
+      "category": "Cities",
+      "districtCount": 5,
+      "source": "Current city-linked council district GIS and official adoption release",
+      "instanceId": "camarillo",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/camarillo",
+      "selectedSource": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+      "issues": "Agency approval before public launch; confirm leadership labels and approve profile photos and text. Twenty-three conflicting duplicate address records are withheld. County points outside city boundaries are excluded; search coverage is not a claim of every deliverable address.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "moorpark",
+      "name": "City of Moorpark",
+      "category": "Cities",
+      "districtCount": 4,
+      "source": "Current city-linked council district GIS and official adoption release",
+      "instanceId": "moorpark",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/moorpark",
+      "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+      "issues": "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives. Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor. Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],

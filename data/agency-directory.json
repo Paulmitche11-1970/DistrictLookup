@@ -1623,5 +1623,27 @@
     "logo": "/branding/agencies/ventura.webp",
     "logoSource": "https://www.cityofventura.ca.gov/ImageRepository/Document?documentID=34693",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "camarillo",
+    "name": "City of Camarillo",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.cityofcamarillo.org/",
+    "logo": "/branding/agencies/camarillo.webp",
+    "logoSource": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/f486e16ea2a84dada7eec6dfe8a725d2/data",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "moorpark",
+    "name": "City of Moorpark",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.moorparkca.gov/",
+    "logo": "/branding/agencies/moorpark.webp",
+    "logoSource": "https://moorpark.granicus.com/MetaViewer.php?clip_id=3092&meta_id=242185&view_id=167#page=3",
+    "logoNote": "Official agency logo"
   }
 ]

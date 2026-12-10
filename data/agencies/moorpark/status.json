@@ -1,0 +1,28 @@
+{
+  "slug": "moorpark",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 10506,
+  "pending": [
+    "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives.",
+    "Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor.",
+    "Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

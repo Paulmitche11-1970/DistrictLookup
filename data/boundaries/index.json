@@ -9476,6 +9476,95 @@
       },
       "sourceRecords": 7,
       "excludedRecords": 0
+    },
+    {
+      "id": "camarillo",
+      "name": "City of Camarillo",
+      "source": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Five native, valid, non-overlapping city council polygons; city and county GIS align and were compared with the agency-linked adopted Public 118 Adjusted plan. Adoption April 13, 2022 is identified by the city election page.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "4e5e6d9f07e27ebee027dbf705cf019bce479345d4c54d2c560521819e216bf3",
+      "compressedBytes": 27219,
+      "bounds": [
+        -119.109477345015,
+        34.1913708269892,
+        -118.957846318141,
+        34.2526058297969
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm leadership labels and approve profile photos and text.",
+        "Twenty-three conflicting duplicate address records are withheld. County points outside city boundaries are excluded; search coverage is not a claim of every deliverable address."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "moorpark",
+      "name": "City of Moorpark",
+      "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+      "districtField": "district",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 4,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Four native, valid, non-overlapping county council polygons, compared district-by-district against NDC Yellow, the plan selected February 2, 2022 according to the city. Exclude outdated 2019 Current Districts layers in the planning viewer. Preserve county full-city exterior; accepted address assignments also match the adopted plan.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "mapSha256": "52ded6361dfea52a5f41b81785da0a5483bb769708d61687600e9e1864b45d92",
+      "compressedBytes": 18256,
+      "bounds": [
+        -118.9205353192666,
+        34.260751840919156,
+        -118.81981330289082,
+        34.30791484770699
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives.",
+        "Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor.",
+        "Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both."
+      ],
+      "overlaps": [],
+      "parts": {
+        "3": 1,
+        "1": 1,
+        "4": 1,
+        "2": 1
+      }
     }
   ]
 }

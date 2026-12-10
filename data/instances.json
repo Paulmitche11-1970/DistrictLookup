@@ -3517,5 +3517,51 @@
     "previewDirectory": "/design-previews/ventura",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "camarillo",
+    "name": "City of Camarillo",
+    "shortName": "Camarillo",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/camarillo",
+    "bounds": [
+      -119.119477345015,
+      34.1813708269892,
+      -118.94784631814099,
+      34.2626058297969
+    ],
+    "logo": "/branding/agencies/camarillo.webp",
+    "addressMode": "local",
+    "sampleAddress": "10 Calle Escalon",
+    "addressNote": "Search addresses within Camarillo boundaries.",
+    "previewDirectory": "/design-previews/camarillo",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "moorpark",
+    "name": "City of Moorpark",
+    "shortName": "Moorpark",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/moorpark",
+    "bounds": [
+      -118.93053531926661,
+      34.25075184091916,
+      -118.80981330289082,
+      34.31791484770699
+    ],
+    "logo": "/branding/agencies/moorpark.webp",
+    "addressMode": "local",
+    "sampleAddress": "1055 Marine View Ln",
+    "addressNote": "Search addresses within Moorpark boundaries.",
+    "previewDirectory": "/design-previews/moorpark",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

@@ -622,5 +622,13 @@
   "ventura": {
     "ratio": 0.78682,
     "imageCount": 7
+  },
+  "camarillo": {
+    "ratio": 0.8,
+    "imageCount": 5
+  },
+  "moorpark": {
+    "ratio": 0.6773,
+    "imageCount": 5
   }
 }

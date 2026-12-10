@@ -1,0 +1,285 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.cityofcamarillo.org/departments/city_council/index.php",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 council: certified November 2026 winners David Tennessen (1), Susan Santangelo (2), Martha “Martita” Martinez-Bravo (5) serve four-year terms through December 2030. Kevin Kildee (3) and Tony Trembley (4) continue through December 2028. Updated city council headings list Martinez-Bravo as Mayor and Santangelo as Vice-Mayor; old body text and navigation labels are stale.",
+  "profileSources": [
+    {
+      "name": "David Tennessen",
+      "url": "https://www.cityofcamarillo.org/departments/city_council/councilmember_david_tennessen.php"
+    },
+    {
+      "name": "Susan Santangelo",
+      "url": "https://www.cityofcamarillo.org/departments/city_council/councilmember_susan_santangelo.php"
+    },
+    {
+      "name": "Kevin Kildee",
+      "url": "https://www.cityofcamarillo.org/departments/city_council/councilmember_kevin_kildee.php"
+    },
+    {
+      "name": "Tony Trembley",
+      "url": "https://www.cityofcamarillo.org/departments/city_council/councilmember_tony_trembley.php"
+    },
+    {
+      "name": "Dr. Martita Martinez-Bravo",
+      "url": "https://www.cityofcamarillo.org/departments/city_council/councilmember_martita_martinez-bravo.php"
+    }
+  ],
+  "contactSource": "https://www.cityofcamarillo.org/departments/city_clerk/index.php",
+  "supplementalRosterSources": [
+    "https://www.cityofcamarillo.org/departments/city_council/index.php",
+    "https://camarillo.primegov.com/Portal/Meeting?meetingTemplateId=7948",
+    "https://camarillo.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=e379f321-3ff2-4320-9bef-d6b12e6008a0"
+  ],
+  "electionSource": "https://camarillo.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=e379f321-3ff2-4320-9bef-d6b12e6008a0",
+  "selectedBoundarySource": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/22a30c65cc9a48588a83ee42e2bc88f7/data?f=json",
+  "boundaryPage": "https://www.cityofcamarillo.org/departments/city_clerk/elections.php",
+  "boundaryReview": "Five native, valid, non-overlapping city council polygons; city and county GIS align and were compared with the agency-linked adopted Public 118 Adjusted plan. Adoption April 13, 2022 is identified by the city election page.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 32282,
+      "method": "County public address points queried over full city extent, accepted only when one current council district and the same adopted district contain the address. No owner or voter data."
+    },
+    "acceptedCount": 29256,
+    "byDistrict": {
+      "5": 6792,
+      "2": 5994,
+      "4": 6199,
+      "1": 5015,
+      "3": 5256
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguous": 2751,
+      "invalidLabel": 27,
+      "deduplicated": 225,
+      "conflictingDuplicate": 23
+    },
+    "sha256": "2084ac8d58a75958b4f698065503756c1f43c4eeefabc4b83fef6965e2d88b43",
+    "samples": [
+      {
+        "label": "10 Calle Escalon",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0712434,
+        "lat": 34.2301909,
+        "district": "1",
+        "id": "d278a45dc89048292fa7"
+      },
+      {
+        "label": "1 Fhm",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0412086,
+        "lat": 34.2133055,
+        "district": "2",
+        "id": "085a11bbdd91a69d39e2"
+      },
+      {
+        "label": "1004 Bollin Ave",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0364477,
+        "lat": 34.2269667,
+        "district": "3",
+        "id": "e13257b5200814f0a4af"
+      },
+      {
+        "label": "10 Abrazo Dr",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.998323,
+        "lat": 34.2181423,
+        "district": "4",
+        "id": "a128f8c4d8432a1ebed8"
+      },
+      {
+        "label": "1 Calle Fronte Unit 211",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -119.0128483,
+        "lat": 34.2242014,
+        "district": "5",
+        "id": "dab578f38c68c22b76ff"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedSource": "https://services3.arcgis.com/EKquOdzev2aNwKyB/arcgis/rest/services/CouncilDistricts_official/FeatureServer/0",
+    "adoptedSource": "https://www.arcgis.com/sharing/rest/content/items/22a30c65cc9a48588a83ee42e2bc88f7/data?f=json",
+    "adoptedLayer": "Public 118 Adjusted",
+    "comparison": {
+      "adopted": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "1",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "2",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "3",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "4",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "5",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          }
+        ]
+      },
+      "county": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "2",
+            "iou": 0.9986397470882765,
+            "hausdorffM": 1.6847864791414913
+          },
+          {
+            "district": "1",
+            "iou": 0.9971938084510832,
+            "hausdorffM": 1.6851496744223462
+          },
+          {
+            "district": "3",
+            "iou": 0.9973601145234487,
+            "hausdorffM": 1.6843825550358662
+          },
+          {
+            "district": "4",
+            "iou": 0.9987153668527725,
+            "hausdorffM": 1.6841066039323433
+          },
+          {
+            "district": "5",
+            "iou": 0.9984347693026079,
+            "hausdorffM": 1.6844628960213608
+          }
+        ]
+      },
+      "city": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "1",
+            "iou": 0.9971938042162255,
+            "hausdorffM": 1.6851302937331407
+          },
+          {
+            "district": "2",
+            "iou": 0.9986397519203661,
+            "hausdorffM": 1.6848240511398869
+          },
+          {
+            "district": "3",
+            "iou": 0.9973601129269624,
+            "hausdorffM": 1.6843611132889025
+          },
+          {
+            "district": "4",
+            "iou": 0.998715369560434,
+            "hausdorffM": 1.6841324108807605
+          },
+          {
+            "district": "5",
+            "iou": 0.99843476925173,
+            "hausdorffM": 1.6844542546996648
+          }
+        ]
+      }
+    },
+    "method": "Five native, valid, non-overlapping city council polygons; city and county GIS align and were compared with the agency-linked adopted Public 118 Adjusted plan. Adoption April 13, 2022 is identified by the city election page."
+  },
+  "assets": [
+    {
+      "agency": "camarillo",
+      "id": "logo",
+      "path": "/branding/agencies/camarillo.webp",
+      "source": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/f486e16ea2a84dada7eec6dfe8a725d2/data",
+      "sourceSize": [
+        300,
+        300
+      ]
+    },
+    {
+      "agency": "camarillo",
+      "id": "david-tennessen",
+      "path": "/portraits/camarillo/david-tennessen.webp",
+      "source": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/1c7ca816379a4a7fbbb8959da76946d0/data",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "camarillo",
+      "id": "susan-santangelo",
+      "path": "/portraits/camarillo/susan-santangelo.webp",
+      "source": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/ccd39d1c17ac462eb754c28edb49c0fc/data",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "camarillo",
+      "id": "kevin-kildee",
+      "path": "/portraits/camarillo/kevin-kildee.webp",
+      "source": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/db386cea4781449aa547b5f205fe72d9/data",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "camarillo",
+      "id": "tony-trembley",
+      "path": "/portraits/camarillo/tony-trembley.webp",
+      "source": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/a48c163c8faa400e832f963e06dbb8c3/data",
+      "sourceSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "camarillo",
+      "id": "martita-martinez-bravo",
+      "path": "/portraits/camarillo/martita-martinez-bravo.webp",
+      "source": "https://camarillo.maps.arcgis.com/sharing/rest/content/items/9166246e06f14cc49358c04040969502/data",
+      "sourceSize": [
+        2399,
+        3000
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm leadership labels and approve profile photos and text.",
+    "Twenty-three conflicting duplicate address records are withheld. County points outside city boundaries are excluded; search coverage is not a claim of every deliverable address."
+  ],
+  "portraitCredit": "Five portraits and city logo from the city-published district lookup GIS. Biography summaries from official city profiles."
+}

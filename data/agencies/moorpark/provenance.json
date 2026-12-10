@@ -1,0 +1,235 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.moorparkca.gov/121/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 council: Chris R. Enegren reelected at-large Mayor in November 2026 for two years; Renee Delgado (1) and Tom Means (3) reelected for four years. Chris Barrett (2) and Antonio Castro (4) continue through November 2028. The Mayor Pro Tem selection was on the December 9 agenda; omit that rotating title until the result is confirmed.",
+  "profileSources": [
+    {
+      "name": "Chris R. Enegren",
+      "url": "https://www.moorparkca.gov/121/City-Council"
+    },
+    {
+      "name": "Renee Delgado",
+      "url": "https://www.moorparkca.gov/121/City-Council"
+    },
+    {
+      "name": "Chris Barrett",
+      "url": "https://votechrisbarrett.com/about-chris-barrett-for-moorpark-city-council/"
+    },
+    {
+      "name": "Tom Means",
+      "url": "https://www.moorparkca.gov/121/City-Council"
+    },
+    {
+      "name": "Dr. Antonio Castro",
+      "url": "https://www.moorparkca.gov/121/City-Council"
+    }
+  ],
+  "contactSource": "https://www.moorparkca.gov/m/directory/employee?eid=152",
+  "supplementalRosterSources": [
+    "https://www.moorparkca.gov/121/City-Council",
+    "https://moorpark.granicus.com/MetaViewer.php?view_id=166&clip_id=3194&meta_id=246574",
+    "https://moorpark.granicus.com/AgendaViewer.php?view_id=166&clip_id=3194"
+  ],
+  "electionSource": "https://moorpark.granicus.com/MetaViewer.php?view_id=166&clip_id=3194&meta_id=246574",
+  "selectedBoundarySource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+  "agencyComparisonSource": "https://www.arcgis.com/sharing/rest/content/items/a78afe8698194399956796df580c1ba7/data?f=json",
+  "boundaryPage": "https://www.moorparkca.gov/799/City-Council-Redistricting",
+  "boundaryReview": "Four native, valid, non-overlapping county council polygons, compared district-by-district against NDC Yellow, the plan selected February 2, 2022 according to the city. Exclude outdated 2019 Current Districts layers in the planning viewer. Preserve county full-city exterior; accepted address assignments also match the adopted plan.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "overlapRemovedM2": 0,
+    "method": "Use native current election-district polygons. No overlap repair or boundary reshaping."
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "source": {
+      "url": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+      "sourceRecords": 10794,
+      "method": "County public address points queried over full city extent, accepted only when one current council district and the same adopted district contain the address. No owner or voter data."
+    },
+    "acceptedCount": 10506,
+    "byDistrict": {
+      "4": 1594,
+      "1": 2807,
+      "2": 2959,
+      "3": 3146
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguous": 240,
+      "invalidLabel": 7,
+      "deduplicated": 30,
+      "conflictingDuplicate": 11
+    },
+    "sha256": "b6df8ee65176adfa55c23c50d778b0557b3ad1fd91ab6bbf348419c5e3852d9e",
+    "samples": [
+      {
+        "label": "1055 Marine View Ln",
+        "city": "Moorpark",
+        "zip": "93021",
+        "lon": -118.8777581,
+        "lat": 34.3050489,
+        "district": "1",
+        "id": "4fdeb92e5fce6b184168"
+      },
+      {
+        "label": "10708 Pimlico Dr",
+        "city": "Moorpark",
+        "zip": "93021",
+        "lon": -118.9184477,
+        "lat": 34.2928399,
+        "district": "2",
+        "id": "66713696043f42a63361"
+      },
+      {
+        "label": "12305 Sunnyglen Dr",
+        "city": "Moorpark",
+        "zip": "93021",
+        "lon": -118.8906766,
+        "lat": 34.2705401,
+        "district": "3",
+        "id": "5a3b1b1b8fb34e083e9d"
+      },
+      {
+        "label": "1 W Los Angeles Ave",
+        "city": "Moorpark",
+        "zip": "93021",
+        "lon": -118.8824268,
+        "lat": 34.2799,
+        "district": "4",
+        "id": "97a599936197749a8750"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "checkedAt": "2026-12-09",
+    "selectedSource": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/FeatureServer/11",
+    "adoptedSource": "https://www.arcgis.com/sharing/rest/content/items/a78afe8698194399956796df580c1ba7/data?f=json",
+    "adoptedLayer": "NDC Yellow",
+    "comparison": {
+      "adopted": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "1",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "2",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "3",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          },
+          {
+            "district": "4",
+            "iou": 1.0,
+            "hausdorffM": 0.0
+          }
+        ]
+      },
+      "county": {
+        "valid": true,
+        "overlaps": [],
+        "comparison": [
+          {
+            "district": "3",
+            "iou": 0.986947917978614,
+            "hausdorffM": 170.68503559256553
+          },
+          {
+            "district": "1",
+            "iou": 0.9914654031217781,
+            "hausdorffM": 1106.040914382529
+          },
+          {
+            "district": "4",
+            "iou": 0.9964928018215944,
+            "hausdorffM": 1.6818224480459276
+          },
+          {
+            "district": "2",
+            "iou": 0.9984449812542334,
+            "hausdorffM": 1.6825516159508704
+          }
+        ]
+      }
+    },
+    "method": "Four native, valid, non-overlapping county council polygons, compared district-by-district against NDC Yellow, the plan selected February 2, 2022 according to the city. Exclude outdated 2019 Current Districts layers in the planning viewer. Preserve county full-city exterior; accepted address assignments also match the adopted plan."
+  },
+  "assets": [
+    {
+      "agency": "moorpark",
+      "id": "logo",
+      "path": "/branding/agencies/moorpark.webp",
+      "source": "https://moorpark.granicus.com/MetaViewer.php?clip_id=3092&meta_id=242185&view_id=167#page=3",
+      "sourceSize": [
+        1181,
+        1181
+      ]
+    },
+    {
+      "agency": "moorpark",
+      "id": "chris-enegren",
+      "path": "/portraits/moorpark/chris-enegren.webp",
+      "source": "https://moorpark.granicus.com/MetaViewer.php?clip_id=2702&meta_id=216090&view_id=150#page=21",
+      "sourceSize": [
+        204,
+        306
+      ]
+    },
+    {
+      "agency": "moorpark",
+      "id": "renee-delgado",
+      "path": "/portraits/moorpark/renee-delgado.webp",
+      "source": "https://moorpark.granicus.com/MetaViewer.php?clip_id=2702&meta_id=216090&view_id=150#page=21",
+      "sourceSize": [
+        201,
+        297
+      ]
+    },
+    {
+      "agency": "moorpark",
+      "id": "chris-barrett",
+      "path": "/portraits/moorpark/chris-barrett.webp",
+      "source": "https://votechrisbarrett.com/wp-content/uploads/2024/02/2023-Community-Awards-2-1-edited-scaled.jpg",
+      "sourceSize": [
+        2560,
+        2560
+      ]
+    },
+    {
+      "agency": "moorpark",
+      "id": "tom-means",
+      "path": "/portraits/moorpark/tom-means.webp",
+      "source": "https://moorpark.granicus.com/MetaViewer.php?clip_id=2702&meta_id=216090&view_id=150#page=21",
+      "sourceSize": [
+        216,
+        321
+      ]
+    },
+    {
+      "agency": "moorpark",
+      "id": "antonio-castro",
+      "path": "/portraits/moorpark/antonio-castro.webp",
+      "source": "https://moorpark.granicus.com/MetaViewer.php?clip_id=2702&meta_id=216090&view_id=150#page=21",
+      "sourceSize": [
+        219,
+        321
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm December 9 Mayor Pro Tem selection. The current preview uses Councilmember for district representatives.",
+    "Request current high-resolution official portraits: four images are older city-published photos and Chris Barrett has an interim campaign-site image. Biography introductions can be expanded in the editor.",
+    "Eleven conflicting duplicate address records are withheld. Full-city county election polygons were compared with the adopted NDC Yellow plan; accepted addresses agree in both."
+  ],
+  "portraitCredit": "Four interim portraits are extracted from the city’s 2023 agenda document, with names printed alongside them. Chris Barrett’s interim photograph comes from his own campaign biography page. City seal extracted from an official 2026 agenda attachment. Agency may replace older/interim photographs in the editor."
+}

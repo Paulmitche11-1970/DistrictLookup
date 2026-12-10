@@ -161,6 +161,8 @@ const prefixes: Record<string, string> = {
   'chula-vista': 'CHULA',
   'los-alamitos-unified-school-district': 'LOSALUSD',
   'ventura': 'VENTURA',
+  'camarillo': 'CAMARILLO',
+  'moorpark': 'MOORPARK',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
