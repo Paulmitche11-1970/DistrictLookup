@@ -203,6 +203,10 @@ const prefixes: Record<string, string> = {
   'arcadia': 'ARCADIA',
   'lakewood': 'LAKEWOOD',
   'la-mirada': 'LAMIRADA',
+  'south-pasadena': 'SOUTHPASADENA',
+  'torrance': 'TORRANCE',
+  'monterey-park': 'MONTEREYPARK',
+  'west-covina': 'WESTCOVINA',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

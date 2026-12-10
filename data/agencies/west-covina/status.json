@@ -1,0 +1,34 @@
+{
+  "slug": "west-covina",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Brian Gutierrez",
+    "Letty Lopez-Viado",
+    "Rosario Diaz",
+    "Ollie Cantos",
+    "Fredrick Sykes"
+  ],
+  "addressCount": 25753,
+  "pending": [
+    "Obtain five official portraits, city logo and Fredrick Sykes’s official contact email and biography. Labeled photo-needed avatars are displayed; no email has been guessed.",
+    "Confirm incoming mayor and mayor-pro-tem designations from the organizational meeting before public launch. The current city GIS explicitly lists Cantos and Diaz; the older website directory still shows Lopez-Viado and Cantos.",
+    "One address is withheld because the county division layer disagrees with the city GIS exterior. All accepted addresses match both maps; the city map’s 0.011-square-meter shared strip contains no source address points."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -12,7 +12,7 @@
   "summary": {
     "Cities": {
       "imported-needs-review": 5,
-      "imported": 83,
+      "imported": 87,
       "needs-source-review": 6
     },
     "Community colleges": {
@@ -12341,6 +12341,221 @@
         "Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies."
       ],
       "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "south-pasadena",
+      "name": "City of South Pasadena",
+      "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "districtField": "Code",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "The official city council page links Experience Builder d914362c47c74fb58c3ce3c70a502059, webmap 84c9a7c2f2734a41890c8a7e9fc039db, filtered to CITY OF SOUTH PASADENA in the city-published county election Division_Boundaries layer. Code suffix identifies five council districts. All polygons valid, no overlaps. Three city-exterior disagreement addresses withheld; complete city footprint retained. No claim that the service owner is the county.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "48f9ad6b5f4b08995cb529e2243f932b53f22794ad50fb1c04c11893e586ba25",
+      "compressedBytes": 19042,
+      "bounds": [
+        -118.178441463948,
+        34.0985217536685,
+        -118.134712944443,
+        34.1255775918697
+      ],
+      "warnings": [
+        "Agency approval of biographies, photo framing, rotating mayor titles and exact term-end dates before public launch. Omari Ferguson and Jon Primuth have biography placeholders because the city lists their bios as pending.",
+        "Three county address points in city-exterior disagreements are withheld, including two on Collis Avenue 7.84 and 14.61 meters from the alternative exterior. No accepted point has multiple district matches."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "torrance",
+      "name": "City of Torrance",
+      "source": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+      "districtField": "DISTRICTID",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 6,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current city Council Districts page links app ce58e554ee004fca8d3251397f0a1301, webmap 4138e294d370439ea1bf3fae85079ca3 and the city Council_Districts layer 4. District numbers extracted from DISTRICTID, not member names. Six valid polygons; 109.08 square meters of native shared strips contain no source address points. Ten city-edge disagreements under five meters withheld. At-large mayor represents every district.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 7,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "mapSha256": "98410c0afc0c872c38ad0f66bc8dcf7ba4d22225ee846f47afa809d03d6c2912",
+      "compressedBytes": 11414,
+      "bounds": [
+        -118.393961618987,
+        33.7805162894601,
+        -118.308366739162,
+        33.8870240148125
+      ],
+      "warnings": [
+        "Confirm exact term-end dates, appointed District 4 term and January 2027 mayor-pro-tem rotation before public launch. All seven official portraits and city logo are present.",
+        "Ten county address points within five meters of city-exterior differences are withheld. Native district-map overlaps total 109.08 square meters and contain no county address points."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "2",
+            "5"
+          ],
+          "squareMeters": 23.145317409426873
+        },
+        {
+          "districts": [
+            "5",
+            "6"
+          ],
+          "squareMeters": 85.9315429373558
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      }
+    },
+    {
+      "id": "monterey-park",
+      "name": "City of Monterey Park",
+      "source": "https://www.arcgis.com/sharing/rest/content/items/63adc0ec91714456a4e40560b31d72ce/data",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://www.arcgis.com/sharing/rest/content/items/63adc0ec91714456a4e40560b31d72ce/data",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "The CURRENT city redistricting page links Experience Builder b30f78a03b0c4c7ebccd954c9e827729 and NDC webmap 63adc0ec91714456a4e40560b31d72ce. Adopted plan authority is Ordinance 2218, December 15, 2021. District number extracted from DISTRICT (suffixes record old election cycles, not geometry identity). Five valid polygons; 195.52 square meters overlap contains no source addresses. Compared against county division geometry; five conflicting address points withheld for registrar review. The old map title is recorded, not treated as evidence of current incumbents.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "cc02f2723e51c6b4bf1ae4d1d48b1a975cb2eab9584cc9f72df4d34eb6462db7",
+      "compressedBytes": 3338,
+      "bounds": [
+        -118.16959371857689,
+        34.02699223558156,
+        -118.0931201384398,
+        34.071657940272104
+      ],
+      "warnings": [
+        "Obtain all five official portraits and city logo; published asset URLs returned 404 during retrieval. Confirm rotating titles and prepared biographies before public launch.",
+        "Five address points with different assignments between the agency-linked NDC map and county division layer are withheld for registrar review. The selected city map contains a 195.52-square-meter overlap with no county address points.",
+        "Confirm final certification or any recount of District 5 before public launch: county final result lists Vinh Ngo 1,600 votes and Steven Kung 1,594. Preview uses the published winner, not the outgoing roster by assumption."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "3",
+            "5"
+          ],
+          "squareMeters": 195.5176600860609
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    {
+      "id": "west-covina",
+      "name": "City of West Covina",
+      "source": "https://services8.arcgis.com/WV8ogNubjFL2BKPt/arcgis/rest/services/Council_Districts_20220405_c/FeatureServer/6",
+      "category": "Cities",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://services8.arcgis.com/WV8ogNubjFL2BKPt/arcgis/rest/services/Council_Districts_20220405_c/FeatureServer/6",
+      "districtField": "DISTRICT",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "City-owned cwc_agol app 4071000d040b4f43bf2c561bbf0ba1fa links webmap 0353e32e8a9e470598870ab764f31326 and Council_Districts_20220405_c/FeatureServer/6. Five valid polygons, 99.99933% overlap with county city exterior. District number extracted from DISTRICT, not historic member names. Current city GIS geometry agrees with county division assignments for every accepted address; one county-edge disagreement withheld. Native overlap 0.011 square meters has no source addresses.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "1b946a62ae485a0a1650ca12e832e13e1006d432f57aeaa06d71d16350e1ec17",
+      "compressedBytes": 80370,
+      "bounds": [
+        -117.967097630739,
+        34.0017358290156,
+        -117.857910001987,
+        34.0924874721096
+      ],
+      "warnings": [
+        "Obtain five official portraits, city logo and Fredrick Sykes’s official contact email and biography. Labeled photo-needed avatars are displayed; no email has been guessed.",
+        "Confirm incoming mayor and mayor-pro-tem designations from the organizational meeting before public launch. The current city GIS explicitly lists Cantos and Diaz; the older website directory still shows Lopez-Viado and Cantos.",
+        "One address is withheld because the county division layer disagrees with the city GIS exterior. All accepted addresses match both maps; the city map’s 0.011-square-meter shared strip contains no source address points."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 0.010597099863469055
+        }
+      ],
       "parts": {
         "1": 1,
         "2": 1,

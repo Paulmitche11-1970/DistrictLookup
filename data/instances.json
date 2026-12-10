@@ -4483,5 +4483,97 @@
     "previewDirectory": "/design-previews/la-mirada",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "south-pasadena",
+    "name": "City of South Pasadena",
+    "shortName": "South Pasadena",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/south-pasadena",
+    "bounds": [
+      -118.18844146394801,
+      34.0885217536685,
+      -118.12471294444299,
+      34.1355775918697
+    ],
+    "logo": "/branding/agencies/south-pasadena.svg",
+    "addressMode": "local",
+    "sampleAddress": "1 Pasadena Ave",
+    "addressNote": "Search addresses within South Pasadena boundaries.",
+    "previewDirectory": "/design-previews/south-pasadena",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "torrance",
+    "name": "City of Torrance",
+    "shortName": "Torrance",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/torrance",
+    "bounds": [
+      -118.40396161898701,
+      33.770516289460105,
+      -118.29836673916199,
+      33.8970240148125
+    ],
+    "logo": "/branding/agencies/torrance.svg",
+    "addressMode": "local",
+    "sampleAddress": "10373 Osage Ave",
+    "addressNote": "Search addresses within Torrance boundaries.",
+    "previewDirectory": "/design-previews/torrance",
+    "districtCount": 6,
+    "officialCount": 7
+  },
+  {
+    "id": "monterey-park",
+    "name": "City of Monterey Park",
+    "shortName": "Monterey Park",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/monterey-park",
+    "bounds": [
+      -118.1795937185769,
+      34.01699223558156,
+      -118.0831201384398,
+      34.0816579402721
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "100 Campanita Ct",
+    "addressNote": "Search addresses within Monterey Park boundaries.",
+    "previewDirectory": "/design-previews/monterey-park",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "west-covina",
+    "name": "City of West Covina",
+    "shortName": "West Covina",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/west-covina",
+    "bounds": [
+      -117.97709763073901,
+      33.9917358290156,
+      -117.84791000198699,
+      34.1024874721096
+    ],
+    "logo": "",
+    "addressMode": "local",
+    "sampleAddress": "100 S California Ave",
+    "addressNote": "Search addresses within West Covina boundaries.",
+    "previewDirectory": "/design-previews/west-covina",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

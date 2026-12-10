@@ -8497,6 +8497,139 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "south-pasadena",
+      "name": "City of South Pasadena",
+      "category": "Cities",
+      "sourceFile": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "sourceUrl": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/south-pasadena",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval of biographies, photo framing, rotating mayor titles and exact term-end dates before public launch. Omari Ferguson and Jon Primuth have biography placeholders because the city lists their bios as pending.",
+        "Three county address points in city-exterior disagreements are withheld, including two on Collis Avenue 7.84 and 14.61 meters from the alternative exterior. No accepted point has multiple district matches."
+      ],
+      "nextSteps": [
+        "Agency approval of biographies, photo framing, rotating mayor titles and exact term-end dates before public launch. Omari Ferguson and Jon Primuth have biography placeholders because the city lists their bios as pending.",
+        "Three county address points in city-exterior disagreements are withheld, including two on Collis Avenue 7.84 and 14.61 meters from the alternative exterior. No accepted point has multiple district matches."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "torrance",
+      "name": "City of Torrance",
+      "category": "Cities",
+      "sourceFile": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+      "sourceUrl": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/torrance",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Confirm exact term-end dates, appointed District 4 term and January 2027 mayor-pro-tem rotation before public launch. All seven official portraits and city logo are present.",
+        "Ten county address points within five meters of city-exterior differences are withheld. Native district-map overlaps total 109.08 square meters and contain no county address points."
+      ],
+      "nextSteps": [
+        "Confirm exact term-end dates, appointed District 4 term and January 2027 mayor-pro-tem rotation before public launch. All seven official portraits and city logo are present.",
+        "Ten county address points within five meters of city-exterior differences are withheld. Native district-map overlaps total 109.08 square meters and contain no county address points."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "monterey-park",
+      "name": "City of Monterey Park",
+      "category": "Cities",
+      "sourceFile": "https://www.arcgis.com/sharing/rest/content/items/63adc0ec91714456a4e40560b31d72ce/data",
+      "sourceUrl": "https://www.arcgis.com/sharing/rest/content/items/63adc0ec91714456a4e40560b31d72ce/data",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/monterey-park",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.arcgis.com/sharing/rest/content/items/63adc0ec91714456a4e40560b31d72ce/data",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Obtain all five official portraits and city logo; published asset URLs returned 404 during retrieval. Confirm rotating titles and prepared biographies before public launch.",
+        "Five address points with different assignments between the agency-linked NDC map and county division layer are withheld for registrar review. The selected city map contains a 195.52-square-meter overlap with no county address points.",
+        "Confirm final certification or any recount of District 5 before public launch: county final result lists Vinh Ngo 1,600 votes and Steven Kung 1,594. Preview uses the published winner, not the outgoing roster by assumption."
+      ],
+      "nextSteps": [
+        "Obtain all five official portraits and city logo; published asset URLs returned 404 during retrieval. Confirm rotating titles and prepared biographies before public launch.",
+        "Five address points with different assignments between the agency-linked NDC map and county division layer are withheld for registrar review. The selected city map contains a 195.52-square-meter overlap with no county address points.",
+        "Confirm final certification or any recount of District 5 before public launch: county final result lists Vinh Ngo 1,600 votes and Steven Kung 1,594. Preview uses the published winner, not the outgoing roster by assumption."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "west-covina",
+      "name": "City of West Covina",
+      "category": "Cities",
+      "sourceFile": "https://services8.arcgis.com/WV8ogNubjFL2BKPt/arcgis/rest/services/Council_Districts_20220405_c/FeatureServer/6",
+      "sourceUrl": "https://services8.arcgis.com/WV8ogNubjFL2BKPt/arcgis/rest/services/Council_Districts_20220405_c/FeatureServer/6",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/west-covina",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services8.arcgis.com/WV8ogNubjFL2BKPt/arcgis/rest/services/Council_Districts_20220405_c/FeatureServer/6",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Obtain five official portraits, city logo and Fredrick Sykes’s official contact email and biography. Labeled photo-needed avatars are displayed; no email has been guessed.",
+        "Confirm incoming mayor and mayor-pro-tem designations from the organizational meeting before public launch. The current city GIS explicitly lists Cantos and Diaz; the older website directory still shows Lopez-Viado and Cantos.",
+        "One address is withheld because the county division layer disagrees with the city GIS exterior. All accepted addresses match both maps; the city map’s 0.011-square-meter shared strip contains no source address points."
+      ],
+      "nextSteps": [
+        "Obtain five official portraits, city logo and Fredrick Sykes’s official contact email and biography. Labeled photo-needed avatars are displayed; no email has been guessed.",
+        "Confirm incoming mayor and mayor-pro-tem designations from the organizational meeting before public launch. The current city GIS explicitly lists Cantos and Diaz; the older website directory still shows Lopez-Viado and Cantos.",
+        "One address is withheld because the county division layer disagrees with the city GIS exterior. All accepted addresses match both maps; the city map’s 0.011-square-meter shared strip contains no source address points."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

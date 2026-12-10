@@ -1,0 +1,34 @@
+{
+  "slug": "monterey-park",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 0,
+  "missingPortraits": [
+    "Thomas Wong",
+    "Elizabeth Yang",
+    "Jose Sanchez",
+    "Henry Lo",
+    "Vinh T. Ngo"
+  ],
+  "addressCount": 16993,
+  "pending": [
+    "Obtain all five official portraits and city logo; published asset URLs returned 404 during retrieval. Confirm rotating titles and prepared biographies before public launch.",
+    "Five address points with different assignments between the agency-linked NDC map and county division layer are withheld for registrar review. The selected city map contains a 195.52-square-meter overlap with no county address points.",
+    "Confirm final certification or any recount of District 5 before public launch: county final result lists Vinh Ngo 1,600 votes and Steven Kung 1,594. Preview uses the published winner, not the outgoing roster by assumption."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

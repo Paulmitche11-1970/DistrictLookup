@@ -1,0 +1,360 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.torranceca.gov/Government/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official 2026 profiles confirm Mayor Sharon Kalani elected citywide and district members Kartsonis (1), Sheikh (3), Lieu (5) elected June 2026; Lewis (2) and Gerson (6) elected 2024. Linda Barnett appointed August 25, 2026 to District 4. Election calendar places Districts 2,4,6 in 2028 and Mayor/1/3/5 in 2030. Sheikh’s mayor-pro-tem designation explicitly ends December 2026, so the January preview uses Councilmember.",
+  "profileSources": [
+    {
+      "name": "Sharon Kalani",
+      "url": "https://www.torranceca.gov/Government/City-Council/Kalani"
+    },
+    {
+      "name": "David Kartsonis",
+      "url": "https://www.torranceca.gov/Government/City-Council/Kartsonis"
+    },
+    {
+      "name": "Bridgett Lewis",
+      "url": "https://www.torranceca.gov/Government/City-Council/Lewis"
+    },
+    {
+      "name": "Asam Sheikh",
+      "url": "https://www.torranceca.gov/Government/City-Council/Sheikh"
+    },
+    {
+      "name": "Linda Barnett",
+      "url": "https://www.torranceca.gov/Government/City-Council/Barnett"
+    },
+    {
+      "name": "Betty C. Lieu",
+      "url": "https://www.torranceca.gov/Government/City-Council/Lieu"
+    },
+    {
+      "name": "Dr. Jeremy Gerson",
+      "url": "https://www.torranceca.gov/Government/City-Council/Gerson"
+    }
+  ],
+  "contactSource": "https://www.torranceca.gov/Government/City-Council",
+  "supplementalRosterSources": [
+    "https://www.torranceca.gov/Government/Newsroom/City-of-Torrance-Installs-Newly-Elected-City-Officials",
+    "https://www.torranceca.gov/Government/City-Council/Barnett"
+  ],
+  "electionSource": "https://www.torranceca.gov/Government/Elections-in-Torrance/Elections",
+  "selectedBoundarySource": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+  "agencyComparisonSource": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+  "boundaryPage": "https://www.torranceca.gov/Government/Council-Districts/Districts",
+  "boundaryReview": "Current city Council Districts page links app ce58e554ee004fca8d3251397f0a1301, webmap 4138e294d370439ea1bf3fae85079ca3 and the city Council_Districts layer 4. District numbers extracted from DISTRICTID, not member names. Six valid polygons; 109.08 square meters of native shared strips contain no source address points. Ten city-edge disagreements under five meters withheld. At-large mayor represents every district.",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "a": "2",
+        "b": "5",
+        "squareMeters": 23.145317409426873
+      },
+      {
+        "a": "5",
+        "b": "6",
+        "squareMeters": 85.9315429373558
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 80452,
+    "acceptedCount": 38235,
+    "byDistrict": {
+      "3": 5249,
+      "5": 7014,
+      "4": 6761,
+      "1": 6721,
+      "2": 6566,
+      "6": 5924
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguousBoundary": 41975,
+      "invalidLabelOrAnomalousNumber": 57,
+      "cityExteriorDisagreementWithheld": 10,
+      "deduplicated": 85,
+      "conflictingDuplicates": 90
+    },
+    "samples": [
+      {
+        "label": "10373 Osage Ave",
+        "city": "Torrance",
+        "zip": "90504",
+        "lon": -118.3451274,
+        "lat": 33.8753232,
+        "district": "1",
+        "source": "la",
+        "id": "54b49e68951f25e360b6"
+      },
+      {
+        "label": "1200 Opal St",
+        "city": "Redondo Beach",
+        "zip": "90277",
+        "lon": -118.3744963,
+        "lat": 33.8368846,
+        "district": "2",
+        "source": "la",
+        "id": "3b0cd1477e52de268ba7"
+      },
+      {
+        "label": "1 Del Amo Fashion Ctr",
+        "city": "Torrance",
+        "zip": "90503",
+        "lon": -118.3517067,
+        "lat": 33.8333728,
+        "district": "3",
+        "source": "la",
+        "id": "8176db5461419ecf9af6"
+      },
+      {
+        "label": "1001 Sartori Ave",
+        "city": "Torrance",
+        "zip": "90501",
+        "lon": -118.3181639,
+        "lat": 33.8370361,
+        "district": "4",
+        "source": "la",
+        "id": "49f33dac322631d6be87"
+      },
+      {
+        "label": "100 Palos Verdes Blvd",
+        "city": "Redondo Beach",
+        "zip": "90277",
+        "lon": -118.3833695,
+        "lat": 33.8180647,
+        "district": "5",
+        "source": "la",
+        "id": "d14be7328e5cd78bcba7"
+      },
+      {
+        "label": "1925 Crenshaw Blvd",
+        "city": "Torrance",
+        "zip": "90501",
+        "lon": -118.3288949,
+        "lat": 33.8277555,
+        "district": "6",
+        "source": "la",
+        "id": "2f7ac1e1714d6d125db6"
+      }
+    ],
+    "sha256": "22f85703da92e94a115b8b83db8b6fac627714cea1f2c6f1b9b94f5c5013e40a",
+    "sourceCoverage": {
+      "cityBoundingBox": [
+        -118.393961618987,
+        33.7805162894601,
+        -118.308366739162,
+        33.8870240148125
+      ],
+      "currentCountyPointCount": 80452,
+      "refreshedAll": true
+    },
+    "method": "Public county CAMS address points within exactly one agency-linked adopted council district. Invalid labels, ambiguous district intersections and conflicting duplicate locations are withheld. Postal city retained from county source; district assignment is geometric."
+  },
+  "addressDisagreements": [
+    {
+      "label": "2333 241St St Unit 10",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3240638,
+      "lat": 33.8068808,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 1.0400012609277867
+    },
+    {
+      "label": "2333 241St St Unit 13",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3237234,
+      "lat": 33.8068818,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 0.8441082672913817
+    },
+    {
+      "label": "2333 241St St",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3241773,
+      "lat": 33.8068805,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 1.1015855045082898
+    },
+    {
+      "label": "2309 241St St",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3229052,
+      "lat": 33.8068736,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 1.5487079090376878
+    },
+    {
+      "label": "2235 241St St Unit 10",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3211207,
+      "lat": 33.8068676,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 1.7652395337135975
+    },
+    {
+      "label": "2333 241St St Unit 12",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3238368,
+      "lat": 33.8068815,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 0.9057052654095236
+    },
+    {
+      "label": "2333 241St St Unit 11",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3239503,
+      "lat": 33.8068812,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 0.9673146746304239
+    },
+    {
+      "label": "2235 241St St Unit 1",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3212121,
+      "lat": 33.8068673,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 1.8215742174127003
+    },
+    {
+      "label": "2333 241St St Unit 14",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3236099,
+      "lat": 33.8068821,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 0.7824737070654114
+    },
+    {
+      "label": "2333 241St St Unit 15",
+      "city": "Lomita",
+      "zip": "90717",
+      "lon": -118.3234964,
+      "lat": 33.8068824,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 0.7208265615584639
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://services1.arcgis.com/38fAqAZVRCrVtPUU/arcgis/rest/services/Council_Districts/FeatureServer/4",
+    "districtField": "DISTRICTID",
+    "cityExteriorSource": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/19/query",
+    "intersectionOverUnion": 99.86890708983557,
+    "symmetricDifferenceSquareMeters": 69821.88213837238
+  },
+  "assets": [
+    {
+      "agency": "torrance",
+      "id": "sharon-kalani",
+      "source": "https://www.torranceca.gov/files/assets/city/v/1/government/elected-officials/kalani-300x300-px.png",
+      "path": "/portraits/torrance/sharon-kalani.webp",
+      "size": [
+        300,
+        300
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "david-kartsonis",
+      "source": "https://www.torranceca.gov/files/assets/city/v/1/government/elected-officials/councilmember-kartsonis-300x300px.png",
+      "path": "/portraits/torrance/david-kartsonis.webp",
+      "size": [
+        300,
+        300
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "bridgett-lewis",
+      "source": "https://www.torranceca.gov/files/assets/city/v/4/government/elected-officials/councilmember-lewis-300x300.jpg",
+      "path": "/portraits/torrance/bridgett-lewis.webp",
+      "size": [
+        600,
+        600
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "asam-sheikh",
+      "source": "https://www.torranceca.gov/files/assets/city/v/1/government/elected-officials/councilmember-sheikh-300x300-px.jpg",
+      "path": "/portraits/torrance/asam-sheikh.webp",
+      "size": [
+        600,
+        600
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "linda-barnett",
+      "source": "https://www.torranceca.gov/files/assets/city/v/1/headshots/2026-headshot-councilmember-linda-barnett-001.jpg",
+      "path": "/portraits/torrance/linda-barnett.webp",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "betty-lieu",
+      "source": "https://www.torranceca.gov/files/assets/city/v/1/government/elected-officials/councilmember-lieu-300x300-px.png",
+      "path": "/portraits/torrance/betty-lieu.webp",
+      "size": [
+        300,
+        300
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "jeremy-gerson",
+      "source": "https://www.torranceca.gov/files/assets/city/v/1/government/elected-officials/gerson-300x300.jpg",
+      "path": "/portraits/torrance/jeremy-gerson.webp",
+      "size": [
+        600,
+        600
+      ]
+    },
+    {
+      "agency": "torrance",
+      "id": "logo",
+      "source": "https://www.torranceca.gov/files/templates/00000000-0000-0000-0000-000000000000/355aea53-8d0d-4c0a-b0df-6fd7962001f3/v/139/print-logo.svg",
+      "path": "/branding/agencies/torrance.svg",
+      "size": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm exact term-end dates, appointed District 4 term and January 2027 mayor-pro-tem rotation before public launch. All seven official portraits and city logo are present.",
+    "Ten county address points within five meters of city-exterior differences are withheld. Native district-map overlaps total 109.08 square meters and contain no county address points."
+  ],
+  "portraitCredit": "Official city portraits where available; labeled grayscale placeholders identify missing photos. No private or campaign contact information inferred."
+}

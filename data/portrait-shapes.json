@@ -790,5 +790,21 @@
   "la-mirada": {
     "ratio": 0.8,
     "imageCount": 0
+  },
+  "south-pasadena": {
+    "ratio": 0.66667,
+    "imageCount": 5
+  },
+  "torrance": {
+    "ratio": 1,
+    "imageCount": 7
+  },
+  "monterey-park": {
+    "ratio": 0.8,
+    "imageCount": 0
+  },
+  "west-covina": {
+    "ratio": 0.8,
+    "imageCount": 0
   }
 }

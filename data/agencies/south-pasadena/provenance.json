@@ -1,0 +1,233 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Current city directory confirms Mayor Sheila Rossi and Mayor Pro Tem Omari Ferguson. County final 2026 results confirm Michael Cacciotti returned in District 4. City election page confirms Resolution 8024 cancelled the unopposed District 5 election; sole certified candidate Janet Braun serves the new four-year term. Districts 1–3 next vote in 2028. Dates displayed by year pending exact swearing-in confirmation.",
+  "profileSources": [
+    {
+      "name": "Omari Ferguson",
+      "url": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council"
+    },
+    {
+      "name": "Sheila Rossi",
+      "url": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council"
+    },
+    {
+      "name": "Jon Primuth",
+      "url": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council"
+    },
+    {
+      "name": "Michael A. Cacciotti",
+      "url": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council"
+    },
+    {
+      "name": "Janet Braun",
+      "url": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council"
+    }
+  ],
+  "contactSource": "https://www.southpasadenaca.gov/Your-Government/Department-Service-Areas/City-Clerks-Office",
+  "supplementalRosterSources": [
+    "https://www.southpasadenaca.gov/Your-Government/Department-Service-Areas/City-Clerks-Office/Elections-1",
+    "https://www.southpasadenaca.gov/files/assets/public/v/1/management-services/notice-that-there-are-not-more-candidates-than-offices-to-be-elected.pdf"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "agencyComparisonSource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "boundaryPage": "https://www.southpasadenaca.gov/Your-Government/Your-City-Council",
+  "boundaryReview": "The official city council page links Experience Builder d914362c47c74fb58c3ce3c70a502059, webmap 84c9a7c2f2734a41890c8a7e9fc039db, filtered to CITY OF SOUTH PASADENA in the city-published county election Division_Boundaries layer. Code suffix identifies five council districts. All polygons valid, no overlaps. Three city-exterior disagreement addresses withheld; complete city footprint retained. No claim that the service owner is the county.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 9500,
+    "acceptedCount": 6674,
+    "byDistrict": {
+      "1": 1662,
+      "2": 1304,
+      "4": 912,
+      "3": 1299,
+      "5": 1497
+    },
+    "exclusions": {
+      "outsideCityOrAmbiguousBoundary": 2787,
+      "cityExteriorDisagreementWithheld": 3,
+      "invalidLabelOrAnomalousNumber": 5,
+      "deduplicated": 22,
+      "conflictingDuplicates": 9
+    },
+    "samples": [
+      {
+        "label": "1 Pasadena Ave",
+        "city": "South Pasadena",
+        "zip": "91030",
+        "lon": -118.176515,
+        "lat": 34.1121351,
+        "district": "1",
+        "source": "la",
+        "id": "37ddf1890eddc5c1b1b0"
+      },
+      {
+        "label": "1000 Buena Vista St",
+        "city": "South Pasadena",
+        "zip": "91030",
+        "lon": -118.1566993,
+        "lat": 34.121082,
+        "district": "2",
+        "source": "la",
+        "id": "406aa28778c6f97c076b"
+      },
+      {
+        "label": "1002 Palm Ave",
+        "city": "South Pasadena",
+        "zip": "91030",
+        "lon": -118.1633629,
+        "lat": 34.1136103,
+        "district": "3",
+        "source": "la",
+        "id": "9225eca11d1bd7d24019"
+      },
+      {
+        "label": "1000 Fair Oaks Ave",
+        "city": "South Pasadena",
+        "zip": "91030",
+        "lon": -118.1499428,
+        "lat": 34.1145931,
+        "district": "4",
+        "source": "la",
+        "id": "cb1f2aa59b8d73e13859"
+      },
+      {
+        "label": "1200 Chelten Wy",
+        "city": "South Pasadena",
+        "zip": "91030",
+        "lon": -118.1419453,
+        "lat": 34.1121697,
+        "district": "5",
+        "source": "la",
+        "id": "fc971ebbf08fbf037820"
+      }
+    ],
+    "sha256": "0539a8e6585c43e56ac1a320c821f4c21dc018dbea4bd32351a575e96888ea73",
+    "sourceCoverage": {
+      "cityBoundingBox": [
+        -118.178441463948,
+        34.0985217536685,
+        -118.134712944443,
+        34.1255775918697
+      ],
+      "currentCountyPointCount": 9500,
+      "refreshedAll": true
+    },
+    "method": "Public county CAMS address points within exactly one agency-linked adopted council district. Invalid labels, ambiguous district intersections and conflicting duplicate locations are withheld. Postal city retained from county source; district assignment is geometric."
+  },
+  "addressDisagreements": [
+    {
+      "label": "4945 Collis Ave",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "lon": -118.1779731,
+      "lat": 34.1027474,
+      "district": "",
+      "source": "la",
+      "countyCity": true,
+      "distanceMeters": 14.61172502919072
+    },
+    {
+      "label": "71 Pinecrest Dr",
+      "city": "South Pasadena",
+      "zip": "91030",
+      "lon": -118.1780128,
+      "lat": 34.1074483,
+      "district": "1",
+      "source": "la",
+      "countyCity": false,
+      "distanceMeters": 0.537987524743563
+    },
+    {
+      "label": "4756 Collis Ave",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "lon": -118.178091,
+      "lat": 34.1011011,
+      "district": "1",
+      "source": "la",
+      "countyCity": false,
+      "distanceMeters": 7.838487385800158
+    }
+  ],
+  "boundaryComparison": {
+    "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+    "districtField": "Code",
+    "cityExteriorSource": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/Political_Boundaries/FeatureServer/19/query",
+    "intersectionOverUnion": 99.84820984681366,
+    "symmetricDifferenceSquareMeters": 13432.94335298078
+  },
+  "assets": [
+    {
+      "agency": "south-pasadena",
+      "id": "omari-ferguson",
+      "source": "https://www.southpasadenaca.gov/files/assets/public/v/1/nb1_9989_6x9_300dpi2.jpg",
+      "path": "/portraits/south-pasadena/omari-ferguson.webp",
+      "size": [
+        540,
+        810
+      ]
+    },
+    {
+      "agency": "south-pasadena",
+      "id": "sheila-rossi",
+      "source": "https://www.southpasadenaca.gov/files/assets/public/v/1/city-council/images/sheila-rossi.jpg",
+      "path": "/portraits/south-pasadena/sheila-rossi.webp",
+      "size": [
+        1800,
+        2700
+      ]
+    },
+    {
+      "agency": "south-pasadena",
+      "id": "jon-primuth",
+      "source": "https://www.southpasadenaca.gov/files/assets/public/v/2/city-council/images/jon-primuth.jpg",
+      "path": "/portraits/south-pasadena/jon-primuth.webp",
+      "size": [
+        800,
+        1024
+      ]
+    },
+    {
+      "agency": "south-pasadena",
+      "id": "michael-cacciotti",
+      "source": "https://www.southpasadenaca.gov/files/assets/public/v/2/city-council/images/michael-a.-cacciotti.jpg",
+      "path": "/portraits/south-pasadena/michael-cacciotti.webp",
+      "size": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "agency": "south-pasadena",
+      "id": "janet-braun",
+      "source": "https://www.southpasadenaca.gov/files/assets/public/v/2/city-council/images/janet-braun.jpg",
+      "path": "/portraits/south-pasadena/janet-braun.webp",
+      "size": [
+        1920,
+        1809
+      ]
+    },
+    {
+      "agency": "south-pasadena",
+      "id": "logo",
+      "source": "https://www.southpasadenaca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/41b06e2f-71c4-4d16-bb89-6b28bb6dd892/v/195/logo.svg?t=639311626500926098",
+      "path": "/branding/agencies/south-pasadena.svg",
+      "size": null
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval of biographies, photo framing, rotating mayor titles and exact term-end dates before public launch. Omari Ferguson and Jon Primuth have biography placeholders because the city lists their bios as pending.",
+    "Three county address points in city-exterior disagreements are withheld, including two on Collis Avenue 7.84 and 14.61 meters from the alternative exterior. No accepted point has multiple district matches."
+  ],
+  "portraitCredit": "Official city portraits where available; labeled grayscale placeholders identify missing photos. No private or campaign contact information inferred."
+}

@@ -2085,5 +2085,49 @@
     "logo": "",
     "logoSource": "",
     "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "south-pasadena",
+    "name": "City of South Pasadena",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.southpasadenaca.gov",
+    "logo": "/branding/agencies/south-pasadena.svg",
+    "logoSource": "https://www.southpasadenaca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/41b06e2f-71c4-4d16-bb89-6b28bb6dd892/v/195/logo.svg?t=639311626500926098",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "torrance",
+    "name": "City of Torrance",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.torranceca.gov",
+    "logo": "/branding/agencies/torrance.svg",
+    "logoSource": "https://www.torranceca.gov/files/templates/00000000-0000-0000-0000-000000000000/355aea53-8d0d-4c0a-b0df-6fd7962001f3/v/139/print-logo.svg",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "monterey-park",
+    "name": "City of Monterey Park",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.montereypark.ca.gov",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
+  },
+  {
+    "id": "west-covina",
+    "name": "City of West Covina",
+    "type": "cities",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.westcovina.gov",
+    "logo": "",
+    "logoSource": "",
+    "logoNote": "Agency logo pending; initials fallback"
   }
 ]

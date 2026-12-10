@@ -1,0 +1,27 @@
+{
+  "slug": "torrance",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 6,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 38235,
+  "pending": [
+    "Confirm exact term-end dates, appointed District 4 term and January 2027 mayor-pro-tem rotation before public launch. All seven official portraits and city logo are present.",
+    "Ten county address points within five meters of city-exterior differences are withheld. Native district-map overlaps total 109.08 square meters and contain no county address points."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}
