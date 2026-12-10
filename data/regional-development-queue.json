@@ -3478,24 +3478,21 @@
       "sourceCrs": "EPSG:2230",
       "coverageReview": null,
       "warnings": [
-        "Confirm installation of incoming officials and the next deputy-mayor selection.",
-        "Approve biographies, portrait crops and branding before public launch.",
-        "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
+        "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published."
       ],
       "stage": "preview-ready",
       "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-09",
       "nextSteps": [
-        "Confirm installation of incoming officials and the next deputy-mayor selection.",
-        "Approve biographies, portrait crops and branding before public launch.",
-        "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
+        "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published."
       ],
       "sendingLink": "https://wheresmydistrict.com/preview/san-marcos",
       "currentAdoptionVerified": true,
       "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
       "rosterTargetDate": "2027-01-01",
-      "completion": "Preview verified — incoming board"
+      "completion": "Preview verified — incoming board",
+      "issues": "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published."
     },
     {
       "id": "encinitas",
@@ -6128,6 +6125,44 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "san-diego-county",
+      "name": "County of San Diego",
+      "category": "Counties",
+      "sourceFile": "https://www.sandiegocounty.gov/content/dam/sdc/redistricting/docs/ircmeetings/irc-meeting-01-12-22/2021_Redist_Plan_Shapefile.zip",
+      "sourceUrl": "https://www.sandiegocounty.gov/content/dam/sdc/redistricting/docs/ircmeetings/irc-meeting-01-12-22/2021_Redist_Plan_Shapefile.zip",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-diego-county",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://www.sandiegocounty.gov/content/dam/sdc/redistricting/docs/ircmeetings/irc-meeting-01-12-22/2021_Redist_Plan_Shapefile.zip",
+      "rosterTargetDate": "2027-01-04",
+      "checkedAt": "2026-12-09",
+      "warnings": [
+        "Agency approval before public launch. This preview shows the January 2027 board: Rebecca Jones replaces Jim Desmond in District 5 and Monica Montgomery Steppe begins a new District 4 term. Confirm installation and 2027 Board Chair/Vice Chair; no continuing officer roles are assumed.",
+        "Request an official portrait and county email for incoming Supervisor Rebecca Jones. The former San Marcos portrait URL is no longer available, so a Photo needed avatar is used. Her contact uses the published District 5 office phone and Clerk of the Board, not her former mayoral or campaign inbox.",
+        "The full January 12, 2022 adopted IRC shapefile is preserved, including offshore geometry. Current county lookup trims offshore areas and corrects exterior edges. One NG911 address (1038 Orchard Lane, Julian) disagrees on District 2/5 and is withheld pending county review.",
+        "1,027,162 accepted address points agree on one district in the adopted map and current county lookup. Invalid labels and ambiguous duplicates are excluded; units, new development and rural coverage may need additions.",
+        "Approve portrait crops, short factual biographies and agency branding. Confirm whether the county wishes to include additional constituent-service contacts."
+      ],
+      "nextSteps": [
+        "Agency approval before public launch. This preview shows the January 2027 board: Rebecca Jones replaces Jim Desmond in District 5 and Monica Montgomery Steppe begins a new District 4 term. Confirm installation and 2027 Board Chair/Vice Chair; no continuing officer roles are assumed.",
+        "Request an official portrait and county email for incoming Supervisor Rebecca Jones. The former San Marcos portrait URL is no longer available, so a Photo needed avatar is used. Her contact uses the published District 5 office phone and Clerk of the Board, not her former mayoral or campaign inbox.",
+        "The full January 12, 2022 adopted IRC shapefile is preserved, including offshore geometry. Current county lookup trims offshore areas and corrects exterior edges. One NG911 address (1038 Orchard Lane, Julian) disagrees on District 2/5 and is withheld pending county review.",
+        "1,027,162 accepted address points agree on one district in the adopted map and current county lookup. Invalid labels and ambiguous duplicates are excluded; units, new development and rural coverage may need additions.",
+        "Approve portrait crops, short factual biographies and agency branding. Confirm whether the county wishes to include additional constituent-service contacts."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

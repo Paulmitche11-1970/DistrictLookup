@@ -3218,5 +3218,28 @@
     "previewDirectory": "/design-previews/riverside",
     "districtCount": 7,
     "officialCount": 8
+  },
+  {
+    "id": "san-diego-county",
+    "name": "County of San Diego",
+    "shortName": "San Diego County",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/san-diego-county",
+    "bounds": [
+      -117.62108099999996,
+      32.51883200000008,
+      -116.07093999999992,
+      33.51502500000004
+    ],
+    "logo": "/branding/agencies/san-diego-county.webp",
+    "addressMode": "local",
+    "sampleAddress": "1002 Surrey Drive",
+    "addressNote": "Search addresses within San Diego County boundaries.",
+    "previewDirectory": "/design-previews/san-diego-county",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

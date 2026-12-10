@@ -148,6 +148,7 @@ const prefixes: Record<string, string> = {
   'oakland': 'OAKLAND',
   'oakland-unified-school-district': 'OUSD',
   'riverside': 'RIVERSIDE',
+  'san-diego-county': 'SDCOUNTY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

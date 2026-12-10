@@ -1,0 +1,414 @@
+{
+  "checkedAt": "2026-12-09",
+  "rosterSource": "https://www.sandiegocounty.gov/content/sdc/general/bos.html",
+  "rosterTargetDate": "2027-01-04",
+  "rosterNote": "The County Communications Office December 8 announcement reports certified results: Montgomery Steppe reelected in District 4 and Jones elected in District 5. The ROV directory confirms continuing Districts 1–3 through January 2029. Charter 401 starts four-year terms on the first Monday after January 1 (January 4, 2027); new terms end January 2031. The current board page still lists outgoing Jim Desmond, who is excluded from this incoming preview.",
+  "profileSources": [
+    {
+      "name": "Paloma Aguirre",
+      "url": "https://www.supervisorpalomaaguirre.com/about/meet-paloma.html"
+    },
+    {
+      "name": "Joel Anderson",
+      "url": "https://www.supervisorjoelanderson.com/content/d2/us/en/about/joel.html"
+    },
+    {
+      "name": "Terra Lawson-Remer",
+      "url": "https://www.supervisorterralawsonremer.com/content/d3/us/en/about/meet-terra.html"
+    },
+    {
+      "name": "Monica Montgomery Steppe",
+      "url": "https://www.supervisormonicamontgomerysteppe.com/about/monicas-bio.html"
+    },
+    {
+      "name": "Rebecca Jones",
+      "url": "https://www.sanmarcosca.gov/City-Government/City-Council"
+    }
+  ],
+  "contactSource": "https://www.sandiegocounty.gov/content/sdc/cob/contact.html",
+  "supplementalRosterSources": [
+    "https://www.sdvote.com/content/dam/rov/en/election/directory-of-public-officials.pdf",
+    "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/charter.pdf"
+  ],
+  "electionSource": "https://www.countynewscenter.com/board-declares-election-results-following-record-voter-participation/",
+  "selectedBoundarySource": "https://www.sandiegocounty.gov/content/dam/sdc/redistricting/docs/ircmeetings/irc-meeting-01-12-22/2021_Redist_Plan_Shapefile.zip",
+  "agencyComparisonSource": "https://gis-public.sandiegocounty.gov/arcgis/rest/services/sdep_warehouse/DIST_SUPERVISOR/FeatureServer/0",
+  "boundaryPage": "https://www.sandiegocounty.gov/content/sdc/redistricting/2021-redistricting-plan-map1.html",
+  "boundaryReview": "County-hosted adopted IRC map updated January 12, 2022. Five valid, nonoverlapping DISTRICT geometries. Full SANDAG IRC service agrees at 99.9566% or better overlap and maximum 1.24 m separation. The older December SEIU reference is superseded. County lookup exterior adjustments/offshore trimming are documented; full adopted geometry retained, with 1,027,162 address-level agreements and one Julian conflict withheld.",
+  "topology": {
+    "valid": true,
+    "districts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "overlaps": [],
+    "parts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-09",
+    "sourceRetrievedAt": "2026-12-07",
+    "acceptedCount": 1027162,
+    "byDistrict": {
+      "5": 217720,
+      "2": 205528,
+      "1": 163627,
+      "4": 199985,
+      "3": 240302
+    },
+    "byCity": {
+      "Aguanga": 80,
+      "Alpine": 5861,
+      "Bonita": 6168,
+      "Bonsall": 2212,
+      "Bonsall Oaks": 1,
+      "Borrego Springs": 2966,
+      "Boulevard": 821,
+      "Camp Pendleton": 4,
+      "Campo": 1543,
+      "Cardiff": 701,
+      "Cardiff By The Sea": 3372,
+      "Carlsbad": 40484,
+      "Chul;A Vista": 1,
+      "Chula Vist": 1,
+      "Chula Vista": 76083,
+      "Coronado": 9521,
+      "County Of San Diego": 9762,
+      "Del Mar": 6465,
+      "Descanso": 806,
+      "Dulzura": 280,
+      "El Cajon": 42722,
+      "Elfin Forest": 15,
+      "Encinitas": 18835,
+      "Escondido": 50011,
+      "Fallbrook": 18422,
+      "Guatay": 88,
+      "Imperial Bch": 9,
+      "Imperial Beach": 6181,
+      "Jacumba": 649,
+      "Jamul": 3376,
+      "Julian": 3221,
+      "La Jolla": 19738,
+      "La Mesa": 22001,
+      "Lakeside": 13292,
+      "Lemon Grove": 7673,
+      "Leucadia": 106,
+      "Mount Laguna": 74,
+      "National City": 10155,
+      "Oceanside": 57849,
+      "Olivenhain": 62,
+      "Pala": 889,
+      "Palomar Mountain": 432,
+      "Pauma Valley": 1122,
+      "Pine Valley": 899,
+      "Potrero": 329,
+      "Poway": 16328,
+      "Rainbow": 3,
+      "Ramona": 12554,
+      "Ranchita": 231,
+      "Rancho Santa Fe": 5805,
+      "San Deigo": 1,
+      "San Diego": 410999,
+      "San Marcos": 44554,
+      "San Ysidro": 4458,
+      "Santa Ysabel": 419,
+      "Santee": 20728,
+      "Solana Beach": 5771,
+      "Spring Valley": 19674,
+      "Tecate": 105,
+      "Valley Center": 8015,
+      "Vista": 31436,
+      "Warner Springs": 798,
+      "Xarlsbad": 1
+    },
+    "sourceRecordCount": 1198922,
+    "source": "https://geo.sandag.org/server/rest/services/Hosted/Address_Points_NG911/FeatureServer/0",
+    "exclusions": {
+      "invalidLabel": 69391,
+      "deduplicated": 47366,
+      "conflictingDuplicate": 55002
+    },
+    "sourceDisagreements": 1,
+    "samples": [
+      {
+        "id": "sdc-124316",
+        "label": "1002 Surrey Drive",
+        "city": "Bonita",
+        "zip": "91902",
+        "lon": -117.0262973,
+        "lat": 32.6542766,
+        "district": "1"
+      },
+      {
+        "id": "sdc-1008876",
+        "label": "100 Willowside Terrace",
+        "city": "Alpine",
+        "zip": "91901",
+        "lon": -116.7212675,
+        "lat": 32.8372878,
+        "district": "2"
+      },
+      {
+        "id": "sdc-897144",
+        "label": "1003 Sandcastle Drive",
+        "city": "Cardiff",
+        "zip": "92007",
+        "lon": -117.2696304,
+        "lat": 33.0291693,
+        "district": "3"
+      },
+      {
+        "id": "sdc-1073396",
+        "label": "3010 Alta View Drive Unit 107",
+        "city": "Bonita",
+        "zip": "91902",
+        "lon": -117.0383466,
+        "lat": 32.6752511,
+        "district": "4"
+      },
+      {
+        "id": "sdc-404766",
+        "label": "23446 State Route 79",
+        "city": "Aguanga",
+        "zip": "92536",
+        "lon": -116.8197799,
+        "lat": 33.4111629,
+        "district": "5"
+      }
+    ],
+    "sha256": "e9c6673a5d84ee0ecc87bc524e5748a7837ae8303d683955d0c4961cb8658aa0",
+    "method": "SANDAG/SanGIS NG911 public address points from December 7 countywide cache, including full street prefixes, types and modifiers. Retain only valid, nonexpired labels that fall in exactly one adopted January 2022 IRC district and agree with the current county-linked lookup district. Offshore geometry preserved; mismatches and ambiguous/distant duplicates withheld. No owner or voter records. County service addresses include all incorporated and unincorporated communities; coverage is not guaranteed for every unit or new development."
+  },
+  "addressDisagreements": [
+    {
+      "id": "sdc-1878",
+      "label": "1038 Orchard Lane",
+      "city": "Julian",
+      "zip": "92036",
+      "lon": -116.6460714,
+      "lat": 33.1057455,
+      "district": "5",
+      "countyGisDistrict": "2",
+      "adoptedMatches": 1,
+      "countyGisMatches": 1
+    }
+  ],
+  "boundaryComparison": {
+    "selectedSource": "https://www.sandiegocounty.gov/content/dam/sdc/redistricting/docs/ircmeetings/irc-meeting-01-12-22/2021_Redist_Plan_Shapefile.zip",
+    "selectedDate": "2022-01-12",
+    "comparisons": {
+      "regional-districts": [
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 0.999740273541623,
+          "hausdorffM": 1.2363106093848037,
+          "symmetricDifferenceM2": 131694.02041351126
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 0.9999070855968913,
+          "hausdorffM": 1.2358526969133792,
+          "symmetricDifferenceM2": 377262.3882233805
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 0.9998167850399936,
+          "hausdorffM": 1.2382593437262739,
+          "symmetricDifferenceM2": 194025.37911375574
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 0.9995659690520767,
+          "hausdorffM": 1.23633119605033,
+          "symmetricDifferenceM2": 113229.56385455844
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 0.9999333082923972,
+          "hausdorffM": 1.2400478782546476,
+          "symmetricDifferenceM2": 389154.3119811793
+        }
+      ],
+      "trimmed-districts": [
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 0.8951443985233735,
+          "hausdorffM": 9147.04874218076,
+          "symmetricDifferenceM2": 53167692.74735573
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 0.9997703909488559,
+          "hausdorffM": 51.05940319898457,
+          "symmetricDifferenceM2": 932365.5849568191
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 0.5680307984417313,
+          "hausdorffM": 6915.9929337614985,
+          "symmetricDifferenceM2": 457428039.1177369
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 0.9995659681169387,
+          "hausdorffM": 1.236374746938009,
+          "symmetricDifferenceM2": 113229.80788192966
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 0.9693678748709396,
+          "hausdorffM": 5931.471036382814,
+          "symmetricDifferenceM2": 178790228.74354985
+        }
+      ],
+      "county-lookup-districts": [
+        {
+          "district": "1",
+          "valid": true,
+          "iou": 0.895144398196254,
+          "hausdorffM": 9147.04873492759,
+          "symmetricDifferenceM2": 53167692.92123179
+        },
+        {
+          "district": "2",
+          "valid": true,
+          "iou": 0.9997703910090024,
+          "hausdorffM": 51.05935811844165,
+          "symmetricDifferenceM2": 932365.3407984057
+        },
+        {
+          "district": "3",
+          "valid": true,
+          "iou": 0.5680307988995807,
+          "hausdorffM": 6915.9929177503045,
+          "symmetricDifferenceM2": 457428038.6265953
+        },
+        {
+          "district": "4",
+          "valid": true,
+          "iou": 0.9995659680008318,
+          "hausdorffM": 1.2364053530101993,
+          "symmetricDifferenceM2": 113229.83816016429
+        },
+        {
+          "district": "5",
+          "valid": true,
+          "iou": 0.9693678748311154,
+          "hausdorffM": 5931.471056586558,
+          "symmetricDifferenceM2": 178790228.97075
+        }
+      ],
+      "RP-December-reference": [
+        {
+          "district": "1",
+          "iou": 0.9967845897668067,
+          "hausdorffM": 896.703966056094
+        },
+        {
+          "district": "2",
+          "iou": 0.9950491555944786,
+          "hausdorffM": 4250.2447982803105
+        },
+        {
+          "district": "3",
+          "iou": 0.9992360206363176,
+          "hausdorffM": 769.4795758808604
+        },
+        {
+          "district": "4",
+          "iou": 0.9985890255576009,
+          "hausdorffM": 576.9449016969093
+        },
+        {
+          "district": "5",
+          "iou": 0.997032842335683,
+          "hausdorffM": 4250.2447982803105
+        }
+      ]
+    },
+    "notes": [
+      "County-hosted adopted IRC shapefile updated January 12, 2022 is the authority. The earlier December SEIU reference copy is not used.",
+      "SANDAG SupervisorialDistricts preserves full IRC geometry. Supervisor_Districts and the county public lookup trim offshore areas and adjust exterior county edges; their metadata explicitly says interior divisions are unchanged. Retain full adopted geometry, require address-level agreement with current county lookup.",
+      "The SEIU folder establishes a reference source, not a confirmed Redistricting Partners client relationship."
+    ]
+  },
+  "assets": [
+    {
+      "agency": "san-diego-county",
+      "id": "paloma-aguirre",
+      "path": "/portraits/san-diego-county/paloma-aguirre.webp",
+      "url": "https://www.supervisorpalomaaguirre.com/about/meet-paloma/_jcr_content/root/container/image.coreimg.jpeg/1758587900681/supervisor-paloma-aguirre-1.jpeg",
+      "source": "https://www.supervisorpalomaaguirre.com/about/meet-paloma.html",
+      "sourceSize": [
+        1280,
+        926
+      ]
+    },
+    {
+      "agency": "san-diego-county",
+      "id": "joel-anderson",
+      "path": "/portraits/san-diego-county/joel-anderson.webp",
+      "url": "https://www.supervisorjoelanderson.com/content/d2/us/en/about/joel/_jcr_content/root/container/container/container/container_1167832396/image.coreimg.jpeg/1692809680031/joel-anderson-8x10.jpeg",
+      "source": "https://www.supervisorjoelanderson.com/content/d2/us/en/about/joel.html",
+      "sourceSize": [
+        1280,
+        1600
+      ]
+    },
+    {
+      "agency": "san-diego-county",
+      "id": "terra-lawson-remer",
+      "path": "/portraits/san-diego-county/terra-lawson-remer.webp",
+      "url": "https://www.sandiegocounty.gov/content/sdc/bos/_jcr_content/par/column_flex_copy_cop/lw_rwd_col_1c_2/cosdcard.coreimg.jpeg/1758644578413/terra-lawson-remer-16-9.jpeg",
+      "source": "https://www.supervisorterralawsonremer.com/content/d3/us/en/about/meet-terra.html",
+      "sourceSize": [
+        768,
+        432
+      ]
+    },
+    {
+      "agency": "san-diego-county",
+      "id": "monica-montgomery-steppe",
+      "path": "/portraits/san-diego-county/monica-montgomery-steppe.webp",
+      "url": "https://www.sandiegocounty.gov/content/sdc/bos/_jcr_content/par/column_flex_copy_121/lw_rwd_col_1c_0/cosdcard_copy.coreimg.jpeg/1758644610995/monica-montgomery-steppe-16-9.jpeg",
+      "source": "https://www.supervisormonicamontgomerysteppe.com/about/monicas-bio.html",
+      "sourceSize": [
+        768,
+        432
+      ]
+    },
+    {
+      "agency": "san-diego-county",
+      "id": "logo",
+      "path": "/branding/agencies/san-diego-county.webp",
+      "url": "https://www.sandiegocounty.gov/content/dam/sdc/initialcontent/logo/cosd-seal-sm.png",
+      "source": "https://www.sandiegocounty.gov/"
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch. This preview shows the January 2027 board: Rebecca Jones replaces Jim Desmond in District 5 and Monica Montgomery Steppe begins a new District 4 term. Confirm installation and 2027 Board Chair/Vice Chair; no continuing officer roles are assumed.",
+    "Request an official portrait and county email for incoming Supervisor Rebecca Jones. The former San Marcos portrait URL is no longer available, so a Photo needed avatar is used. Her contact uses the published District 5 office phone and Clerk of the Board, not her former mayoral or campaign inbox.",
+    "The full January 12, 2022 adopted IRC shapefile is preserved, including offshore geometry. Current county lookup trims offshore areas and corrects exterior edges. One NG911 address (1038 Orchard Lane, Julian) disagrees on District 2/5 and is withheld pending county review.",
+    "1,027,162 accepted address points agree on one district in the adopted map and current county lookup. Invalid labels and ambiguous duplicates are excluded; units, new development and rural coverage may need additions.",
+    "Approve portrait crops, short factual biographies and agency branding. Confirm whether the county wishes to include additional constituent-service contacts."
+  ],
+  "portraitCredit": "Four portraits and seal are official county images. Rebecca Jones uses a Photo needed avatar pending an official incoming-supervisor portrait."
+}

@@ -32,7 +32,7 @@
       "district": null,
       "title": "Mayor",
       "termEnd": "2030",
-      "email": "",
+      "email": "sjenkins@sanmarcosca.gov",
       "bio": "Sharon Jenkins is a longtime San Marcos resident and real estate broker. Her public service includes the City Council, the San Marcos Unified School District board and regional transportation and emergency-dispatch boards. She is a graduate of San Marcos High School, Palomar College and San Diego State University.",
       "bioFormat": "text",
       "phone": "(760) 744-1050",
@@ -41,10 +41,10 @@
       "vacant": false,
       "photoCrop": {
         "x": 0.5,
-        "y": 0.1,
+        "y": 0.08,
         "zoom": 1
       },
-      "photo": "/portraits/san-marcos/sharon-jenkins.webp",
+      "photo": "/portraits/san-marcos/sharon-jenkins-official-20261209.webp",
       "phoneLabel": "Council office",
       "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
       "staffEmail": "cityclerk@sanmarcosca.gov",
@@ -80,7 +80,7 @@
       "district": "2",
       "title": "Councilmember",
       "termEnd": "2030",
-      "email": "",
+      "email": "jmatsushita@sanmarcosca.gov",
       "bio": "Justin Matsushita is a lifelong San Marcos resident and fire-service leader. He holds a doctorate in fire and emergency management administration from Oklahoma State University and a master’s in public administration from San Diego State University. His public service includes wildfire preparedness and the city’s Measure Q oversight committee.",
       "bioFormat": "text",
       "phone": "(760) 744-1050",
@@ -92,7 +92,7 @@
         "y": 0.08,
         "zoom": 1
       },
-      "photo": "/portraits/san-marcos/justin-matsushita.webp",
+      "photo": "/portraits/san-marcos/justin-matsushita-official-20261209.webp",
       "phoneLabel": "Council office",
       "staffName": "Phil Scollick, City Clerk and Legislative Services Director",
       "staffEmail": "cityclerk@sanmarcosca.gov",
@@ -151,7 +151,7 @@
   "mapName": "City of San Marcos — adopted election districts",
   "mapEffectiveDate": "",
   "sourceUrl": "https://www.sanmarcosca.gov/City-Government/City-Council",
-  "dataReviewedAt": "2026-12-07",
+  "dataReviewedAt": "2026-12-09",
   "map": {
     "type": "FeatureCollection",
     "features": [

@@ -17,11 +17,12 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 141,
+      "Preview verified — incoming roster": 142,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — incomplete/source review": 8,
-      "Candidate files — source review": 8,
-      "Prepared geometry — adoption review": 34,
+      "Candidate files — source review": 7,
+      "Prepared geometry — adoption review": 33,
+      "Hold — boundary and incoming-roster verification": 1,
       "Prepared geometry — roster confirmation": 1,
       "Hold — incoming roster succession": 1,
       "Hold — boundary reconciliation": 1,
@@ -1409,10 +1410,17 @@
       "preview": true,
       "url": "https://wheresmydistrict.com/preview/san-marcos",
       "caOfficial": "Pending / not applicable",
-      "issues": "Confirm installation of incoming officials and the next deputy-mayor selection. Approve biographies, portrait crops and branding before public launch. Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available.",
+      "issues": "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published.",
       "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
       "folders": "",
-      "filePaths": "San Diego Council_Districts_shapefile.zip :: Council_Districts.shp"
+      "filePaths": "San Diego Council_Districts_shapefile.zip :: Council_Districts.shp",
+      "checkedAt": "2026-12-09",
+      "nextSteps": [
+        "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published."
+      ],
+      "warnings": [
+        "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published."
+      ]
     },
     {
       "id": "san-mateo",
@@ -1904,23 +1912,23 @@
     },
     {
       "id": "san-diego-county",
-      "instanceId": "",
+      "instanceId": "san-diego-county",
       "name": "San Diego County",
       "category": "Counties",
-      "stage": "Candidate files — source review",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 5,
       "districtLabels": "District 1, District 2, District 3, District 4, District 5",
       "rpProjectFiles": "Project/reference folder only",
       "candidateFiles": 1,
       "regionalFile": "",
-      "selectedSource": "",
+      "selectedSource": "https://www.sandiegocounty.gov/content/dam/sdc/redistricting/docs/ircmeetings/irc-meeting-01-12-22/2021_Redist_Plan_Shapefile.zip",
       "sourceModified": "2021-12-15",
-      "mapConfirmed": false,
-      "preview": false,
-      "url": "",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/san-diego-county",
       "caOfficial": "Pending / not applicable",
-      "issues": "Found under a project/support folder. This does not establish that the agency was an RP client; confirm adoption and current boundaries.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "Agency approval before public launch. This preview shows the January 2027 board: Rebecca Jones replaces Jim Desmond in District 5 and Monica Montgomery Steppe begins a new District 4 term. Confirm installation and 2027 Board Chair/Vice Chair; no continuing officer roles are assumed. Request an official portrait and county email for incoming Supervisor Rebecca Jones. The former San Marcos portrait URL is no longer available, so a Photo needed avatar is used. Her contact uses the published District 5 office phone and Clerk of the Board, not her former mayoral or campaign inbox. The full January 12, 2022 adopted IRC shapefile is preserved, including offshore geometry. Current county lookup trims offshore areas and corrects exterior edges. One NG911 address (1038 Orchard Lane, Julian) disagrees on District 2/5 and is withheld pending county review. 1,027,162 accepted address points agree on one district in the adopted map and current county lookup. Invalid labels and ambiguous duplicates are excluded; units, new development and rural coverage may need additions. Approve portrait crops, short factual biographies and agency branding. Confirm whether the county wishes to include additional constituent-service contacts.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
       "folders": "SEIU",
       "filePaths": "Candidate_Final_Plan_Packages/SEIU/Adopted Sup Maps/Final SD Map/Districts_2021_Redist_Plan.shp"
     },

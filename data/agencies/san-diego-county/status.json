@@ -1,0 +1,32 @@
+{
+  "slug": "san-diego-county",
+  "checkedAt": "2026-12-09",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-04",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Rebecca Jones"
+  ],
+  "addressCount": 1027162,
+  "pending": [
+    "Agency approval before public launch. This preview shows the January 2027 board: Rebecca Jones replaces Jim Desmond in District 5 and Monica Montgomery Steppe begins a new District 4 term. Confirm installation and 2027 Board Chair/Vice Chair; no continuing officer roles are assumed.",
+    "Request an official portrait and county email for incoming Supervisor Rebecca Jones. The former San Marcos portrait URL is no longer available, so a Photo needed avatar is used. Her contact uses the published District 5 office phone and Clerk of the Board, not her former mayoral or campaign inbox.",
+    "The full January 12, 2022 adopted IRC shapefile is preserved, including offshore geometry. Current county lookup trims offshore areas and corrects exterior edges. One NG911 address (1038 Orchard Lane, Julian) disagrees on District 2/5 and is withheld pending county review.",
+    "1,027,162 accepted address points agree on one district in the adopted map and current county lookup. Invalid labels and ambiguous duplicates are excluded; units, new development and rural coverage may need additions.",
+    "Approve portrait crops, short factual biographies and agency branding. Confirm whether the county wishes to include additional constituent-service contacts."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

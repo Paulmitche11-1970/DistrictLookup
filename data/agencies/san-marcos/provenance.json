@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-09",
   "rosterSource": "https://www.sanmarcosca.gov/City-Government/City-Council",
   "rosterTargetDate": "2027-01-01",
-  "rosterNote": "Certified November 30 results elect Sharon Jenkins mayor, reelect María Nuñez in District 1 and elect Justin Matsushita in District 2. Danielle LeBlang and Ed Musgrove continue through 2028. Rebecca Jones and Mike Sannella are excluded from the incoming roster.",
+  "rosterNote": "Certified November 30 results elect Sharon Jenkins mayor, reelect María Nuñez in District 1 and elect Justin Matsushita in District 2. Danielle LeBlang and Ed Musgrove continue through 2028. Rebecca Jones and Mike Sannella are excluded from the incoming roster. City announcement confirms installation December 8, 2026; incoming profiles, official photographs and city email addresses are now published.",
   "profileSources": [
     {
       "name": "Sharon Jenkins",
@@ -27,7 +27,8 @@
   ],
   "contactSource": "https://www.sanmarcosca.gov/City-Government/City-Clerk/Elections",
   "supplementalRosterSources": [
-    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html"
+    "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
+    "https://www.sanmarcosca.gov/City-Government/Communication-Engagement/City-News/City-of-San-Marcos-elected-officials-sworn-in"
   ],
   "electionSource": "https://www.livevoterturnout.com/ENR/sandiegocaenr/25/en/Index_25.html",
   "selectedBoundarySource": "San Diego Council_Districts_shapefile.zip",
@@ -255,26 +256,6 @@
     },
     {
       "agency": "san-marcos",
-      "id": "sharon-jenkins",
-      "path": "/portraits/san-marcos/sharon-jenkins.webp",
-      "source": "https://static.wixstatic.com/media/3bc3b0_21d8fd11ab3847e4bc2fc7a20597c65d~mv2.jpg/v1/fill/w_363,h_459,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/3bc3b0_21d8fd11ab3847e4bc2fc7a20597c65d~mv2.jpg",
-      "sourceSize": [
-        363,
-        459
-      ]
-    },
-    {
-      "agency": "san-marcos",
-      "id": "justin-matsushita",
-      "path": "/portraits/san-marcos/justin-matsushita.webp",
-      "source": "https://justin4sanmarcos.com/assets/hero-Bed7nSNR.jpg",
-      "sourceSize": [
-        720,
-        966
-      ]
-    },
-    {
-      "agency": "san-marcos",
       "id": "logo",
       "path": "/branding/agencies/san-marcos.webp",
       "source": "https://www.sanmarcosca.gov/files/oc-templates/00000000-0000-0000-0000-000000000000/2390e74a-a6d7-4414-a5a1-4f268b6087f2/v/125/logo-sprite.svg?t=639311626332012182",
@@ -282,12 +263,34 @@
         270,
         58
       ]
+    },
+    {
+      "agency": "san-marcos",
+      "id": "sharon-jenkins",
+      "path": "/portraits/san-marcos/sharon-jenkins-official-20261209.webp",
+      "url": "https://www.sanmarcosca.gov/files/assets/city/v/1/city-council/images/mayor-sharon-jenkins.jpg",
+      "source": "https://www.sanmarcosca.gov/City-Government/City-Council",
+      "sourceSize": [
+        500,
+        750
+      ],
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "agency": "san-marcos",
+      "id": "justin-matsushita",
+      "path": "/portraits/san-marcos/justin-matsushita-official-20261209.webp",
+      "url": "https://www.sanmarcosca.gov/files/assets/city/v/1/city-council/images/council-member-justin-matsushita.jpg",
+      "source": "https://www.sanmarcosca.gov/City-Government/City-Council",
+      "sourceSize": [
+        500,
+        750
+      ],
+      "checkedAt": "2026-12-09"
     }
   ],
   "publicLaunchChecks": [
-    "Confirm installation of incoming officials and the next deputy-mayor selection.",
-    "Approve biographies, portrait crops and branding before public launch.",
-    "Confirm official city email addresses and approve interim portraits for Sharon Jenkins and Justin Matsushita; the City Clerk contact is available."
+    "Confirm the next deputy-mayor selection and approve biographies, portrait crops and branding before public launch. Incoming Mayor Sharon Jenkins, Councilmember Justin Matsushita and reelected María Nuñez were sworn in December 8; official portraits and email addresses are now published."
   ],
-  "portraitCredit": "Source credits are recorded for every portrait. Campaign or older public-service portraits are interim images for agency review."
+  "portraitCredit": "All five portraits are now official City of San Marcos images; incoming mayor and District 2 official portraits updated December 9."
 }

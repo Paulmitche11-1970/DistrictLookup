@@ -340,7 +340,7 @@
     "imageCount": 5
   },
   "san-marcos": {
-    "ratio": 0.6675,
+    "ratio": 0.66717,
     "imageCount": 5
   },
   "encinitas": {
@@ -566,5 +566,13 @@
   "oakland-unified-school-district": {
     "ratio": 1.77778,
     "imageCount": 7
+  },
+  "riverside": {
+    "ratio": 0.86684,
+    "imageCount": 8
+  },
+  "san-diego-county": {
+    "ratio": 1.77778,
+    "imageCount": 4
   }
 }
