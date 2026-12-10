@@ -3931,5 +3931,51 @@
     "previewDirectory": "/design-previews/clovis-unified-school-district",
     "districtCount": 7,
     "officialCount": 7
+  },
+  {
+    "id": "fowler-unified-school-district",
+    "name": "Fowler Unified School District",
+    "shortName": "Fowler Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Governing Board",
+    "memberName": "board member",
+    "seedDirectory": "agencies/fowler-unified-school-district",
+    "bounds": [
+      -119.77378620868826,
+      36.56633434507974,
+      -119.6092671236498,
+      36.717732938630434
+    ],
+    "logo": "/branding/agencies/fowler-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1415 E Central Ave",
+    "addressNote": "Search addresses within Fowler Unified boundaries.",
+    "previewDirectory": "/design-previews/fowler-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "selma-unified-school-district",
+    "name": "Selma Unified School District",
+    "shortName": "Selma Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Governing Board",
+    "memberName": "board member",
+    "seedDirectory": "agencies/selma-unified-school-district",
+    "bounds": [
+      -119.73330658505633,
+      36.48634438568934,
+      -119.51993944475409,
+      36.644435234288004
+    ],
+    "logo": "/branding/agencies/selma-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1005 Rorden Ave",
+    "addressNote": "Search addresses within Selma Unified boundaries.",
+    "previewDirectory": "/design-previews/selma-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

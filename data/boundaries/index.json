@@ -10528,6 +10528,300 @@
         "currentMapSha256": "e617c65125a77c6ef0e35e0bd0de0162b677eaf07aa796a97deb319fdb6f3c71",
         "reason": "Agency election map retained; 99.9507% footprint overlap with state source, but 220-meter maximum edge separation exceeds the strict badge threshold. One agency-address difference recorded. No CA Official badge."
       }
+    },
+    {
+      "id": "fowler-unified-school-district",
+      "name": "Fowler Unified School District",
+      "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "districtField": "CD_TRSTEDIST",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Fresno County election GIS: five valid trustee areas. CD_TRSTEDIST used for district assignments. Negligible source-coordinate overlaps recorded without changing the source geometry. County polygon shapes and numbering visually match the agency-posted Approved 2020 Trustee Boundary map (currently linked from its Trustee Areas page). 3,990 accepted county situs addresses, zero addresses in source exterior differences; eight distant duplicate records excluded. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Fresno County', 'areaM2': 100537652.68740115}]",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "9e3afcf271d2dcd65c26a64b6d0fbc45d1e53698c624de84c4e67089b7f5d0d3",
+      "compressedBytes": 11185,
+      "bounds": [
+        -119.76378620868826,
+        36.57633434507974,
+        -119.6192671236498,
+        36.707732938630436
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual board officer titles after the December board meeting.",
+        "Full county election footprint retained. Strict CDE exterior comparison does not qualify for CA Official badge, but no county situs addresses fall in the exterior differences. Eight conflicting duplicate address records excluded.",
+        "Biographies are short verified role summaries; agency may expand them in the editor."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 0.01606821946427317
+        },
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 0.028803207014349658
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "schoolExteriorReview": {
+        "id": "fowler-unified-school-district",
+        "stateName": "Fowler Unified",
+        "stateMetadata": {
+          "Year": "2025-26",
+          "FedID": "0614250",
+          "CDCode": "1062158",
+          "CDSCode": "10621580000000",
+          "CountyName": "Fresno",
+          "DistrictNa": "Fowler Unified",
+          "DistrictTy": "Unified",
+          "GradeLow": "KG",
+          "GradeHigh": "12",
+          "GradeLowCe": "KG",
+          "GradeHighC": "12",
+          "AssistStat": "Differentiated, Year 1",
+          "UpdateNote": "",
+          "EnrollTota": 2556,
+          "EnrollChar": 0,
+          "EnrollNonC": 2556,
+          "AAcount": 18,
+          "AApct": 0.7,
+          "AIcount": 9,
+          "AIpct": 0.4,
+          "AScount": 202,
+          "ASpct": 7.9,
+          "FIcount": 1,
+          "FIpct": 0.0,
+          "HIcount": 2124,
+          "HIpct": 83.1,
+          "PIcount": 1,
+          "PIpct": 0.0,
+          "WHcount": 171,
+          "WHpct": 6.7,
+          "MRcount": 30,
+          "MRpct": 1.2,
+          "NRcount": 0,
+          "NRpct": 0.0,
+          "ELcount": 358,
+          "ELpct": 14.0,
+          "FOScount": 8,
+          "FOSpct": 0.3,
+          "HOMcount": 72,
+          "HOMpct": 2.8,
+          "MIGcount": 37,
+          "MIGpct": 1.4,
+          "SWDcount": 284,
+          "SWDpct": 11.1,
+          "SEDcount": 2061,
+          "SEDpct": 80.6,
+          "DistrctAre": 38.7885428571,
+          "LocaleCode": "31",
+          "LocaleDesc": "31 - Town, Fringe"
+        },
+        "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+        "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+        "overlapPercent": 99.69457226413556,
+        "maxBoundarySeparationMeters": 2882.7204020965787,
+        "differenceBeyondToleranceSquareMeters": 144744.8316278303,
+        "verified": false,
+        "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+        "checkedAt": "2026-12-10",
+        "counties": [
+          {
+            "county": "Fresno County",
+            "areaM2": 100537652.68740115
+          }
+        ],
+        "name": "Fowler Unified School District",
+        "status": "needs-review",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "currentMapSha256": "9e3afcf271d2dcd65c26a64b6d0fbc45d1e53698c624de84c4e67089b7f5d0d3",
+        "reason": "County election map retained and compared with agency adopted plan. Strict CDE exterior criteria did not pass; no CA Official badge. See address audit and public-launch notes."
+      }
+    },
+    {
+      "id": "selma-unified-school-district",
+      "name": "Selma Unified School District",
+      "source": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "districtField": "CD_TRSTEDIST",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current Fresno County election GIS: five valid trustee areas. CD_TRSTEDIST used for district assignments. Negligible source-coordinate overlaps recorded without changing the source geometry. County polygon shapes and numbering visually match the current agency-posted February 15, 2022 adopted plan. Four source situs records on two eastern parcels are in the rectangular eastern Area 4 extension shown by the agency PDF, despite falling outside CDE. Retained with an explicit prelaunch agency-review note; no clipping or coordinate adjustment. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Fresno County', 'areaM2': 137118551.89597222}]",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "50788d0113a912b578aa8df1ebd5d0789d90a0ad25cec931f6a39a38688433ea",
+      "compressedBytes": 19378,
+      "bounds": [
+        -119.72330658505632,
+        36.49634438568934,
+        -119.52993944475409,
+        36.634435234288006
+      ],
+      "warnings": [
+        "Agency approval before public launch; confirm annual board officer titles.",
+        "Official portraits and direct agency email addresses still needed for incoming trustees Regina Pallares, Sandra Sandy Mendoza Aguilera and Ronald Sa. District office contact shown.",
+        "County election polygons align with the agency-posted February 15, 2022 adopted plan. Four situs records on two eastern parcels differ from CDE exterior, but are within the rectangular eastern Area 4 extension shown in the agency map. Preserve the county election map and these addresses; review with agency before public launch. No CA Official badge.",
+        "Biographies are verified role/election summaries; agency may expand them in the editor."
+      ],
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "2"
+          ],
+          "squareMeters": 0.024476827881597992
+        },
+        {
+          "districts": [
+            "1",
+            "4"
+          ],
+          "squareMeters": 0.0015596619841809214
+        },
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 0.019008957582676757
+        },
+        {
+          "districts": [
+            "3",
+            "5"
+          ],
+          "squareMeters": 0.0039039098581566396
+        },
+        {
+          "districts": [
+            "4",
+            "5"
+          ],
+          "squareMeters": 0.008874193820038852
+        }
+      ],
+      "parts": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "schoolExteriorReview": {
+        "id": "selma-unified-school-district",
+        "stateName": "Selma Unified",
+        "stateMetadata": {
+          "Year": "2025-26",
+          "FedID": "0636270",
+          "CDCode": "1062430",
+          "CDSCode": "10624300000000",
+          "CountyName": "Fresno",
+          "DistrictNa": "Selma Unified",
+          "DistrictTy": "Unified",
+          "GradeLow": "KG",
+          "GradeHigh": "12",
+          "GradeLowCe": "KG",
+          "GradeHighC": "12",
+          "AssistStat": "Differentiated, Year 1",
+          "UpdateNote": "",
+          "EnrollTota": 5772,
+          "EnrollChar": 0,
+          "EnrollNonC": 5772,
+          "AAcount": 26,
+          "AApct": 0.5,
+          "AIcount": 19,
+          "AIpct": 0.3,
+          "AScount": 167,
+          "ASpct": 2.9,
+          "FIcount": 7,
+          "FIpct": 0.1,
+          "HIcount": 5315,
+          "HIpct": 92.1,
+          "PIcount": 9,
+          "PIpct": 0.2,
+          "WHcount": 211,
+          "WHpct": 3.7,
+          "MRcount": 18,
+          "MRpct": 0.3,
+          "NRcount": 0,
+          "NRpct": 0.0,
+          "ELcount": 1485,
+          "ELpct": 25.7,
+          "FOScount": 19,
+          "FOSpct": 0.3,
+          "HOMcount": 61,
+          "HOMpct": 1.1,
+          "MIGcount": 298,
+          "MIGpct": 5.2,
+          "SWDcount": 803,
+          "SWDpct": 13.9,
+          "SEDcount": 5270,
+          "SEDpct": 91.3,
+          "DistrctAre": 52.728896139,
+          "LocaleCode": "31",
+          "LocaleDesc": "31 - Town, Fringe"
+        },
+        "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+        "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+        "overlapPercent": 99.40973050493557,
+        "maxBoundarySeparationMeters": 3930.5792103073654,
+        "differenceBeyondToleranceSquareMeters": 597024.1739992857,
+        "verified": false,
+        "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+        "checkedAt": "2026-12-10",
+        "counties": [
+          {
+            "county": "Fresno County",
+            "areaM2": 137118551.89597222
+          }
+        ],
+        "name": "Selma Unified School District",
+        "status": "needs-review",
+        "sourceYear": "2025-26",
+        "toleranceMeters": 5,
+        "currentMapSha256": "50788d0113a912b578aa8df1ebd5d0789d90a0ad25cec931f6a39a38688433ea",
+        "reason": "County election map retained and compared with agency adopted plan. Strict CDE exterior criteria did not pass; no CA Official badge. See address audit and public-launch notes."
+      }
     }
   ]
 }

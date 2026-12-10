@@ -179,6 +179,8 @@ const prefixes: Record<string, string> = {
   'hueneme-elementary-school-district': 'HUENEME',
   'briggs-elementary-school-district': 'BRIGGS',
   'clovis-unified-school-district': 'CLOVISUSD',
+  'fowler-unified-school-district': 'FOWLERUSD',
+  'selma-unified-school-district': 'SELMAUSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

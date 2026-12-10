@@ -1821,5 +1821,27 @@
     "logo": "/branding/agencies/clovis-unified-school-district.webp",
     "logoSource": "https://files.smartsites.parentsquare.com/6245/_variants/contain-1440w/header_logo_img_jv5e4h.png",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "fowler-unified-school-district",
+    "name": "Fowler Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fowlerusd.org/",
+    "logo": "/branding/agencies/fowler-unified-school-district.webp",
+    "logoSource": "https://www.fowlerusd.org/pics/footer_logo.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "selma-unified-school-district",
+    "name": "Selma Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.selmausd.org/",
+    "logo": "/branding/agencies/selma-unified-school-district.webp",
+    "logoSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1706703422/selmausdorg/ct6dofl4vycxthiahj67/SelmaUnifiedSchoolDistrictPrimaryLogoImage.png",
+    "logoNote": "Official agency logo"
   }
 ]

@@ -1,0 +1,264 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster: Fresno registrar lists Areas 1, 2 and 3 as single-candidate contests not on the November 2026 ballot; continuing Areas 4 and 5 terms confirmed on the agency board page. Annual officer titles are not projected. Superintendent transition to Yvette Adams on January 1 is noted in outreach contacts; outgoing superintendent is not the selected primary contact.",
+  "profileSources": [
+    {
+      "name": "Adrianna Castaneda",
+      "url": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868"
+    },
+    {
+      "name": "Danielle Lopez",
+      "url": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868"
+    },
+    {
+      "name": "Art Rojas",
+      "url": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868"
+    },
+    {
+      "name": "Darlene Martin",
+      "url": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868"
+    },
+    {
+      "name": "Eugene Kandarian",
+      "url": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868"
+    }
+  ],
+  "contactSource": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4350755&type=d",
+  "supplementalRosterSources": [
+    "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537868",
+    "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+    "https://4.files.edl.io/b3e0/11/29/23/184026-7ae2eb79-0a30-49f0-a145-88ec27f67350.pdf"
+  ],
+  "electionSource": "https://www2.fresnocountyca.gov/2850/post/2026Nov/Contests%20not%20on%20Ballot.pdf",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+  "agencyComparisonSource": "https://4.files.edl.io/b3e0/11/29/23/184026-7ae2eb79-0a30-49f0-a145-88ec27f67350.pdf",
+  "boundaryPage": "https://www.fowlerusd.org/apps/pages/index.jsp?uREC_ID=4347770&type=d&pREC_ID=2537875",
+  "boundaryReview": "Current Fresno County election GIS: five valid trustee areas. CD_TRSTEDIST used for district assignments. Negligible source-coordinate overlaps recorded without changing the source geometry. County polygon shapes and numbering visually match the agency-posted Approved 2020 Trustee Boundary map (currently linked from its Trustee Areas page). 3,990 accepted county situs addresses, zero addresses in source exterior differences; eight distant duplicate records excluded. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Fresno County', 'areaM2': 100537652.68740115}]",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 0.01606821946427317
+      },
+      {
+        "districts": [
+          "3",
+          "4"
+        ],
+        "squareMeters": 0.028803207014349658
+      }
+    ]
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 3990,
+    "sourceRecords": 33469,
+    "sources": [
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0"
+    ],
+    "exclusions": {
+      "deduplicated": 0,
+      "conflictingLocationDuplicate": 8
+    },
+    "byDistrict": {
+      "3": 633,
+      "4": 799,
+      "5": 798,
+      "2": 817,
+      "1": 943
+    },
+    "sha256": "6e7702d0a9b5c500f74bd3d4933b8af9ee09539b0171c7d3f2d9bfebdb947da9",
+    "samples": [
+      {
+        "label": "1415 E Central Ave",
+        "city": "Fresno",
+        "zip": "93725",
+        "lon": -119.7633584,
+        "lat": 36.6773239,
+        "district": "1",
+        "id": "e827ecdcf91f28d4a679"
+      },
+      {
+        "label": "102 E La Crosse Ave",
+        "city": "Fowler",
+        "zip": "93625",
+        "lon": -119.6842303,
+        "lat": 36.6355442,
+        "district": "2",
+        "id": "d4fe0b477113c167b9ce"
+      },
+      {
+        "label": "100 E Tulare St",
+        "city": "Fowler",
+        "zip": "93625",
+        "lon": -119.6751686,
+        "lat": 36.6258961,
+        "district": "3",
+        "id": "777aa50959d1eb1508fe"
+      },
+      {
+        "label": "100 Palm Ct",
+        "city": "Fowler",
+        "zip": "93625",
+        "lon": -119.6856683,
+        "lat": 36.6255271,
+        "district": "4",
+        "id": "a981714d8e05ad882814"
+      },
+      {
+        "label": "100 S Madison Ave",
+        "city": "Fowler",
+        "zip": "93625",
+        "lon": -119.6640103,
+        "lat": 36.6340603,
+        "district": "5",
+        "id": "15e0e6aac25b5104e089"
+      }
+    ]
+  },
+  "addressDisagreements": [],
+  "boundaryComparison": {
+    "id": "fowler-unified-school-district",
+    "stateName": "Fowler Unified",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0614250",
+      "CDCode": "1062158",
+      "CDSCode": "10621580000000",
+      "CountyName": "Fresno",
+      "DistrictNa": "Fowler Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "KG",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 2556,
+      "EnrollChar": 0,
+      "EnrollNonC": 2556,
+      "AAcount": 18,
+      "AApct": 0.7,
+      "AIcount": 9,
+      "AIpct": 0.4,
+      "AScount": 202,
+      "ASpct": 7.9,
+      "FIcount": 1,
+      "FIpct": 0.0,
+      "HIcount": 2124,
+      "HIpct": 83.1,
+      "PIcount": 1,
+      "PIpct": 0.0,
+      "WHcount": 171,
+      "WHpct": 6.7,
+      "MRcount": 30,
+      "MRpct": 1.2,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 358,
+      "ELpct": 14.0,
+      "FOScount": 8,
+      "FOSpct": 0.3,
+      "HOMcount": 72,
+      "HOMpct": 2.8,
+      "MIGcount": 37,
+      "MIGpct": 1.4,
+      "SWDcount": 284,
+      "SWDpct": 11.1,
+      "SEDcount": 2061,
+      "SEDpct": 80.6,
+      "DistrctAre": 38.7885428571,
+      "LocaleCode": "31",
+      "LocaleDesc": "31 - Town, Fringe"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 99.69457226413556,
+    "maxBoundarySeparationMeters": 2882.7204020965787,
+    "differenceBeyondToleranceSquareMeters": 144744.8316278303,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Fresno County",
+        "areaM2": 100537652.68740115
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "fowler-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/fowler-unified-school-district.webp",
+      "source": "https://www.fowlerusd.org/pics/footer_logo.png",
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    {
+      "agency": "fowler-unified-school-district",
+      "id": "adrianna-castaneda",
+      "path": "/portraits/fowler-unified-school-district/adrianna-castaneda.webp",
+      "source": "https://3.files.edl.io/6705/23/11/29/181608-cd9bb85c-d5cb-409d-b448-8a4815f07050.png",
+      "sourceSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "agency": "fowler-unified-school-district",
+      "id": "danielle-lopez",
+      "path": "/portraits/fowler-unified-school-district/danielle-lopez.webp",
+      "source": "https://3.files.edl.io/be24/23/11/29/181621-e3b322f2-3fd8-49d0-b415-793dc21f2b7e.png",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "agency": "fowler-unified-school-district",
+      "id": "art-rojas",
+      "path": "/portraits/fowler-unified-school-district/art-rojas.webp",
+      "source": "https://3.files.edl.io/f180/23/11/29/181416-fc73c907-b6b2-4268-bda7-9a97ffd8277f.png",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "agency": "fowler-unified-school-district",
+      "id": "darlene-martin",
+      "path": "/portraits/fowler-unified-school-district/darlene-martin.webp",
+      "source": "https://3.files.edl.io/f5ac/23/11/29/181345-2b3891cc-5ae4-42d5-9bcc-99ec805997dd.png",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "agency": "fowler-unified-school-district",
+      "id": "eugene-kandarian",
+      "path": "/portraits/fowler-unified-school-district/eugene-kandarian.webp",
+      "source": "https://3.files.edl.io/bb31/23/11/29/181402-f9503d9d-24f7-42bf-bb67-cb081a03d524.png",
+      "sourceSize": [
+        1200,
+        1200
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual board officer titles after the December board meeting.",
+    "Full county election footprint retained. Strict CDE exterior comparison does not qualify for CA Official badge, but no county situs addresses fall in the exterior differences. Eight conflicting duplicate address records excluded.",
+    "Biographies are short verified role summaries; agency may expand them in the editor."
+  ],
+  "portraitCredit": "Official Fowler Unified portraits, named in the board-page table, and agency logo."
+}

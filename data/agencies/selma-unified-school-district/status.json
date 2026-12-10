@@ -1,0 +1,33 @@
+{
+  "slug": "selma-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 2,
+  "missingPortraits": [
+    "Regina Pallares",
+    "Sandra \"Sandy\" Mendoza Aguilera",
+    "Ronald Sa"
+  ],
+  "addressCount": 8297,
+  "pending": [
+    "Agency approval before public launch; confirm annual board officer titles.",
+    "Official portraits and direct agency email addresses still needed for incoming trustees Regina Pallares, Sandra Sandy Mendoza Aguilera and Ronald Sa. District office contact shown.",
+    "County election polygons align with the agency-posted February 15, 2022 adopted plan. Four situs records on two eastern parcels differ from CDE exterior, but are within the rectangular eastern Area 4 extension shown in the agency map. Preserve the county election map and these addresses; review with agency before public launch. No CA Official badge.",
+    "Biographies are verified role/election summaries; agency may expand them in the editor."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

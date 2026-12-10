@@ -1,0 +1,28 @@
+{
+  "slug": "fowler-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 3990,
+  "pending": [
+    "Agency approval before public launch; confirm annual board officer titles after the December board meeting.",
+    "Full county election footprint retained. Strict CDE exterior comparison does not qualify for CA Official badge, but no county situs addresses fall in the exterior differences. Eight conflicting duplicate address records excluded.",
+    "Biographies are short verified role summaries; agency may expand them in the editor."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

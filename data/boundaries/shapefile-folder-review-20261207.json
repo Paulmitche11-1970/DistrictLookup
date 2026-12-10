@@ -17,7 +17,7 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 172,
+      "Preview verified — incoming roster": 174,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — overlapping published district boundaries": 1,
       "Candidate files — source review": 3,
@@ -46,7 +46,7 @@
       "Hold — full boundary review": 1,
       "Hold — current boundary topology review": 1,
       "Hold — current boundary comparison": 1,
-      "Hold — adopted trustee-map comparison": 1
+      "Hold — boundary/address reconciliation": 3
     },
     "stateExteriorRecords": 936,
     "notes": [
@@ -5067,13 +5067,69 @@
       "name": "Fresno Unified School District",
       "category": "School districts",
       "districtCount": 7,
-      "stage": "Hold — adopted trustee-map comparison",
+      "stage": "Hold — boundary/address reconciliation",
       "mapConfirmed": false,
       "preview": false,
       "source": "https://www.fresnounified.org/departments/board-of-education/about-the-board/trustee-area-map",
       "selectedSource": "https://www.fresnounified.org/departments/board-of-education/about-the-board/trustee-area-map",
-      "issues": "County trustee polygons found, all individually valid. Two overlaps of approximately 5–6 square meters have widths up to 1.9 meters and need address-level review. Agency current trustee PDFs and signed January 2022 redistricting resolution located. Incoming board changes in Areas 1, 3 and 4 require final registrar verification and new portraits.",
-      "nextStep": "Compare county polygons with adopted map, audit overlap addresses and full school exterior, verify incoming roster, then build."
+      "issues": "Final November 30 results confirm Miguel Arias Area 1, Riley Talford Area 3, Karen Steed Area 4; unopposed list confirms Susan Wittrup Area 7. Current agency map visually matches county areas. Two source overlaps about 5–6 square meters contain no checked address points. Exterior comparison found 419 unique source labels in differences, mostly southern Church/Drummond neighborhoods; raw address index still requires unit normalization. Signed-resolution link redirects to a homepage and was NOT verified.",
+      "nextStep": "Resolve exterior/address discrepancies and normalize unit labels before building; official continuing portraits and Arias/Talford portrait sources located."
+    },
+    {
+      "id": "caruthers-unified-school-district",
+      "name": "Caruthers Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "stage": "Hold — boundary/address reconciliation",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://www.caruthers.k12.ca.us/board-of-trustee/board-of-trustees",
+      "selectedSource": "https://www.caruthers.k12.ca.us/board-of-trustee/board-of-trustees",
+      "issues": "Five valid county trustee areas and incoming roster confirmed: Alvarado 1, Gallaher 2, Gilmore 3, Spate 4, Cummings 5. Registrar off-ballot list confirms Areas 3–5 new terms. 2,621 addresses prepared; 8620 S McMullin Grade falls inside CDE but outside county trustee areas. Monroe annexation documented in 2024-25 LCAP; no current agency trustee map found. No portraits on official board page.",
+      "nextStep": "Resolve the northwest exterior/address discrepancy and confirm current agency trustee map; then build with labeled avatars."
+    },
+    {
+      "id": "kerman-unified-school-district",
+      "name": "Kerman Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "stage": "Hold — boundary/address reconciliation",
+      "mapConfirmed": false,
+      "preview": false,
+      "source": "https://www.kermanusd.com/page/about-the-board",
+      "selectedSource": "https://www.kermanusd.com/page/about-the-board",
+      "issues": "Five valid county areas prepared; 5,912 addresses excluding two source records at 24100/24500 W McKinley Avenue outside CDE. State footprint has a small Madera County river-edge piece. Incoming Marco Cortes Arredondo Area 1, Louie Y. Vallejo Area 4 and Davinder K. Sidhu Area 5; do not confuse district 5 result with adjacent Kings Canyon contest in text extraction. Agency current trustee map and complete exterior need verification.",
+      "nextStep": "Find adopted trustee map and resolve two parcel/address differences; verify complete cross-county exterior, then build incoming roster."
+    },
+    {
+      "id": "fowler-unified-school-district",
+      "name": "Fowler Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "fowler-unified-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/fowler-unified-school-district",
+      "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "issues": "Agency approval before public launch; confirm annual board officer titles after the December board meeting. Full county election footprint retained. Strict CDE exterior comparison does not qualify for CA Official badge, but no county situs addresses fall in the exterior differences. Eight conflicting duplicate address records excluded. Biographies are short verified role summaries; agency may expand them in the editor.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
+    },
+    {
+      "id": "selma-unified-school-district",
+      "name": "Selma Unified School District",
+      "category": "School districts",
+      "districtCount": 5,
+      "source": "Official agency election district GIS",
+      "instanceId": "selma-unified-school-district",
+      "stage": "Preview verified — incoming roster",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/selma-unified-school-district",
+      "selectedSource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+      "issues": "Agency approval before public launch; confirm annual board officer titles. Official portraits and direct agency email addresses still needed for incoming trustees Regina Pallares, Sandra Sandy Mendoza Aguilera and Ronald Sa. District office contact shown. County election polygons align with the agency-posted February 15, 2022 adopted plan. Four situs records on two eastern parcels differ from CDE exterior, but are within the rectangular eastern Area 4 extension shown in the agency map. Preserve the county election map and these addresses; review with agency before public launch. No CA Official badge. Biographies are verified role/election summaries; agency may expand them in the editor.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch."
     }
   ],
   "excluded": [

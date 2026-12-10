@@ -1,0 +1,332 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.selmausd.org/board-of-trustees",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 incoming roster: final Fresno County November 30 election report confirms Regina Pallares in Area 3, Sandra Sandy Mendoza Aguilera in Area 4, and Ronald Sa in Area 5, replacing Fedor, Kessler and Medina. Continuing Areas 1 and 2 and their 2028 term dates are confirmed on the official board page. Annual officer titles are not projected.",
+  "profileSources": [
+    {
+      "name": "Stella Padron-Duarte",
+      "url": "https://www.selmausd.org/board-of-trustees"
+    },
+    {
+      "name": "Narinder \"Nick\" Sahota",
+      "url": "https://www.selmausd.org/board-of-trustees"
+    },
+    {
+      "name": "Regina Pallares",
+      "url": "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf"
+    },
+    {
+      "name": "Sandra \"Sandy\" Mendoza Aguilera",
+      "url": "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf"
+    },
+    {
+      "name": "Ronald Sa",
+      "url": "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf"
+    }
+  ],
+  "contactSource": "https://www.selmausd.org/departments/communications/media-requests",
+  "supplementalRosterSources": [
+    "https://www.selmausd.org/board-of-trustees",
+    "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf",
+    "https://resources.finalsite.net/images/v1721312036/selmausdorg/pwz7w1urv7ekvyantoi6/AdoptedTrusteeAreas2-15-2022.pdf"
+  ],
+  "electionSource": "https://www.fresnocountyca.gov/files/sharedassets/county/v/11/county-clerk-registrar-of-voters/1_election-results-page-sov-ssov/2026/november-2026/electionsummaryreportrpt-11.30.26.pdf",
+  "selectedBoundarySource": "https://gisprod10.co.fresno.ca.us/server/rest/services/Elections/Map/FeatureServer/8",
+  "agencyComparisonSource": "https://resources.finalsite.net/images/v1721312036/selmausdorg/pwz7w1urv7ekvyantoi6/AdoptedTrusteeAreas2-15-2022.pdf",
+  "boundaryPage": "https://www.selmausd.org/board-of-trustees",
+  "boundaryReview": "Current Fresno County election GIS: five valid trustee areas. CD_TRSTEDIST used for district assignments. Negligible source-coordinate overlaps recorded without changing the source geometry. County polygon shapes and numbering visually match the current agency-posted February 15, 2022 adopted plan. Four source situs records on two eastern parcels are in the rectangular eastern Area 4 extension shown by the agency PDF, despite falling outside CDE. Retained with an explicit prelaunch agency-review note; no clipping or coordinate adjustment. CDE full-exterior comparison recorded separately; CA Official criterion not met; do not display the badge. Full footprint and holes retained. [{'county': 'Fresno County', 'areaM2': 137118551.89597222}]",
+  "topology": {
+    "valid": true,
+    "districtCount": 5,
+    "overlaps": [
+      {
+        "districts": [
+          "1",
+          "2"
+        ],
+        "squareMeters": 0.024476827881597992
+      },
+      {
+        "districts": [
+          "1",
+          "4"
+        ],
+        "squareMeters": 0.0015596619841809214
+      },
+      {
+        "districts": [
+          "3",
+          "4"
+        ],
+        "squareMeters": 0.019008957582676757
+      },
+      {
+        "districts": [
+          "3",
+          "5"
+        ],
+        "squareMeters": 0.0039039098581566396
+      },
+      {
+        "districts": [
+          "4",
+          "5"
+        ],
+        "squareMeters": 0.008874193820038852
+      }
+    ]
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "acceptedCount": 8297,
+    "sourceRecords": 339598,
+    "sources": [
+      "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0"
+    ],
+    "exclusions": {
+      "deduplicated": 1,
+      "conflictingLocationDuplicate": 4
+    },
+    "byDistrict": {
+      "3": 1553,
+      "5": 1531,
+      "4": 1491,
+      "2": 1793,
+      "1": 1929
+    },
+    "sha256": "df6fbd67a76f746711d11653cae06a3b89c47ac72ec00db85756ee6ec9a6b6ac",
+    "samples": [
+      {
+        "label": "1005 Rorden Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.5962509,
+        "lat": 36.5634456,
+        "district": "1",
+        "id": "4868b31f3450a0fadd09"
+      },
+      {
+        "label": "10031 E Kamm Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.6100539,
+        "lat": 36.5323314,
+        "district": "2",
+        "id": "6d2fbe6e055905c934c8"
+      },
+      {
+        "label": "1001 Country Rose St",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.5954113,
+        "lat": 36.5692109,
+        "district": "3",
+        "id": "e841fe65ee58cb0b1872"
+      },
+      {
+        "label": "10013 S Mccall Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.6111013,
+        "lat": 36.5904666,
+        "district": "4",
+        "id": "983a4d83d4a6606539f9"
+      },
+      {
+        "label": "10011 S Golden State Blvd",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.6394333,
+        "lat": 36.5906963,
+        "district": "5",
+        "id": "2ac6c532bcd9dce34f36"
+      }
+    ],
+    "verifiedAddressCorrections": [
+      {
+        "label": "10621 S Ross Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.5371527,
+        "lat": 36.5807166,
+        "district": "4",
+        "id": "7cb8d71c8bf921410849"
+      },
+      {
+        "label": "10747 S Ross Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.5365724,
+        "lat": 36.5773805,
+        "district": "4",
+        "id": "d213fb1dab8becb7f3ef"
+      },
+      {
+        "label": "10873 S Ross Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.5365724,
+        "lat": 36.5773805,
+        "district": "4",
+        "id": "5c2c6bec87a69a758a88"
+      },
+      {
+        "label": "14039 E Huntsman Ave",
+        "city": "Selma",
+        "zip": "93662",
+        "lon": -119.5371527,
+        "lat": 36.5807166,
+        "district": "4",
+        "id": "181a38984292780278ea"
+      }
+    ],
+    "sourceDifferenceResolution": "Four east-edge county situs records retained: current county election polygons and agency adopted PDF both include the rectangular eastern Area 4 extension; state exterior differs. No coordinate or polygon modification."
+  },
+  "addressDisagreements": [
+    {
+      "label": "10873 S Ross Ave",
+      "city": "Selma",
+      "zip": "93662",
+      "lon": -119.5365724,
+      "lat": 36.5773805,
+      "district": "4",
+      "reason": "County trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "10621 S Ross Ave",
+      "city": "Selma",
+      "zip": "93662",
+      "lon": -119.5371527,
+      "lat": 36.5807166,
+      "district": "4",
+      "reason": "County trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "14039 E Huntsman Ave",
+      "city": "Selma",
+      "zip": "93662",
+      "lon": -119.5371527,
+      "lat": 36.5807166,
+      "district": "4",
+      "reason": "County trustee map only; outside CDE exterior plus five meters"
+    },
+    {
+      "label": "10747 S Ross Ave",
+      "city": "Selma",
+      "zip": "93662",
+      "lon": -119.5365724,
+      "lat": 36.5773805,
+      "district": "4",
+      "reason": "County trustee map only; outside CDE exterior plus five meters"
+    }
+  ],
+  "boundaryComparison": {
+    "id": "selma-unified-school-district",
+    "stateName": "Selma Unified",
+    "stateMetadata": {
+      "Year": "2025-26",
+      "FedID": "0636270",
+      "CDCode": "1062430",
+      "CDSCode": "10624300000000",
+      "CountyName": "Fresno",
+      "DistrictNa": "Selma Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "KG",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 5772,
+      "EnrollChar": 0,
+      "EnrollNonC": 5772,
+      "AAcount": 26,
+      "AApct": 0.5,
+      "AIcount": 19,
+      "AIpct": 0.3,
+      "AScount": 167,
+      "ASpct": 2.9,
+      "FIcount": 7,
+      "FIpct": 0.1,
+      "HIcount": 5315,
+      "HIpct": 92.1,
+      "PIcount": 9,
+      "PIpct": 0.2,
+      "WHcount": 211,
+      "WHpct": 3.7,
+      "MRcount": 18,
+      "MRpct": 0.3,
+      "NRcount": 0,
+      "NRpct": 0.0,
+      "ELcount": 1485,
+      "ELpct": 25.7,
+      "FOScount": 19,
+      "FOSpct": 0.3,
+      "HOMcount": 61,
+      "HOMpct": 1.1,
+      "MIGcount": 298,
+      "MIGpct": 5.2,
+      "SWDcount": 803,
+      "SWDpct": 13.9,
+      "SEDcount": 5270,
+      "SEDpct": 91.3,
+      "DistrctAre": 52.728896139,
+      "LocaleCode": "31",
+      "LocaleDesc": "31 - Town, Fringe"
+    },
+    "sourceFile": "State official School District boundaries DistrictAreas2526_6284572545507999242.zip",
+    "sourceSha256": "002b196590b1a88f50ab4943648d0ec8cb72f144b285f67bc2f7c91659b65506",
+    "overlapPercent": 99.40973050493557,
+    "maxBoundarySeparationMeters": 3930.5792103073654,
+    "differenceBeyondToleranceSquareMeters": 597024.1739992857,
+    "verified": false,
+    "sourceUrl": "https://gis.data.ca.gov/datasets/48870daecfe14c6ab376f6a673491914_0",
+    "checkedAt": "2026-12-10",
+    "counties": [
+      {
+        "county": "Fresno County",
+        "areaM2": 137118551.89597222
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "selma-unified-school-district",
+      "id": "logo",
+      "path": "/branding/agencies/selma-unified-school-district.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1706703422/selmausdorg/ct6dofl4vycxthiahj67/SelmaUnifiedSchoolDistrictPrimaryLogoImage.png",
+      "sourceSize": [
+        256,
+        256
+      ]
+    },
+    {
+      "agency": "selma-unified-school-district",
+      "id": "stella-padron-duarte",
+      "path": "/portraits/selma-unified-school-district/stella-padron-duarte.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1738947066/selmausdorg/xvsffzn0cw4qrzsd2v4x/StellaPadron1.png",
+      "sourceSize": [
+        383,
+        479
+      ]
+    },
+    {
+      "agency": "selma-unified-school-district",
+      "id": "nick-sahota",
+      "path": "/portraits/selma-unified-school-district/nick-sahota.webp",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1775831808/selmausdorg/gi1jc6enpi14rewa98s0/narinder_nick_sahota_fixed.jpg",
+      "sourceSize": [
+        1824,
+        1604
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval before public launch; confirm annual board officer titles.",
+    "Official portraits and direct agency email addresses still needed for incoming trustees Regina Pallares, Sandra Sandy Mendoza Aguilera and Ronald Sa. District office contact shown.",
+    "County election polygons align with the agency-posted February 15, 2022 adopted plan. Four situs records on two eastern parcels differ from CDE exterior, but are within the rectangular eastern Area 4 extension shown in the agency map. Preserve the county election map and these addresses; review with agency before public launch. No CA Official badge.",
+    "Biographies are verified role/election summaries; agency may expand them in the editor."
+  ],
+  "portraitCredit": "Official Selma Unified portraits for continuing trustees and agency logo. Incoming trustees use clearly labeled generic avatars until agency portraits are provided."
+}
