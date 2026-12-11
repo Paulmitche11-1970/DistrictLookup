@@ -1048,7 +1048,7 @@
       "mapAvailable": true,
       "source": "Ventura County BOE/Final Plan Submission/Ventura BOE Final Plan.shp",
       "shapefile": "Ventura BOE Final Plan.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "RP final trustee map agrees with the agency-published adopted map for all five areas (IoU >99.999%). Adopted February 10, 2022. Complete island/offshore extent preserved; county education layer filtered to this agency only. 18 address records with county/adopted-map assignment disagreements withheld.",
       "districts": [
         "1",
         "2",
@@ -1060,10 +1060,15 @@
       "sourceRecords": 6,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Agency should confirm December organizational officer titles and final swearing-in details before public launch.",
+        "Confirm direct public contact information for incoming Area 4 trustee Kristina Pine; board office contact is provided.",
+        "Confirm unopposed Area 1 renewal documentation before public launch.",
+        "Reference address records that disagree with county election GIS are withheld from autocomplete; agency review requested.",
+        "County board exterior is not certified against the CDE K-12 district dataset; no CA Official badge.",
+        "Replace the current VCOE wordmark after the agency publishes branding for its incoming superintendent."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -119.579576,
@@ -1080,7 +1085,8 @@
       },
       "overlaps": [],
       "mapSha256": "de794b3c2b87789130be8f62a197c95e3c635872d9f83ba24dee1bdd21a349b8",
-      "compressedBytes": 184354
+      "compressedBytes": 184354,
+      "previousSource": "Ventura County BOE/Final Plan Submission/Ventura BOE Final Plan.shp"
     },
     {
       "id": "barstow-community-college-district",
@@ -4942,11 +4948,11 @@
       "name": "City of West Sacramento",
       "category": "Cities",
       "state": "CA",
-      "status": "imported-needs-review",
+      "status": "imported",
       "mapAvailable": true,
-      "source": "City of West Sacramento/Final Map Materials/West Sacramento 2022 Final Map/West Sacramento Final Shapefile/West Sacramento Final Map 4A.shp",
+      "source": "City of West Sacramento/Lawsuit/West Sacramento Plaintiff Map and Shapefiles/Court Approved Final Plaintiff Map/plaintiff map.shp",
       "shapefile": "West Sacramento Final Map 4A.shp",
-      "selectionNote": "Selected from the complete October 11 RP folder inventory. This is a source for review; current adoption and official assignments are not yet verified.",
+      "selectionNote": "Court Approved Final Plaintiff Map selected from RP lawsuit files; superseded Map 4A rejected. City district-election history confirms replacement by Yolo Superior Court in July 2022; 2024 city map has matching four-area layout. Independent Yolo 2024/2026 election precinct comparison agrees for 27,761 addresses; five disagreement records withheld and no county-only addresses found. Do not describe the precinct and court geometries as identical.",
       "districts": [
         "1",
         "2",
@@ -4957,10 +4963,13 @@
       "sourceRecords": 5,
       "excludedRecords": 1,
       "warnings": [
-        "1 feature(s) with blank district assignments excluded from the district map."
+        "Five source address records disagree between the court-approved map and county election precincts and are withheld; city GIS review requested.",
+        "Confirm Preston Jackson’s city email address and obtain an official council portrait; the clerk office and a public biography portrait are used meanwhile.",
+        "Confirm the Mayor Pro Tem designation remains current before public launch.",
+        "Verify recent annexations or address additions with city staff; the selected map is the court-approved 2022 plan, not superseded Map 4A."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
       "sourceCrs": "EPSG:4269",
       "bounds": [
         -121.589371,
@@ -4971,12 +4980,13 @@
       "parts": {
         "1": 1,
         "2": 1,
-        "3": 4,
-        "4": 2
+        "3": 1,
+        "4": 1
       },
       "overlaps": [],
-      "mapSha256": "6874494206c78d30b4d8d4935d8321dd0bb52601953758af3e00517ecf1501ad",
-      "compressedBytes": 8958
+      "mapSha256": "6cb60d7714a273abd00e2ec9003b82e03ac039b6d0c710e270dfb91de95f01f2",
+      "compressedBytes": 9115,
+      "previousSource": "City of West Sacramento/Final Map Materials/West Sacramento 2022 Final Map/West Sacramento Final Shapefile/West Sacramento Final Map 4A.shp"
     },
     {
       "id": "glenn-county",

@@ -306,15 +306,15 @@
     "logoNote": "Downloaded candidate was not the agency brand; logo pending verification"
   },
   {
-    "name": "West Sacramento",
+    "name": "City of West Sacramento",
     "type": "cities",
     "website": "https://www.cityofwestsacramento.org/",
     "state": "CA",
     "id": "west-sacramento",
-    "status": "beginning-soon",
-    "logo": "",
-    "logoSource": "",
-    "logoNote": "HTTPError"
+    "status": "in-progress",
+    "logo": "/branding/agencies/west-sacramento.svg",
+    "logoSource": "https://westsacramentoca.prelive.opencities.com/files/oc-templates/00000000-0000-0000-0000-000000000000/b2b8c671-2ee9-4828-b3f1-68034f5bb142/v/80/Logo-Mobile.svg",
+    "logoNote": "Official agency logo"
   },
   {
     "name": "Santa Rosa",
@@ -2194,6 +2194,17 @@
     "website": "https://www.fjuhsd.org",
     "logo": "/branding/agencies/fullerton-joint-union-high-school-district.webp",
     "logoSource": "https://files.smartsites.parentsquare.com/7740/_variants/contain-1440w/header_logo_img_lb44b77cvtfd8gpkcmj.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "ventura-county-board-of-education",
+    "name": "Ventura County Board of Education",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.vcoe.org/",
+    "logo": "/branding/agencies/ventura-county-board-of-education.webp",
+    "logoSource": "https://www.vcoe.org/Portals/7/Images-Global/Sitewide/VCOE-web-logo-CM3.png?ver=SY_L39vivDRjYn_DgMJ6-w%3d%3d",
     "logoNote": "Official agency logo"
   }
 ]

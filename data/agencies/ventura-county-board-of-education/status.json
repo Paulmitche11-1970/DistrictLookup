@@ -1,0 +1,31 @@
+{
+  "slug": "ventura-county-board-of-education",
+  "checkedAt": "2026-12-11",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 296866,
+  "pending": [
+    "Agency should confirm December organizational officer titles and final swearing-in details before public launch.",
+    "Confirm direct public contact information for incoming Area 4 trustee Kristina Pine; board office contact is provided.",
+    "Confirm unopposed Area 1 renewal documentation before public launch.",
+    "Reference address records that disagree with county election GIS are withheld from autocomplete; agency review requested.",
+    "County board exterior is not certified against the CDE K-12 district dataset; no CA Official badge.",
+    "Replace the current VCOE wordmark after the agency publishes branding for its incoming superintendent."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

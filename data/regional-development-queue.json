@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "agencies": [
     {
       "id": "aliso-viejo",
@@ -8691,6 +8691,80 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "ventura-county-board-of-education",
+      "name": "Ventura County Board of Education",
+      "category": "School districts",
+      "sourceFile": "Ventura County BOE/Final Plan Submission/Ventura BOE Final Plan.shp",
+      "sourceUrl": "Ventura County BOE/Final Plan Submission/Ventura BOE Final Plan.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/ventura-county-board-of-education",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "Ventura County BOE/Final Plan Submission/Ventura BOE Final Plan.shp",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-11",
+      "warnings": [
+        "Agency should confirm December organizational officer titles and final swearing-in details before public launch.",
+        "Confirm direct public contact information for incoming Area 4 trustee Kristina Pine; board office contact is provided.",
+        "Confirm unopposed Area 1 renewal documentation before public launch.",
+        "Reference address records that disagree with county election GIS are withheld from autocomplete; agency review requested.",
+        "County board exterior is not certified against the CDE K-12 district dataset; no CA Official badge.",
+        "Replace the current VCOE wordmark after the agency publishes branding for its incoming superintendent."
+      ],
+      "nextSteps": [
+        "Agency should confirm December organizational officer titles and final swearing-in details before public launch.",
+        "Confirm direct public contact information for incoming Area 4 trustee Kristina Pine; board office contact is provided.",
+        "Confirm unopposed Area 1 renewal documentation before public launch.",
+        "Reference address records that disagree with county election GIS are withheld from autocomplete; agency review requested.",
+        "County board exterior is not certified against the CDE K-12 district dataset; no CA Official badge.",
+        "Replace the current VCOE wordmark after the agency publishes branding for its incoming superintendent."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "west-sacramento",
+      "name": "City of West Sacramento",
+      "category": "Cities",
+      "sourceFile": "City of West Sacramento/Lawsuit/West Sacramento Plaintiff Map and Shapefiles/Court Approved Final Plaintiff Map/plaintiff map.shp",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "currentAdoptionVerified": true,
+      "checkedAt": "2026-12-11",
+      "warnings": [
+        "Five source address records disagree between the court-approved map and county election precincts and are withheld; city GIS review requested.",
+        "Confirm Preston Jackson’s city email address and obtain an official council portrait; the clerk office and a public biography portrait are used meanwhile.",
+        "Confirm the Mayor Pro Tem designation remains current before public launch.",
+        "Verify recent annexations or address additions with city staff; the selected map is the court-approved 2022 plan, not superseded Map 4A."
+      ],
+      "nextSteps": [
+        "Five source address records disagree between the court-approved map and county election precincts and are withheld; city GIS review requested.",
+        "Confirm Preston Jackson’s city email address and obtain an official council portrait; the clerk office and a public biography portrait are used meanwhile.",
+        "Confirm the Mayor Pro Tem designation remains current before public launch.",
+        "Verify recent annexations or address additions with city staff; the selected map is the court-approved 2022 plan, not superseded Map 4A."
+      ],
+      "sourceUrl": "https://westsacramentoca.prelive.opencities.com/Government/Departments/City-Managers-Office/City-Clerks-Office/District-Elections",
+      "sendingLink": "https://wheresmydistrict.com/preview/west-sacramento",
+      "selectedBoundarySource": "City of West Sacramento/Lawsuit/West Sacramento Plaintiff Map and Shapefiles/Court Approved Final Plaintiff Map/plaintiff map.shp",
+      "rosterTargetDate": "2027-01-01",
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

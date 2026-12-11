@@ -4713,5 +4713,51 @@
     "previewDirectory": "/design-previews/fullerton-joint-union-high-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "ventura-county-board-of-education",
+    "name": "Ventura County Board of Education",
+    "shortName": "Ventura County Board of Education",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/ventura-county-board-of-education",
+    "bounds": [
+      -119.58957600000001,
+      33.204604,
+      -118.622523,
+      34.799485
+    ],
+    "logo": "/branding/agencies/ventura-county-board-of-education.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 N Harbor Blvd",
+    "addressNote": "Search addresses within Ventura County Board of Education boundaries.",
+    "previewDirectory": "/design-previews/ventura-county-board-of-education",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "west-sacramento",
+    "name": "City of West Sacramento",
+    "shortName": "West Sacramento",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/west-sacramento",
+    "bounds": [
+      -121.599371,
+      38.491587,
+      -121.49623899999999,
+      38.614584
+    ],
+    "logo": "/branding/agencies/west-sacramento.svg",
+    "addressMode": "local",
+    "sampleAddress": "1 Watercolor Ln",
+    "addressNote": "Search addresses within West Sacramento boundaries.",
+    "previewDirectory": "/design-previews/west-sacramento",
+    "districtCount": 4,
+    "officialCount": 5
   }
 ]

@@ -830,5 +830,13 @@
   "fullerton-joint-union-high-school-district": {
     "ratio": 0.8,
     "imageCount": 4
+  },
+  "ventura-county-board-of-education": {
+    "ratio": 0.79857,
+    "imageCount": 5
+  },
+  "west-sacramento": {
+    "ratio": 0.85849,
+    "imageCount": 5
   }
 }

@@ -1,0 +1,463 @@
+{
+  "checkedAt": "2026-12-11",
+  "rosterSource": "https://www.vcoe.org/boe/members",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster: VCOE November 2026 newsletter (republished by Amigos805) confirms Mike Teasdale re-election and Kristina Pine election. County off-ballot qualified-candidate report lists Rachel Ulrich as sole qualified candidate for Area 1; her unopposed renewal is corroborated by the Ventura County Star October 21 report. Areas 3 and 5 continue through 2028. Annual board officer designations omitted until the December organizational meeting; all voting members identified as Trustee. County superintendent is not included as an elected trustee.",
+  "profileSources": [
+    {
+      "name": "Rachel Ulrich",
+      "url": "https://www.vcoe.org/Portals/7/VCOE-Administration/VCBOE-Documents/Ulrich Bio 2022_2.pdf?ver=LpVx1Klfv58O_A04ue7l3w%3d%3d"
+    },
+    {
+      "name": "Mike Teasdale",
+      "url": "https://www.vcoe.org/Portals/7/VCOE-Administration/VCBOE-Documents/Michael Teasdale Bio.pdf?ver=PKRCyhF1maHB4etLW_bjNg%3d%3d"
+    },
+    {
+      "name": "Richard Lucas III",
+      "url": "https://www.vcoe.org/Portals/7/VCOE-Administration/Richard Lucas Bio_1.pdf?ver=rXr-E5IPp0HsFDFXzRh9Eg%3d%3d"
+    },
+    {
+      "name": "Kristina Pine",
+      "url": "https://www.svef.org/our-mission-vision/our-board/"
+    },
+    {
+      "name": "Dr. Ramón Flores",
+      "url": "https://www.vcoe.org/Portals/7/VCOE-Administration/VCBOE-Documents/Flores Bio 120108_2.pdf?ver=48t9nSXJrs7IeZLxa0ctWg%3d%3d"
+    }
+  ],
+  "contactSource": "https://www.vcoe.org/About/County-Superintendent/Contact",
+  "supplementalRosterSources": [
+    "https://amigos805.com/bilingual-report-ventura-county-office-of-education-new-superintendent-elected-logo-contest-winners-student-civic-tour-more/",
+    "https://clerkrecorder.venturacounty.gov/wp-content/uploads/2026/06/cfmcfmr001_contcanddataproof_08-17-2026-off-ballot.pdf",
+    "https://theballotbook.com/results?county=Ventura",
+    "https://www.aol.com/articles/meet-candidates-ventura-county-board-123047000.html"
+  ],
+  "electionSource": "https://amigos805.com/bilingual-report-ventura-county-office-of-education-new-superintendent-elected-logo-contest-winners-student-civic-tour-more/",
+  "selectedBoundarySource": "Ventura County BOE/Final Plan Submission/Ventura BOE Final Plan.shp",
+  "agencyComparisonSource": "https://www.vcoe.org/vcbetrusteeareas.htm",
+  "boundaryPage": "https://www.vcoe.org/About/Board-of-Education/Trustee-Area-Maps",
+  "boundaryReview": "RP final trustee map agrees with the agency-published adopted map for all five areas (IoU >99.999%). Adopted February 10, 2022. Complete island/offshore extent preserved; county education layer filtered to this agency only. 18 address records with county/adopted-map assignment disagreements withheld.",
+  "topology": {
+    "checkedAt": "2026-12-11",
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-11",
+    "source": "https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0",
+    "sourceRetrievedAt": "2026-12-08",
+    "sourceRecords": 299739,
+    "acceptedCount": 296866,
+    "byDistrict": {
+      "2": 72317,
+      "4": 56539,
+      "3": 53116,
+      "5": 51715,
+      "1": 63179
+    },
+    "pointStatuses": {
+      "Provided": 299487
+    },
+    "exclusions": {
+      "invalidLabel": 560,
+      "sourceDisagreement": 18,
+      "deduplicated": 1547,
+      "conflictingDuplicate": 495,
+      "malformedCity": 1
+    },
+    "sha256": "7062c446cd1b425a8e654e011ef4a808c1a004d0ee73537cff5737e884304375",
+    "samples": [
+      {
+        "id": "ventura-county-board-of-education-117895",
+        "label": "100 N Harbor Blvd",
+        "city": "Oxnard",
+        "zip": "93035",
+        "lon": -119.24540799105175,
+        "lat": 34.20332470950741,
+        "district": "1"
+      },
+      {
+        "id": "ventura-county-board-of-education-103133",
+        "label": "1 Christina Ave Unit 183",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.98903910815582,
+        "lat": 34.19884240673621,
+        "district": "2"
+      },
+      {
+        "id": "ventura-county-board-of-education-238267",
+        "label": "1 Altamont Way",
+        "city": "Camarillo",
+        "zip": "93010",
+        "lon": -119.0518568672501,
+        "lat": 34.250160694767246,
+        "district": "3"
+      },
+      {
+        "id": "ventura-county-board-of-education-268830",
+        "label": "10255 Presilla Rd",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -118.93016095494843,
+        "lat": 34.25292843350048,
+        "district": "4"
+      },
+      {
+        "id": "ventura-county-board-of-education-183989",
+        "label": "1001 Channel Islands Dr",
+        "city": "Camarillo",
+        "zip": "93012",
+        "lon": -119.03448376977542,
+        "lat": 34.167708841074514,
+        "district": "5"
+      }
+    ],
+    "method": "Public county reference address points, excluding inactive status and ambiguous duplicate addresses. Each accepted point belongs to exactly one adopted trustee area, agrees with county election GIS and lies inside the agency-published map. No voter or owner records."
+  },
+  "addressDisagreements": [
+    {
+      "id": "ventura-county-board-of-education-6023",
+      "label": "11700 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.96081978828077,
+      "lat": 34.05297871536871,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-93777",
+      "label": "11802 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95914653179061,
+      "lat": 34.05235609034011,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-100484",
+      "label": "11658 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.96194009818923,
+      "lat": 34.053580990574176,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-115420",
+      "label": "11870 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95791481612517,
+      "lat": 34.05190258551859,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-117782",
+      "label": "2843 Wheeler Canyon Rd",
+      "city": "Santa Paula",
+      "zip": "93060",
+      "lon": -119.14271120109967,
+      "lat": 34.33970448974753,
+      "district": "1",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-119234",
+      "label": "11682 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.9613019147438,
+      "lat": 34.053175409768905,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-157426",
+      "label": "2699 N Ventura Rd",
+      "city": "Oxnard",
+      "zip": "93036",
+      "lon": -119.18769517555717,
+      "lat": 34.241295871063336,
+      "district": "1",
+      "countyDistricts": [
+        "3"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-212838",
+      "label": "11624 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.96256408599346,
+      "lat": 34.05380634041841,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-226334",
+      "label": "11902 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.9570814066867,
+      "lat": 34.05158994929759,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-239782",
+      "label": "11898 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95749578545133,
+      "lat": 34.0517467224712,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-263895",
+      "label": "42505 Pacific Coast Hwy",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.96225762850963,
+      "lat": 34.05314982618937,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-324513",
+      "label": "11744 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.96054414391497,
+      "lat": 34.05287356656447,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-3499",
+      "label": "7385 E Santa Rosa Rd",
+      "city": "Camarillo",
+      "zip": "93010",
+      "lon": -118.86544538973531,
+      "lat": 34.253365377396605,
+      "district": "2",
+      "countyDistricts": [
+        "4"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-3572",
+      "label": "11824 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95872401079814,
+      "lat": 34.0522539981207,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-3573",
+      "label": "11744 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.96033120249,
+      "lat": 34.05287944614202,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-3574",
+      "label": "11768 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95988861337545,
+      "lat": 34.052708750416244,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-3575",
+      "label": "11794 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95951754236063,
+      "lat": 34.05253060947962,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    },
+    {
+      "id": "ventura-county-board-of-education-49051",
+      "label": "11846 Ellice St",
+      "city": "Malibu",
+      "zip": "90265",
+      "lon": -118.95832951096752,
+      "lat": 34.05205840490122,
+      "district": "2",
+      "countyDistricts": [
+        "5"
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "officialPublishedMap": "https://www.vcoe.org/vcbetrusteeareas.htm",
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 1.0,
+        "hausdorffMeters": 6.985298255462542e-09
+      },
+      {
+        "district": "2",
+        "iou": 1.0,
+        "hausdorffMeters": 7.783642485594255e-09
+      },
+      {
+        "district": "3",
+        "iou": 1.0,
+        "hausdorffMeters": 7.450935859821782e-09
+      },
+      {
+        "district": "4",
+        "iou": 1.0,
+        "hausdorffMeters": 7.783642485594255e-09
+      },
+      {
+        "district": "5",
+        "iou": 1.0,
+        "hausdorffMeters": 7.830150846384816e-09
+      }
+    ],
+    "countyComparison": "Ventura County Education election layer, cdist=1 only; other county education fragments excluded. County reference address disagreements withheld. Entire adopted offshore and island geometry preserved."
+  },
+  "assets": [
+    {
+      "agency": "ventura-county-board-of-education",
+      "id": "rachel-ulrich",
+      "source": "https://www.vcoe.org/portals/7/VCOE-Administration/VCBOE-Images-Videos/Ulrich Rachel 2019 999003_SA_8 sm.jpg?ver=2019-08-01-160711-997",
+      "path": "/portraits/ventura-county-board-of-education/rachel-ulrich.webp",
+      "size": [
+        200,
+        250
+      ],
+      "originalSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "ventura-county-board-of-education",
+      "id": "mike-teasdale",
+      "source": "https://www.vcoe.org/portals/7/VCOE-Administration/VCBOE-Images-Videos/Teasdale Michael 2019 999092_SA_8 sm.jpg?ver=2019-08-01-160753-387",
+      "path": "/portraits/ventura-county-board-of-education/mike-teasdale.webp",
+      "size": [
+        200,
+        250
+      ],
+      "originalSize": [
+        200,
+        250
+      ]
+    },
+    {
+      "agency": "ventura-county-board-of-education",
+      "id": "richard-lucas",
+      "source": "https://www.vcoe.org/portals/7/Lucas_Richard%202025.jpg",
+      "path": "/portraits/ventura-county-board-of-education/richard-lucas.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "agency": "ventura-county-board-of-education",
+      "id": "kristina-pine",
+      "source": "https://www.svef.org/wp-content/uploads/2026/08/84250020007-kristina-pine-1-200x300.webp",
+      "path": "/portraits/ventura-county-board-of-education/kristina-pine.webp",
+      "size": [
+        200,
+        300
+      ],
+      "originalSize": [
+        200,
+        300
+      ]
+    },
+    {
+      "agency": "ventura-county-board-of-education",
+      "id": "ramon-flores",
+      "source": "https://www.vcoe.org/portals/7/VCOE-Administration/VCBOE-Images-Videos/Ramon Flores 1.jpg?ver=XIWCI3VE8aJ_zXzoc-OLbA%3d%3d",
+      "path": "/portraits/ventura-county-board-of-education/ramon-flores.webp",
+      "size": [
+        780,
+        982
+      ],
+      "originalSize": [
+        780,
+        982
+      ]
+    },
+    {
+      "agency": "ventura-county-board-of-education",
+      "id": "logo",
+      "source": "https://www.vcoe.org/Portals/7/Images-Global/Sitewide/VCOE-web-logo-CM3.png?ver=SY_L39vivDRjYn_DgMJ6-w%3d%3d",
+      "path": "/branding/agencies/ventura-county-board-of-education.webp",
+      "size": [
+        400,
+        103
+      ],
+      "originalSize": [
+        400,
+        103
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency should confirm December organizational officer titles and final swearing-in details before public launch.",
+    "Confirm direct public contact information for incoming Area 4 trustee Kristina Pine; board office contact is provided.",
+    "Confirm unopposed Area 1 renewal documentation before public launch.",
+    "Reference address records that disagree with county election GIS are withheld from autocomplete; agency review requested.",
+    "County board exterior is not certified against the CDE K-12 district dataset; no CA Official badge.",
+    "Replace the current VCOE wordmark after the agency publishes branding for its incoming superintendent."
+  ],
+  "portraitCredit": "Ventura County Office of Education trustee portraits; Kristina Pine portrait published by the Simi Valley Education Foundation."
+}

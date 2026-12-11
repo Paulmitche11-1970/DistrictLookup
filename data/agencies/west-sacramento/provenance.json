@@ -1,0 +1,304 @@
+{
+  "checkedAt": "2026-12-11",
+  "rosterSource": "https://westsacramentoca.prelive.opencities.com/Government/City-Council",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "City December 8, 2026 release confirms Preston Jackson (District 3) and re-elected Verna Sulpizio-Hull (District 4, Mayor Pro Tem) took the oath December 7 for four-year terms. Continuing Mayor Martha Guerrero and District 1/2 members have city-published November 2028 terms. The public city roster still showing Dawnté Early is superseded for District 3 by the swearing-in release.",
+  "profileSources": [
+    {
+      "name": "Martha Guerrero",
+      "url": "https://westsacramentoca.prelive.opencities.com/Government/City-Council/Mayor-Guerrero"
+    },
+    {
+      "name": "Norma Alcala",
+      "url": "https://westsacramentoca.prelive.opencities.com/Government/City-Council/Council-Member-Alcala"
+    },
+    {
+      "name": "Quirina Orozco",
+      "url": "https://westsacramentoca.prelive.opencities.com/Government/City-Council/Council-Member-Orozco"
+    },
+    {
+      "name": "Preston Jackson",
+      "url": "https://coachprestonjackson.com/bio"
+    },
+    {
+      "name": "Verna Sulpizio-Hull",
+      "url": "https://westsacramentoca.prelive.opencities.com/Government/City-Council/Mayor-Pro-Tem-Sulpizio-Hull"
+    }
+  ],
+  "contactSource": "https://www.cityofwestsacramento.org/government/departments/city-manager-s-office/city-clerk-s-office/election-information",
+  "supplementalRosterSources": [
+    "https://www.publicnow.com/view/9C6041CD97DB2B2D3891511E557499D2C124F651",
+    "https://westsacramentoca.prelive.opencities.com/Government/City-Council",
+    "https://www.arcgis.com/home/item.html?id=0ee87ba6537f4070a6f8f320434c60b0"
+  ],
+  "electionSource": "https://www.publicnow.com/view/9C6041CD97DB2B2D3891511E557499D2C124F651",
+  "selectedBoundarySource": "City of West Sacramento/Lawsuit/West Sacramento Plaintiff Map and Shapefiles/Court Approved Final Plaintiff Map/plaintiff map.shp",
+  "agencyComparisonSource": "https://westsacramentoca.prelive.opencities.com/files/assets/city/v/1/clerks-office/images/all_council_districts_2024-004.jpg",
+  "boundaryPage": "https://westsacramentoca.prelive.opencities.com/Government/Departments/City-Managers-Office/City-Clerks-Office/District-Elections",
+  "boundaryReview": "Court Approved Final Plaintiff Map selected from RP lawsuit files; superseded Map 4A rejected. City district-election history confirms replacement by Yolo Superior Court in July 2022; 2024 city map has matching four-area layout. Independent Yolo 2024/2026 election precinct comparison agrees for 27,761 addresses; five disagreement records withheld and no county-only addresses found. Do not describe the precinct and court geometries as identical.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0,
+    "unassignedFeatures": 1,
+    "unassignedPopulation": 0.0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-11",
+    "source": "https://services2.arcgis.com/RETsakmE0SJfZXCd/ArcGIS/rest/services/YoloCounty_OpenData_AddressPoints/FeatureServer/3",
+    "sourceDescription": "Existing Yolo County public address index, reclassified using the court-approved city map; no voter or owner records.",
+    "sourceRecords": 102817,
+    "acceptedCount": 27761,
+    "byDistrict": {
+      "3": 6647,
+      "1": 6659,
+      "4": 6665,
+      "2": 7790
+    },
+    "sha256": "f9a3dbbc860b5c1e2f643f557943f800e72cb8c404c8542d9c6d65086cf34c28",
+    "exclusions": {
+      "sourceDisagreement": 5,
+      "countyOnly": 0
+    },
+    "samples": [
+      {
+        "id": "west-sacramento-65850",
+        "label": "1 Watercolor Ln",
+        "city": "West Sacramento",
+        "lon": -121.51393142382199,
+        "lat": 38.594431891776104,
+        "district": "1",
+        "zip": "95605"
+      },
+      {
+        "id": "west-sacramento-65855",
+        "label": "100 Waterfront Pl",
+        "city": "West Sacramento",
+        "lon": -121.5094255424342,
+        "lat": 38.584664821893504,
+        "district": "2",
+        "zip": "95605"
+      },
+      {
+        "id": "west-sacramento-65844",
+        "label": "1 Coffeeberry Rd",
+        "city": "West Sacramento",
+        "lon": -121.54645408443817,
+        "lat": 38.551452747959175,
+        "district": "3",
+        "zip": "95691"
+      },
+      {
+        "id": "west-sacramento-65852",
+        "label": "10 Alameda Blvd",
+        "city": "West Sacramento",
+        "lon": -121.52540942222905,
+        "lat": 38.568426095946215,
+        "district": "4",
+        "zip": "95691"
+      }
+    ]
+  },
+  "addressDisagreements": {
+    "assignment": [
+      {
+        "id": "yolo-county-69909",
+        "label": "20001 E St",
+        "city": "West Sacramento",
+        "lon": -121.50832844162592,
+        "lat": 38.585983708934,
+        "district": "1",
+        "zip": "95605",
+        "courtDistricts": [
+          "1"
+        ],
+        "countyDistricts": [
+          "2"
+        ]
+      },
+      {
+        "id": "yolo-county-70334",
+        "label": "2101 Stone Blvd 280",
+        "city": "West Sacramento",
+        "lon": -121.53772299278768,
+        "lat": 38.562728692375615,
+        "district": "1",
+        "zip": "95691",
+        "courtDistricts": [
+          "4"
+        ],
+        "countyDistricts": [
+          "3"
+        ]
+      },
+      {
+        "id": "yolo-county-70335",
+        "label": "2101 Stone Blvd 290",
+        "city": "West Sacramento",
+        "lon": -121.53772329521784,
+        "lat": 38.56268201287708,
+        "district": "1",
+        "zip": "95691",
+        "courtDistricts": [
+          "4"
+        ],
+        "countyDistricts": [
+          "3"
+        ]
+      },
+      {
+        "id": "yolo-county-109021",
+        "label": "698 E St",
+        "city": "West Sacramento",
+        "lon": -121.5172933361249,
+        "lat": 38.58683965429965,
+        "district": "1",
+        "zip": "95605",
+        "courtDistricts": [
+          "1"
+        ],
+        "countyDistricts": [
+          "2"
+        ]
+      },
+      {
+        "id": "yolo-county-109063",
+        "label": "671 Marsh Wren Walk",
+        "city": "West Sacramento",
+        "lon": -121.51725611501864,
+        "lat": 38.58700447863258,
+        "district": "1",
+        "zip": "95605",
+        "courtDistricts": [
+          "1"
+        ],
+        "countyDistricts": [
+          "2"
+        ]
+      }
+    ],
+    "countyOnly": []
+  },
+  "boundaryComparison": {
+    "selectedSource": "C:\\PDI - Redistricting Dropbox\\Redistricting Files\\City of West Sacramento\\Lawsuit\\West Sacramento Plaintiff Map and Shapefiles\\Court Approved Final Plaintiff Map\\plaintiff map.shp",
+    "agencyMap": "https://westsacramentoca.prelive.opencities.com/files/assets/city/v/1/clerks-office/images/all_council_districts_2024-004.jpg",
+    "comparisonMethod": "Court-approved final shapefile compared by district to official Yolo 2024 Area 1/2 and 2026 Area 3/4 election precinct unions. No precinct boundaries substituted for the court map.",
+    "comparison": [
+      {
+        "district": "1",
+        "iou": 0.9969576858815311,
+        "hausdorffMeters": 31.175971393819985
+      },
+      {
+        "district": "2",
+        "iou": 0.9960083035121982,
+        "hausdorffMeters": 29.63283290631375
+      },
+      {
+        "district": "3",
+        "iou": 0.9872149622583142,
+        "hausdorffMeters": 170.976746426426
+      },
+      {
+        "district": "4",
+        "iou": 0.986287552915737,
+        "hausdorffMeters": 420.62120855317556
+      }
+    ],
+    "countyOnlyAddressCount": 0,
+    "assignmentDisagreementCount": 5
+  },
+  "assets": [
+    {
+      "agency": "west-sacramento",
+      "id": "martha-guerrero",
+      "source": "https://westsacramentoca.prelive.opencities.com/files/assets/city/v/1/clerks-office/images/martha-guerrero.jpg",
+      "path": "/portraits/west-sacramento/martha-guerrero.webp",
+      "originalSize": [
+        1920,
+        2400
+      ],
+      "size": [
+        960,
+        1200
+      ]
+    },
+    {
+      "agency": "west-sacramento",
+      "id": "norma-alcala",
+      "source": "https://westsacramentoca.prelive.opencities.com/files/assets/city/v/1/clerks-office/images/norma-alcala.jpg",
+      "path": "/portraits/west-sacramento/norma-alcala.webp",
+      "originalSize": [
+        672,
+        673
+      ],
+      "size": [
+        672,
+        673
+      ]
+    },
+    {
+      "agency": "west-sacramento",
+      "id": "quirina-orozco",
+      "source": "https://westsacramentoca.prelive.opencities.com/files/assets/city/v/1/clerks-office/images/quirina-orozco.jpg",
+      "path": "/portraits/west-sacramento/quirina-orozco.webp",
+      "originalSize": [
+        1042,
+        1143
+      ],
+      "size": [
+        1000,
+        1097
+      ]
+    },
+    {
+      "agency": "west-sacramento",
+      "id": "preston-jackson",
+      "source": "https://assets.cdn.filesafe.space/MFlfz2udxCvTzQD8ifqe/media/6a6bebde497cd89d2418a200.webp",
+      "path": "/portraits/west-sacramento/preston-jackson.webp",
+      "originalSize": [
+        533,
+        800
+      ],
+      "size": [
+        533,
+        800
+      ]
+    },
+    {
+      "agency": "west-sacramento",
+      "id": "verna-sulpizio-hull",
+      "source": "https://westsacramentoca.prelive.opencities.com/files/assets/city/v/1/clerks-office/images/verna-sulpizio-hull.jpg",
+      "path": "/portraits/west-sacramento/verna-sulpizio-hull.webp",
+      "originalSize": [
+        273,
+        318
+      ],
+      "size": [
+        273,
+        318
+      ]
+    },
+    {
+      "agency": "west-sacramento",
+      "id": "logo",
+      "path": "/branding/agencies/west-sacramento.svg",
+      "source": "https://westsacramentoca.prelive.opencities.com/files/oc-templates/00000000-0000-0000-0000-000000000000/b2b8c671-2ee9-4828-b3f1-68034f5bb142/v/80/Logo-Mobile.svg",
+      "originalSize": [
+        275,
+        80
+      ],
+      "size": [
+        275,
+        80
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Five source address records disagree between the court-approved map and county election precincts and are withheld; city GIS review requested.",
+    "Confirm Preston Jackson’s city email address and obtain an official council portrait; the clerk office and a public biography portrait are used meanwhile.",
+    "Confirm the Mayor Pro Tem designation remains current before public launch.",
+    "Verify recent annexations or address additions with city staff; the selected map is the court-approved 2022 plan, not superseded Map 4A."
+  ],
+  "portraitCredit": "City-published portraits from the public OpenCities website; Preston Jackson portrait from his public biography website, pending an official council portrait."
+}

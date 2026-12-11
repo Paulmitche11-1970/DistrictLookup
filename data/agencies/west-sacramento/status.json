@@ -1,0 +1,29 @@
+{
+  "slug": "west-sacramento",
+  "checkedAt": "2026-12-11",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 4,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 27761,
+  "pending": [
+    "Five source address records disagree between the court-approved map and county election precincts and are withheld; city GIS review requested.",
+    "Confirm Preston Jackson’s city email address and obtain an official council portrait; the clerk office and a public biography portrait are used meanwhile.",
+    "Confirm the Mayor Pro Tem designation remains current before public launch.",
+    "Verify recent annexations or address additions with city staff; the selected map is the court-approved 2022 plan, not superseded Map 4A."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

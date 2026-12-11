@@ -213,6 +213,8 @@ const prefixes: Record<string, string> = {
   'rowland-unified-school-district': 'ROWLANDUSD',
   'abc-unified-school-district': 'ABCUSD',
   'fullerton-joint-union-high-school-district': 'FJUHSD',
+  'ventura-county-board-of-education': 'VCOE',
+  'west-sacramento': 'WESTSAC',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
