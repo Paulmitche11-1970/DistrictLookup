@@ -814,5 +814,21 @@
   "lowell-joint-school-district": {
     "ratio": 0.8,
     "imageCount": 5
+  },
+  "azusa-unified-school-district": {
+    "ratio": 0.8,
+    "imageCount": 4
+  },
+  "rowland-unified-school-district": {
+    "ratio": 0.78583,
+    "imageCount": 5
+  },
+  "abc-unified-school-district": {
+    "ratio": 0.71726,
+    "imageCount": 7
+  },
+  "fullerton-joint-union-high-school-district": {
+    "ratio": 0.8,
+    "imageCount": 4
   }
 }

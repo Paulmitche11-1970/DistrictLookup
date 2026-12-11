@@ -30,7 +30,7 @@ void test('boundary files match the audited district IDs and carry only district
     new Set(boundaryAgencies.map((a) => a.id)).size,
     boundaryAgencies.length,
   );
-  assert.equal(boundaryAgencies.length, 230);
+  assert.equal(boundaryAgencies.length, 231);
   for (const agency of boundaryAgencies) {
     const map = await readBoundaryMap(agency.id);
     if (!agency.mapAvailable) {
@@ -77,7 +77,7 @@ void test('school boards stay separate from counties and existing water lookup i
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'schools').length,
-    57,
+    58,
   );
   assert.equal(
     boundaryDirectoryEntries.filter((a) => a.type === 'colleges').length,
@@ -103,9 +103,6 @@ void test('school boards stay separate from counties and existing water lookup i
 });
 void test('county-clipped education files cannot replace full district maps', async () => {
   for (const id of [
-    'abc-unified-school-district',
-    'rowland-unified-school-district',
-    'fullerton-joint-union-high-school-district',
     'north-orange-county-community-college-district',
   ]) {
     assert.equal(await readBoundaryMap(id), null, id);
@@ -115,6 +112,29 @@ void test('county-clipped education files cannot replace full district maps', as
   assert.equal((await readBoundaryMap('riverside-county-board-of-education'))?.features.length, 7);
   assert.equal((await readBoundaryMap('orange-county-office-of-education'))?.features.length, 5);
   assert.match(boundaryFor('orange-county-office-of-education')!.source, /ocvote\.gov/);
+});
+void test('ABC, Rowland and Fullerton Joint maps retain their Orange County portions and verified address assignments', async () => {
+  for (const [id, count] of [
+    ['abc-unified-school-district', 7],
+    ['rowland-unified-school-district', 5],
+    ['fullerton-joint-union-high-school-district', 5],
+  ] as const) {
+    const map = await readBoundaryMap(id);
+    assert.equal(map?.features.length, count);
+    const source = JSON.parse(gunzipSync(readFileSync(`data/boundaries/supplemental/${id}-orange-county-fragment.json.gz`)).toString('utf8'));
+    for (const fragment of source.features) {
+      const target = map!.features.find(f => f.properties.district === fragment.properties.district)!;
+      const overlap = intersect({ type: 'FeatureCollection', features: [fragment, target] });
+      assert.ok(overlap);
+      assert.ok(area(overlap) / area(fragment) > .99999, id + ' must retain its full OC portion');
+    }
+    const provenance = JSON.parse(readFileSync(`data/agencies/${id}/provenance.json`, 'utf8'));
+    const addresses: Address[] = JSON.parse(gunzipSync(readFileSync(`data/agencies/${id}/addresses.json.gz`)).toString('utf8'));
+    assert.equal(addresses.length, provenance.addressAudit.acceptedCount);
+    for (const address of addresses) assert.equal(locate(map!, address), address.district, address.id);
+    if (id !== 'abc-unified-school-district') assert.ok(provenance.addressAudit.byCountySource.oc > 0);
+    assert.equal(boundaryFor(id)?.schoolExteriorReview?.verified, false);
+  }
 });
 void test('Cerritos and Riverside full maps retain their Orange County supplemental territory', async () => {
   for (const [id, district] of [['cerritos-community-college-district', '4'], ['riverside-county-board-of-education', '7']]) {

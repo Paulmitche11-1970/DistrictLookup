@@ -209,6 +209,10 @@ const prefixes: Record<string, string> = {
   'west-covina': 'WESTCOVINA',
   'duarte': 'DUARTE',
   'lowell-joint-school-district': 'LOWELL',
+  'azusa-unified-school-district': 'AZUSAUSD',
+  'rowland-unified-school-district': 'ROWLANDUSD',
+  'abc-unified-school-district': 'ABCUSD',
+  'fullerton-joint-union-high-school-district': 'FJUHSD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

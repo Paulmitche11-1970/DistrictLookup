@@ -1,0 +1,32 @@
+{
+  "slug": "fullerton-joint-union-high-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board; portraits pending",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 4,
+  "missingPortraits": [
+    "Regina Cuadra"
+  ],
+  "addressCount": 97405,
+  "pending": [
+    "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+    "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+    "Obtain Regina Cuadra’s official portrait, district email and expanded biography.",
+    "Confirm Klatzker’s appointment-in-lieu record and final officer roles.",
+    "Six county-map/CDE address differences are withheld pending agency or registrar confirmation."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

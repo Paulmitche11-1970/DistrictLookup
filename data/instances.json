@@ -4621,5 +4621,97 @@
     "previewDirectory": "/design-previews/lowell-joint-school-district",
     "districtCount": 5,
     "officialCount": 5
+  },
+  {
+    "id": "azusa-unified-school-district",
+    "name": "Azusa Unified School District",
+    "shortName": "Azusa Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/azusa-unified-school-district",
+    "bounds": [
+      -117.98904868827701,
+      34.089385952522704,
+      -117.636971903761,
+      34.351216334803
+    ],
+    "logo": "/branding/agencies/azusa-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 S Irwindale Ave",
+    "addressNote": "Search addresses within Azusa Unified boundaries.",
+    "previewDirectory": "/design-previews/azusa-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "rowland-unified-school-district",
+    "name": "Rowland Unified School District",
+    "shortName": "Rowland Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/rowland-unified-school-district",
+    "bounds": [
+      -117.948092946314,
+      33.935736122714104,
+      -117.840547023122,
+      34.058321757082695
+    ],
+    "logo": "/branding/agencies/rowland-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "1000 Heaton Moor Dr",
+    "addressNote": "Search addresses within Rowland Unified boundaries.",
+    "previewDirectory": "/design-previews/rowland-unified-school-district",
+    "districtCount": 5,
+    "officialCount": 5
+  },
+  {
+    "id": "abc-unified-school-district",
+    "name": "ABC Unified School District",
+    "shortName": "ABC Unified",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Education",
+    "memberName": "board member",
+    "seedDirectory": "agencies/abc-unified-school-district",
+    "bounds": [
+      -118.11863882065201,
+      33.8053686722914,
+      -118.001368538902,
+      33.9083613046193
+    ],
+    "logo": "/branding/agencies/abc-unified-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "11402 Artesia Blvd",
+    "addressNote": "Search addresses within ABC Unified boundaries.",
+    "previewDirectory": "/design-previews/abc-unified-school-district",
+    "districtCount": 7,
+    "officialCount": 7
+  },
+  {
+    "id": "fullerton-joint-union-high-school-district",
+    "name": "Fullerton Joint Union High School District",
+    "shortName": "Fullerton Joint Union High",
+    "kind": "school",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/fullerton-joint-union-high-school-district",
+    "bounds": [
+      -118.05620554499997,
+      33.83664672100007,
+      -117.87016227199994,
+      33.9864618075774
+    ],
+    "logo": "/branding/agencies/fullerton-joint-union-high-school-district.webp",
+    "addressMode": "local",
+    "sampleAddress": "100 E La Habra Blvd",
+    "addressNote": "Search addresses within Fullerton Joint Union High boundaries.",
+    "previewDirectory": "/design-previews/fullerton-joint-union-high-school-district",
+    "districtCount": 5,
+    "officialCount": 5
   }
 ]

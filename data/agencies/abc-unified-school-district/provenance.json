@@ -1,0 +1,783 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.abcusd.us/apps/pages/BoardMembers",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. Final LA results verify Soo Yoo (2) through 2030 and Jean McHatton (5) for the unexpired term ending December 8, 2028. Nishii (3) and Rios (6) are the sole qualified candidates in the complete LA filing log; appointment-in-lieu is inferred and formal oath/appointment records are a launch follow-up. Mendoza (1), Yokoyama Bui (4), and Noyola (7) continue through 2028. Current annually rotating officer titles are not projected into 2027.",
+  "profileSources": [
+    {
+      "name": "Leticia “Letty” Mendoza",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    },
+    {
+      "name": "Soo Yoo",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    },
+    {
+      "name": "H. Ernie Nishii",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    },
+    {
+      "name": "Tatiana Yokoyama Bui",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    },
+    {
+      "name": "Jean M. McHatton",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    },
+    {
+      "name": "Dr. Olga Rios",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    },
+    {
+      "name": "Francisco Noyola",
+      "url": "https://www.abcusd.us/apps/pages/BoardMembers"
+    }
+  ],
+  "contactSource": "https://sd.cde.ca.gov/schooldirectory/details?cdscode=19642120000000",
+  "supplementalRosterSources": [
+    "https://www.lavote.gov/Apps/CandidateList/Index?id=4348",
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "agencyComparisonSource": "https://4.files.edl.io/8d42/05/22/18/230646-b2949748-676c-4da7-85a3-2193edd9b199.pdf",
+  "boundaryPage": "https://www.abcusd.us/apps/pages/index.jsp?uREC_ID=1206894&type=d&pREC_ID=1423639",
+  "boundaryReview": "Current LA Registrar election GIS, matched by district Code; combined with official Orange County election subdivisions; both sides of the county border retained. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 34131 indexed public addresses. Full CDE exterior area agreement 99.4346%; strict CA Official test fails, so no star is assigned. ",
+  "topology": {
+    "valid": true,
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "5",
+        "squareMeters": 0.012414296385288903
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 0.138592635417055
+      },
+      {
+        "a": "6",
+        "b": "7",
+        "squareMeters": 0.011459883721688517
+      }
+    ],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": [
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+      "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0"
+    ],
+    "sourceCount": 1215839,
+    "sourceCounts": {
+      "la": 50169,
+      "oc": 1165670
+    },
+    "acceptedCount": 34131,
+    "byDistrict": {
+      "5": 5419,
+      "4": 4865,
+      "1": 4362,
+      "6": 4813,
+      "7": 3679,
+      "3": 5485,
+      "2": 5508
+    },
+    "byCountySource": {
+      "la": 34131
+    },
+    "byPostalCity": {
+      "Cerritos": 17244,
+      "Norwalk": 1313,
+      "Lakewood": 6692,
+      "Artesia": 4835,
+      "Hawaiian Gardens": 3166,
+      "Santa Fe Springs": 118,
+      "La Mirada": 136,
+      "Cypress": 32,
+      "Long Beach": 511,
+      "La Palma": 84
+    },
+    "exclusions": {
+      "laOutsideOrAmbiguous": 15522,
+      "invalidLabel": 469,
+      "stateExteriorOnly": 1,
+      "ocOutsideOrAmbiguous": 27149,
+      "deduplicated": 94,
+      "conflictingDuplicates": 36
+    },
+    "samples": [
+      {
+        "label": "11402 Artesia Blvd",
+        "city": "Artesia",
+        "zip": "90701",
+        "lon": -118.0906458,
+        "lat": 33.8725842,
+        "district": "1",
+        "source": "la",
+        "id": "8d9cf162b2aaf5cae728"
+      },
+      {
+        "label": "12215 Glen Creek Rd",
+        "city": "Cerritos",
+        "zip": "90703",
+        "lon": -118.0721558,
+        "lat": 33.8838935,
+        "district": "2",
+        "source": "la",
+        "id": "8a8894002b3cf025a590"
+      },
+      {
+        "label": "11900 Shasta Cir",
+        "city": "Cerritos",
+        "zip": "90703",
+        "lon": -118.0797326,
+        "lat": 33.8742624,
+        "district": "3",
+        "source": "la",
+        "id": "781c534e98854c49e86b"
+      },
+      {
+        "label": "11402 Eckleson Cir",
+        "city": "Cerritos",
+        "zip": "90703",
+        "lon": -118.0905683,
+        "lat": 33.8476053,
+        "district": "4",
+        "source": "la",
+        "id": "5420c3796eb0a16ebb87"
+      },
+      {
+        "label": "100 Los Cerritos Ctr",
+        "city": "Cerritos",
+        "zip": "90703",
+        "lon": -118.0952061,
+        "lat": 33.8643735,
+        "district": "5",
+        "source": "la",
+        "id": "08821a828ed9dfec6408"
+      },
+      {
+        "label": "11501 Massinger St",
+        "city": "Lakewood",
+        "zip": "90715",
+        "lon": -118.0860851,
+        "lat": 33.8384553,
+        "district": "6",
+        "source": "la",
+        "id": "90c0a7fdc10b8f1eba9b"
+      },
+      {
+        "label": "11817 Civic Center Dr",
+        "city": "Hawaiian Gardens",
+        "zip": "90716",
+        "lon": -118.0811947,
+        "lat": 33.8296695,
+        "district": "7",
+        "source": "la",
+        "id": "22ec546acdf1fa4add17"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "100 Los Cerritos Ctr",
+        "city": "Cerritos",
+        "zip": "90703",
+        "lon": -118.0952061,
+        "lat": 33.8643735,
+        "district": "5",
+        "source": "la",
+        "id": "08821a828ed9dfec6408"
+      }
+    ],
+    "sha256": "3ef681da851cf902ac8ac210ecbf70aa4890f65f42a51e2852b1dea8cb2a5c02",
+    "method": "Current official county election GIS, retaining county-crossing portions. LA CAMS and public OC points. Addresses outside the independently supplied CDE exterior, map assignment conflicts, duplicate-location conflicts and malformed labels are withheld. No voter or owner data used."
+  },
+  "addressDisagreements": [
+    {
+      "label": "10962 Alondra Blvd",
+      "city": "Norwalk",
+      "zip": "90650",
+      "lon": -118.1004469,
+      "lat": 33.887058,
+      "district": "",
+      "source": "la",
+      "reason": "CDE includes point outside selected election map"
+    },
+    {
+      "label": "12001 214Th St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0762388,
+      "lat": 33.8365651,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "12001 214Th St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0756628,
+      "lat": 33.8356627,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "21500 Pioneer Blvd",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.080856,
+      "lat": 33.832644,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "21500 Pioneer Blvd",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0812325,
+      "lat": 33.8335781,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "13100 Arctic Cir",
+      "city": "Santa Fe Springs",
+      "zip": "90670",
+      "lon": -118.0531122,
+      "lat": 33.8928169,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "13100 Arctic Cir",
+      "city": "Santa Fe Springs",
+      "zip": "90670",
+      "lon": -118.0543668,
+      "lat": 33.8927927,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "13100 Arctic Cir",
+      "city": "Santa Fe Springs",
+      "zip": "90670",
+      "lon": -118.0541132,
+      "lat": 33.8928065,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11871 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0785046,
+      "lat": 33.8323668,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11871 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0773802,
+      "lat": 33.8323614,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11871 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0799485,
+      "lat": 33.8317732,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11871 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.080217,
+      "lat": 33.8320664,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11871 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0792522,
+      "lat": 33.8323704,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "12230 Cedarcrest Dr",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.0689692,
+      "lat": 33.8849094,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "12230 Cedarcrest Dr",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.0717605,
+      "lat": 33.8846333,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "10755 Artesia Blvd",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.1063143,
+      "lat": 33.874059,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "10755 Artesia Blvd",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.1055002,
+      "lat": 33.873671,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "10755 Artesia Blvd",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.1059354,
+      "lat": 33.8737946,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "15910 Valley View Ave",
+      "city": "La Mirada",
+      "zip": "90638",
+      "lon": -118.0274926,
+      "lat": 33.8857817,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "15910 Valley View Ave",
+      "city": "La Mirada",
+      "zip": "90638",
+      "lon": -118.0280356,
+      "lat": 33.8868836,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "16415 Pioneer Blvd",
+      "city": "Norwalk",
+      "zip": "90650",
+      "lon": -118.0827238,
+      "lat": 33.8821018,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "16415 Pioneer Blvd",
+      "city": "Norwalk",
+      "zip": "90650",
+      "lon": -118.083604,
+      "lat": 33.8819219,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "16341 Pioneer Blvd",
+      "city": "Norwalk",
+      "zip": "90650",
+      "lon": -118.0828957,
+      "lat": 33.8825433,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "16341 Pioneer Blvd",
+      "city": "Norwalk",
+      "zip": "90650",
+      "lon": -118.0836419,
+      "lat": 33.88285,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "22215 Elaine Ave",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0778599,
+      "lat": 33.8268066,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "22215 Elaine Ave",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0764134,
+      "lat": 33.8266646,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "22215 Elaine Ave",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0769359,
+      "lat": 33.8275096,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "12550 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0643348,
+      "lat": 33.8303958,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "12550 Carson St",
+      "city": "Hawaiian Gardens",
+      "zip": "90716",
+      "lon": -118.0636809,
+      "lat": 33.8296894,
+      "district": "7",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18007 Point Conception Pl",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.0546753,
+      "lat": 33.867616,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18007 Point Conception Pl",
+      "city": "Cerritos",
+      "zip": "90703",
+      "lon": -118.0537993,
+      "lat": 33.8679385,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "13846 Firestone Blvd",
+      "city": "Santa Fe Springs",
+      "zip": "90670",
+      "lon": -118.0358678,
+      "lat": 33.8866116,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "13846 Firestone Blvd",
+      "city": "Santa Fe Springs",
+      "zip": "90670",
+      "lon": -118.0367137,
+      "lat": 33.8870927,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11646 Artesia Blvd",
+      "city": "Artesia",
+      "zip": "90701",
+      "lon": -118.0856599,
+      "lat": 33.8726222,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11646 Artesia Blvd",
+      "city": "Artesia",
+      "zip": "90701",
+      "lon": -118.0847795,
+      "lat": 33.8728051,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18740 Pioneer Blvd",
+      "city": "Artesia",
+      "zip": "90701",
+      "lon": -118.0826892,
+      "lat": 33.8604761,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18740 Pioneer Blvd",
+      "city": "Artesia",
+      "zip": "90701",
+      "lon": -118.081854,
+      "lat": 33.8605115,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    }
+  ],
+  "boundaryComparison": {
+    "stateExterior": {
+      "overlapPercent": 99.43457725629476,
+      "maxBoundarySeparationMeters": 1798.8227030038079,
+      "differenceBeyondToleranceSquareMeters": 142286.03630342643,
+      "verified": false
+    },
+    "stateProperties": {
+      "Year": "2025-26",
+      "FedID": "0601620",
+      "CDCode": "1964212",
+      "CDSCode": "19642120000000",
+      "CountyName": "Los Angeles",
+      "DistrictNa": "ABC Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 17300,
+      "EnrollChar": 0,
+      "EnrollNonC": 17300,
+      "AAcount": 1144,
+      "AApct": 6.6,
+      "AIcount": 33,
+      "AIpct": 0.2,
+      "AScount": 4147,
+      "ASpct": 24.0,
+      "FIcount": 1972,
+      "FIpct": 11.4,
+      "HIcount": 7799,
+      "HIpct": 45.1,
+      "PIcount": 86,
+      "PIpct": 0.5,
+      "WHcount": 778,
+      "WHpct": 4.5,
+      "MRcount": 795,
+      "MRpct": 4.6,
+      "NRcount": 546,
+      "NRpct": 3.2,
+      "ELcount": 1591,
+      "ELpct": 9.2,
+      "FOScount": 54,
+      "FOSpct": 0.3,
+      "HOMcount": 177,
+      "HOMpct": 1.0,
+      "MIGcount": 1414,
+      "MIGpct": 8.2,
+      "SWDcount": 2458,
+      "SWDpct": 14.2,
+      "SEDcount": 10516,
+      "SEDpct": 60.8,
+      "DistrctAre": 14.9847432432,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "normalizations": [],
+    "overlaps": [
+      {
+        "a": "1",
+        "b": "5",
+        "squareMeters": 0.012414296385288903
+      },
+      {
+        "a": "3",
+        "b": "4",
+        "squareMeters": 0.138592635417055
+      },
+      {
+        "a": "6",
+        "b": "7",
+        "squareMeters": 0.011459883721688517
+      }
+    ],
+    "bounds": [
+      -118.108638820652,
+      33.8153686722914,
+      -118.011368538902,
+      33.8983613046193
+    ],
+    "fullAreaSquareKm": 39.40705755571497
+  },
+  "assets": [
+    {
+      "agency": "abc-unified-school-district",
+      "id": "mendoza",
+      "source": "https://3.files.edl.io/2fab/25/02/20/193356-c98acc10-0e5c-4c91-987f-235e34f6c96d.jpg",
+      "path": "/portraits/abc-unified-school-district/mendoza.webp",
+      "size": [
+        858,
+        1200
+      ],
+      "originalSize": [
+        1372,
+        1920
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "yoo",
+      "source": "https://3.files.edl.io/0acf/26/08/10/224623-c3fd2ee3-169b-4dda-89af-3f4352a6c2eb.png",
+      "path": "/portraits/abc-unified-school-district/yoo.webp",
+      "size": [
+        669,
+        919
+      ],
+      "originalSize": [
+        669,
+        919
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "nishii",
+      "source": "https://3.files.edl.io/626f/20/12/21/181527-51960f13-0651-4efb-9726-ae6975d16640.jpg",
+      "path": "/portraits/abc-unified-school-district/nishii.webp",
+      "size": [
+        200,
+        294
+      ],
+      "originalSize": [
+        200,
+        294
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "yokoyama-bui",
+      "source": "https://3.files.edl.io/ddcf/25/02/20/193303-8bc093fa-7db2-4fa3-9950-575853eafe81.jpg",
+      "path": "/portraits/abc-unified-school-district/yokoyama-bui.webp",
+      "size": [
+        857,
+        1200
+      ],
+      "originalSize": [
+        1371,
+        1920
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "mchatton",
+      "source": "https://3.files.edl.io/5fea/25/06/06/144833-4f373278-9e86-4d56-b384-100cde3210d0.jpg",
+      "path": "/portraits/abc-unified-school-district/mchatton.webp",
+      "size": [
+        858,
+        1200
+      ],
+      "originalSize": [
+        1372,
+        1920
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "rios",
+      "source": "https://3.files.edl.io/331f/20/12/21/181307-c9c2d653-516c-47e0-90d4-6e562f408830.jpg",
+      "path": "/portraits/abc-unified-school-district/rios.webp",
+      "size": [
+        202,
+        298
+      ],
+      "originalSize": [
+        202,
+        298
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "noyola",
+      "source": "https://3.files.edl.io/d78e/23/08/14/213836-b4888e35-9099-4974-bd65-d7a7c139ed4d.jpg",
+      "path": "/portraits/abc-unified-school-district/noyola.webp",
+      "size": [
+        857,
+        1200
+      ],
+      "originalSize": [
+        1371,
+        1920
+      ]
+    },
+    {
+      "agency": "abc-unified-school-district",
+      "id": "logo",
+      "source": "https://www.abcusd.us/pics/school_logo.png",
+      "path": "/branding/agencies/abc-unified-school-district.webp",
+      "size": [
+        418,
+        418
+      ],
+      "originalSize": [
+        418,
+        418
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+    "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+    "Confirm appointment-in-lieu and oath records for Nishii and Rios.",
+    "One CDE-only address is withheld; no accepted source addresses fall in the tiny county polygon overlaps."
+  ],
+  "portraitCredit": "Official agency portraits and logos, locally stored and visually checked. Missing portraits use the existing labeled grayscale placeholder.",
+  "supplementalBoundarySources": [
+    {
+      "url": "https://ocvote.gov/bin/maps/shapefiles/",
+      "file": "OC Unified_School_Subdistrict.zip",
+      "retainedCopy": "data\\boundaries\\supplemental\\abc-unified-school-district-orange-county-fragment.json.gz",
+      "scope": "Orange County portion; joined to LA Registrar full trustee-area GIS by district number"
+    }
+  ]
+}

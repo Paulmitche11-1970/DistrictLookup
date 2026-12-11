@@ -1,0 +1,1155 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=40406&type=d&pREC_ID=24078",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 board. LA certified results confirm Gonzalez (1) and Chen (3); Area 5 results across LA and Orange counties confirm Hayakawa (4,259 combined votes versus Thompson 1,522). Venegas (2) and Park (4) continue through 2028. Agency biographies retain old 2026 terms for the reelected members, superseded here by the certified 2026 results. Neutral Board Member titles await annual reorganization.",
+  "profileSources": [
+    {
+      "name": "Agnes P. Gonzalez",
+      "url": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=40406&type=d&pREC_ID=2153107"
+    },
+    {
+      "name": "Erik Venegas",
+      "url": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=40406&type=d&pREC_ID=873915"
+    },
+    {
+      "name": "Cary C. Chen",
+      "url": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=40406&type=d&pREC_ID=24080"
+    },
+    {
+      "name": "Ellen Park",
+      "url": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=40406&type=d&pREC_ID=2642603"
+    },
+    {
+      "name": "Kevin T. Hayakawa, Ph.D.",
+      "url": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=40406&type=d&pREC_ID=2153178"
+    }
+  ],
+  "contactSource": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=30128&type=d&pREC_ID=2218359",
+  "supplementalRosterSources": [
+    "https://www.lavote.gov/Apps/CandidateList/Index?id=4348",
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "agencyComparisonSource": "https://4.files.edl.io/9361/11/06/19/174751-0fc3aee6-da4e-4e13-b25b-6a9a84c92c4b.pdf",
+  "boundaryPage": "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=1654372&type=d&pREC_ID=1800760",
+  "boundaryReview": "Current LA Registrar election GIS, matched by district Code; combined with official Orange County election subdivisions; both sides of the county border retained. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 26303 indexed public addresses. Full CDE exterior area agreement 98.8478%; strict CA Official test fails, so no star is assigned. ",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": [
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+      "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0"
+    ],
+    "sourceCount": 1205838,
+    "sourceCounts": {
+      "la": 40168,
+      "oc": 1165670
+    },
+    "acceptedCount": 26303,
+    "byDistrict": {
+      "1": 5070,
+      "3": 4397,
+      "5": 6817,
+      "4": 5037,
+      "2": 4982
+    },
+    "byCountySource": {
+      "la": 26257,
+      "oc": 46
+    },
+    "byPostalCity": {
+      "Walnut": 4198,
+      "Rowland Heights": 12437,
+      "La Puente": 3782,
+      "West Covina": 5828,
+      "La Habra": 8,
+      "Brea": 46,
+      "Hacienda Heights": 2,
+      "Glendora": 1,
+      "Diamond Bar": 1
+    },
+    "exclusions": {
+      "laOutsideOrAmbiguous": 13502,
+      "invalidLabel": 168,
+      "stateExteriorDisagreement": 2,
+      "stateExteriorOnly": 1,
+      "ocOutsideOrAmbiguous": 38,
+      "deduplicated": 80,
+      "conflictingDuplicates": 79
+    },
+    "samples": [
+      {
+        "label": "1000 Heaton Moor Dr",
+        "city": "Walnut",
+        "zip": "91789",
+        "lon": -117.8760495,
+        "lat": 34.0328284,
+        "district": "1",
+        "source": "la",
+        "id": "c8e10f365f362ed8ded7"
+      },
+      {
+        "label": "1702 Kimberly Dr",
+        "city": "West Covina",
+        "zip": "91792",
+        "lon": -117.9102952,
+        "lat": 34.0195007,
+        "district": "2",
+        "source": "la",
+        "id": "acb93d6ba970b98601ee"
+      },
+      {
+        "label": "1007U S Lawson St",
+        "city": "Rowland Heights",
+        "zip": "91748",
+        "lon": -117.911093,
+        "lat": 34.0008501,
+        "district": "3",
+        "source": "la",
+        "id": "60ae2fb95a38ab2c3892"
+      },
+      {
+        "label": "1700 Los Padres Dr",
+        "city": "Rowland Heights",
+        "zip": "91748",
+        "lon": -117.8992146,
+        "lat": 33.9877664,
+        "district": "4",
+        "source": "la",
+        "id": "7cf0822f2e1d22167e7a"
+      },
+      {
+        "label": "1006 S Otterbein Ave",
+        "city": "Rowland Heights",
+        "zip": "91748",
+        "lon": -117.8834197,
+        "lat": 33.9974864,
+        "district": "5",
+        "source": "la",
+        "id": "1fb273ee9fd4fb43427c"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "1000 Heaton Moor Dr",
+        "city": "Walnut",
+        "zip": "91789",
+        "lon": -117.8760495,
+        "lat": 34.0328284,
+        "district": "1",
+        "source": "la",
+        "id": "c8e10f365f362ed8ded7"
+      },
+      {
+        "label": "1600 N Puente St",
+        "city": "Brea",
+        "zip": "92821",
+        "lon": -117.9152529,
+        "lat": 33.9462851,
+        "district": "5",
+        "source": "oc",
+        "id": "a7d0c64f56e75d0015fd"
+      }
+    ],
+    "sha256": "d62090672bdefbd2380045867c88a52015aa2fa2120b8bd720fdda05f88f0a0a",
+    "method": "Current official county election GIS, retaining county-crossing portions. LA CAMS and public OC points. Addresses outside the independently supplied CDE exterior, map assignment conflicts, duplicate-location conflicts and malformed labels are withheld. No voter or owner data used."
+  },
+  "addressDisagreements": [
+    {
+      "label": "19789 Harrison Ave",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8699423,
+      "lat": 34.0029128,
+      "district": "5",
+      "source": "la",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "1905 S Lark Ellen Ave",
+      "city": "West Covina",
+      "zip": "91792",
+      "lon": -117.9208248,
+      "lat": 34.0396559,
+      "district": "1",
+      "source": "la",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "24001U Tonner Canyon Rd",
+      "city": "Diamond Bar",
+      "zip": "91765",
+      "lon": -117.8526204,
+      "lat": 33.9528424,
+      "district": "",
+      "source": "la",
+      "reason": "CDE includes point outside selected election map"
+    },
+    {
+      "label": "18219 Via Dicha Apartment 2",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9075979,
+      "lat": 33.985282,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18219 Via Dicha Apartment 2",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9078082,
+      "lat": 33.9843793,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "19465 E Walnut Dr S",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.8766138,
+      "lat": 33.9977314,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "19465 E Walnut Dr S",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.8773931,
+      "lat": 33.9974003,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "925 Fairway Dr",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8719223,
+      "lat": 33.9993058,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "925 Fairway Dr",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8724821,
+      "lat": 33.9997789,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "127 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9140566,
+      "lat": 34.0160766,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "127 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9134606,
+      "lat": 34.0176217,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "19430 San Jose Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.876917,
+      "lat": 33.9989908,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "19430 San Jose Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.8775729,
+      "lat": 33.9986124,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18119 Camino Bello",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9073235,
+      "lat": 33.9871508,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18119 Camino Bello",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9083927,
+      "lat": 33.9870432,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1548 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9294557,
+      "lat": 33.99482,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1548 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9307607,
+      "lat": 33.9955587,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "121 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9135929,
+      "lat": 34.0174982,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "121 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9140542,
+      "lat": 34.01626,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "880 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9279732,
+      "lat": 34.006331,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "880 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9286272,
+      "lat": 34.0062675,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "880 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9266336,
+      "lat": 34.0062543,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "888 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9281258,
+      "lat": 34.0052447,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "888 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9290484,
+      "lat": 34.0052423,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "888 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.926772,
+      "lat": 34.0052291,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "888 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9273559,
+      "lat": 34.0051994,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "888 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.929384,
+      "lat": 34.0045472,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18451 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9021504,
+      "lat": 33.9884268,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18451 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9030647,
+      "lat": 33.989159,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1560 S Otterbein Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.8812035,
+      "lat": 33.990022,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1560 S Otterbein Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.883731,
+      "lat": 33.9882327,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18455 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9030566,
+      "lat": 33.9892451,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18455 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9020665,
+      "lat": 33.9884249,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1 Industry Hills Pkwy",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9213297,
+      "lat": 34.0181533,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1 Industry Hills Pkwy",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.92708,
+      "lat": 34.0208003,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1232 Saddlehorn Wy",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8770217,
+      "lat": 34.0381886,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1232 Saddlehorn Wy",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8812008,
+      "lat": 34.0400283,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "816 Barcelona Pl",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8719917,
+      "lat": 34.0252164,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "816 Barcelona Pl",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.872624,
+      "lat": 34.0261777,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17585 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9224336,
+      "lat": 33.9913094,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17585 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9213311,
+      "lat": 33.9905998,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1600 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9267066,
+      "lat": 33.9934051,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1600 S Azusa Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9306067,
+      "lat": 33.9935543,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "19500 Windrose Dr",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.8792039,
+      "lat": 33.972835,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "19500 Windrose Dr",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.879886,
+      "lat": 33.9735334,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2457 Oakleaf Canyon Rd",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.861747,
+      "lat": 33.9772121,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2457 Oakleaf Canyon Rd",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8606235,
+      "lat": 33.9778632,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2459 Oakleaf Canyon Rd",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.861938,
+      "lat": 33.9766593,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2459 Oakleaf Canyon Rd",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8605625,
+      "lat": 33.9778277,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2625 Saleroso Dr",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9232309,
+      "lat": 33.9713898,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2625 Saleroso Dr",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9100741,
+      "lat": 33.9771873,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17250 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9311283,
+      "lat": 33.9865567,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17250 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9283542,
+      "lat": 33.9850276,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17250 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9300757,
+      "lat": 33.9904253,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17250 Colima Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9282275,
+      "lat": 33.9790807,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18150 Pathfinder Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9133537,
+      "lat": 33.9668293,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18150 Pathfinder Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9150285,
+      "lat": 33.9675909,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17300 Chestnut St",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9272197,
+      "lat": 34.0060358,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17300 Chestnut St",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.926163,
+      "lat": 34.0076205,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17350 Temple Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9155446,
+      "lat": 34.022728,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17350 Temple Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9164365,
+      "lat": 34.0220015,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17350 Temple Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9138543,
+      "lat": 34.0246877,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17350 Temple Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9160735,
+      "lat": 34.0243978,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17350 Temple Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.917101,
+      "lat": 34.0222035,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "444 N Azusa Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9168517,
+      "lat": 34.0258165,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "444 N Azusa Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9157737,
+      "lat": 34.0256213,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "133 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9133992,
+      "lat": 34.0177739,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "133 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9141196,
+      "lat": 34.0159281,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1123 S Hatcher Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.924201,
+      "lat": 33.9997951,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1123 S Hatcher Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9252193,
+      "lat": 34.0004449,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17300 Gale Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9286399,
+      "lat": 33.9978419,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17300 Gale Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9294193,
+      "lat": 33.9983532,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1110 Fullerton Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9041749,
+      "lat": 33.9989678,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1110 Fullerton Rd",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9029468,
+      "lat": 33.9992146,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "115 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9136269,
+      "lat": 34.0173537,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "115 N Backton Ave",
+      "city": "La Puente",
+      "zip": "91744",
+      "lon": -117.9139922,
+      "lat": 34.0164146,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18434 Farjardo St",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9037423,
+      "lat": 33.9794812,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18434 Farjardo St",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9034648,
+      "lat": 33.9785342,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17340 Gale Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9261275,
+      "lat": 33.9970931,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "17340 Gale Ave",
+      "city": "Rowland Heights",
+      "zip": "91748",
+      "lon": -117.9270179,
+      "lat": 33.9973168,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "822 Barcelona Pl",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8723489,
+      "lat": 34.0262429,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "822 Barcelona Pl",
+      "city": "Walnut",
+      "zip": "91789",
+      "lon": -117.8718653,
+      "lat": 34.0254989,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    }
+  ],
+  "boundaryComparison": {
+    "stateExterior": {
+      "overlapPercent": 98.84779656156866,
+      "maxBoundarySeparationMeters": 2584.5298934369366,
+      "differenceBeyondToleranceSquareMeters": 673219.0092818779,
+      "verified": false
+    },
+    "stateProperties": {
+      "Year": "2025-26",
+      "FedID": "0633750",
+      "CDCode": "1973452",
+      "CDSCode": "19734520000000",
+      "CountyName": "Los Angeles",
+      "DistrictNa": "Rowland Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 13514,
+      "EnrollChar": 2099,
+      "EnrollNonC": 11415,
+      "AAcount": 560,
+      "AApct": 4.1,
+      "AIcount": 48,
+      "AIpct": 0.4,
+      "AScount": 2809,
+      "ASpct": 20.8,
+      "FIcount": 716,
+      "FIpct": 5.3,
+      "HIcount": 8501,
+      "HIpct": 62.9,
+      "PIcount": 43,
+      "PIpct": 0.3,
+      "WHcount": 467,
+      "WHpct": 3.5,
+      "MRcount": 264,
+      "MRpct": 2.0,
+      "NRcount": 106,
+      "NRpct": 0.8,
+      "ELcount": 2984,
+      "ELpct": 22.1,
+      "FOScount": 36,
+      "FOSpct": 0.3,
+      "HOMcount": 2919,
+      "HOMpct": 21.6,
+      "MIGcount": 10,
+      "MIGpct": 0.1,
+      "SWDcount": 1975,
+      "SWDpct": 14.6,
+      "SEDcount": 10869,
+      "SEDpct": 80.4,
+      "DistrctAre": 24.5805702703,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "normalizations": [],
+    "overlaps": [],
+    "bounds": [
+      -117.938092946314,
+      33.9457361227141,
+      -117.850547023122,
+      34.0483217570827
+    ],
+    "fullAreaSquareKm": 63.583092112516816
+  },
+  "assets": [
+    {
+      "agency": "rowland-unified-school-district",
+      "id": "gonzalez",
+      "source": "https://3.files.edl.io/a7f6/21/03/02/210612-569dec6b-7255-45f0-a23d-fd567af4d3d0.jpg",
+      "path": "/portraits/rowland-unified-school-district/gonzalez.webp",
+      "size": [
+        1000,
+        750
+      ],
+      "originalSize": [
+        1920,
+        1440
+      ]
+    },
+    {
+      "agency": "rowland-unified-school-district",
+      "id": "venegas",
+      "source": "https://3.files.edl.io/6df1/24/12/14/034534-8c623241-f0d5-4331-9a44-f29078312224.jpg",
+      "path": "/portraits/rowland-unified-school-district/venegas.webp",
+      "size": [
+        943,
+        1200
+      ],
+      "originalSize": [
+        3307,
+        4209
+      ]
+    },
+    {
+      "agency": "rowland-unified-school-district",
+      "id": "chen",
+      "source": "https://1.cdn.edl.io/ultk9lajF0tx6BlgvL0RHjL7J0iWRltb4pxoLkdkkDcnkg92.jpg",
+      "path": "/portraits/rowland-unified-school-district/chen.webp",
+      "size": [
+        640,
+        800
+      ],
+      "originalSize": [
+        640,
+        800
+      ]
+    },
+    {
+      "agency": "rowland-unified-school-district",
+      "id": "park",
+      "source": "https://3.files.edl.io/f00a/24/12/14/035159-9bf98184-f719-4dbc-bc07-d5415d5a71f3.jpg",
+      "path": "/portraits/rowland-unified-school-district/park.webp",
+      "size": [
+        943,
+        1200
+      ],
+      "originalSize": [
+        3199,
+        4071
+      ]
+    },
+    {
+      "agency": "rowland-unified-school-district",
+      "id": "hayakawa",
+      "source": "https://3.files.edl.io/ac1b/22/12/21/175527-2c3d66f5-f052-48cb-9873-98f119eb972f.jpg",
+      "path": "/portraits/rowland-unified-school-district/hayakawa.webp",
+      "size": [
+        1000,
+        750
+      ],
+      "originalSize": [
+        1920,
+        1440
+      ]
+    },
+    {
+      "agency": "rowland-unified-school-district",
+      "id": "logo",
+      "source": "https://www.rowlandschools.org/pics/header_logo.png",
+      "path": "/branding/agencies/rowland-unified-school-district.webp",
+      "size": [
+        194,
+        164
+      ],
+      "originalSize": [
+        194,
+        164
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+    "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+    "Direct trustee email addresses are not published on the reviewed profiles; the preview provides board-office and communications contacts.",
+    "Resolve the three county-map/CDE address differences before public launch.",
+    "Gonzalez and Hayakawa use official event photos; dedicated headshots would improve presentation."
+  ],
+  "portraitCredit": "Official agency portraits and logos, locally stored and visually checked. Missing portraits use the existing labeled grayscale placeholder.",
+  "supplementalBoundarySources": [
+    {
+      "url": "https://ocvote.gov/bin/maps/shapefiles/",
+      "file": "OC Unified_School_Subdistrict.zip",
+      "retainedCopy": "data\\boundaries\\supplemental\\rowland-unified-school-district-orange-county-fragment.json.gz",
+      "scope": "Orange County portion; joined to LA Registrar full trustee-area GIS by district number"
+    }
+  ]
+}

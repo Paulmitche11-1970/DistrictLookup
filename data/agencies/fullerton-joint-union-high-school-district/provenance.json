@@ -1,0 +1,2267 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.fjuhsd.org/board-of-trustees-2",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. Official final results in both LA and Orange counties verify Cuadra in Area 1 (8,965 combined to Matias 4,718) and Buchi in Area 5 (9,835 combined to Dudich 6,840). The agency page already identifies Cuadra as the 2026–2030 Area 1 trustee. Klatzker (4) retains the seat unopposed as reported by Spotlight Schools; formal appointment-in-lieu confirmation remains a launch check. Fawley (2) and Calhoun (3) continue through 2028. Annual officer titles await the new organizational meeting.",
+  "profileSources": [
+    {
+      "name": "Regina Cuadra",
+      "url": "https://www.fjuhsd.org/board-of-trustees-2"
+    },
+    {
+      "name": "Joanne Fawley",
+      "url": "https://www.fjuhsd.org/board-of-trustees-2"
+    },
+    {
+      "name": "Vicki Calhoun, Ed.D.",
+      "url": "https://www.fjuhsd.org/board-of-trustees-2"
+    },
+    {
+      "name": "Lauren Klatzker",
+      "url": "https://www.fjuhsd.org/board-of-trustees-2"
+    },
+    {
+      "name": "Marilyn Buchi",
+      "url": "https://www.fjuhsd.org/board-of-trustees-2"
+    }
+  ],
+  "contactSource": "https://www.fjuhsd.org/welcome-to-the-office-of-the-superi",
+  "supplementalRosterSources": [
+    "https://www.lavote.gov/Apps/CandidateList/Index?id=4348",
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+    "https://www.spotlightschools.com/preliminary-election-results-from-37-school-board-contests-in-orange-county/"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "agencyComparisonSource": "https://files.smartsites.parentsquare.com/7740/trustee_area_map.pdf",
+  "boundaryPage": "https://www.fjuhsd.org/board-member-by-area-map",
+  "boundaryReview": "Current LA Registrar election GIS, matched by district Code; combined with official Orange County election subdivisions; both sides of the county border retained. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 97405 indexed public addresses. Full CDE exterior area agreement 99.8077%; strict CA Official test fails, so no star is assigned. ",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": [
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+      "https://www.ocgis.com/arcpub/rest/services/Map_Layers/Address_Point_Final_Planning_Addressing/FeatureServer/0"
+    ],
+    "sourceCount": 1241399,
+    "sourceCounts": {
+      "la": 75729,
+      "oc": 1165670
+    },
+    "acceptedCount": 97405,
+    "byDistrict": {
+      "3": 17859,
+      "2": 18652,
+      "4": 17291,
+      "5": 21239,
+      "1": 22364
+    },
+    "byCountySource": {
+      "oc": 69348,
+      "la": 28057
+    },
+    "byPostalCity": {
+      "Fullerton": 41536,
+      "Buena Park": 15812,
+      "La Palma": 1678,
+      "La Habra": 32261,
+      "Whittier": 4108,
+      "Brea": 1616,
+      "Anaheim": 258,
+      "La Mirada": 7,
+      "4-Bp-1": 128,
+      "Glendale": 1
+    },
+    "exclusions": {
+      "laOutsideOrAmbiguous": 47393,
+      "invalidLabel": 14,
+      "ocOutsideOrAmbiguous": 21377,
+      "stateExteriorDisagreement": 6,
+      "deduplicated": 6062,
+      "conflictingDuplicates": 188
+    },
+    "samples": [
+      {
+        "label": "100 E La Habra Blvd",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9458745,
+        "lat": 33.9315746,
+        "district": "1",
+        "source": "la",
+        "id": "3e914effbf14ac1122df"
+      },
+      {
+        "label": "1 Springwater Dr",
+        "city": "Buena Park",
+        "zip": "90621",
+        "lon": -117.978511,
+        "lat": 33.8761194,
+        "district": "2",
+        "source": "oc",
+        "id": "4f2700fd7fc5b2758d27"
+      },
+      {
+        "label": "1 Centerpointe Dr Ste 100",
+        "city": "La Palma",
+        "zip": "90623",
+        "lon": -118.0304229,
+        "lat": 33.8599602,
+        "district": "3",
+        "source": "oc",
+        "id": "cab8ec4ab2754a5bbdff"
+      },
+      {
+        "label": "100 Buena Vista Dr",
+        "city": "Fullerton",
+        "zip": "92833",
+        "lon": -117.9429199,
+        "lat": 33.8754443,
+        "district": "4",
+        "source": "oc",
+        "id": "86744aa216e7f5bc744a"
+      },
+      {
+        "label": "100 E La Entrada Pl",
+        "city": "Fullerton",
+        "zip": "92835",
+        "lon": -117.9298038,
+        "lat": 33.9066374,
+        "district": "5",
+        "source": "oc",
+        "id": "0e748b823250a9867d6b"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "100 Cielo Pl",
+        "city": "La Habra",
+        "zip": "90631",
+        "lon": -117.9327792,
+        "lat": 33.9451588,
+        "district": "5",
+        "source": "la",
+        "id": "4e8203c5b094a99d347e"
+      },
+      {
+        "label": "1 Ash Via",
+        "city": "Fullerton",
+        "zip": "92801",
+        "lon": -117.9127581,
+        "lat": 33.8644736,
+        "district": "3",
+        "source": "oc",
+        "id": "bb865530a7fbe178f7d3"
+      }
+    ],
+    "sha256": "d34c7d350741c2dab587c4a44c25ae759aa5d3fa0b7fd5121cf3592a8f660d1b",
+    "method": "Current official county election GIS, retaining county-crossing portions. LA CAMS and public OC points. Addresses outside the independently supplied CDE exterior, map assignment conflicts, duplicate-location conflicts and malformed labels are withheld. No voter or owner data used."
+  },
+  "addressDisagreements": [
+    {
+      "label": "1334 N Knollwood Cir",
+      "city": "Anaheim",
+      "zip": "92801",
+      "lon": -117.9785547,
+      "lat": 33.8540991,
+      "district": "3",
+      "source": "oc",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "1462 Manhattan Ave",
+      "city": "Fullerton",
+      "zip": "92831",
+      "lon": -117.9014559,
+      "lat": 33.8552845,
+      "district": "3",
+      "source": "oc",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "1458 Manhattan Ave",
+      "city": "Fullerton",
+      "zip": "92831",
+      "lon": -117.9011252,
+      "lat": 33.8554004,
+      "district": "3",
+      "source": "oc",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "1460 Manhattan Ave",
+      "city": "Fullerton",
+      "zip": "92831",
+      "lon": -117.9020543,
+      "lat": 33.8553153,
+      "district": "3",
+      "source": "oc",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "1468 Manhattan Ave",
+      "city": "Fullerton",
+      "zip": "92831",
+      "lon": -117.9021726,
+      "lat": 33.8547635,
+      "district": "3",
+      "source": "oc",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "1464 Manhattan Ave",
+      "city": "Fullerton",
+      "zip": "92831",
+      "lon": -117.9020523,
+      "lat": 33.855211,
+      "district": "3",
+      "source": "oc",
+      "reason": "Selected election map includes point outside CDE exterior"
+    },
+    {
+      "label": "16564 Middleton Ave",
+      "city": "Whittier",
+      "zip": "90603",
+      "lon": -117.9771058,
+      "lat": 33.9382049,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "16564 Middleton Ave",
+      "city": "Whittier",
+      "zip": "90603",
+      "lon": -117.9788406,
+      "lat": 33.9373891,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1487 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624226,
+      "lat": 33.925513,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1487 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9617366,
+      "lat": 33.9248889,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1481 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9623913,
+      "lat": 33.9253496,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1481 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9615926,
+      "lat": 33.9248885,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "945 E Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9360211,
+      "lat": 33.9399762,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "945 E Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.936792,
+      "lat": 33.939287,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "118 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9353278,
+      "lat": 33.9316278,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "118 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9359157,
+      "lat": 33.9311382,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "607 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9323016,
+      "lat": 33.9374432,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "607 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9319418,
+      "lat": 33.9366886,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Fullerton Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9254609,
+      "lat": 33.9516218,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Fullerton Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9242765,
+      "lat": 33.9518428,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1225 Hacienda Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9652764,
+      "lat": 33.9461375,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1225 Hacienda Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9657396,
+      "lat": 33.9467746,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "440 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9326138,
+      "lat": 33.9354245,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "440 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9328618,
+      "lat": 33.934455,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1279 E La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9317265,
+      "lat": 33.9332245,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1279 E La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9319967,
+      "lat": 33.9320093,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1005 W Risner Way",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9573996,
+      "lat": 33.9074276,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1005 W Risner Way",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9585092,
+      "lat": 33.9071164,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "126 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9354168,
+      "lat": 33.9314596,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "126 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9359151,
+      "lat": 33.9305609,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2052 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9688066,
+      "lat": 33.9308188,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2052 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9689494,
+      "lat": 33.9317094,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "627 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9327455,
+      "lat": 33.9375804,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "627 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321443,
+      "lat": 33.9363496,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "601 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321021,
+      "lat": 33.9375087,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "601 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9319419,
+      "lat": 33.936375,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.925967,
+      "lat": 33.9512522,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1500 Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9253427,
+      "lat": 33.9524461,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1493 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624352,
+      "lat": 33.9259209,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1493 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9618807,
+      "lat": 33.9248894,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1483 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624017,
+      "lat": 33.9254044,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1483 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9616406,
+      "lat": 33.9248886,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2101 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9692344,
+      "lat": 33.9188518,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2101 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9692099,
+      "lat": 33.9176041,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1320 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9659935,
+      "lat": 33.9165358,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1320 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9673222,
+      "lat": 33.9164922,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1770 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.965191,
+      "lat": 33.9314803,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1770 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9659772,
+      "lat": 33.9317083,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1950 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9675666,
+      "lat": 33.9387335,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1950 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.967132,
+      "lat": 33.9395757,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "100 E Terraza San Benito",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9478179,
+      "lat": 33.9105179,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "100 E Terraza San Benito",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9474475,
+      "lat": 33.9113753,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "625 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9326687,
+      "lat": 33.9375797,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "625 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321443,
+      "lat": 33.9364893,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "250 S Monte Vista St Number 2",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.954604,
+      "lat": 33.9305258,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "250 S Monte Vista St Number 2",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9545941,
+      "lat": 33.933512,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1301 N Palm St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9247052,
+      "lat": 33.9419535,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1301 N Palm St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9249754,
+      "lat": 33.9443737,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "625 N Walnut St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9517148,
+      "lat": 33.9382518,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "625 N Walnut St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.950651,
+      "lat": 33.9381417,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1571 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9632256,
+      "lat": 33.925981,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1571 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9634688,
+      "lat": 33.9247627,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1499 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9623742,
+      "lat": 33.926078,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1499 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9620247,
+      "lat": 33.9248898,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1601 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9632176,
+      "lat": 33.9177071,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1601 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9645667,
+      "lat": 33.9175297,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "590 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9511854,
+      "lat": 33.923405,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "590 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9516868,
+      "lat": 33.9228187,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1610 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9646845,
+      "lat": 33.9155829,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1610 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9646385,
+      "lat": 33.9171697,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "551 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9365378,
+      "lat": 33.926618,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "551 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9358325,
+      "lat": 33.9272746,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "621 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9328087,
+      "lat": 33.937428,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "621 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321441,
+      "lat": 33.9367687,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "250 S Monte Vista St Number 1",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9546394,
+      "lat": 33.933512,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "250 S Monte Vista St Number 1",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9546681,
+      "lat": 33.9305254,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1340 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9662012,
+      "lat": 33.9146915,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1340 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9689726,
+      "lat": 33.9153975,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1380 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9679036,
+      "lat": 33.9135023,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1380 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9700538,
+      "lat": 33.9145059,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "999 E Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9346925,
+      "lat": 33.9255936,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "999 E Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9350723,
+      "lat": 33.924775,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "920 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9563892,
+      "lat": 33.9302522,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "920 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9564715,
+      "lat": 33.9317158,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1390 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.97002,
+      "lat": 33.9128748,
+      "district": "2",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1390 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9706266,
+      "lat": 33.914021,
+      "district": "2",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "731 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9511854,
+      "lat": 33.923405,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "731 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9516926,
+      "lat": 33.9239335,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9721636,
+      "lat": 33.9140485,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9710279,
+      "lat": 33.9143962,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "951 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9341112,
+      "lat": 33.9407833,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "951 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332542,
+      "lat": 33.9405792,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1451 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9619302,
+      "lat": 33.9257551,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1451 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9615884,
+      "lat": 33.9247571,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "124 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9354843,
+      "lat": 33.9314578,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "124 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9359085,
+      "lat": 33.9307365,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1327 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9609897,
+      "lat": 33.9403317,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1327 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9611044,
+      "lat": 33.9394369,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2040 Ahuacate Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9459418,
+      "lat": 33.9640734,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2040 Ahuacate Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9453425,
+      "lat": 33.9629078,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1001 N Macy St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9710374,
+      "lat": 33.9410113,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1001 N Macy St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9708631,
+      "lat": 33.9451123,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1201 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9693157,
+      "lat": 33.9163841,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1201 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9686211,
+      "lat": 33.9168802,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "601 E Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9393709,
+      "lat": 33.9183398,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "601 E Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9383056,
+      "lat": 33.9175106,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "777 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9341412,
+      "lat": 33.9231714,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "777 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332495,
+      "lat": 33.921779,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "450 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9657042,
+      "lat": 33.928489,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "450 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.967569,
+      "lat": 33.9286969,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "128 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9353356,
+      "lat": 33.9314626,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "128 S Valencia St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9359149,
+      "lat": 33.9304167,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "500 S Palm St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9233187,
+      "lat": 33.9274716,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "500 S Palm St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9241847,
+      "lat": 33.9271537,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "623 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9325933,
+      "lat": 33.937575,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "623 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321442,
+      "lat": 33.936629,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1911 Tumin Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9372806,
+      "lat": 33.9581348,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1911 Tumin Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9380617,
+      "lat": 33.9585724,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "851 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9343124,
+      "lat": 33.9399137,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "851 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332543,
+      "lat": 33.9398513,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "250 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9325189,
+      "lat": 33.9333474,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "250 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9328626,
+      "lat": 33.9326852,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "316 W Olive Ave",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9493163,
+      "lat": 33.9265424,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "316 W Olive Ave",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9486917,
+      "lat": 33.9271457,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "500 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9511854,
+      "lat": 33.923405,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "500 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9506231,
+      "lat": 33.9229503,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2001 E Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9241708,
+      "lat": 33.9254664,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2001 E Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9238127,
+      "lat": 33.9247836,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1531 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9628499,
+      "lat": 33.9187589,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1531 W Imperial Hwy",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9633828,
+      "lat": 33.9175261,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "911 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9342227,
+      "lat": 33.9400559,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "911 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332543,
+      "lat": 33.9402597,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "300 N Monte Vista St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9545731,
+      "lat": 33.9338583,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "300 N Monte Vista St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9549505,
+      "lat": 33.9291206,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "600 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.932145,
+      "lat": 33.926124,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "600 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9327821,
+      "lat": 33.9256719,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "900 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9561401,
+      "lat": 33.931608,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "900 W La Habra Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9571292,
+      "lat": 33.9317151,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1820 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9668943,
+      "lat": 33.9387282,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1820 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9661711,
+      "lat": 33.9395263,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "599 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321169,
+      "lat": 33.9374476,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "599 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.931942,
+      "lat": 33.9362182,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1497 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9623952,
+      "lat": 33.9260256,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1497 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9619767,
+      "lat": 33.9248896,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1495 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624152,
+      "lat": 33.9259732,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1495 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9619287,
+      "lat": 33.9248895,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1489 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624334,
+      "lat": 33.9255678,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1489 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9617846,
+      "lat": 33.9248891,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "549 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9511854,
+      "lat": 33.923405,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "549 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9506423,
+      "lat": 33.9239328,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1800 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9661211,
+      "lat": 33.9387276,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1800 W Whittier Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9653915,
+      "lat": 33.9394617,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "506 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9511854,
+      "lat": 33.923405,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "506 Stone Harbor Cir",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9506669,
+      "lat": 33.9228511,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "629 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9328078,
+      "lat": 33.9375778,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "629 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321444,
+      "lat": 33.9362099,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "401 S Palm St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9255905,
+      "lat": 33.9274993,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "401 S Palm St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9245162,
+      "lat": 33.9290382,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "555 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.937033,
+      "lat": 33.9269167,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "555 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332544,
+      "lat": 33.9276197,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1561 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9631192,
+      "lat": 33.9257771,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1561 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9633505,
+      "lat": 33.9247624,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1491 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624557,
+      "lat": 33.925868,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1491 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9618327,
+      "lat": 33.9248892,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1501 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9751616,
+      "lat": 33.9117722,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1501 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9735767,
+      "lat": 33.9122074,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "303 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9339159,
+      "lat": 33.9338375,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "303 N Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332577,
+      "lat": 33.9341952,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1501 E Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9287988,
+      "lat": 33.9249146,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1501 E Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9298051,
+      "lat": 33.9247797,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1621 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9645551,
+      "lat": 33.9250465,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1621 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9637574,
+      "lat": 33.9247636,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1731 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9652027,
+      "lat": 33.9253216,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1731 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9668045,
+      "lat": 33.9251356,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "609 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9322999,
+      "lat": 33.9375104,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "609 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9319417,
+      "lat": 33.9368454,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "619 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9327364,
+      "lat": 33.9374234,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "619 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9321441,
+      "lat": 33.9369084,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1506 Las Palomas Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9669221,
+      "lat": 33.9533005,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1506 Las Palomas Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9678046,
+      "lat": 33.9536372,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1485 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9624121,
+      "lat": 33.9254587,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1485 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9616886,
+      "lat": 33.9248888,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "850 S Cypress St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9396203,
+      "lat": 33.9219708,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "850 S Cypress St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9416255,
+      "lat": 33.9218774,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "951 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9694255,
+      "lat": 33.9199182,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "951 S Beach Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9680407,
+      "lat": 33.9209914,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2011 Lake View Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9239246,
+      "lat": 33.9281707,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "2011 Lake View Dr",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9229104,
+      "lat": 33.9280469,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1100 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.958688,
+      "lat": 33.9242077,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1100 W Lambert Rd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9577425,
+      "lat": 33.9244215,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "603 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.932104,
+      "lat": 33.9375689,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "603 N Bedford St",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9319419,
+      "lat": 33.9365318,
+      "district": "5",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "131 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9339149,
+      "lat": 33.931165,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "131 S Harbor Blvd",
+      "city": "La Habra",
+      "zip": "90631",
+      "lon": -117.9332572,
+      "lat": 33.9306359,
+      "district": "1",
+      "source": "oc",
+      "reason": "Conflicting duplicate"
+    }
+  ],
+  "boundaryComparison": {
+    "stateExterior": {
+      "overlapPercent": 99.8076932571936,
+      "maxBoundarySeparationMeters": 2287.016936491418,
+      "differenceBeyondToleranceSquareMeters": 95400.54177629395,
+      "verified": false
+    },
+    "stateProperties": {
+      "Year": "2025-26",
+      "FedID": "0614760",
+      "CDCode": "3066514",
+      "CDSCode": "30665140000000",
+      "CountyName": "Orange",
+      "DistrictNa": "Fullerton Joint Union High",
+      "DistrictTy": "High",
+      "GradeLow": "09",
+      "GradeHigh": "12",
+      "GradeLowCe": "09",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 2",
+      "UpdateNote": "",
+      "EnrollTota": 12392,
+      "EnrollChar": 0,
+      "EnrollNonC": 12392,
+      "AAcount": 169,
+      "AApct": 1.4,
+      "AIcount": 13,
+      "AIpct": 0.1,
+      "AScount": 2549,
+      "ASpct": 20.6,
+      "FIcount": 384,
+      "FIpct": 3.1,
+      "HIcount": 7385,
+      "HIpct": 59.6,
+      "PIcount": 37,
+      "PIpct": 0.3,
+      "WHcount": 1336,
+      "WHpct": 10.8,
+      "MRcount": 427,
+      "MRpct": 3.4,
+      "NRcount": 92,
+      "NRpct": 0.7,
+      "ELcount": 940,
+      "ELpct": 7.6,
+      "FOScount": 39,
+      "FOSpct": 0.3,
+      "HOMcount": 302,
+      "HOMpct": 2.4,
+      "MIGcount": 1,
+      "MIGpct": 0.0,
+      "SWDcount": 1413,
+      "SWDpct": 11.4,
+      "SEDcount": 7533,
+      "SEDpct": 60.8,
+      "DistrctAre": 43.2542559846,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "normalizations": [
+      {
+        "district": "3",
+        "changeSquareMeters": 2.60770320892334e-08
+      }
+    ],
+    "overlaps": [],
+    "bounds": [
+      -118.04620554499996,
+      33.84664672100007,
+      -117.88016227199995,
+      33.9764618075774
+    ],
+    "fullAreaSquareKm": 112.17617486618698
+  },
+  "assets": [
+    {
+      "agency": "fullerton-joint-union-high-school-district",
+      "id": "fawley",
+      "source": "https://files.smartsites.parentsquare.com/7740/_variants/contain-2048w/Copy%20of%20Joanne%20Fawley%20newpic2021_1754087796.jpg",
+      "path": "/portraits/fullerton-joint-union-high-school-district/fawley.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        2048,
+        2560
+      ]
+    },
+    {
+      "agency": "fullerton-joint-union-high-school-district",
+      "id": "calhoun",
+      "source": "https://files.smartsites.parentsquare.com/7740/_variants/contain-2048w/Copy%20of%20Vicki%20CalhounNEWFAVORITE%20%281%29_1754087783.jpg",
+      "path": "/portraits/fullerton-joint-union-high-school-district/calhoun.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        2048,
+        2560
+      ]
+    },
+    {
+      "agency": "fullerton-joint-union-high-school-district",
+      "id": "klatzker",
+      "source": "https://files.smartsites.parentsquare.com/7740/_variants/contain-2048w/Lauren%20Klatzker_1769460527.png",
+      "path": "/portraits/fullerton-joint-union-high-school-district/klatzker.webp",
+      "size": [
+        925,
+        1200
+      ],
+      "originalSize": [
+        1974,
+        2560
+      ]
+    },
+    {
+      "agency": "fullerton-joint-union-high-school-district",
+      "id": "buchi",
+      "source": "https://files.smartsites.parentsquare.com/7740/_variants/contain-2048w/Copy%20of%20Marilyn%20Buchi_1754087789.jpg",
+      "path": "/portraits/fullerton-joint-union-high-school-district/buchi.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        2048,
+        2560
+      ]
+    },
+    {
+      "agency": "fullerton-joint-union-high-school-district",
+      "id": "logo",
+      "source": "https://files.smartsites.parentsquare.com/7740/_variants/contain-1440w/header_logo_img_lb44b77cvtfd8gpkcmj.png",
+      "path": "/branding/agencies/fullerton-joint-union-high-school-district.webp",
+      "size": [
+        95,
+        100
+      ],
+      "originalSize": [
+        95,
+        100
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+    "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+    "Obtain Regina Cuadra’s official portrait, district email and expanded biography.",
+    "Confirm Klatzker’s appointment-in-lieu record and final officer roles.",
+    "Six county-map/CDE address differences are withheld pending agency or registrar confirmation."
+  ],
+  "portraitCredit": "Official agency portraits and logos, locally stored and visually checked. Missing portraits use the existing labeled grayscale placeholder.",
+  "supplementalBoundarySources": [
+    {
+      "url": "https://ocvote.gov/bin/maps/shapefiles/",
+      "file": "OC High_School_Subdistrict.zip",
+      "retainedCopy": "data\\boundaries\\supplemental\\fullerton-joint-union-high-school-district-orange-county-fragment.json.gz",
+      "scope": "Orange County portion; joined to LA Registrar full trustee-area GIS by district number"
+    }
+  ]
+}

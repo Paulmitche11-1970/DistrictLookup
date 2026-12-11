@@ -1,5 +1,5 @@
 {
-  "importedAt": "2026-12-07T02:25:56.414364+00:00",
+  "importedAt": "2026-12-10T20:00:00Z",
   "sourceRootLabel": "RP final plans and official agency GIS sources",
   "categories": [
     "Cities",
@@ -15,21 +15,21 @@
       "imported": 87,
       "needs-source-review": 6
     },
-    "Community colleges": {
-      "imported-needs-review": 5,
-      "imported": 24,
-      "needs-source-review": 1
-    },
     "Counties": {
       "imported": 13
+    },
+    "School districts": {
+      "imported": 45,
+      "imported-needs-review": 4,
+      "needs-source-review": 1
     },
     "County education boards": {
       "imported": 8
     },
-    "School districts": {
-      "imported": 40,
-      "imported-needs-review": 4,
-      "needs-source-review": 5
+    "Community colleges": {
+      "imported-needs-review": 5,
+      "imported": 24,
+      "needs-source-review": 1
     },
     "Special districts": {
       "imported": 31,
@@ -7496,11 +7496,11 @@
       "name": "Fullerton Joint Union High School District",
       "category": "School districts",
       "state": "CA",
-      "status": "needs-source-review",
-      "mapAvailable": false,
-      "source": "OC High_School_Subdistrict.zip",
+      "status": "imported",
+      "mapAvailable": true,
+      "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
       "shapefile": "OC High_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Current LA Registrar election GIS, matched by district Code; combined with official Orange County election subdivisions; both sides of the county border retained. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 97405 indexed public addresses. Full CDE exterior area agreement 99.8077%; strict CA Official test fails, so no star is assigned. ",
       "districts": [
         "1",
         "2",
@@ -7508,42 +7508,56 @@
         "4",
         "5"
       ],
-      "districtField": "District",
+      "districtField": "Code (last three digits)",
       "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Invalid source geometry: 3: Ring Self-intersection[-117.997910145 33.8466673900001]",
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 18.799 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Obtain Regina Cuadra’s official portrait, district email and expanded biography.",
+        "Confirm Klatzker’s appointment-in-lieu record and final officer roles.",
+        "Six county-map/CDE address differences are withheld pending agency or registrar confirmation."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
-      "parts": {},
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
       "overlaps": [],
       "schoolExteriorReview": {
         "id": "fullerton-joint-union-high-school-district",
         "name": "Fullerton Joint Union High School District",
         "status": "needs-review",
         "verified": false,
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-10",
         "sourceYear": "2025-26",
         "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
         "toleranceMeters": 5,
-        "candidateOnly": true,
         "stateDistrictName": "Fullerton Joint Union High",
         "stateCounty": "Orange",
         "cdsCode": "30665140000000",
         "stateDistrictType": "High",
-        "overlapPercent": 82.38815826,
-        "maxBoundarySeparationMeters": 3370.729,
-        "symmetricDifferenceSquareMeters": 19774489.364,
-        "differenceBeyondToleranceSquareMeters": 19641066.167,
-        "currentMapSha256": null,
+        "currentMapSha256": "51d1c6a058d7466501d9579f1bf143231a9f70a484ba9443dca6a9736058a4f4",
         "stateBoundaryUpdateNote": "",
-        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+        "reason": "Current election GIS fails the strict full CDE exterior comparison; no CA Official badge. Source address disagreements are withheld pending confirmation.",
+        "overlapPercent": 99.8076932571936,
+        "maxBoundarySeparationMeters": 2287.016936491418,
+        "differenceBeyondToleranceSquareMeters": 95400.54177629395
+      },
+      "previousSource": "OC High_School_Subdistrict.zip",
+      "mapSha256": "51d1c6a058d7466501d9579f1bf143231a9f70a484ba9443dca6a9736058a4f4",
+      "compressedBytes": 48217,
+      "bounds": [
+        -118.04620554499996,
+        33.84664672100007,
+        -117.88016227199995,
+        33.9764618075774
+      ]
     },
     {
       "id": "huntington-beach-union-high-school-district",
@@ -7617,49 +7631,93 @@
       "name": "ABC Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "needs-source-review",
-      "mapAvailable": false,
-      "source": "OC Unified_School_Subdistrict.zip",
+      "status": "imported",
+      "mapAvailable": true,
+      "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Current LA Registrar election GIS, matched by district Code; combined with official Orange County election subdivisions; both sides of the county border retained. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 34131 indexed public addresses. Full CDE exterior area agreement 99.4346%; strict CA Official test fails, so no star is assigned. ",
       "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
         "7"
       ],
-      "districtField": "District",
-      "sourceRecords": 1,
+      "districtField": "Code (last three digits)",
+      "sourceRecords": 7,
       "excludedRecords": 0,
       "warnings": [
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 39.282 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Confirm appointment-in-lieu and oath records for Nishii and Rios.",
+        "One CDE-only address is withheld; no accepted source addresses fall in the tiny county polygon overlaps."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
-      "parts": {},
-      "overlaps": [],
+      "localRosterCount": 7,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      },
+      "overlaps": [
+        {
+          "districts": [
+            "1",
+            "5"
+          ],
+          "squareMeters": 0.012414296385288903
+        },
+        {
+          "districts": [
+            "3",
+            "4"
+          ],
+          "squareMeters": 0.138592635417055
+        },
+        {
+          "districts": [
+            "6",
+            "7"
+          ],
+          "squareMeters": 0.011459883721688517
+        }
+      ],
       "schoolExteriorReview": {
         "id": "abc-unified-school-district",
         "name": "ABC Unified School District",
         "status": "needs-review",
         "verified": false,
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-10",
         "sourceYear": "2025-26",
         "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
         "toleranceMeters": 5,
-        "candidateOnly": true,
         "stateDistrictName": "ABC Unified",
         "stateCounty": "Los Angeles",
         "cdsCode": "19642120000000",
         "stateDistrictType": "Unified",
-        "overlapPercent": 6.081e-05,
-        "maxBoundarySeparationMeters": 9053.597,
-        "symmetricDifferenceSquareMeters": 39325957.037,
-        "differenceBeyondToleranceSquareMeters": 39323730.435,
-        "currentMapSha256": null,
+        "currentMapSha256": "9701e3294707932fd958ca92e8a7f30a40a777fa5c42f6a7c1ac77f40b0b7fe9",
         "stateBoundaryUpdateNote": "",
-        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+        "reason": "Current election GIS fails the strict full CDE exterior comparison; no CA Official badge. Source address disagreements are withheld pending confirmation.",
+        "overlapPercent": 99.43457725629476,
+        "maxBoundarySeparationMeters": 1798.8227030038079,
+        "differenceBeyondToleranceSquareMeters": 142286.03630342643
+      },
+      "previousSource": "OC Unified_School_Subdistrict.zip",
+      "mapSha256": "9701e3294707932fd958ca92e8a7f30a40a777fa5c42f6a7c1ac77f40b0b7fe9",
+      "compressedBytes": 35252,
+      "bounds": [
+        -118.108638820652,
+        33.8153686722914,
+        -118.011368538902,
+        33.8983613046193
+      ]
     },
     {
       "id": "brea-olinda-unified-school-district",
@@ -8229,49 +8287,68 @@
       "name": "Rowland Unified School District",
       "category": "School districts",
       "state": "CA",
-      "status": "needs-source-review",
-      "mapAvailable": false,
-      "source": "OC Unified_School_Subdistrict.zip",
+      "status": "imported",
+      "mapAvailable": true,
+      "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
       "shapefile": "OC Unified_School_Subdistrict.zip",
-      "selectionNote": "Current public regional GIS export, staged for agency review. Not a completed voter lookup.",
+      "selectionNote": "Current LA Registrar election GIS, matched by district Code; combined with official Orange County election subdivisions; both sides of the county border retained. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 26303 indexed public addresses. Full CDE exterior area agreement 98.8478%; strict CA Official test fails, so no star is assigned. ",
       "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
         "5"
       ],
-      "districtField": "District",
-      "sourceRecords": 1,
+      "districtField": "Code (last three digits)",
+      "sourceRecords": 5,
       "excludedRecords": 0,
       "warnings": [
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 63.638 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Direct trustee email addresses are not published on the reviewed profiles; the preview provides board-office and communications contacts.",
+        "Resolve the three county-map/CDE address differences before public launch.",
+        "Gonzalez and Hayakawa use official event photos; dedicated headshots would improve presentation."
       ],
-      "localRosterCount": 0,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
-      "parts": {},
+      "localRosterCount": 5,
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
       "overlaps": [],
       "schoolExteriorReview": {
         "id": "rowland-unified-school-district",
         "name": "Rowland Unified School District",
         "status": "needs-review",
         "verified": false,
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-10",
         "sourceYear": "2025-26",
         "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
         "toleranceMeters": 5,
-        "candidateOnly": true,
         "stateDistrictName": "Rowland Unified",
         "stateCounty": "Los Angeles",
         "cdsCode": "19734520000000",
         "stateDistrictType": "Unified",
-        "overlapPercent": 0.10969255,
-        "maxBoundarySeparationMeters": 11891.915,
-        "symmetricDifferenceSquareMeters": 63749674.617,
-        "differenceBeyondToleranceSquareMeters": 63742992.979,
-        "currentMapSha256": null,
+        "currentMapSha256": "82ae51476eb83e81fe37b2702f4ba1f52b0cb094b5d1d37a84108f11bf1daab9",
         "stateBoundaryUpdateNote": "",
-        "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+        "reason": "Current election GIS fails the strict full CDE exterior comparison; no CA Official badge. Source address disagreements are withheld pending confirmation.",
+        "overlapPercent": 98.84779656156866,
+        "maxBoundarySeparationMeters": 2584.5298934369366,
+        "differenceBeyondToleranceSquareMeters": 673219.0092818779
+      },
+      "previousSource": "OC Unified_School_Subdistrict.zip",
+      "mapSha256": "82ae51476eb83e81fe37b2702f4ba1f52b0cb094b5d1d37a84108f11bf1daab9",
+      "compressedBytes": 40113,
+      "bounds": [
+        -117.938092946314,
+        33.9457361227141,
+        -117.850547023122,
+        34.0483217570827
+      ]
     },
     {
       "id": "saddleback-valley-unified-school-district",
@@ -12579,6 +12656,73 @@
         "3": 1,
         "4": 1,
         "5": 1
+      }
+    },
+    {
+      "id": "azusa-unified-school-district",
+      "name": "Azusa Unified School District",
+      "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "category": "School districts",
+      "mapAvailable": true,
+      "shapefile": "Official trustee-area election GIS",
+      "state": "CA",
+      "previousSource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "districtField": "Code (last three digits)",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 5,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "Current LA Registrar election GIS, matched by district Code; Azusa adopted Scenario 2 compared with the RP archive. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 15289 indexed public addresses. Full CDE exterior area agreement 99.3879%; strict CA Official test fails, so no star is assigned. Blank Unassigned statewide record from the RP shapefile was excluded; DISTRICT is the assignment field. No accepted address changes trustee assignment between RP and current county GIS.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 5,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mapSha256": "adbd4279067a60737ad3f5f30b16e010a57c51c409fa3a881ce27064fdd8125d",
+      "compressedBytes": 23402,
+      "bounds": [
+        -117.979048688277,
+        34.0993859525227,
+        -117.646971903761,
+        34.341216334803
+      ],
+      "warnings": [
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Obtain Cynthia Arvizo’s official portrait, direct district email and expanded biography.",
+        "Confirm the formal appointment-in-lieu and oath records for Arvizo and Benavides; the preview uses the sole qualified candidates in the Registrar’s final filing log."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "schoolExteriorReview": {
+        "id": "azusa-unified-school-district",
+        "name": "Azusa Unified School District",
+        "status": "needs-review",
+        "verified": false,
+        "checkedAt": "2026-12-10",
+        "sourceYear": "2025-26",
+        "scope": "Full school district service-area footprint, including holes; not internal trustee boundaries",
+        "toleranceMeters": 5,
+        "stateDistrictName": "Azusa Unified",
+        "stateCounty": "Los Angeles",
+        "cdsCode": "19642790000000",
+        "stateDistrictType": "Unified",
+        "currentMapSha256": "adbd4279067a60737ad3f5f30b16e010a57c51c409fa3a881ce27064fdd8125d",
+        "stateBoundaryUpdateNote": "",
+        "reason": "Current election GIS fails the strict full CDE exterior comparison; no CA Official badge. Source address disagreements are withheld pending confirmation.",
+        "overlapPercent": 99.38794494968184,
+        "maxBoundarySeparationMeters": 1337.046863873477,
+        "differenceBeyondToleranceSquareMeters": 1975912.3461927453
       }
     }
   ]

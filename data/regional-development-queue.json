@@ -2264,21 +2264,22 @@
         }
       },
       "warnings": [
-        "Invalid source geometry: 3: Ring Self-intersection[-117.997910145 33.8466673900001]",
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 18.799 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Obtain Regina Cuadra’s official portrait, district email and expanded biography.",
+        "Confirm Klatzker’s appointment-in-lieu record and final officer roles.",
+        "Six county-map/CDE address differences are withheld pending agency or registrar confirmation."
       ],
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Obtain Regina Cuadra’s official portrait, district email and expanded biography.",
+        "Confirm Klatzker’s appointment-in-lieu record and final officer roles.",
+        "Six county-map/CDE address differences are withheld pending agency or registrar confirmation."
       ],
       "schoolExteriorReview": {
         "id": "fullerton-joint-union-high-school-district",
@@ -2301,7 +2302,12 @@
         "currentMapSha256": null,
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/fullerton-joint-union-high-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board; portraits pending"
     },
     {
       "id": "huntington-beach-union-high-school-district",
@@ -2338,20 +2344,14 @@
         "otherCounties": {}
       },
       "warnings": [
-        "CDE service-area screening found 0.611 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview.",
-        "District polygons overlap; resolve before import."
+        "The current agency page says the September 2023 Scenario A was replaced by Scenario 4A in a February 12, 2024 settlement. Compare the available county GIS with the revised adopted map before preparing a preview."
       ],
       "stage": "boundary-review",
       "readyForClientPreview": false,
       "publicLaunchApproved": false,
       "checkedAt": "2026-12-06",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "The current agency page says the September 2023 Scenario A was replaced by Scenario 4A in a February 12, 2024 settlement. Compare the available county GIS with the revised adopted map before preparing a preview."
       ],
       "schoolExteriorReview": {
         "id": "huntington-beach-union-high-school-district",
@@ -2374,7 +2374,8 @@
         "currentMapSha256": null,
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "currentAdoptionVerified": false
     },
     {
       "id": "abc-unified-school-district",
@@ -2405,20 +2406,20 @@
         }
       },
       "warnings": [
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 39.282 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Confirm appointment-in-lieu and oath records for Nishii and Rios.",
+        "One CDE-only address is withheld; no accepted source addresses fall in the tiny county polygon overlaps."
       ],
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Confirm appointment-in-lieu and oath records for Nishii and Rios.",
+        "One CDE-only address is withheld; no accepted source addresses fall in the tiny county polygon overlaps."
       ],
       "schoolExteriorReview": {
         "id": "abc-unified-school-district",
@@ -2441,7 +2442,12 @@
         "currentMapSha256": null,
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/abc-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "brea-olinda-unified-school-district",
@@ -3126,20 +3132,22 @@
         }
       },
       "warnings": [
-        "Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup.",
-        "CDE service-area screening found 63.638 sq km beyond a 100 m tolerance of this election map. Check agency extent; service areas are not a substitute for trustee areas.",
-        "Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview."
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Direct trustee email addresses are not published on the reviewed profiles; the preview provides board-office and communications contacts.",
+        "Resolve the three county-map/CDE address differences before public launch.",
+        "Gonzalez and Hayakawa use official event photos; dedicated headshots would improve presentation."
       ],
-      "stage": "boundary-review",
-      "readyForClientPreview": false,
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
       "publicLaunchApproved": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-10",
       "nextSteps": [
-        "Resolve boundary and full-extent checks",
-        "Verify current official roster and district assignments",
-        "Prepare jurisdiction-limited address index",
-        "Add official portraits, bios and agency logo",
-        "Check four layouts, editor, biographies and share link"
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Direct trustee email addresses are not published on the reviewed profiles; the preview provides board-office and communications contacts.",
+        "Resolve the three county-map/CDE address differences before public launch.",
+        "Gonzalez and Hayakawa use official event photos; dedicated headshots would improve presentation."
       ],
       "schoolExteriorReview": {
         "id": "rowland-unified-school-district",
@@ -3162,7 +3170,12 @@
         "currentMapSha256": null,
         "stateBoundaryUpdateNote": "",
         "reason": "Outer boundary differs from state service area; do not display CA Official until reconciled."
-      }
+      },
+      "sendingLink": "https://wheresmydistrict.com/preview/rowland-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "completion": "Preview verified — incoming board"
     },
     {
       "id": "saddleback-valley-unified-school-district",
@@ -8639,6 +8652,42 @@
         "Obtain five official portraits, city logo and Fredrick Sykes’s official contact email and biography. Labeled photo-needed avatars are displayed; no email has been guessed.",
         "Confirm incoming mayor and mayor-pro-tem designations from the organizational meeting before public launch. The current city GIS explicitly lists Cantos and Diaz; the older website directory still shows Lopez-Viado and Cantos.",
         "One address is withheld because the county division layer disagrees with the city GIS exterior. All accepted addresses match both maps; the city map’s 0.011-square-meter shared strip contains no source address points."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "azusa-unified-school-district",
+      "name": "Azusa Unified School District",
+      "category": "School districts",
+      "sourceFile": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "sourceUrl": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/azusa-unified-school-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "warnings": [
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Obtain Cynthia Arvizo’s official portrait, direct district email and expanded biography.",
+        "Confirm the formal appointment-in-lieu and oath records for Arvizo and Benavides; the preview uses the sole qualified candidates in the Registrar’s final filing log."
+      ],
+      "nextSteps": [
+        "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+        "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+        "Obtain Cynthia Arvizo’s official portrait, direct district email and expanded biography.",
+        "Confirm the formal appointment-in-lieu and oath records for Arvizo and Benavides; the preview uses the sole qualified candidates in the Registrar’s final filing log."
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"

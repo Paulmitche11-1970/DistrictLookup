@@ -2151,5 +2151,49 @@
     "logo": "/branding/agencies/lowell-joint-school-district.webp",
     "logoSource": "https://files.smartsites.parentsquare.com/5713/favicon.ico",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "azusa-unified-school-district",
+    "name": "Azusa Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.azusa.org",
+    "logo": "/branding/agencies/azusa-unified-school-district.webp",
+    "logoSource": "https://resources.finalsite.net/images/f_auto,q_auto/v1682090460/azusaorg/hf1btp0bxojapnpdxq1z/district_seal.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "rowland-unified-school-district",
+    "name": "Rowland Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.rowlandschools.org",
+    "logo": "/branding/agencies/rowland-unified-school-district.webp",
+    "logoSource": "https://www.rowlandschools.org/pics/header_logo.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "abc-unified-school-district",
+    "name": "ABC Unified School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.abcusd.us",
+    "logo": "/branding/agencies/abc-unified-school-district.webp",
+    "logoSource": "https://www.abcusd.us/pics/school_logo.png",
+    "logoNote": "Official agency logo"
+  },
+  {
+    "id": "fullerton-joint-union-high-school-district",
+    "name": "Fullerton Joint Union High School District",
+    "type": "schools",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.fjuhsd.org",
+    "logo": "/branding/agencies/fullerton-joint-union-high-school-district.webp",
+    "logoSource": "https://files.smartsites.parentsquare.com/7740/_variants/contain-1440w/header_logo_img_lb44b77cvtfd8gpkcmj.png",
+    "logoNote": "Official agency logo"
   }
 ]

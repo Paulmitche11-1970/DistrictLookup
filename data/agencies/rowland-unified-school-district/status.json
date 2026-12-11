@@ -1,0 +1,30 @@
+{
+  "slug": "rowland-unified-school-district",
+  "checkedAt": "2026-12-10",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 5,
+  "officialCount": 5,
+  "portraitCount": 5,
+  "missingPortraits": [],
+  "addressCount": 26303,
+  "pending": [
+    "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+    "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+    "Direct trustee email addresses are not published on the reviewed profiles; the preview provides board-office and communications contacts.",
+    "Resolve the three county-map/CDE address differences before public launch.",
+    "Gonzalez and Hayakawa use official event photos; dedicated headshots would improve presentation."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

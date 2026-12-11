@@ -1,0 +1,778 @@
+{
+  "checkedAt": "2026-12-10",
+  "rosterSource": "https://www.azusa.org/board-of-education",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Incoming January 2027 roster. LA final results verify Gabriela Arellanes in Area 5 (2,220 to 1,453). The complete LA filing log identifies Cynthia Arvizo as the sole qualified Area 1 candidate and Sandra Benavides as the sole qualified Area 3 candidate. Tavia Lawson requested papers but has no nomination filing date and is not treated as a qualified candidate. Arvizo replaces Adrian Greer; appointment-in-lieu status is inferred from sole qualified filing and absence of a contested ballot, with formal appointment/oath documentation retained as a launch check. Peña (2) and Ramos (4) continue through 2028. Annual officer titles are not projected into the new board.",
+  "profileSources": [
+    {
+      "name": "Cynthia Arvizo",
+      "url": "https://www.lavote.gov/Apps/CandidateList/Index?id=4348"
+    },
+    {
+      "name": "Yolanda Rodriguez-Peña",
+      "url": "https://www.azusa.org/board-of-education"
+    },
+    {
+      "name": "Sandra Benavides",
+      "url": "https://www.azusa.org/board-of-education"
+    },
+    {
+      "name": "Carlos Ramos",
+      "url": "https://www.azusa.org/board-of-education"
+    },
+    {
+      "name": "Gabriela Arellanes",
+      "url": "https://www.azusa.org/board-of-education"
+    }
+  ],
+  "contactSource": "https://sd.cde.ca.gov/schooldirectory/details?cdscode=19642790000000",
+  "supplementalRosterSources": [
+    "https://www.lavote.gov/Apps/CandidateList/Index?id=4348",
+    "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html"
+  ],
+  "electionSource": "https://results.lavote.gov/text-results/4348",
+  "selectedBoundarySource": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Division_Boundaries/FeatureServer/0",
+  "agencyComparisonSource": "RP archive: Final Plans to Analyze/Azusa USD/Azusa Final Plan.shp; official adopted Scenario 2 PDF",
+  "boundaryPage": "https://www.azusa.org/board-of-education/by-trustee-election-ca-voting-rights-act",
+  "boundaryReview": "Current LA Registrar election GIS, matched by district Code; Azusa adopted Scenario 2 compared with the RP archive. Agency-published trustee map visually cross-checked. Accepted addresses are inside exactly one trustee area and the CDE exterior; no accepted point lies in an overlap or conflicts with the comparison map. 15289 indexed public addresses. Full CDE exterior area agreement 99.3879%; strict CA Official test fails, so no star is assigned. Blank Unassigned statewide record from the RP shapefile was excluded; DISTRICT is the assignment field. No accepted address changes trustee assignment between RP and current county GIS.",
+  "topology": {
+    "valid": true,
+    "overlaps": [],
+    "sourceAddressPointsInOverlap": 0
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-10",
+    "source": [
+      "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1"
+    ],
+    "sourceCount": 67743,
+    "sourceCounts": {
+      "la": 67743
+    },
+    "acceptedCount": 15289,
+    "byDistrict": {
+      "5": 3691,
+      "4": 2910,
+      "1": 3503,
+      "3": 2761,
+      "2": 2424
+    },
+    "byCountySource": {
+      "la": 15289
+    },
+    "byPostalCity": {
+      "Azusa": 13186,
+      "Glendora": 562,
+      "Duarte": 2,
+      "Irwindale": 196,
+      "Covina": 1327,
+      "La Verne": 1,
+      "Sierra Madre": 1,
+      "Valyermo": 13,
+      "South El Monte": 1
+    },
+    "exclusions": {
+      "laOutsideOrAmbiguous": 52154,
+      "invalidLabel": 73,
+      "deduplicated": 40,
+      "conflictingDuplicates": 46
+    },
+    "samples": [
+      {
+        "label": "100 S Irwindale Ave",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.9332307,
+        "lat": 34.1212991,
+        "district": "1",
+        "source": "la",
+        "id": "a412f84a00704ef672db"
+      },
+      {
+        "label": "125 E Russell St",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.9070768,
+        "lat": 34.115536,
+        "district": "2",
+        "source": "la",
+        "id": "c031c0311bba475658ce"
+      },
+      {
+        "label": "1000 E Armstead St",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.8870197,
+        "lat": 34.118058,
+        "district": "3",
+        "source": "la",
+        "id": "e54858841fc739c3b1e7"
+      },
+      {
+        "label": "1000 N Dalton Ave",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.9045379,
+        "lat": 34.1391628,
+        "district": "4",
+        "source": "la",
+        "id": "81f275e75ecda97588b3"
+      },
+      {
+        "label": "10 Boulder Ridge Ct",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.9016909,
+        "lat": 34.1636394,
+        "district": "5",
+        "source": "la",
+        "id": "1411cd29d8ad1c31f600"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "10 Aspendale Ct",
+        "city": "Azusa",
+        "zip": "91702",
+        "lon": -117.9004227,
+        "lat": 34.1630088,
+        "district": "5",
+        "source": "la",
+        "id": "42a28cf361a3c70fe9f1"
+      }
+    ],
+    "sha256": "251bb550701b4a4122ca22a22fb2f99134cc8a1e34f95ee80de2a70ce3cbb90d",
+    "method": "Current official county election GIS, retaining county-crossing portions. LA CAMS and public OC points. Addresses outside the independently supplied CDE exterior, map assignment conflicts, duplicate-location conflicts and malformed labels are withheld. No voter or owner data used."
+  },
+  "addressDisagreements": [
+    {
+      "label": "919 W Sierra Madre Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9123145,
+      "lat": 34.1467625,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "919 W Sierra Madre Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.918961,
+      "lat": 34.1433317,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 San Gabriel Canyon Rd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9094056,
+      "lat": 34.1472551,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 San Gabriel Canyon Rd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9104633,
+      "lat": 34.1468886,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1401 San Gabriel Canyon Rd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9095724,
+      "lat": 34.1468372,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "809 N Azusa Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9081343,
+      "lat": 34.1364809,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "809 N Azusa Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.908403,
+      "lat": 34.135637,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "809 N Azusa Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9086423,
+      "lat": 34.1363494,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1801 W Gladstone St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9351892,
+      "lat": 34.1146238,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1801 W Gladstone St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9363461,
+      "lat": 34.1147876,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1801 W Gladstone St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9355721,
+      "lat": 34.1144859,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "555 W Danlee St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9145985,
+      "lat": 34.1366744,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "555 W Danlee St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9135932,
+      "lat": 34.1367903,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "120 N Aspan Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9190186,
+      "lat": 34.1230203,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "120 N Aspan Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9181002,
+      "lat": 34.1231183,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1140 W Foothill Blvd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9229416,
+      "lat": 34.1317745,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1140 W Foothill Blvd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9237173,
+      "lat": 34.1314621,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1512 Azusa Veterans Wy",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.893297,
+      "lat": 34.148242,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1512 Azusa Veterans Wy",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8942018,
+      "lat": 34.1459925,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "229 S Azusa Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9088104,
+      "lat": 34.1193487,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "229 S Azusa Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9086004,
+      "lat": 34.118716,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "229 S Azusa Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9080791,
+      "lat": 34.1187754,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11 Mountain Laurel Wy",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9042815,
+      "lat": 34.1622026,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "11 Mountain Laurel Wy",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9049186,
+      "lat": 34.1630803,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "761 S Lark Ellen Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9169268,
+      "lat": 34.1077444,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "761 S Lark Ellen Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9170462,
+      "lat": 34.1092199,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18527 E Alosta Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8879465,
+      "lat": 34.129937,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18527 E Alosta Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8852795,
+      "lat": 34.1296458,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1541 W Paramount St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9329621,
+      "lat": 34.1184542,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1541 W Paramount St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9328319,
+      "lat": 34.1194045,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "15515 Arrow Hwy",
+      "city": "Irwindale",
+      "zip": "91706",
+      "lon": -117.9425898,
+      "lat": 34.1075074,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "15515 Arrow Hwy",
+      "city": "Irwindale",
+      "zip": "91706",
+      "lon": -117.9391042,
+      "lat": 34.1124738,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1357 Macneil Dr",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8915118,
+      "lat": 34.1461565,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1357 Macneil Dr",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8903498,
+      "lat": 34.1460277,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "777 E Route 66",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8934842,
+      "lat": 34.1308282,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "777 E Route 66",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8943913,
+      "lat": 34.1309291,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "901 E Alosta Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8866406,
+      "lat": 34.1311763,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "901 E Alosta Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8886497,
+      "lat": 34.1295361,
+      "district": "3",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18430 Foothill Blvd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8946216,
+      "lat": 34.1319804,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "18430 Foothill Blvd",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8927996,
+      "lat": 34.1317239,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1100 W Hollyvale St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.924018,
+      "lat": 34.1276807,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "1100 W Hollyvale St",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.922419,
+      "lat": 34.1275236,
+      "district": "1",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "777 E Alosta Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8941154,
+      "lat": 34.1309289,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "777 E Alosta Ave",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.8934848,
+      "lat": 34.1303613,
+      "district": "4",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "967 Calle Del Sol",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9203898,
+      "lat": 34.1435691,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    },
+    {
+      "label": "967 Calle Del Sol",
+      "city": "Azusa",
+      "zip": "91702",
+      "lon": -117.9209856,
+      "lat": 34.1445832,
+      "district": "5",
+      "source": "la",
+      "reason": "Conflicting duplicate"
+    }
+  ],
+  "boundaryComparison": {
+    "stateExterior": {
+      "overlapPercent": 99.38794494968184,
+      "maxBoundarySeparationMeters": 1337.046863873477,
+      "differenceBeyondToleranceSquareMeters": 1975912.3461927453,
+      "verified": false
+    },
+    "stateProperties": {
+      "Year": "2025-26",
+      "FedID": "0603600",
+      "CDCode": "1964279",
+      "CDSCode": "19642790000000",
+      "CountyName": "Los Angeles",
+      "DistrictNa": "Azusa Unified",
+      "DistrictTy": "Unified",
+      "GradeLow": "PK",
+      "GradeHigh": "12",
+      "GradeLowCe": "KG",
+      "GradeHighC": "12",
+      "AssistStat": "Differentiated, Year 1",
+      "UpdateNote": "",
+      "EnrollTota": 5809,
+      "EnrollChar": 0,
+      "EnrollNonC": 5809,
+      "AAcount": 61,
+      "AApct": 1.1,
+      "AIcount": 9,
+      "AIpct": 0.2,
+      "AScount": 117,
+      "ASpct": 2.0,
+      "FIcount": 80,
+      "FIpct": 1.4,
+      "HIcount": 5238,
+      "HIpct": 90.2,
+      "PIcount": 2,
+      "PIpct": 0.0,
+      "WHcount": 164,
+      "WHpct": 2.8,
+      "MRcount": 51,
+      "MRpct": 0.9,
+      "NRcount": 87,
+      "NRpct": 1.5,
+      "ELcount": 1239,
+      "ELpct": 21.3,
+      "FOScount": 36,
+      "FOSpct": 0.6,
+      "HOMcount": 917,
+      "HOMpct": 15.8,
+      "MIGcount": 12,
+      "MIGpct": 0.2,
+      "SWDcount": 982,
+      "SWDpct": 16.9,
+      "SEDcount": 5079,
+      "SEDpct": 87.4,
+      "DistrctAre": 148.16245251,
+      "LocaleCode": "21",
+      "LocaleDesc": "21 - Suburban, Large"
+    },
+    "normalizations": [],
+    "overlaps": [],
+    "bounds": [
+      -117.979048688277,
+      34.0993859525227,
+      -117.646971903761,
+      34.341216334803
+    ],
+    "fullAreaSquareKm": 388.8007456913928,
+    "rpComparison": {
+      "1": {
+        "iouPercent": 98.31923417493451,
+        "differenceSquareMeters": 148884.54986961305
+      },
+      "2": {
+        "iouPercent": 97.25026644411939,
+        "differenceSquareMeters": 70604.20946305526
+      },
+      "3": {
+        "iouPercent": 98.73784386334323,
+        "differenceSquareMeters": 54056.1838592318
+      },
+      "4": {
+        "iouPercent": 98.76533221976167,
+        "differenceSquareMeters": 47462.13583787538
+      },
+      "5": {
+        "iouPercent": 99.33826813005358,
+        "differenceSquareMeters": 2447817.311373144
+      }
+    }
+  },
+  "assets": [
+    {
+      "agency": "azusa-unified-school-district",
+      "id": "rodriguez-pena",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1768346228/azusaorg/t20cd7z4bafcf19abwpz/AzusaUSD13.jpg",
+      "path": "/portraits/azusa-unified-school-district/rodriguez-pena.webp",
+      "size": [
+        799,
+        1200
+      ],
+      "originalSize": [
+        800,
+        1202
+      ]
+    },
+    {
+      "agency": "azusa-unified-school-district",
+      "id": "benavides",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1697582625/azusaorg/ceftwzy43dukdwa999xv/BenavidesSandra16.jpg",
+      "path": "/portraits/azusa-unified-school-district/benavides.webp",
+      "size": [
+        800,
+        1000
+      ],
+      "originalSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "azusa-unified-school-district",
+      "id": "ramos",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1768925269/azusaorg/dcmmaqh0op4lht1fteip/AzusaUSD22.jpg",
+      "path": "/portraits/azusa-unified-school-district/ramos.webp",
+      "size": [
+        799,
+        1200
+      ],
+      "originalSize": [
+        800,
+        1202
+      ]
+    },
+    {
+      "agency": "azusa-unified-school-district",
+      "id": "arellanes",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto,t_image_size_3/v1750446120/azusaorg/euwmhuwhjrpnmhpajvak/1ArellanesGabriela.jpg",
+      "path": "/portraits/azusa-unified-school-district/arellanes.webp",
+      "size": [
+        800,
+        1000
+      ],
+      "originalSize": [
+        800,
+        1000
+      ]
+    },
+    {
+      "agency": "azusa-unified-school-district",
+      "id": "logo",
+      "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1682090460/azusaorg/hf1btp0bxojapnpdxq1z/district_seal.png",
+      "path": "/branding/agencies/azusa-unified-school-district.webp",
+      "size": [
+        186,
+        186
+      ],
+      "originalSize": [
+        186,
+        186
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency approval, final officer titles after the organizational meeting, and public-launch sign-off remain outstanding.",
+    "No CA Official star: the current county election map does not meet the strict full-exterior CDE comparison threshold. Disputed address records are withheld and listed in the boundary audit.",
+    "Obtain Cynthia Arvizo’s official portrait, direct district email and expanded biography.",
+    "Confirm the formal appointment-in-lieu and oath records for Arvizo and Benavides; the preview uses the sole qualified candidates in the Registrar’s final filing log."
+  ],
+  "portraitCredit": "Official agency portraits and logos, locally stored and visually checked. Missing portraits use the existing labeled grayscale placeholder."
+}
