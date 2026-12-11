@@ -1,0 +1,1539 @@
+{
+  "checkedAt": "2026-12-11",
+  "rosterSource": "https://clerk.lacity.gov/articles/current-elected-officials",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "January 2027 outreach roster: continuing even-numbered districts from City Clerk October directory; six June winners from City Clerk certification; November county official locked result totals confirm Mayor Nithya Raman, CD3 Barri Worth Girvan and CD9 Jose Ugarte. City Clerk December 3 vacancy report confirms the District 4 replacement process. No unconfirmed successor is named. Mayor is elected at large and is not counted as a city council district seat.",
+  "profileSources": [
+    {
+      "name": "Nithya Raman",
+      "url": "https://results.lavote.gov/#year=2026&election=4348"
+    },
+    {
+      "name": "Eunisses Hernandez",
+      "url": "https://clerk.lacity.gov/articles/current-elected-officials"
+    },
+    {
+      "name": "Adrin Nazarian",
+      "url": "https://cd2.lacity.gov/about/Adrin-Nazarian"
+    },
+    {
+      "name": "Barri Worth Girvan",
+      "url": "https://clerk.lacity.gov/articles/current-elected-officials"
+    },
+    {
+      "name": "Vacant — Council District 4",
+      "url": "https://clerk.lacity.gov/articles/current-elected-officials"
+    },
+    {
+      "name": "Katy Yaroslavsky",
+      "url": "https://councildistrict5.lacity.gov/about"
+    },
+    {
+      "name": "Imelda Padilla",
+      "url": "https://clerk.lacity.gov/articles/current-elected-officials"
+    },
+    {
+      "name": "Monica Rodriguez",
+      "url": "https://clerk.lacity.gov/articles/current-elected-officials"
+    },
+    {
+      "name": "Marqueece Harris-Dawson",
+      "url": "https://cd8.lacity.gov/about/marqueece-harris-dawson"
+    },
+    {
+      "name": "Jose Ugarte",
+      "url": "https://clerk.lacity.gov/articles/current-elected-officials"
+    },
+    {
+      "name": "Heather Hutt",
+      "url": "https://cd10.lacity.gov/about/staff/heather-hutt"
+    },
+    {
+      "name": "Traci Park",
+      "url": "https://cd11.lacity.gov/about/traci-park"
+    },
+    {
+      "name": "John Lee",
+      "url": "https://cd12.lacity.gov/about/about-john-lee"
+    },
+    {
+      "name": "Hugo Soto-Martínez",
+      "url": "https://cd13.lacity.gov/about/meet-hugo"
+    },
+    {
+      "name": "Ysabel Jurado",
+      "url": "https://cd14.lacity.gov/about/councilmember-jurado"
+    },
+    {
+      "name": "Tim McOsker",
+      "url": "https://cd15.lacity.gov/meet-tim"
+    }
+  ],
+  "contactSource": "https://clerk.lacity.gov/contact-us",
+  "supplementalRosterSources": [
+    "https://cityclerk.lacity.org/onlinedocs/2026/26-1100_misc_clk_certification_6-29-26.pdf",
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/2026/26-1653_c77d68de-21e9-4373-b37e-91a408dff01a.pdf",
+    "https://lacity.gov/directory",
+    "https://lacity.gov/government"
+  ],
+  "electionSource": "https://results.lavote.gov/#year=2026&election=4348",
+  "selectedBoundarySource": "https://services1.arcgis.com/X1hcdGx5Fxqn4d0j/ArcGIS/rest/services/CouncilDistricts/FeatureServer/0",
+  "agencyComparisonSource": "City of Los Angeles/2021 City Council Adopted Plan Final.shp",
+  "boundaryPage": "https://planning.lacity.gov/resources/maps",
+  "boundaryReview": "Selected official City of Los Angeles CouncilDistricts2022 GIS. All 15 source districts are valid. Display removes 55.18 square metres of duplicate edge strips with no change to the city exterior; accepted addresses must have the same unique district in untouched city source and display map. RP final adopted plan independently compared; differences retained in source audit.",
+  "topology": {
+    "checkedAt": "2026-12-11",
+    "valid": true,
+    "overlaps": [],
+    "duplicateEdgesRemoved": [
+      {
+        "district": "5",
+        "removedDuplicateSqM": 4.345630196291713
+      },
+      {
+        "district": "7",
+        "removedDuplicateSqM": 11.43892103755559
+      },
+      {
+        "district": "10",
+        "removedDuplicateSqM": 4.825366741975787
+      },
+      {
+        "district": "11",
+        "removedDuplicateSqM": 22.31825091397743
+      },
+      {
+        "district": "12",
+        "removedDuplicateSqM": 6.846537476382711
+      },
+      {
+        "district": "13",
+        "removedDuplicateSqM": 2.589843307218621
+      },
+      {
+        "district": "15",
+        "removedDuplicateSqM": 2.811209505842122
+      }
+    ]
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-11",
+    "source": "https://public.gis.lacounty.gov/arcgis/rest/services/LACounty_Dynamic/CAMS/MapServer/1",
+    "sourceCount": 2693360,
+    "acceptedCount": 862351,
+    "byDistrict": {
+      "5": 57433,
+      "11": 70215,
+      "1": 38194,
+      "4": 72268,
+      "12": 74645,
+      "14": 60317,
+      "2": 52142,
+      "8": 62857,
+      "9": 51185,
+      "13": 54447,
+      "15": 59994,
+      "10": 53157,
+      "7": 55893,
+      "6": 43946,
+      "3": 55658
+    },
+    "byCity": {
+      "Beverly Hills": 3650,
+      "Marina Del Rey": 2233,
+      "Los Angeles": 450882,
+      "Venice": 10259,
+      "Chatsworth": 10259,
+      "Santa Monica": 1000,
+      "South Pasadena": 4,
+      "North Hollywood": 33163,
+      "Pacific Palisades": 8634,
+      "Wilmington": 11384,
+      "San Pedro": 23174,
+      "Playa Del Rey": 2257,
+      "Torrance": 3713,
+      "Harbor City": 4578,
+      "West Hollywood": 2676,
+      "Pacoima": 18793,
+      "Northridge": 14562,
+      "Tujunga": 8164,
+      "Sunland": 7159,
+      "San Fernando": 7335,
+      "North Hills": 10894,
+      "Sylmar": 18583,
+      "Sun Valley": 11222,
+      "Culver City": 3178,
+      "Gardena": 4090,
+      "Granada Hills": 16070,
+      "Burbank": 1331,
+      "Porter Ranch": 12047,
+      "Studio City": 9240,
+      "Pasadena": 9,
+      "Universal City": 6,
+      "Valley Village": 6341,
+      "Canoga Park": 14081,
+      "El Segundo": 16,
+      "Playa Vista": 880,
+      "Sherman Oaks": 14273,
+      "Van Nuys": 33401,
+      "Topanga": 2,
+      "Panorama City": 8443,
+      "Winnetka": 10322,
+      "Long Beach": 26,
+      "Encino": 12066,
+      "Lomita": 315,
+      "West Hills": 7756,
+      "Glendale": 1,
+      "Reseda": 16048,
+      "Tarzana": 7155,
+      "Rancho Palos Verdes": 1,
+      "Woodland Hills": 20500,
+      "Calabasas": 8,
+      "Carson": 1,
+      "La Crescenta": 151,
+      "Inglewood": 14,
+      "Alhambra": 1
+    },
+    "exclusions": {
+      "missingGeometry": 1,
+      "outsideOrDisputedMapAssignment": 1770825,
+      "invalidLabelOrCity": 59493,
+      "conflictingDuplicates": 146,
+      "deduplicated": 411
+    },
+    "samples": [
+      {
+        "id": "65b3d1268ceee23e395b",
+        "label": "1001 S Westmoreland Ave",
+        "city": "Los Angeles",
+        "zip": "90006",
+        "lon": -118.2893292,
+        "lat": 34.0521286,
+        "district": "1"
+      },
+      {
+        "id": "881c5a00c52811f3ffe4",
+        "label": "100 N New Hampshire Ave",
+        "city": "Los Angeles",
+        "zip": "90004",
+        "lon": -118.2925659,
+        "lat": 34.0729488,
+        "district": "10"
+      },
+      {
+        "id": "2b40293bb468ccaf504d",
+        "label": "1000 S Gretna Green Wy",
+        "city": "Los Angeles",
+        "zip": "90049",
+        "lon": -118.4697789,
+        "lat": 34.0464772,
+        "district": "11"
+      },
+      {
+        "id": "3488135637e122f6e67c",
+        "label": "10000 Independence Ave",
+        "city": "Chatsworth",
+        "zip": "91311",
+        "lon": -118.5904774,
+        "lat": 34.2519351,
+        "district": "12"
+      },
+      {
+        "id": "4e02132b09b281346c68",
+        "label": "100 N Commonwealth Ave",
+        "city": "Los Angeles",
+        "zip": "90004",
+        "lon": -118.2853958,
+        "lat": 34.0736129,
+        "district": "13"
+      },
+      {
+        "id": "383446b7e822d2367bbc",
+        "label": "100 W Cesar E Chavez Ave",
+        "city": "Los Angeles",
+        "zip": "90012",
+        "lon": -118.2392811,
+        "lat": 34.0572614,
+        "district": "14"
+      },
+      {
+        "id": "3d6a79e0cf3ef0b41216",
+        "label": "100 W Pacific Coast Hwy",
+        "city": "Wilmington",
+        "zip": "90744",
+        "lon": -118.2635767,
+        "lat": 33.7909345,
+        "district": "15"
+      },
+      {
+        "id": "ffdf7b32f2f9cfce9fc8",
+        "label": "10000 Valley Spring Ln",
+        "city": "North Hollywood",
+        "zip": "91602",
+        "lon": -118.3483281,
+        "lat": 34.1454115,
+        "district": "2"
+      },
+      {
+        "id": "68349fde89753fb0a301",
+        "label": "18102 Valley Vista Blvd",
+        "city": "Tarzana",
+        "zip": "91356",
+        "lon": -118.5275726,
+        "lat": 34.1585044,
+        "district": "3"
+      },
+      {
+        "id": "23bbaab55e51f1471500",
+        "label": "111 Universal Hollywood Dr",
+        "city": "Universal City",
+        "zip": "91608",
+        "lon": -118.3611308,
+        "lat": 34.1385565,
+        "district": "4"
+      },
+      {
+        "id": "ae6844f096036c3326a7",
+        "label": "10 S Beverly Ridge Ter",
+        "city": "Beverly Hills",
+        "zip": "90210",
+        "lon": -118.4074664,
+        "lat": 34.1137678,
+        "district": "5"
+      },
+      {
+        "id": "f7788d63d7ad0ec7e949",
+        "label": "10851 La Tuna Canyon Rd",
+        "city": "Sun Valley",
+        "zip": "91352",
+        "lon": -118.367691,
+        "lat": 34.2344732,
+        "district": "6"
+      },
+      {
+        "id": "a9a1debaea272a2d2e9b",
+        "label": "10000 La Tuna Canyon Rd",
+        "city": "Sun Valley",
+        "zip": "91352",
+        "lon": -118.3486136,
+        "lat": 34.2340607,
+        "district": "7"
+      },
+      {
+        "id": "c06097ada984e066e76d",
+        "label": "1032 W Exposition Blvd",
+        "city": "Los Angeles",
+        "zip": "90007",
+        "lon": -118.2925084,
+        "lat": 34.0179664,
+        "district": "8"
+      },
+      {
+        "id": "019f5e5f62c6e6d35206",
+        "label": "1008 E Washington Blvd",
+        "city": "Los Angeles",
+        "zip": "90021",
+        "lon": -118.2531641,
+        "lat": 34.0255288,
+        "district": "9"
+      }
+    ],
+    "sha256": "6839c6ff7beab57786d959b05b50d7f183bf24ae9c274ab9b9a3e57c0f101ab9",
+    "method": "Complete public LA County CAMS reference addresses, with point-in-polygon filtering across all postal communities. Accepted address points must have one identical district in the untouched official city GIS, cleaned display geometry and RP final adopted map. Addresses with ambiguous boundaries, invalid labels or conflicting locations withheld. No voter or owner information."
+  },
+  "addressDisagreements": [
+    {
+      "label": "20744 Liana Ct",
+      "city": "Porter Ranch",
+      "zip": "91326",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "701 New Dock St",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "224 Whalers Walk",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2300 W Willow St",
+      "city": "Long Beach",
+      "zip": "90810",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1474 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1506 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1472 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1462 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1460 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1502 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1476 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1490 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1498 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1470 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1494 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1504 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1466 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1468 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1492 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1464 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1500 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1496 Paseo De Oro",
+      "city": "Pacific Palisades",
+      "zip": "90272",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7345 Medical Center Dr",
+      "city": "West Hills",
+      "zip": "91307",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18507 Devonshire St",
+      "city": "Northridge",
+      "zip": "91324",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9854 Wornom Ave",
+      "city": "Sunland",
+      "zip": "91040",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1575 W 2Nd St",
+      "city": "Los Angeles",
+      "zip": "90026",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "433 S Curson Ave",
+      "city": "Los Angeles",
+      "zip": "90036",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3043 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3230 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3058 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3239 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3039 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3240 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3028 Shasta Cir",
+      "city": "Los Angeles",
+      "zip": "90065",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4405 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4538 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "110 E 22Nd St",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14601 Tundra Dr",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "954 S Seaside Ave",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2010 Zonal Ave",
+      "city": "Los Angeles",
+      "zip": "90033",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18125 Andrea Cir",
+      "city": "Northridge",
+      "zip": "91325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4645 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18147 Andrea Cir",
+      "city": "Northridge",
+      "zip": "91325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4651 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4514 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3800 Stephen M White Dr",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "300 S Ferry St",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4515 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4575 E Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4591 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14555 Van Nuys Blvd",
+      "city": "Panorama City",
+      "zip": "91402",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4659 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1365 W 27Th St",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4501 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4647 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "121 Avenue 66",
+      "city": "Los Angeles",
+      "zip": "90042",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2548 Hutton Dr",
+      "city": "Beverly Hills",
+      "zip": "90210",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4520 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "802 S Pier A St",
+      "city": "Wilmington",
+      "zip": "90744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10440 S Zamora Ave",
+      "city": "Los Angeles",
+      "zip": "90002",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13306 Valleyheart Dr",
+      "city": "Sherman Oaks",
+      "zip": "91423",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4535 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1801 Century Pk",
+      "city": "Los Angeles",
+      "zip": "90067",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12809 Bristol Cir",
+      "city": "Los Angeles",
+      "zip": "90049",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "225 Patton Ave",
+      "city": "San Pedro",
+      "zip": "90732",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "662 Crescent Heights Blvd",
+      "city": "Los Angeles",
+      "zip": "90048",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "853 47Th St",
+      "city": "Los Angeles",
+      "zip": "90037",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7519 Mulholland Dr",
+      "city": "Los Angeles",
+      "zip": "90046",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "18170 Andrea Cir",
+      "city": "Northridge",
+      "zip": "91325",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10035 S Alameda St",
+      "city": "Los Angeles",
+      "zip": "90002",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4401 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4403 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7515 Mulholland Dr",
+      "city": "Los Angeles",
+      "zip": "90046",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1311 Pacific Coast Hwy",
+      "city": "Wilmington",
+      "zip": "90744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "13741 Mulholland Dr",
+      "city": "Beverly Hills",
+      "zip": "90210",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4655 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4548 Huntington Dr",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1501 Pacific Coast Hwy",
+      "city": "Wilmington",
+      "zip": "90744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10150 Foothill Blvd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10151 Reseda Blvd",
+      "city": "Northridge",
+      "zip": "91324",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10165 Foothill Blvd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1302 E Lomita Blvd",
+      "city": "Wilmington",
+      "zip": "90744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1329 E 3Rd St",
+      "city": "Los Angeles",
+      "zip": "90033",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10755 Venice Blvd",
+      "city": "Los Angeles",
+      "zip": "90034",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10824 Topanga Canyon Blvd",
+      "city": "Chatsworth",
+      "zip": "91311",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2121 E 8Th St",
+      "city": "Los Angeles",
+      "zip": "90021",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2121 E 8Th St",
+      "city": "Los Angeles",
+      "zip": "90021",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2121 E 8Th St",
+      "city": "Los Angeles",
+      "zip": "90021",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2145 E 25Th St",
+      "city": "Los Angeles",
+      "zip": "90058",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2402 E Anaheim St",
+      "city": "Wilmington",
+      "zip": "90744",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "11821 Foothill Blvd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12744 San Fernando Rd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "12940 San Fernando Rd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "14512 Foothill Blvd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15232 Foothill Blvd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "15232 Foothill Blvd",
+      "city": "Sylmar",
+      "zip": "91342",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "16821 Burbank Blvd",
+      "city": "Encino",
+      "zip": "91436",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1800 Pasadena Ave",
+      "city": "Los Angeles",
+      "zip": "90031",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "644 E 56Th St",
+      "city": "Los Angeles",
+      "zip": "90011",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1911 Westridge Rd",
+      "city": "Los Angeles",
+      "zip": "90049",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "901 E 62Nd St",
+      "city": "Los Angeles",
+      "zip": "90001",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "10521 N Mary Bell Ave",
+      "city": "Sunland",
+      "zip": "91040",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1511 N Las Palmas Ave",
+      "city": "Los Angeles",
+      "zip": "90028",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2719 Compton Ave",
+      "city": "Los Angeles",
+      "zip": "90011",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2901 N Glendale Blvd",
+      "city": "Los Angeles",
+      "zip": "90039",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1635 S San Pedro St",
+      "city": "Los Angeles",
+      "zip": "90015",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1661 S Crescent Heights Blvd",
+      "city": "Los Angeles",
+      "zip": "90035",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1661 S Crescent Heights Blvd",
+      "city": "Los Angeles",
+      "zip": "90035",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1661 S Crescent Heights Blvd",
+      "city": "Los Angeles",
+      "zip": "90035",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1661 S Crescent Heights Blvd",
+      "city": "Los Angeles",
+      "zip": "90035",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1661 S Crescent Heights Blvd",
+      "city": "Los Angeles",
+      "zip": "90035",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1712 S Glendale Ave",
+      "city": "Glendale",
+      "zip": "91205",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1712 S Glendale Ave",
+      "city": "Glendale",
+      "zip": "91205",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "3785 Wilshire Blvd",
+      "city": "Los Angeles",
+      "zip": "90010",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2440 S Sepulveda Blvd",
+      "city": "Los Angeles",
+      "zip": "90064",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4001 Reseda Blvd",
+      "city": "Tarzana",
+      "zip": "91356",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4001 Reseda Blvd",
+      "city": "Tarzana",
+      "zip": "91356",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7831 S Sepulveda Blvd",
+      "city": "Los Angeles",
+      "zip": "90045",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8732 S Sepulveda Blvd",
+      "city": "Los Angeles",
+      "zip": "90045",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "4750 Encino Ave",
+      "city": "Encino",
+      "zip": "91316",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1150 W Capitol Dr",
+      "city": "San Pedro",
+      "zip": "90732",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1150 W Capitol Dr",
+      "city": "San Pedro",
+      "zip": "90732",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5235 Valley Blvd",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5411 Hollywood Blvd",
+      "city": "Los Angeles",
+      "zip": "90027",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5455 Sylmar Ave",
+      "city": "Van Nuys",
+      "zip": "91401",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "5555 Valley Blvd",
+      "city": "Los Angeles",
+      "zip": "90032",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "2275 W 25Th St",
+      "city": "San Pedro",
+      "zip": "90732",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6127 Sepulveda Blvd",
+      "city": "Van Nuys",
+      "zip": "91411",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6550 Topanga Canyon Blvd",
+      "city": "Canoga Park",
+      "zip": "91303",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6700 Topanga Canyon Blvd",
+      "city": "Canoga Park",
+      "zip": "91303",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "6862 Van Nuys Blvd",
+      "city": "Van Nuys",
+      "zip": "91405",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "436 W 70Th St",
+      "city": "Los Angeles",
+      "zip": "90003",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7218 Reseda Blvd",
+      "city": "Reseda",
+      "zip": "91335",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7438 Topanga Canyon Blvd",
+      "city": "Canoga Park",
+      "zip": "91303",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7438 Topanga Canyon Blvd",
+      "city": "Canoga Park",
+      "zip": "91303",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "7438 Topanga Canyon Blvd",
+      "city": "Canoga Park",
+      "zip": "91303",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "712 W 1St St",
+      "city": "Los Angeles",
+      "zip": "90012",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8340 Van Nuys Blvd",
+      "city": "Panorama City",
+      "zip": "91402",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8350 Van Nuys Blvd",
+      "city": "Panorama City",
+      "zip": "91402",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8700 Van Nuys Blvd",
+      "city": "Panorama City",
+      "zip": "91402",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8985 Venice Blvd",
+      "city": "Los Angeles",
+      "zip": "90034",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "8985 Venice Blvd",
+      "city": "Los Angeles",
+      "zip": "90034",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "9410 Topanga Canyon Blvd",
+      "city": "Chatsworth",
+      "zip": "91311",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "950 W 60Th St",
+      "city": "Los Angeles",
+      "zip": "90044",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "20201 Normandie Ave",
+      "city": "Torrance",
+      "zip": "90501",
+      "reason": "Conflicting duplicate location"
+    },
+    {
+      "label": "1050 Ways St",
+      "city": "San Pedro",
+      "zip": "90731",
+      "reason": "Conflicting duplicate location"
+    }
+  ],
+  "boundaryComparison": {
+    "primarySource": "Los Angeles City GIS CouncilDistricts2022 FeatureServer, official city source",
+    "rpSource": "City of Los Angeles/2021 City Council Adopted Plan Final.shp",
+    "rpComparison": [
+      {
+        "district": "1",
+        "iou": 0.9989583780899058,
+        "differenceSqM": 40721.81070699904
+      },
+      {
+        "district": "3",
+        "iou": 0.9995850534741575,
+        "differenceSqM": 37808.186490882144
+      },
+      {
+        "district": "4",
+        "iou": 0.9993764718000204,
+        "differenceSqM": 79047.4552701092
+      },
+      {
+        "district": "6",
+        "iou": 0.9993403494297645,
+        "differenceSqM": 46460.36505150466
+      },
+      {
+        "district": "8",
+        "iou": 0.9987076741066124,
+        "differenceSqM": 53714.77744471844
+      },
+      {
+        "district": "9",
+        "iou": 0.9991774398245572,
+        "differenceSqM": 27788.353966536266
+      },
+      {
+        "district": "10",
+        "iou": 0.9990647417896948,
+        "differenceSqM": 35892.40727610225
+      },
+      {
+        "district": "12",
+        "iou": 0.999573339587147,
+        "differenceSqM": 63832.23630431343
+      },
+      {
+        "district": "13",
+        "iou": 0.9988130604673704,
+        "differenceSqM": 49868.91870772557
+      },
+      {
+        "district": "14",
+        "iou": 0.9991733140031034,
+        "differenceSqM": 52775.92847555863
+      },
+      {
+        "district": "5",
+        "iou": 0.9992330004033352,
+        "differenceSqM": 65433.90580059013
+      },
+      {
+        "district": "7",
+        "iou": 0.999413058953523,
+        "differenceSqM": 82186.84509211934
+      },
+      {
+        "district": "11",
+        "iou": 0.9994255129266233,
+        "differenceSqM": 94718.21663655539
+      },
+      {
+        "district": "15",
+        "iou": 0.8629981713512869,
+        "differenceSqM": 13202607.967515497
+      },
+      {
+        "district": "2",
+        "iou": 0.9993469075604989,
+        "differenceSqM": 36513.01601558901
+      }
+    ],
+    "displayChanges": [
+      {
+        "district": "5",
+        "removedDuplicateSqM": 4.345630196291713
+      },
+      {
+        "district": "7",
+        "removedDuplicateSqM": 11.43892103755559
+      },
+      {
+        "district": "10",
+        "removedDuplicateSqM": 4.825366741975787
+      },
+      {
+        "district": "11",
+        "removedDuplicateSqM": 22.31825091397743
+      },
+      {
+        "district": "12",
+        "removedDuplicateSqM": 6.846537476382711
+      },
+      {
+        "district": "13",
+        "removedDuplicateSqM": 2.589843307218621
+      },
+      {
+        "district": "15",
+        "removedDuplicateSqM": 2.811209505842122
+      }
+    ]
+  },
+  "assets": [
+    {
+      "agency": "los-angeles",
+      "id": "nithya-raman",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-01/Nithya_Raman.jpeg",
+      "path": "/portraits/los-angeles/nithya-raman.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "eunisses-hernandez",
+      "source": "https://cd1.lacity.gov/sites/g/files/wph2061/files/styles/default/public/2026-08/Councilmember-Eunisses-Hernandez-Headshot_0.jpg.webp?itok=i0tGNSWe",
+      "path": "/portraits/los-angeles/eunisses-hernandez.webp",
+      "size": [
+        1000,
+        667
+      ],
+      "originalSize": [
+        1920,
+        1281
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "adrin-nazarian",
+      "source": "https://cd2.lacity.gov/sites/g/files/wph2106/files/styles/portrait_medium_350x467_/public/2026-03/CD6EB8E8-44AE-4A9F-9E46-E44683AE0F9B.jpeg.webp?h=db56f287&itok=OeNYSKQm",
+      "path": "/portraits/los-angeles/adrin-nazarian.webp",
+      "size": [
+        350,
+        467
+      ],
+      "originalSize": [
+        350,
+        467
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "katy-yaroslavsky",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-01/Katy_Yaroslavsky.jpg",
+      "path": "/portraits/los-angeles/katy-yaroslavsky.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "imelda-padilla",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-03/Imelda_Padilla.jpg",
+      "path": "/portraits/los-angeles/imelda-padilla.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "monica-rodriguez",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-01/Monica_Rodriguez.jpg",
+      "path": "/portraits/los-angeles/monica-rodriguez.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "marqueece-harris-dawson",
+      "source": "https://cd8.lacity.gov/sites/g/files/wph2111/files/styles/portrait_medium_350x467_/public/2024-09/2%20%282%29_1.png.webp?h=8c249638&itok=72V7cByE",
+      "path": "/portraits/los-angeles/marqueece-harris-dawson.webp",
+      "size": [
+        350,
+        467
+      ],
+      "originalSize": [
+        350,
+        467
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "heather-hutt",
+      "source": "https://cd10.lacity.gov/sites/g/files/wph1986/files/styles/default/public/2025-08/CW%20Hutt%20Headshot%202.jpg_0.jpeg.webp?itok=1YK5h1xP",
+      "path": "/portraits/los-angeles/heather-hutt.webp",
+      "size": [
+        918,
+        1200
+      ],
+      "originalSize": [
+        1469,
+        1920
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "traci-park",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-01/Traci_Park.jpg",
+      "path": "/portraits/los-angeles/traci-park.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "john-lee",
+      "source": "https://cd12.lacity.gov/sites/g/files/wph2201/files/styles/portrait_medium_350x467_/public/2023-02/69446901_503601217083322_4864075614048485376_n.jpg.webp?h=aa45b0d7&itok=X-2bq8E7",
+      "path": "/portraits/los-angeles/john-lee.webp",
+      "size": [
+        350,
+        467
+      ],
+      "originalSize": [
+        350,
+        467
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "hugo-soto-martinez",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-01/Hugo_Soto-Martinez.jpg",
+      "path": "/portraits/los-angeles/hugo-soto-martinez.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "ysabel-jurado",
+      "source": "https://cd14.lacity.gov/sites/g/files/wph2351/files/styles/default/public/2025-03/YJ%20Headshot%20%281%29.jpg.webp?itok=EhiZRHTw",
+      "path": "/portraits/los-angeles/ysabel-jurado.webp",
+      "size": [
+        1000,
+        667
+      ],
+      "originalSize": [
+        1920,
+        1280
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "tim-mcosker",
+      "source": "https://lacity.gov/sites/g/files/wph2451/files/2024-01/Tim_McOsker.jpg",
+      "path": "/portraits/los-angeles/tim-mcosker.webp",
+      "size": [
+        175,
+        175
+      ],
+      "originalSize": [
+        175,
+        175
+      ]
+    },
+    {
+      "agency": "los-angeles",
+      "id": "logo",
+      "source": "https://lacity.gov/sites/g/files/wph2451/themes/site/logo.svg",
+      "path": "/branding/agencies/los-angeles.svg",
+      "size": [
+        0,
+        0
+      ],
+      "originalSize": [
+        0,
+        0
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Confirm District 4 interim appointment or caretaker details before public launch; the incoming preview marks the seat vacant and retains the district office contact.",
+    "Obtain official council portraits and direct office email addresses for Barri Worth Girvan and Jose Ugarte. Council district office phones are supplied.",
+    "Confirm incoming mayor office contact information; no former District 4 personal email is presented as the mayor’s email.",
+    "Approve factual biographies, annual council leadership and term details before public launch.",
+    "Source address disagreements between city GIS and RP final adopted map are withheld. City GIS includes harbor/offshore geometry differing from the RP shapefile; adopted city geometry is preserved."
+  ],
+  "portraitCredit": "Portraits from official City of Los Angeles and council district websites. New District 3 and 9 portraits requested."
+}

@@ -1,14 +1,15 @@
 [
   {
-    "name": "Los Angeles",
+    "name": "City of Los Angeles",
     "type": "cities",
     "website": "https://lacity.gov/",
     "state": "CA",
     "id": "los-angeles",
-    "status": "beginning-soon",
-    "logo": "/branding/agencies/los-angeles.webp",
+    "status": "in-progress",
+    "logo": "/branding/agencies/los-angeles.svg",
     "logoSource": "https://lacity.gov/sites/g/files/wph2451/themes/site/logo.svg",
-    "logoAlt": "Home"
+    "logoAlt": "Home",
+    "logoNote": "Official agency logo"
   },
   {
     "name": "New York City",

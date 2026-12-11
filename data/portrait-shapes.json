@@ -838,5 +838,9 @@
   "west-sacramento": {
     "ratio": 0.85849,
     "imageCount": 5
+  },
+  "los-angeles": {
+    "ratio": 1,
+    "imageCount": 13
   }
 }

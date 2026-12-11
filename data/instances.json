@@ -4759,5 +4759,28 @@
     "previewDirectory": "/design-previews/west-sacramento",
     "districtCount": 4,
     "officialCount": 5
+  },
+  {
+    "id": "los-angeles",
+    "name": "City of Los Angeles",
+    "shortName": "Los Angeles",
+    "kind": "city",
+    "districtLabel": "Council District",
+    "bodyName": "City Council",
+    "memberName": "councilmember",
+    "seedDirectory": "agencies/los-angeles",
+    "bounds": [
+      -118.678188551589,
+      33.6945989155152,
+      -118.145369924037,
+      34.3473110571428
+    ],
+    "logo": "/branding/agencies/los-angeles.svg",
+    "addressMode": "local",
+    "sampleAddress": "1001 S Westmoreland Ave",
+    "addressNote": "Search addresses within Los Angeles boundaries.",
+    "previewDirectory": "/design-previews/los-angeles",
+    "districtCount": 15,
+    "officialCount": 15
   }
 ]

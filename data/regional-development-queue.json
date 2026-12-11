@@ -8765,6 +8765,54 @@
       "rosterTargetDate": "2027-01-01",
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "los-angeles",
+      "name": "City of Los Angeles",
+      "category": "Cities",
+      "sourceFile": "https://services1.arcgis.com/X1hcdGx5Fxqn4d0j/ArcGIS/rest/services/CouncilDistricts/FeatureServer/0",
+      "sourceUrl": "https://services1.arcgis.com/X1hcdGx5Fxqn4d0j/ArcGIS/rest/services/CouncilDistricts/FeatureServer/0",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/los-angeles",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://services1.arcgis.com/X1hcdGx5Fxqn4d0j/ArcGIS/rest/services/CouncilDistricts/FeatureServer/0",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-11",
+      "warnings": [
+        "Confirm District 4 interim appointment or caretaker details before public launch; the incoming preview marks the seat vacant and retains the district office contact.",
+        "Obtain official council portraits and direct office email addresses for Barri Worth Girvan and Jose Ugarte. Council district office phones are supplied.",
+        "Confirm incoming mayor office contact information; no former District 4 personal email is presented as the mayor’s email.",
+        "Approve factual biographies, annual council leadership and term details before public launch.",
+        "Source address disagreements between city GIS and RP final adopted map are withheld. City GIS includes harbor/offshore geometry differing from the RP shapefile; adopted city geometry is preserved."
+      ],
+      "nextSteps": [
+        "Confirm District 4 interim appointment or caretaker details before public launch; the incoming preview marks the seat vacant and retains the district office contact.",
+        "Obtain official council portraits and direct office email addresses for Barri Worth Girvan and Jose Ugarte. Council district office phones are supplied.",
+        "Confirm incoming mayor office contact information; no former District 4 personal email is presented as the mayor’s email.",
+        "Approve factual biographies, annual council leadership and term details before public launch.",
+        "Source address disagreements between city GIS and RP final adopted map are withheld. City GIS includes harbor/offshore geometry differing from the RP shapefile; adopted city geometry is preserved."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board; portraits pending"
     }
   ]
 }

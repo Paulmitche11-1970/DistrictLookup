@@ -215,6 +215,7 @@ const prefixes: Record<string, string> = {
   'fullerton-joint-union-high-school-district': 'FJUHSD',
   'ventura-county-board-of-education': 'VCOE',
   'west-sacramento': 'WESTSAC',
+  'los-angeles': 'LACITY',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {
