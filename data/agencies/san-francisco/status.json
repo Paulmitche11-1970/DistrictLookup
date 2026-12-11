@@ -1,0 +1,30 @@
+{
+  "slug": "san-francisco",
+  "checkedAt": "2026-12-11",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-08",
+  "vacancies": 0,
+  "rosterTiming": "Incoming officials for outreach after mid-December 2026 / January 2027; not a claim that all have already taken office.",
+  "geometryValid": true,
+  "districtCount": 11,
+  "officialCount": 12,
+  "portraitCount": 12,
+  "missingPortraits": [],
+  "addressCount": 224318,
+  "pending": [
+    "This is the incoming board for January 8, 2027; obtain agency approval before public launch and before presenting it as the current board.",
+    "Confirm the new District 8 and 10 office email addresses and January board leadership with the Clerk.",
+    "Obtain the direct certified election record or Clerk confirmation; current election evidence is corroborated reporting of certified results because official downloads were blocked.",
+    "Confirm agency-approved portraits for Gary McCoy and Theo Ellington; interim campaign/professional portraits are included for review.",
+    "Full District 4 includes the Farallon Islands. The agency’s Planning GIS layer omits that offshore portion; the full DataSF geography is preserved."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -7,6 +7,7 @@ import { agencyLabels } from '@/lib/agency-labels';
 import { colorFor, fullAddress } from '@/lib/model';
 import type L from 'leaflet';
 import { pointOnFeature } from '@turf/point-on-feature';
+import { mapFocusGeometry } from '@/lib/map-focus';
 export default function DistrictMapView({
   geo,
   selected,
@@ -15,6 +16,7 @@ export default function DistrictMapView({
   insetLeft = 0,
   approximateAddress = false,
   districtLabel = 'District',
+  agencyId,
 }: {
   geo: DistrictMap;
   selected: string | null;
@@ -23,6 +25,7 @@ export default function DistrictMapView({
   insetLeft?: number;
   approximateAddress?: boolean;
   districtLabel?: DistrictLabel;
+  agencyId?: string;
 }) {
   const terminology = agencyLabels({ districtLabel });
   const ref = useRef<HTMLDivElement>(null);
@@ -125,6 +128,7 @@ export default function DistrictMapView({
         if (cancelled || !map.current) return;
         layers.current?.remove();
         labels.current?.clearLayers();
+        const focusGeo = mapFocusGeometry(geo, agencyId, address);
         const g = L.geoJSON(geo, {
           style: (f) => ({
             color: colorFor(f?.properties.district),
@@ -141,7 +145,8 @@ export default function DistrictMapView({
             l.bindTooltip(`${districtLabel} ${f.properties.district}`, {
               sticky: true,
             });
-            const [lon, lat] = pointOnFeature(f).geometry.coordinates;
+            const focusFeature = focusGeo.features.find((feature) => feature.properties.district === f.properties.district) || f;
+            const [lon, lat] = pointOnFeature(focusFeature).geometry.coordinates;
             const center: [number, number] = [lat, lon];
             L.marker(center, {
               interactive: false,
@@ -159,12 +164,12 @@ export default function DistrictMapView({
         fitRef.current = () => {
           const m = map.current;
           if (!m) return;
-          const feature = geo.features.find(
+          const feature = focusGeo.features.find(
             (f) => f.properties.district === selected,
           );
           const bounds = feature
             ? L.geoJSON(feature).getBounds()
-            : g.getBounds();
+            : L.geoJSON(focusGeo).getBounds();
           // The Explorer card occupies the left edge on desktop; frame the geometry in the visible map.
           const left = m.getSize().x > 800 ? insetLeft : 0;
           m.stop();
@@ -185,7 +190,7 @@ export default function DistrictMapView({
     return () => {
       cancelled = true;
     };
-  }, [geo, selected, address, ready, insetLeft, districtLabel]);
+  }, [geo, selected, address, ready, insetLeft, districtLabel, agencyId]);
   useEffect(() => {
     if (!ready || !map.current) return;
     let cancelled = false;

@@ -216,6 +216,7 @@ const prefixes: Record<string, string> = {
   'ventura-county-board-of-education': 'VCOE',
   'west-sacramento': 'WESTSAC',
   'los-angeles': 'LACITY',
+  'san-francisco': 'SF',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

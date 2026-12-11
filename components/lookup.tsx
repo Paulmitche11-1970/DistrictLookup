@@ -71,6 +71,7 @@ export default function Lookup({
           <LookupFooter content={content} />
         </section>
         <DistrictMapView
+          agencyId={content.agency.instanceId}
           geo={content.map}
           districtLabel={content.agency.districtLabel}
           selected={lookup.selected}

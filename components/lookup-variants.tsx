@@ -53,6 +53,7 @@ export default function LookupVariant({
   ]);
   const map = (
     <DistrictMapView
+      agencyId={content.agency.instanceId}
       geo={content.map}
       districtLabel={content.agency.districtLabel}
       selected={lookup.selected}

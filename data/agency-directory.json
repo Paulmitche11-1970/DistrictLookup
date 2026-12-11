@@ -2207,5 +2207,16 @@
     "logo": "/branding/agencies/ventura-county-board-of-education.webp",
     "logoSource": "https://www.vcoe.org/Portals/7/Images-Global/Sitewide/VCOE-web-logo-CM3.png?ver=SY_L39vivDRjYn_DgMJ6-w%3d%3d",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "san-francisco",
+    "name": "City and County of San Francisco",
+    "type": "counties",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.sf.gov/",
+    "logo": "/branding/agencies/san-francisco.svg",
+    "logoSource": "https://www.sf.gov/_next/static/media/CCSF_seal_2026_white.ab5a6a95.svg",
+    "logoNote": "Official agency logo"
   }
 ]

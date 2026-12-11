@@ -8813,6 +8813,50 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board; portraits pending"
+    },
+    {
+      "id": "san-francisco",
+      "name": "City and County of San Francisco",
+      "category": "Counties",
+      "sourceFile": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
+      "sourceUrl": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "sourceCrs": "EPSG:4326",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/san-francisco",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
+      "rosterTargetDate": "2027-01-08",
+      "checkedAt": "2026-12-11",
+      "warnings": [
+        "This is the incoming board for January 8, 2027; obtain agency approval before public launch and before presenting it as the current board.",
+        "Confirm the new District 8 and 10 office email addresses and January board leadership with the Clerk.",
+        "Obtain the direct certified election record or Clerk confirmation; current election evidence is corroborated reporting of certified results because official downloads were blocked.",
+        "Confirm agency-approved portraits for Gary McCoy and Theo Ellington; interim campaign/professional portraits are included for review.",
+        "Full District 4 includes the Farallon Islands. The agency’s Planning GIS layer omits that offshore portion; the full DataSF geography is preserved."
+      ],
+      "nextSteps": [
+        "This is the incoming board for January 8, 2027; obtain agency approval before public launch and before presenting it as the current board.",
+        "Confirm the new District 8 and 10 office email addresses and January board leadership with the Clerk.",
+        "Obtain the direct certified election record or Clerk confirmation; current election evidence is corroborated reporting of certified results because official downloads were blocked.",
+        "Confirm agency-approved portraits for Gary McCoy and Theo Ellington; interim campaign/professional portraits are included for review.",
+        "Full District 4 includes the Farallon Islands. The agency’s Planning GIS layer omits that offshore portion; the full DataSF geography is preserved."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

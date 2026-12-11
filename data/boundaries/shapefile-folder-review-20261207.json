@@ -17,12 +17,11 @@
       "Special districts": 24
     },
     "byStage": {
-      "Preview verified — incoming roster": 209,
+      "Preview verified — incoming roster": 210,
       "Hold — current GIS overlaps and incoming roster verification": 1,
       "Hold — wrong-jurisdiction source": 1,
       "Hold — boundary and roster review": 1,
       "Prepared geometry — adoption review": 12,
-      "Candidate files — source review": 1,
       "Hold — incoming District 4 succession": 1,
       "Hold — boundary and incoming-roster verification": 1,
       "Hold — revised adopted map needs comparison": 1,
@@ -1753,23 +1752,23 @@
     },
     {
       "id": "san-francisco",
-      "instanceId": "",
+      "instanceId": "san-francisco",
       "name": "City and County of San Francisco",
       "category": "Counties",
-      "stage": "Candidate files — source review",
+      "stage": "Preview verified — incoming roster",
       "districtCount": 11,
       "districtLabels": "1, 10, 11, 2, 3, 4, 5, 6, 7, 8, 9",
       "rpProjectFiles": "Project/reference folder only",
       "candidateFiles": 2,
       "regionalFile": "",
-      "selectedSource": "",
+      "selectedSource": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
       "sourceModified": "2022-04-12; 2022-04-27",
-      "mapConfirmed": false,
-      "preview": false,
-      "url": "",
+      "mapConfirmed": true,
+      "preview": true,
+      "url": "https://wheresmydistrict.com/preview/san-francisco",
       "caOfficial": "Pending / not applicable",
-      "issues": "Found under a project/support folder. This does not establish that the agency was an RP client; confirm adoption and current boundaries. 1 unreadable candidate file(s); see Layer audit for alternatives. Multiple versions or supporting layers; preserve adopted-plan provenance when choosing a source.",
-      "nextStep": "Verify current adopted map and complete cross-county footprint; then incoming roster, address index, photos/logo/bios, four layouts and editor QA.",
+      "issues": "This is the incoming board for January 8, 2027; obtain agency approval before public launch and before presenting it as the current board. Confirm the new District 8 and 10 office email addresses and January board leadership with the Clerk. Obtain the direct certified election record or Clerk confirmation; current election evidence is corroborated reporting of certified results because official downloads were blocked. Confirm agency-approved portraits for Gary McCoy and Theo Ellington; interim campaign/professional portraits are included for review. Full District 4 includes the Farallon Islands. The agency’s Planning GIS layer omits that offshore portion; the full DataSF geography is preserved.",
+      "nextStep": "Confirm listed exceptions and obtain agency approval before public launch.",
       "folders": "LGBT",
       "filePaths": "Candidate_Final_Plan_Packages/LGBT/^EQCA/San Francisco BOS/Adopted Map Shape/Adopted Map Shape.shp\nCandidate_Final_Plan_Packages/LGBT/^EQCA/San Francisco BOS/Draft Final Map shapefile/Draft_Final_Map.shp"
     },
@@ -1857,10 +1856,11 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "RP final Plan A3 agrees closely with the current county GIS (minimum 99.947% overlap; maximum 1.267 m displacement). The January 2027 District 4 roster remains unresolved after David Couch was elected to the State Assembly. Do not infer a vacancy date or successor from the election alone. Verify the county installation/resignation record and District 4 succession before making the preview ready.",
-      "nextStep": "Confirm District 4 succession; then finish full-county address verification, roster, assets and four-layout QA.",
+      "issues": "RP final Plan A3 agrees closely with the current county GIS (minimum 99.947% overlap; maximum 1.267 m displacement). The January 2027 District 4 roster remains unresolved after David Couch was elected to the State Assembly. Do not infer a vacancy date or successor from the election alone. Verify the county installation/resignation record and District 4 succession before making the preview ready. December 10 reporting says David Couch plans to remain a supervisor until his Assembly swearing-in at noon January 4, 2027. Direct official county succession documentation remains unverified. Do not label District 4 vacant on January 1 or invent a successor. The confirmed map remains available for development.",
+      "nextStep": "Verify the official resignation effective date and county appointment/election decision; then finish the incoming roster.",
       "folders": "Kern County",
-      "filePaths": "Candidate_Final_Plan_Packages/Kern County/Final Maps Packet/Kern County Plan A3.shp"
+      "filePaths": "Candidate_Final_Plan_Packages/Kern County/Final Maps Packet/Kern County Plan A3.shp",
+      "lastReviewedAt": "2026-12-11"
     },
     {
       "id": "los-angeles-county",
@@ -3530,11 +3530,12 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Invalid source geometry: 3: Ring Self-intersection[-117.997910145 33.8466673900001] Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup. Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview. December 8 roster review: official OC ROV notice published December 4 schedules Trustee Area 6 recount for December 9; do not finalize the incoming Area 6 occupant until the recount outcome is confirmed.",
-      "nextStep": "Resolve full cross-county boundary and Area 3 geometry; verify December 9 Area 6 recount outcome before completing incoming roster.",
+      "issues": "Invalid source geometry: 3: Ring Self-intersection[-117.997910145 33.8466673900001] Orange County-only coverage. Obtain and reconcile the complete district across county lines before enabling address lookup. Boundary preparation only. Verify installed officials, district assignments, election transition, local address coverage, photos, logo, and all four layouts before sharing a completed preview. December 8 roster review: official OC ROV notice published December 4 schedules Trustee Area 6 recount for December 9; do not finalize the incoming Area 6 occupant until the recount outcome is confirmed. The Orange County Registrar announced a December 9 Area 6 recount in its December 4 public notice. No completed recount outcome was established in this review. This is an additional roster hold alongside the existing cross-county boundary and invalid-geometry concerns.",
+      "nextStep": "Obtain the full adopted district geography and Registrar recount conclusion before naming the incoming Area 6 trustee.",
       "folders": "",
       "filePaths": "OC Community_College_Subdistrict.zip :: Community_College_Subdistrict.shp",
-      "electionFollowupSource": "https://ocvote.gov/press-releases/public-notice-of-north-orange-county-community-college-district-trustee-area-6-recount"
+      "electionFollowupSource": "https://ocvote.gov/press-releases/public-notice-of-north-orange-county-community-college-district-trustee-area-6-recount",
+      "lastReviewedAt": "2026-12-11"
     },
     {
       "id": "pasadena-area-community-college-district",
@@ -4030,13 +4031,14 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "Adopted five-area GIS and 5,553 addresses prepared. November 17 county board meeting confirms a Division 3 appointment, but the official written appointee name is not yet verified; do not use the ambiguous video-caption spelling or retain outgoing Eva Turenchalk. Other incoming four seats confirmed in December 1 election certificates. No official portraits found. December 11 follow-up: located Santa Barbara November 17 item 26-01056 and appointment/minute-order attachments. Their contents remain inaccessible; Division 3 successor is not verified.",
-      "nextStep": "Obtain the written Division 3 appointment or updated agency roster; do not infer the appointee from ambiguous meeting audio.",
+      "issues": "Adopted five-area GIS and 5,553 addresses prepared. November 17 county board meeting confirms a Division 3 appointment, but the official written appointee name is not yet verified; do not use the ambiguous video-caption spelling or retain outgoing Eva Turenchalk. Other incoming four seats confirmed in December 1 election certificates. No official portraits found. December 11 follow-up: located Santa Barbara November 17 item 26-01056 and appointment/minute-order attachments. Their contents remain inaccessible; Division 3 successor is not verified. December 11 recheck found a special finance committee agenda but no written Division 3 appointee confirmation. Existing adopted map and address preparation are retained. Do not interpret an unreadable or ambiguous name in meeting captions as appointment evidence.",
+      "nextStep": "Obtain the November 17 appointment exhibit or district written confirmation naming the Division 3 appointee.",
       "folders": "Goleta West Sanitary District",
       "filePaths": "Candidate_Final_Plan_Packages/Goleta West Sanitary District/FINAL MATERIALS/County Access GWSD Final Map 2023/Shapefile Final Plan GWSD/GWSD Final Map 2023.shp",
       "source": "https://goletawest.org/about/board-of-directors-and-staff",
       "latestResearchSource": "https://santabarbara.legistar.com/LegislationDetail.aspx?GUID=F46F0D9D-2B64-4499-B99E-C6491640863F&ID=8319655",
-      "latestResearchCheckedAt": "2026-12-11"
+      "latestResearchCheckedAt": "2026-12-11",
+      "lastReviewedAt": "2026-12-11"
     },
     {
       "id": "hayward-area-recreation-and-park-district",
@@ -4077,15 +4079,16 @@
       "preview": false,
       "url": "",
       "caOfficial": "Pending / not applicable",
-      "issues": "RP parcel-reconciled final plan and agency Political_Divisions_2026 service both contain overlapping director areas. Areas 2/5 overlap about 3,759 square meters and 3/5 about 3,751 square meters. Preserve both sources; do not assign shared land arbitrarily. Incoming roster verified: Alex Cardenas, JB Hamby, Gina Dockstader, Lewis Pacheco and Karin Eugenio. December 4, 2026 seating agenda confirms returning Directors 1, 3 and 5. Annual board leadership still requires confirmation. Election district covers the Imperial water service territory, not the larger electric service area in Coachella.",
-      "nextStep": "Obtain a non-overlapping adopted election layer or official clarification of shared strips; then prepare addresses and preview.",
+      "issues": "RP parcel-reconciled final plan and agency Political_Divisions_2026 service both contain overlapping director areas. Areas 2/5 overlap about 3,759 square meters and 3/5 about 3,751 square meters. Preserve both sources; do not assign shared land arbitrarily. Incoming roster verified: Alex Cardenas, JB Hamby, Gina Dockstader, Lewis Pacheco and Karin Eugenio. December 4, 2026 seating agenda confirms returning Directors 1, 3 and 5. Annual board leadership still requires confirmation. Election district covers the Imperial water service territory, not the larger electric service area in Coachella. December 11 comparison against the correctly identified RP parcel-reconciled final shapefile finds near-exact agreement in Areas 1, 2, 4 and 5, and 99.9696% overlap in Area 3 (about 0.3465 square kilometers different). The two approximately 3,750-square-meter shared strips are about 9 meters wide; cached public address checks found no address points in those strips. Both sources retain the overlap, so do not arbitrarily assign shared land. Incoming five-member roster remains verified.",
+      "nextStep": "Ask IID GIS to resolve shared Areas 2/5 and 3/5 and confirm the Area 3 outer-boundary difference before enabling lookup.",
       "folders": "Imperial Irrigation District",
       "filePaths": "Candidate_Final_Plan_Packages/Imperial Irrigation District/Base Data/Current Lines/IID Adopted Plan 3.shp\nCandidate_Final_Plan_Packages/Imperial Irrigation District/Base Data/Imperial Irrigation District Final Plan Reconciled to Parcels.shp\nCandidate_Final_Plan_Packages/Imperial Irrigation District/Final Plans/IID Draft Plan D 12-03.shp\nCandidate_Final_Plan_Packages/Imperial Irrigation District/Final Plans/Imperial Irrigation District Final Plan Reconciled to Parcels.shp\nCandidate_Final_Plan_Packages/Imperial Irrigation District/IID Adopted Plan 3.shp",
       "reviewSources": [
         "https://services.arcgis.com/3cDaASn8aoVfZbmy/arcgis/rest/services/Political_Divisions_2026/FeatureServer/0",
         "https://imperialid.granicus.com/GeneratedAgendaViewer.php?clip_id=1945&view_id=9"
       ],
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-09",
+      "lastReviewedAt": "2026-12-11"
     },
     {
       "id": "inland-empire-utilities-agency",

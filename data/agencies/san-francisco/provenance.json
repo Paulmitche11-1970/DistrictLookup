@@ -1,0 +1,604 @@
+{
+  "checkedAt": "2026-12-11",
+  "rosterSource": "https://sfbos.org/roster-members",
+  "rosterTargetDate": "2027-01-08",
+  "rosterNote": "Preview of the January 8, 2027 board: continuing odd-numbered district supervisors and mayor from official profiles; November winners Sherrill, Wong, Dorsey, McCoy and Ellington from San Francisco Public Press reporting the December 1 certified results, with McCoy/Ellington independently corroborated. The direct official certification downloads returned HTTP 403; their contents were not independently read. No outgoing board-president title was carried into the new board. District 8 and 10 office phones are retained but no successor email is guessed.",
+  "profileSources": [
+    {
+      "name": "Daniel Lurie",
+      "url": "https://www.sf.gov/profile/daniel-lurie"
+    },
+    {
+      "name": "Connie Chan",
+      "url": "https://sfbos.archive.sf.gov/supervisor-chan-district-1"
+    },
+    {
+      "name": "Stephen Sherrill",
+      "url": "https://sfbos.archive.sf.gov/supervisor-sherrill-district-2"
+    },
+    {
+      "name": "Danny Sauter",
+      "url": "https://sfbos.archive.sf.gov/supervisor-sauter-district-3"
+    },
+    {
+      "name": "Alan Wong",
+      "url": "https://sfbos.archive.sf.gov/supervisor-wong-district-4"
+    },
+    {
+      "name": "Bilal Mahmood",
+      "url": "https://sfbos.archive.sf.gov/supervisor-mahmood-district-5"
+    },
+    {
+      "name": "Matt Dorsey",
+      "url": "https://sfbos.archive.sf.gov/supervisor-dorsey-district-6"
+    },
+    {
+      "name": "Myrna Melgar",
+      "url": "https://sfbos.archive.sf.gov/supervisor-melgar-district-7"
+    },
+    {
+      "name": "Gary McCoy",
+      "url": "https://www.garymccoysf.com/about"
+    },
+    {
+      "name": "Jackie Fielder",
+      "url": "https://sfbos.archive.sf.gov/supervisor-fielder-district-9"
+    },
+    {
+      "name": "Theo Ellington",
+      "url": "https://www.bhfs.com/people/theodore-ellington/"
+    },
+    {
+      "name": "Chyanne Chen",
+      "url": "https://sfbos.archive.sf.gov/supervisor-chen-district-11"
+    }
+  ],
+  "contactSource": "https://sfbos.org/clerk-board",
+  "supplementalRosterSources": [
+    "https://www.sfchronicle.com/sf/article/sf-supervisors-d8-d10-mccoy-ellington-22487748.php",
+    "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=FD2365BB-D1EF-4E43-8727-7A10D2E221B0&ID=8340631&Options=&Search=",
+    "https://www.kqed.org/elections/results/sanfrancisco/supervisor-8th-district/"
+  ],
+  "electionSource": "https://www.sfpublicpress.org/san-francisco-election-results-nov-3-2026/",
+  "selectedBoundarySource": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
+  "agencyComparisonSource": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/26",
+  "boundaryPage": "https://data.sfgov.org/api/views/f2zs-jevy.json",
+  "boundaryReview": "DataSF identifies its 2022 supervisor map as the April 2022 Redistricting Task Force adopted boundaries. All 11 polygons are valid and non-overlapping. Planning GIS corroborates ten districts to sub-square-meter precision and mainland District 4; full DataSF offshore Farallon geometry is preserved. Accepted public addresses agree uniquely with both maps and the EAS district field. Treasure/Yerba Buena Islands retained in District 6.",
+  "topology": {
+    "valid": true,
+    "checkedAt": "2026-12-11",
+    "overlaps": [],
+    "sourceUnmodified": true
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-11",
+    "source": "https://data.sfgov.org/resource/3mea-di5p.json",
+    "sourceCount": 224341,
+    "acceptedCount": 224318,
+    "byDistrict": {
+      "6": 6400,
+      "1": 22445,
+      "9": 23787,
+      "8": 28978,
+      "2": 18107,
+      "10": 22400,
+      "5": 14028,
+      "7": 24897,
+      "3": 16953,
+      "11": 21221,
+      "4": 25102
+    },
+    "exclusions": {
+      "nonStandardAddress": 20,
+      "outsideOrDisputed": 3
+    },
+    "samples": [
+      {
+        "id": "9f0b78a2bf7efa2d11da",
+        "label": "1 25Th Ave North",
+        "city": "San Francisco",
+        "zip": "94121",
+        "lon": -122.48588031,
+        "lat": 37.78991583,
+        "district": "1"
+      },
+      {
+        "id": "c9de638f211a9a9568e1",
+        "label": "1 A Letterman Dr",
+        "city": "San Francisco",
+        "zip": "94129",
+        "lon": -122.44990391,
+        "lat": 37.80036265,
+        "district": "2"
+      },
+      {
+        "id": "50e2222f2ddfae930377",
+        "label": "1 Kenneth Rexroth Pl",
+        "city": "San Francisco",
+        "zip": "94133",
+        "lon": -122.40801547,
+        "lat": 37.79822374,
+        "district": "3"
+      },
+      {
+        "id": "55901d751feff1cd5228",
+        "label": "1 Country Club Dr",
+        "city": "San Francisco",
+        "zip": "94132",
+        "lon": -122.49444875,
+        "lat": 37.73029825,
+        "district": "4"
+      },
+      {
+        "id": "d6b511605d3ffe64ddce",
+        "label": "1 A Broderick St",
+        "city": "San Francisco",
+        "zip": "94117",
+        "lon": -122.43883398,
+        "lat": 37.77021661,
+        "district": "5"
+      },
+      {
+        "id": "dd47338c44d3898a9aa8",
+        "label": "1 Avenue Of The Palms",
+        "city": "San Francisco",
+        "zip": "94130",
+        "lon": -122.37092254,
+        "lat": 37.81721975,
+        "district": "6"
+      },
+      {
+        "id": "d6bcb7ed87cca52d7fef",
+        "label": "1 A Castenada Ave",
+        "city": "San Francisco",
+        "zip": "94116",
+        "lon": -122.46185589,
+        "lat": 37.75107761,
+        "district": "7"
+      },
+      {
+        "id": "36bbb392dbd6b9650e30",
+        "label": "1 Burnett Ave North",
+        "city": "San Francisco",
+        "zip": "94131",
+        "lon": -122.44491852,
+        "lat": 37.75698232,
+        "district": "8"
+      },
+      {
+        "id": "aa37858408d4578c3611",
+        "label": "1 Holly Park Cir",
+        "city": "San Francisco",
+        "zip": "94110",
+        "lon": -122.4203191,
+        "lat": 37.73825034,
+        "district": "9"
+      },
+      {
+        "id": "ee7c30a64e560bf74b44",
+        "label": "1 Bayview Park Rd",
+        "city": "San Francisco",
+        "zip": "94124",
+        "lon": -122.39478384,
+        "lat": 37.71625524,
+        "district": "10"
+      },
+      {
+        "id": "cf3eb3bd9cb375b9174a",
+        "label": "1 San Gabriel Ave",
+        "city": "San Francisco",
+        "zip": "94112",
+        "lon": -122.4375999,
+        "lat": 37.72901148,
+        "district": "11"
+      },
+      {
+        "id": "dd47338c44d3898a9aa8",
+        "label": "1 Avenue Of The Palms",
+        "city": "San Francisco",
+        "zip": "94130",
+        "lon": -122.37092254,
+        "lat": 37.81721975,
+        "district": "6"
+      }
+    ],
+    "sha256": "b0935fdddd9b2a7e69bcb44dba2e619f4cd193cb0b4896d53859c2e986c61668",
+    "sourceDates": {
+      "2026-12-10T18:02:53.000": 224341
+    },
+    "islandAddressCount": 279,
+    "method": "City Enterprise Addressing System reference records only; no voter or owner information. Each accepted point must match one district in the full DataSF 2022 map, current Planning GIS, and the published EAS supervisor district field. Conflicting duplicate or ambiguous records are withheld. The full DataSF map retains Farallon Islands in District 4 and Treasure/Yerba Buena Islands in District 6."
+  },
+  "addressDisagreements": [
+    {
+      "address": "1 YACHT RD",
+      "sourceDistrict": "2",
+      "mapDistricts": [
+        "",
+        ""
+      ],
+      "matches": [
+        0,
+        0
+      ]
+    },
+    {
+      "address": "0 BERRY ST",
+      "sourceDistrict": "6",
+      "mapDistricts": [
+        "",
+        ""
+      ],
+      "matches": [
+        0,
+        0
+      ]
+    },
+    {
+      "address": "890 HUDSON AVE",
+      "sourceDistrict": "10",
+      "mapDistricts": [
+        "",
+        ""
+      ],
+      "matches": [
+        0,
+        0
+      ]
+    }
+  ],
+  "boundaryComparison": {
+    "comparison": [
+      {
+        "district": "10",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.42764800019638,
+          37.70808756814109,
+          -122.35696700045476,
+          37.767254999759025
+        ],
+        "iou": 0.9999999999938441,
+        "differenceSqM": 0.00011972618357720693
+      },
+      {
+        "district": "5",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.45996399961722,
+          37.76587400026463,
+          -122.40866699978989,
+          37.78974299995244
+        ],
+        "iou": 0.99999999999018,
+        "differenceSqM": 4.522373398967633e-05
+      },
+      {
+        "district": "3",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.42483500044433,
+          37.783429000186004,
+          -122.39119600000232,
+          37.811573999924924
+        ],
+        "iou": 0.9999999999914315,
+        "differenceSqM": 4.610046271345893e-05
+      },
+      {
+        "district": "11",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.47267199971601,
+          37.70786559211453,
+          -122.41648400015342,
+          37.73235500000895
+        ],
+        "iou": 1.0,
+        "differenceSqM": 0.0
+      },
+      {
+        "district": "9",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.42803800018373,
+          37.717999999860865,
+          -122.40078500002731,
+          37.77066400024022
+        ],
+        "iou": 0.9999999999954293,
+        "differenceSqM": 3.9135302281457945e-05
+      },
+      {
+        "district": "7",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.50853800010415,
+          37.708094115023016,
+          -122.43499299965852,
+          37.77261099986291
+        ],
+        "iou": 1.0,
+        "differenceSqM": 0.0
+      },
+      {
+        "district": "8",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.45779000027284,
+          37.73149499997939,
+          -122.42028199991955,
+          37.77295600004738
+        ],
+        "iou": 0.999999999995589,
+        "differenceSqM": 4.129069867885681e-05
+      },
+      {
+        "district": "6",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 4,
+        "bounds": [
+          -122.42414400015812,
+          37.76408400023631,
+          -122.3279169996242,
+          37.86320300027011
+        ],
+        "iou": 0.9999999999924593,
+        "differenceSqM": 6.934525840243138e-05
+      },
+      {
+        "district": "1",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.51494800067923,
+          37.766677999950986,
+          -122.44647100041915,
+          37.79083900072478
+        ],
+        "iou": 0.9999999999958659,
+        "differenceSqM": 4.174414873067806e-05
+      },
+      {
+        "district": "2",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.4859430000545,
+          37.77580199985401,
+          -122.41979700039597,
+          37.81102500034506
+        ],
+        "iou": 0.9999999999948603,
+        "differenceSqM": 6.767510698930205e-05
+      },
+      {
+        "district": "4",
+        "valid": true,
+        "reason": "Valid Geometry",
+        "parts": 1,
+        "bounds": [
+          -122.51314699980712,
+          37.727025000185115,
+          -122.47485699982936,
+          37.77132300000447
+        ],
+        "iou": 0.0492320885776099,
+        "differenceSqM": 247920609.02678528
+      }
+    ],
+    "overlaps": [],
+    "selectedSource": "DataSF Supervisor Districts (2022), f2zs-jevy",
+    "offshoreDifference": "Planning GIS omits the offshore Farallon portion of DataSF District 4. Full DataSF geometry preserved. Mainland address assignments must also agree with Planning GIS and EAS district field."
+  },
+  "assets": [
+    {
+      "agency": "san-francisco",
+      "id": "daniel-lurie",
+      "source": "https://media.api.sf.gov/original_images/daniel_lurie_KeVK6TD.jpg",
+      "path": "/portraits/san-francisco/daniel-lurie.webp",
+      "size": [
+        592,
+        615
+      ],
+      "originalSize": [
+        592,
+        615
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "connie-chan",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D01-Connie_Chan_2025_roster.png",
+      "path": "/portraits/san-francisco/connie-chan.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "stephen-sherrill",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D02-Stephen_Sherrill_2025_roster.png",
+      "path": "/portraits/san-francisco/stephen-sherrill.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "danny-sauter",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D03-Danny_Sauter_2025_roster.png",
+      "path": "/portraits/san-francisco/danny-sauter.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "alan-wong",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D04-Alan_Wong_2026.png",
+      "path": "/portraits/san-francisco/alan-wong.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "bilal-mahmood",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D05-Bilal_Mahmood_2025_roster.png",
+      "path": "/portraits/san-francisco/bilal-mahmood.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "matt-dorsey",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/matt_dorsey_frame92622.png",
+      "path": "/portraits/san-francisco/matt-dorsey.webp",
+      "size": [
+        195,
+        264
+      ],
+      "originalSize": [
+        195,
+        264
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "myrna-melgar",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D07-Myrna_Melgar_2025_roster.png",
+      "path": "/portraits/san-francisco/myrna-melgar.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "gary-mccoy",
+      "source": "https://images.squarespace-cdn.com/content/v1/68a4cdaf1a114e04a466803a/60c68d10-69e2-429e-ad07-682668ad3313/Untitled+design+%283%29.png",
+      "path": "/portraits/san-francisco/gary-mccoy.webp",
+      "size": [
+        900,
+        1200
+      ],
+      "originalSize": [
+        2500,
+        3334
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "jackie-fielder",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D09-Jackie-Fielder_2025_roster.png",
+      "path": "/portraits/san-francisco/jackie-fielder.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "theo-ellington",
+      "source": "https://www.bhfs.com/wp-content/uploads/2025/03/EllingtonTheo_1108x974.jpg",
+      "path": "/portraits/san-francisco/theo-ellington.webp",
+      "size": [
+        1000,
+        879
+      ],
+      "originalSize": [
+        1108,
+        974
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "chyanne-chen",
+      "source": "https://sfbos.archive.sf.gov/sites/default/files/D11-Chyanne_Chen_2025_roster.png",
+      "path": "/portraits/san-francisco/chyanne-chen.webp",
+      "size": [
+        960,
+        1200
+      ],
+      "originalSize": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "agency": "san-francisco",
+      "id": "logo",
+      "source": "https://www.sf.gov/_next/static/media/CCSF_seal_2026_white.ab5a6a95.svg",
+      "path": "/branding/agencies/san-francisco.svg",
+      "size": [
+        0,
+        0
+      ],
+      "originalSize": [
+        0,
+        0
+      ],
+      "note": "Official SF.gov city seal, white fill changed to navy for legibility on a white page; artwork retained."
+    }
+  ],
+  "publicLaunchChecks": [
+    "This is the incoming board for January 8, 2027; obtain agency approval before public launch and before presenting it as the current board.",
+    "Confirm the new District 8 and 10 office email addresses and January board leadership with the Clerk.",
+    "Obtain the direct certified election record or Clerk confirmation; current election evidence is corroborated reporting of certified results because official downloads were blocked.",
+    "Confirm agency-approved portraits for Gary McCoy and Theo Ellington; interim campaign/professional portraits are included for review.",
+    "Full District 4 includes the Farallon Islands. The agency’s Planning GIS layer omits that offshore portion; the full DataSF geography is preserved."
+  ],
+  "portraitCredit": "Mayor and nine continuing supervisor portraits from official city pages. Gary McCoy portrait from his own campaign site and Theo Ellington portrait from his professional Brownstein profile are interim images for agency review."
+}

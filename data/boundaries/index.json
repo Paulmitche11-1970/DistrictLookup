@@ -11,12 +11,12 @@
   ],
   "summary": {
     "Cities": {
-      "imported-needs-review": 5,
-      "imported": 87,
-      "needs-source-review": 6
+      "imported-needs-review": 4,
+      "imported": 89,
+      "needs-source-review": 5
     },
     "Counties": {
-      "imported": 13
+      "imported": 14
     },
     "School districts": {
       "imported": 45,
@@ -12781,6 +12781,66 @@
         "overlapPercent": 99.38794494968184,
         "maxBoundarySeparationMeters": 1337.046863873477,
         "differenceBeyondToleranceSquareMeters": 1975912.3461927453
+      }
+    },
+    {
+      "id": "san-francisco",
+      "name": "City and County of San Francisco",
+      "source": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
+      "category": "Counties",
+      "mapAvailable": true,
+      "shapefile": "Official GIS council districts",
+      "state": "CA",
+      "previousSource": "https://data.sfgov.org/resource/f2zs-jevy.geojson",
+      "districtField": "sup_dist",
+      "sourceCrs": "EPSG:4326",
+      "sourceRecords": 11,
+      "excludedRecords": 0,
+      "status": "imported",
+      "selectionNote": "DataSF identifies its 2022 supervisor map as the April 2022 Redistricting Task Force adopted boundaries. All 11 polygons are valid and non-overlapping. Planning GIS corroborates ten districts to sub-square-meter precision and mainland District 4; full DataSF offshore Farallon geometry is preserved. Accepted public addresses agree uniquely with both maps and the EAS district field. Treasure/Yerba Buena Islands retained in District 6.",
+      "currentAdoptionVerified": true,
+      "localRosterCount": 12,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "mapSha256": "ee026e350f52bd0a9b041ceee65240631fad023ca1c45528a936d54422bbe381",
+      "compressedBytes": 98650,
+      "bounds": [
+        -123.17382500036122,
+        37.6398299998241,
+        -122.3279169996242,
+        37.863203000270104
+      ],
+      "warnings": [
+        "This is the incoming board for January 8, 2027; obtain agency approval before public launch and before presenting it as the current board.",
+        "Confirm the new District 8 and 10 office email addresses and January board leadership with the Clerk.",
+        "Obtain the direct certified election record or Clerk confirmation; current election evidence is corroborated reporting of certified results because official downloads were blocked.",
+        "Confirm agency-approved portraits for Gary McCoy and Theo Ellington; interim campaign/professional portraits are included for review.",
+        "Full District 4 includes the Farallon Islands. The agency’s Planning GIS layer omits that offshore portion; the full DataSF geography is preserved."
+      ],
+      "overlaps": [],
+      "parts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 1,
+        "6": 4,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1
       }
     }
   ]

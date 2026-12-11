@@ -842,5 +842,9 @@
   "los-angeles": {
     "ratio": 1,
     "imageCount": 13
+  },
+  "san-francisco": {
+    "ratio": 0.8,
+    "imageCount": 12
   }
 }

@@ -4782,5 +4782,28 @@
     "previewDirectory": "/design-previews/los-angeles",
     "districtCount": 15,
     "officialCount": 15
+  },
+  {
+    "id": "san-francisco",
+    "name": "City and County of San Francisco",
+    "shortName": "San Francisco",
+    "kind": "county",
+    "districtLabel": "District",
+    "bodyName": "Board of Supervisors",
+    "memberName": "supervisor",
+    "seedDirectory": "agencies/san-francisco",
+    "bounds": [
+      -123.18382500036122,
+      37.6298299998241,
+      -122.31791699962419,
+      37.8732030002701
+    ],
+    "logo": "/branding/agencies/san-francisco.svg",
+    "addressMode": "local",
+    "sampleAddress": "1 25Th Ave North",
+    "addressNote": "Search addresses within San Francisco boundaries.",
+    "previewDirectory": "/design-previews/san-francisco",
+    "districtCount": 11,
+    "officialCount": 12
   }
 ]
