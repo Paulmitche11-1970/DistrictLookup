@@ -8,6 +8,7 @@ import {
   LayoutGrid,
   Layers,
   ImagePlus,
+  Mail,
   Search,
   ShieldCheck,
 } from 'lucide-react';
@@ -72,7 +73,10 @@ export default function AgencyAdministration({
               <ImagePlus size={24} />
               <div>
                 <h2>Official photos</h2>
-                <p>Fill missing portraits. Upload a photo or paste an image URL and adjust its crop.</p>
+                <p>
+                  Fill missing portraits. Upload a photo or paste an image URL
+                  and adjust its crop.
+                </p>
               </div>
               <ArrowUpRight size={20} />
             </a>
@@ -93,6 +97,17 @@ export default function AgencyAdministration({
                 <h2>Boundary library</h2>
                 <p>
                   Review imported school, college, and special-district maps.
+                </p>
+              </div>
+              <ArrowUpRight size={20} />
+            </a>
+            <a href="/admin/outreach/drafts">
+              <Mail size={24} />
+              <div>
+                <h2>Review outreach emails</h2>
+                <p>
+                  Personalized drafts, recipients, preview links and passwords
+                  for the first outreach batch.
                 </p>
               </div>
               <ArrowUpRight size={20} />

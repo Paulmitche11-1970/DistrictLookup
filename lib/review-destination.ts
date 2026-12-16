@@ -4,7 +4,7 @@ export function reviewDestination(scope: ReviewScope, value?: string | null) {
   if (
     scope === 'rp' &&
     value &&
-    /^\/admin\/outreach(?:\/[a-f0-9-]{36})?$/.test(value)
+    /^\/admin\/outreach(?:\/drafts|\/[a-f0-9-]{36})?$/.test(value)
   )
     return value;
   if (

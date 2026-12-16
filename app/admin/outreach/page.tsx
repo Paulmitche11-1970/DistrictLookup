@@ -76,9 +76,14 @@ export default async function Page({
               to use the tool.
             </p>
           </div>
-          <a className="btn" href="/logs">
-            All activity logs
-          </a>
+          <div className="outreach-actions">
+            <a className="btn primary" href="/admin/outreach/drafts">
+              Review outreach emails
+            </a>
+            <a className="btn" href="/logs">
+              All activity logs
+            </a>
+          </div>
         </div>
         <form method="get" className="logs-filters">
           <label className="field">
