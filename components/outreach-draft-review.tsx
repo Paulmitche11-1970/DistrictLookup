@@ -14,6 +14,8 @@ import {
   REQUIRED_OUTREACH_CC,
   splitOutreachRecipients,
   parseOutreachRecipient,
+  promoteOutreachContact,
+  type OutreachContact,
   type OutreachDraft,
   type OutreachDraftSeed,
 } from '@/lib/outreach-draft-model';
@@ -59,6 +61,30 @@ export default function OutreachDraftReview() {
   const [loaded, setLoaded] = useState(false);
   const saved = drafts.find((d) => d.id === id);
   const seed = seeds.find((s) => s.id === id);
+  // Include both saved suggestions and contacts typed into this unsaved draft.
+  const contacts = new Map<string, OutreachContact>();
+  for (const c of seed ? [seed.contact, ...seed.ccCandidates] : [])
+    contacts.set(recipientKey(c.email), c);
+  for (const value of [form?.to || '', ...splitCc(cc)]) {
+    try {
+      const c = parseOutreachRecipient(value);
+      if (!contacts.has(c.email.toLowerCase()))
+        contacts.set(c.email.toLowerCase(), {
+          name: c.name || c.email,
+          email: c.email,
+          title: 'Added in this draft',
+          source: '',
+        });
+    } catch {
+      // Incomplete input remains editable; saving validates all recipients.
+    }
+  }
+  const primary = form ? contacts.get(recipientKey(form.to)) : undefined;
+  const candidates = [...contacts.values()].filter(
+    (c) =>
+      recipientKey(c.email) !== recipientKey(form?.to || '') &&
+      recipientKey(c.email) !== REQUIRED_OUTREACH_CC,
+  );
   const dirty =
     !!form &&
     !!saved &&
@@ -134,6 +160,24 @@ export default function OutreachDraftReview() {
     const list = filtered.some((s) => s.id === id) ? filtered : seeds;
     const next = list[list.findIndex((s) => s.id === id) + step];
     if (next) select(next.id);
+  }
+  function makePrimary(contact: OutreachContact) {
+    if (!form || busy) return;
+    try {
+      const next = promoteOutreachContact(
+        { ...form, cc: [REQUIRED_OUTREACH_CC, ...splitCc(cc)] },
+        contact.email,
+        drafts,
+      );
+      setForm(next);
+      setCc(extraCc(next));
+      setError('');
+      setNotice(
+        `${contact.name} is now in To. The previous primary contact is in CC. Review the greeting, then save your changes.`,
+      );
+    } catch (e) {
+      setError((e as Error).message);
+    }
   }
   async function persist(
     status: 'draft' | 'ready',
@@ -386,7 +430,8 @@ export default function OutreachDraftReview() {
                   </p>
                   <h2>{seed.agency}</h2>
                   <p>
-                    {seed.contact.name} · {seed.contact.title}
+                    {primary?.name || form.to} ·{' '}
+                    {primary?.title || 'Primary contact'}
                   </p>
                 </div>
                 {!seed.holdReason && (
@@ -423,7 +468,7 @@ export default function OutreachDraftReview() {
               )}
               <fieldset disabled={busy} className={styles.fields}>
                 <label>
-                  To
+                  To · Primary contact
                   <input
                     type="email"
                     value={form.to}
@@ -449,52 +494,67 @@ export default function OutreachDraftReview() {
                     adds new recipients to this agency’s contact suggestions.
                   </small>
                 </label>
-                {!!seed.ccCandidates.length && (
+                {!!candidates.length && (
                   <details className={styles.ccOptions}>
                     <summary>Staff contacts for this agency</summary>
-                    {seed.ccCandidates.map((c) => {
+                    <p>
+                      Choose CC recipients, or make someone the primary contact.
+                      The current primary will move to CC.
+                    </p>
+                    {candidates.map((c) => {
                       const inOther = drafts.find(
                         (d) =>
                           d.id !== id &&
                           [d.to, ...d.cc].some(
-                            (e) => e.toLowerCase() === c.email.toLowerCase(),
+                            (e) => recipientKey(e) === recipientKey(c.email),
                           ),
                       );
                       const checked = splitCc(cc).some(
                         (e) => recipientKey(e) === c.email.toLowerCase(),
                       );
                       return (
-                        <label key={c.email}>
-                          <input
-                            type="checkbox"
-                            checked={checked}
+                        <div key={c.email} className={styles.contactRow}>
+                          <label>
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              disabled={!!inOther}
+                              onChange={(e) =>
+                                setCc(
+                                  e.target.checked
+                                    ? [...splitCc(cc), c.email].join(', ')
+                                    : splitCc(cc)
+                                        .filter(
+                                          (v) =>
+                                            recipientKey(v) !==
+                                            c.email.toLowerCase(),
+                                        )
+                                        .join(', '),
+                                )
+                              }
+                            />
+                            <span>
+                              <strong>{c.name}</strong> · {c.title}
+                              <small>
+                                {c.email}
+                                {inOther
+                                  ? ' · Already selected for ' +
+                                    seeds.find((s) => s.id === inOther.id)
+                                      ?.agency
+                                  : ''}
+                                {c.note ? ' · ' + c.note : ''}
+                              </small>
+                            </span>
+                          </label>
+                          <button
+                            type="button"
                             disabled={!!inOther}
-                            onChange={(e) =>
-                              setCc(
-                                e.target.checked
-                                  ? [...splitCc(cc), c.email].join(', ')
-                                  : splitCc(cc)
-                                      .filter(
-                                        (v) =>
-                                          recipientKey(v) !==
-                                          c.email.toLowerCase(),
-                                      )
-                                      .join(', '),
-                              )
-                            }
-                          />
-                          <span>
-                            <strong>{c.name}</strong> · {c.title}
-                            <small>
-                              {c.email}
-                              {inOther
-                                ? ' · Already selected for ' +
-                                  seeds.find((s) => s.id === inOther.id)?.agency
-                                : ''}
-                              {c.note ? ' · ' + c.note : ''}
-                            </small>
-                          </span>
-                        </label>
+                            aria-label={`Make ${c.name} primary contact`}
+                            onClick={() => makePrimary(c)}
+                          >
+                            Make primary contact
+                          </button>
+                        </div>
                       );
                     })}
                   </details>

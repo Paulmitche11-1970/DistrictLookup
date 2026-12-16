@@ -76,6 +76,41 @@ export function splitOutreachRecipients(value: string) {
   parts.push(value.slice(start).trim());
   return parts.filter(Boolean);
 }
+/** Move a contact to To, retaining the former primary and other CCs. */
+export function promoteOutreachContact(
+  draft: OutreachDraft,
+  recipient: string,
+  others: OutreachDraft[],
+): OutreachDraft {
+  const selected = parseOutreachRecipient(recipient);
+  const key = selected.email.toLowerCase();
+  if (key === REQUIRED_OUTREACH_CC)
+    throw new Error(
+      'Keep the RP info address in CC. Choose an agency contact.',
+    );
+  if (
+    others.some(
+      (d) =>
+        d.id !== draft.id &&
+        [d.to, ...d.cc].some(
+          (value) => parseOutreachRecipient(value).email.toLowerCase() === key,
+        ),
+    )
+  )
+    throw new Error('This contact is already selected for another agency.');
+  const cc = new Map<string, string>();
+  for (const value of [REQUIRED_OUTREACH_CC, ...draft.cc, draft.to]) {
+    if (!value.trim()) continue;
+    const email = parseOutreachRecipient(value).email.toLowerCase();
+    if (email !== key && !cc.has(email)) cc.set(email, value);
+  }
+  return {
+    ...draft,
+    to: selected.email,
+    cc: [...cc.values()],
+    status: 'draft',
+  };
+}
 const recipientEmail = z
   .string()
   .max(600)

@@ -10,6 +10,7 @@ import {
   outreachEml,
   outreachSeedInput,
   splitOutreachRecipients,
+  promoteOutreachContact,
   REQUIRED_OUTREACH_CC,
   type OutreachDraftSeed,
 } from '../lib/outreach-draft-model';
@@ -37,6 +38,73 @@ function seed(id = 'sample'): OutreachDraftSeed {
     body: `Hello,\nPlease review https://wheresmydistrict.com/preview/${id}\nPassword: ${id}Preview\nThank you,\nPaul`,
   };
 }
+void test('Promoting a CC preserves the edited message, swaps recipients, and persists the selected contact', () => {
+  const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
+  let store = createOutreachDraftStore(dir, [seed()]);
+  store.addContacts('sample', [
+    {
+      name: 'Prior Contact',
+      title: 'Coordinator',
+      email: 'prior@city.example',
+      source: '',
+    },
+  ]);
+  let d = store.get('sample');
+  const body = d.body + '\nA personal note Paul wrote.';
+  const next = promoteOutreachContact(
+    {
+      ...d,
+      body,
+      subject: 'Paul’s edited subject',
+      status: 'ready',
+      cc: [
+        REQUIRED_OUTREACH_CC,
+        'Prior Contact <PRIOR@city.example>',
+        'other@city.example',
+        d.to.toUpperCase(),
+      ],
+    },
+    'prior@city.example',
+    store.list(),
+  );
+  assert.equal(next.to, 'prior@city.example');
+  assert.deepEqual(next.cc, [
+    REQUIRED_OUTREACH_CC,
+    'other@city.example',
+    d.to.toUpperCase(),
+  ]);
+  assert.equal(next.body, body);
+  assert.equal(next.subject, 'Paul’s edited subject');
+  assert.equal(next.status, 'draft');
+  d = store.save(d.id, d.version, next);
+  assert.equal(store.viewSeeds()[0].contact.name, 'Prior Contact');
+  assert.ok(
+    store.viewSeeds()[0].ccCandidates.some((c) => c.email === seed().to),
+  );
+  store.close();
+  store = createOutreachDraftStore(dir);
+  assert.deepEqual(store.get('sample'), d);
+  assert.equal(store.seeds()[0].to, seed().to, 'Restore original stays intact');
+  assert.throws(() => store.save(d.id, 1, next), /another window/);
+  store.close();
+});
+void test('Primary promotion supports suggestions, blocks cross-agency duplicates and never promotes the RP CC', () => {
+  const d = defaultOutreachDraft(seed());
+  const other = defaultOutreachDraft(seed('second'));
+  assert.throws(
+    () => promoteOutreachContact(d, other.to.toUpperCase(), [d, other]),
+    /another agency/,
+  );
+  assert.throws(
+    () => promoteOutreachContact(d, REQUIRED_OUTREACH_CC, []),
+    /RP info/,
+  );
+  assert.throws(() => promoteOutreachContact(d, 'not an email', []));
+  assert.deepEqual(promoteOutreachContact(d, d.to, []).cc, d.cc);
+  const next = promoteOutreachContact(d, 'suggestion@city.example', []);
+  assert.deepEqual(next.cc, [REQUIRED_OUTREACH_CC, d.to]);
+  assert.equal(next.to, 'suggestion@city.example');
+});
 void test('Draft exports always include RP info CC and reject mail header injection', () => {
   const d = defaultOutreachDraft(seed());
   assert.deepEqual(d.cc, [REQUIRED_OUTREACH_CC]);

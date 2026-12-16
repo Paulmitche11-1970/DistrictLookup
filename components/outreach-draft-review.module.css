@@ -322,6 +322,23 @@
   margin: 12px 0;
   line-height: 1.5;
 }
+.contactRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border-bottom: 1px solid #e8eff1;
+  padding: 10px 0;
+}
+.contactRow label {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+.contactRow button {
+  flex-shrink: 0;
+  font-size: 12px;
+  padding: 7px 10px;
+}
 .ccOptions small {
   display: block;
   color: #68818b;
@@ -475,6 +492,13 @@
   }
 }
 @media (max-width: 720px) {
+  .contactRow {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .contactRow button {
+    margin-left: 22px;
+  }
   .header {
     padding: 18px 16px;
   }
