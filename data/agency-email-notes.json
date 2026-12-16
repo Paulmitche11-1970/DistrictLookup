@@ -1,0 +1,12 @@
+{
+  "azusa-unified-school-district": {
+    "agency": "Azusa Unified School District",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.azusa.org/board-of-education/by-trustee-election-ca-voting-rights-act",
+    "reportedBy": "Paul Mitchell",
+    "observation": "Paul reports that the current trustee-area map still includes prior board members. Mention this specifically in Azusa's outreach email.",
+    "emailParagraph": "We noticed that the trustee-area map on Azusa Unified’s website still includes former board members. That’s one of the things this tool is designed to make easier: your staff can update names, photos and contact information as the board changes, so residents can see who represents them now.",
+    "verificationStatus": "User-reported; independently recheck the embedded map's member names before sending.",
+    "reviewNote": "Paul requested the former-board-member map reference on December 16, 2026. The trustee page's text was accessible through web search, but direct and browser requests received a site challenge, so the names inside the map were not independently verified. Recheck the displayed map before sending; keep the tone helpful."
+  }
+}
