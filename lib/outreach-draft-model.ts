@@ -44,13 +44,59 @@ function safeHeader(value: string) {
   return true;
 }
 const email = z.string().trim().max(254).pipe(z.email()).refine(safeHeader);
+export function parseOutreachRecipient(value: string) {
+  const text = value.trim();
+  if (!safeHeader(text))
+    throw new Error('Enter a valid name and email address.');
+  const match = text.match(/^(.+?)\s*<([^<>]+)>$/);
+  return {
+    email: email.parse(match ? match[2] : text),
+    name: match
+      ? match[1]
+          .trim()
+          .replace(/^"(.*)"$/, '$1')
+          .slice(0, 200)
+      : '',
+  };
+}
+export function splitOutreachRecipients(value: string) {
+  const parts: string[] = [];
+  let start = 0,
+    quoted = false,
+    angle = false;
+  for (let i = 0; i < value.length; i++) {
+    if (value[i] === '"') quoted = !quoted;
+    if (!quoted && value[i] === '<') angle = true;
+    if (!quoted && value[i] === '>') angle = false;
+    if (!quoted && !angle && (value[i] === ',' || value[i] === ';')) {
+      parts.push(value.slice(start, i).trim());
+      start = i + 1;
+    }
+  }
+  parts.push(value.slice(start).trim());
+  return parts.filter(Boolean);
+}
+const recipientEmail = z
+  .string()
+  .max(600)
+  .transform((v, ctx) => {
+    try {
+      return parseOutreachRecipient(v).email;
+    } catch {
+      ctx.addIssue({
+        code: 'custom',
+        message: 'Use an email address or Name <email@example.org>.',
+      });
+      return z.NEVER;
+    }
+  });
 export const outreachDraftInput = z
   .object({
-    to: email.refine(
+    to: recipientEmail.refine(
       (v) => v.toLowerCase() !== REQUIRED_OUTREACH_CC,
       'Use an agency recipient in To.',
     ),
-    cc: z.array(email).max(25),
+    cc: z.array(recipientEmail).max(25),
     subject: z.string().trim().min(1).max(180).refine(safeHeader),
     body: z.string().trim().min(40).max(30000),
     status: z.enum(['draft', 'ready']),
@@ -77,6 +123,9 @@ const contactSchema = z.object({
   emailSource: httpsUrl.optional(),
   checked: z.string().max(40).optional(),
   note: z.string().max(3000).optional(),
+});
+export const outreachContactInput = contactSchema.extend({
+  source: z.union([httpsUrl, z.literal('')]),
 });
 export const outreachSeedInput = z
   .object({

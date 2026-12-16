@@ -19,6 +19,7 @@ import {
   outreachEml,
   outreachDraftIssues,
   outreachSeedInput,
+  outreachContactInput,
 } from '@/lib/outreach-draft-model';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -111,7 +112,10 @@ export async function GET(request: Request) {
         },
       );
     }
-    return Response.json({ seeds, drafts: all }, { headers });
+    return Response.json(
+      { seeds: drafts().viewSeeds(), drafts: all },
+      { headers },
+    );
   } catch (error) {
     return failure(error);
   }
@@ -129,8 +133,19 @@ export async function POST(request: Request) {
     rateLimit('rp-outreach-drafts', 400, 3600);
     const raw = await jsonBody(request, 2_000_000);
     const action = z
-      .object({ action: z.enum(['save', 'reset', 'import']) })
+      .object({ action: z.enum(['save', 'reset', 'import', 'contacts']) })
       .parse(raw).action;
+    if (action === 'contacts') {
+      const input = z
+        .object({
+          action: z.literal('contacts'),
+          id: z.string().max(100),
+          contacts: z.array(outreachContactInput).max(100),
+        })
+        .parse(raw);
+      drafts().addContacts(input.id, input.contacts);
+      return Response.json({ seeds: drafts().viewSeeds() }, { headers });
+    }
     if (action === 'import') {
       const input = z
         .object({
@@ -182,7 +197,7 @@ export async function POST(request: Request) {
       data.draft,
       data.action === 'reset',
     );
-    return Response.json({ draft }, { headers });
+    return Response.json({ draft, seeds: drafts().viewSeeds() }, { headers });
   } catch (error) {
     return failure(error);
   }

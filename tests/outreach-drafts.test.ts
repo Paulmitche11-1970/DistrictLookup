@@ -9,6 +9,7 @@ import {
   outreachDraftIssues,
   outreachEml,
   outreachSeedInput,
+  splitOutreachRecipients,
   REQUIRED_OUTREACH_CC,
   type OutreachDraftSeed,
 } from '../lib/outreach-draft-model';
@@ -175,5 +176,56 @@ void test('Incomplete previews can be kept privately but never marked ready', ()
     /Preview not ready/,
   );
   assert.equal(store.get('held').status, 'draft');
+  store.close();
+});
+void test('Named recipients persist as agency contacts without changing other drafts or preselecting imports', () => {
+  const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
+  let store = createOutreachDraftStore(dir, [seed(), seed('second')]);
+  const before = store.get('sample');
+  store.addContacts('sample', [
+    {
+      name: 'Historical Staff',
+      email: 'history@city.example',
+      title: 'Historical contact',
+      source: '',
+      note: 'Past correspondence',
+    },
+  ]);
+  assert.deepEqual(store.get('sample'), before);
+  const cc = splitOutreachRecipients(
+    '"Assistant, Jane" <jane@city.example>; Sam Smith <sam@city.example>',
+  );
+  assert.equal(cc.length, 2);
+  let d = store.save(before.id, before.version, {
+    ...before,
+    to: 'Pat Primary <pat@city.example>',
+    cc,
+  });
+  assert.deepEqual(d.cc, [
+    REQUIRED_OUTREACH_CC,
+    'jane@city.example',
+    'sam@city.example',
+  ]);
+  assert.equal(store.viewSeeds()[0].contact.name, 'Pat Primary');
+  assert.equal(
+    store.contacts('sample').find((c) => c.email === 'jane@city.example')?.name,
+    'Assistant, Jane',
+  );
+  assert.ok(
+    !store.contacts('second').some((c) => c.email === 'jane@city.example'),
+  );
+  const names = store.contacts('sample');
+  assert.throws(
+    () => store.save(d.id, 1, { ...d, cc: ['Wrong <wrong@city.example>'] }),
+    /another window/,
+  );
+  assert.deepEqual(store.contacts('sample'), names);
+  d = store.save(d.id, d.version, { ...d, cc: [] });
+  store.close();
+  store = createOutreachDraftStore(dir);
+  assert.ok(
+    store.contacts('sample').some((c) => c.email === 'sam@city.example'),
+  );
+  assert.ok(!store.get('sample').cc.includes('sam@city.example'));
   store.close();
 });

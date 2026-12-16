@@ -44,3 +44,10 @@ the sending mailbox for bounces/replies, subject to Paul's instructions in Dot.
 This interface does not send email, connect a mailbox, schedule follow-ups,
 claim delivery, or mark exports as sent. No email-sending credentials are used.
 There are no public endpoints exposing these drafts or passwords.
+
+Historical agency contacts are imported separately into the private
+`agency_contacts` table via the staff-only `contacts` action. They appear as
+unchecked suggestions and never replace current To/CC selections or message
+text. Saving accepts comma/semicolon-separated `Name <email>` entries and
+remembers newly added recipients for that agency, even after they are removed
+from a particular draft. The heading follows the selected primary recipient.

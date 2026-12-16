@@ -5,6 +5,8 @@ import {
   defaultOutreachDraft,
   outreachDraftInput,
   outreachDraftIssues,
+  parseOutreachRecipient,
+  type OutreachContact,
   type OutreachDraft,
   type OutreachDraftSeed,
 } from './outreach-draft-model';
@@ -26,6 +28,7 @@ export function createOutreachDraftStore(
     CREATE TABLE IF NOT EXISTS email_drafts (id TEXT PRIMARY KEY, version INTEGER NOT NULL, payload TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS email_draft_history (id INTEGER PRIMARY KEY, agency TEXT NOT NULL, action TEXT NOT NULL, changedAt TEXT NOT NULL, previousPayload TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS email_draft_seeds (id TEXT PRIMARY KEY, position INTEGER NOT NULL, payload TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS agency_contacts (agency TEXT NOT NULL, email TEXT NOT NULL, payload TEXT NOT NULL, PRIMARY KEY(agency,email));
   `);
   function seeds() {
     return (
@@ -89,6 +92,58 @@ export function createOutreachDraftStore(
   function list() {
     return seeds().map((s) => get(s.id));
   }
+  function contacts(id: string) {
+    const seed = seeds().find((s) => s.id === id);
+    if (!seed) throw new OutreachDraftError(404, 'Agency not found.');
+    const found = new Map(
+      [seed.contact, ...seed.ccCandidates].map((c) => [
+        c.email.toLowerCase(),
+        c,
+      ]),
+    );
+    const rows = db
+      .prepare(
+        'SELECT payload FROM agency_contacts WHERE agency=? ORDER BY email',
+      )
+      .all(id) as { payload: string }[];
+    for (const row of rows) {
+      const c = JSON.parse(row.payload) as OutreachContact;
+      found.set(c.email.toLowerCase(), c);
+    }
+    return [...found.values()].filter(
+      (c) => c.email.toLowerCase() !== 'info@redistrictingpartners.com',
+    );
+  }
+  function addContacts(id: string, entries: OutreachContact[]) {
+    get(id);
+    const insert = db.prepare(
+      'INSERT INTO agency_contacts(agency,email,payload) VALUES(?,?,?) ON CONFLICT(agency,email) DO UPDATE SET payload=excluded.payload',
+    );
+    for (const c of entries)
+      insert.run(id, c.email.toLowerCase(), JSON.stringify(c));
+  }
+  function viewSeeds() {
+    return seeds().map((seed) => {
+      const current = get(seed.id),
+        all = contacts(seed.id),
+        primary = all.find(
+          (c) => c.email.toLowerCase() === current.to.toLowerCase(),
+        );
+      return {
+        ...seed,
+        contact: primary || {
+          ...seed.contact,
+          name: current.to,
+          title: 'Selected recipient',
+          email: current.to,
+          source: '',
+        },
+        ccCandidates: all.filter(
+          (c) => c.email.toLowerCase() !== current.to.toLowerCase(),
+        ),
+      };
+    });
+  }
   function save(id: string, version: number, input: unknown, reset = false) {
     db.exec('BEGIN IMMEDIATE');
     try {
@@ -136,6 +191,30 @@ export function createOutreachDraftStore(
           'This recipient is already in another ready email. Remove the duplicate recipient or return that email to draft first.',
         );
       const now = new Date().toISOString();
+      // Keep manually added recipients as reusable, private agency contacts.
+      if (!reset) {
+        const raw = input as { to: string; cc: string[] };
+        for (const value of [raw.to, ...raw.cc]) {
+          const parsed = parseOutreachRecipient(value);
+          if (parsed.email.toLowerCase() === 'info@redistrictingpartners.com')
+            continue;
+          const known = contacts(id).find(
+            (c) => c.email.toLowerCase() === parsed.email.toLowerCase(),
+          );
+          if (!known || (parsed.name && parsed.name !== known.name))
+            addContacts(id, [
+              {
+                name: parsed.name || known?.name || parsed.email,
+                title: known?.title || 'Added by staff',
+                email: parsed.email,
+                source: known?.source || '',
+                note: known?.note || 'Added in the email editor.',
+                ...known,
+                ...(parsed.name ? { name: parsed.name } : {}),
+              },
+            ]);
+        }
+      }
       const result: OutreachDraft = {
         id,
         ...next,
@@ -163,5 +242,15 @@ export function createOutreachDraftStore(
       throw error;
     }
   }
-  return { get, list, save, seeds, importSeeds, close: () => db.close() };
+  return {
+    get,
+    list,
+    save,
+    seeds,
+    viewSeeds,
+    contacts,
+    addContacts,
+    importSeeds,
+    close: () => db.close(),
+  };
 }

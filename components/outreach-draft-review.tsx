@@ -12,6 +12,8 @@ import {
 } from 'lucide-react';
 import {
   REQUIRED_OUTREACH_CC,
+  splitOutreachRecipients,
+  parseOutreachRecipient,
   type OutreachDraft,
   type OutreachDraftSeed,
 } from '@/lib/outreach-draft-model';
@@ -19,11 +21,14 @@ import styles from './outreach-draft-review.module.css';
 const api = '/api/admin/outreach/drafts';
 const extraCc = (d: OutreachDraft) =>
   d.cc.filter((e) => e.toLowerCase() !== REQUIRED_OUTREACH_CC).join(', ');
-const splitCc = (s: string) =>
-  s
-    .split(/[,;]+/)
-    .map((e) => e.trim())
-    .filter(Boolean);
+const splitCc = splitOutreachRecipients;
+const recipientKey = (s: string) => {
+  try {
+    return parseOutreachRecipient(s).email.toLowerCase();
+  } catch {
+    return s.toLowerCase();
+  }
+};
 function EmailBody({ text }: { text: string }) {
   return (
     <div className={styles.emailBody}>
@@ -165,6 +170,7 @@ export default function OutreachDraftReview() {
       if (!r.ok) throw Error(data.error);
       const updated = drafts.map((d) => (d.id === id ? data.draft : d));
       setDrafts(updated);
+      if (data.seeds) setSeeds(data.seeds);
       choose(data.draft);
       setNotice(
         reset
@@ -435,9 +441,13 @@ export default function OutreachDraftReview() {
                   <input
                     value={cc}
                     onChange={(e) => setCc(e.target.value)}
-                    placeholder="Separate email addresses with commas"
+                    placeholder="Name <email@example.org>; another@example.org"
                     autoComplete="off"
                   />
+                  <small>
+                    Separate contacts with commas or semicolons. Saving also
+                    adds new recipients to this agency’s contact suggestions.
+                  </small>
                 </label>
                 {!!seed.ccCandidates.length && (
                   <details className={styles.ccOptions}>
@@ -451,7 +461,7 @@ export default function OutreachDraftReview() {
                           ),
                       );
                       const checked = splitCc(cc).some(
-                        (e) => e.toLowerCase() === c.email.toLowerCase(),
+                        (e) => recipientKey(e) === c.email.toLowerCase(),
                       );
                       return (
                         <label key={c.email}>
@@ -466,7 +476,7 @@ export default function OutreachDraftReview() {
                                   : splitCc(cc)
                                       .filter(
                                         (v) =>
-                                          v.toLowerCase() !==
+                                          recipientKey(v) !==
                                           c.email.toLowerCase(),
                                       )
                                       .join(', '),
@@ -601,13 +611,15 @@ export default function OutreachDraftReview() {
               <details className={styles.notes}>
                 <summary>Contact sources & agency review notes</summary>
                 <p>{seed.contactRecheckNote}</p>
-                <a
-                  href={seed.contact.source}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Official contact source ↗
-                </a>
+                {seed.contact.source && (
+                  <a
+                    href={seed.contact.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Official contact source ↗
+                  </a>
+                )}
                 {seed.contact.emailSource &&
                   seed.contact.emailSource !== seed.contact.source && (
                     <>
