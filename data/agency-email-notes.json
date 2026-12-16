@@ -8,5 +8,144 @@
     "emailParagraph": "We noticed that the trustee-area map on Azusa Unified’s website still includes former board members. That’s one of the things this tool is designed to make easier: your staff can update names, photos and contact information as the board changes, so residents can see who represents them now.",
     "verificationStatus": "User-reported; independently recheck the embedded map's member names before sending.",
     "reviewNote": "Paul requested the former-board-member map reference on December 16, 2026. The trustee page's text was accessible through web search, but direct and browser requests received a site challenge, so the names inside the map were not independently verified. Recheck the displayed map before sending; keep the tone helpful."
+  },
+  "california-city": {
+    "agency": "City of California City",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.californiacity-ca.gov/CC/images/Districting2/10292025/Final_Report_City_of_California_City-DISTRICT_VOTING.pdf",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that California City has held its first council elections under the new district lines. I hope the changeover has gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The California City preview shows the councilmembers for Districts 1 and 3, the two continuing at-large councilmembers and the at-large mayor. Residents in Districts 2 and 4 can see who still represents them before those districts first elect their own councilmembers in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": true
+  },
+  "clovis": {
+    "agency": "City of Clovis",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.clovisca.gov/news_detail_T5_R339.php",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I’m Paul Mitchell with Redistricting Partners and RP Data. I saw that Clovis has just held its first district elections, with three district seats and two councilmembers continuing at large. I hope the changeover has gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Clovis preview shows the councilmembers for Districts 1, 4 and 5 alongside the two continuing at-large councilmembers. Residents in Districts 2 and 3 can see who represents them now, before those districts first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": false
+  },
+  "el-cerrito": {
+    "agency": "City of El Cerrito",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.elcerrito.gov/m/faq?cat=0",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in following our work on El Cerrito’s new council districts. With the first district elections coming in 2028, I thought this would be a useful time to share a tool that can help residents understand the change.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The El Cerrito preview lets residents find their future district while showing that all five current councilmembers still represent the city at large. Districts 1, 3 and 5 first vote in 2028, followed by Districts 2 and 4 in 2030. Your staff can update the representation as each phase takes effect.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending. District elections have not started; 2026 was still at large.",
+    "priorClientConfirmed": true
+  },
+  "galt": {
+    "agency": "City of Galt",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.cityofgalt.org/government/clerk-administrator-and-elected-city-clerk/district-elections/resources",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that Galt has held its first district elections. I hope everything went smoothly with the new seats.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Galt preview shows the councilmembers for Districts 1, 3 and 5 along with the two continuing at-large councilmembers who still represent everyone. Residents in Districts 2 and 4 can see those at-large representatives now, before their own districts first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": true
+  },
+  "gilroy": {
+    "agency": "City of Gilroy",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.cityofgilroy.org/1147/City-Council-Districts",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that Gilroy has held its first elections under the new district lines. I hope the move to the first three district seats has gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Gilroy preview shows the councilmembers for Districts 4, 5 and 6, the three continuing at-large councilmembers and the at-large mayor. Residents in Districts 1, 2 and 3 can see who still represents them before those seats first vote by district in 2028. The mayor continues to represent the whole city.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": true
+  },
+  "hayward-area-recreation-and-park-district": {
+    "agency": "Hayward Area Recreation and Park District",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://haywardrec.org/2059/District-Election",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that H.A.R.D. has held its first elections by area. I hope the changeover has gone smoothly for your team.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The H.A.R.D. preview shows the directors for Areas 2 and 4 alongside the three continuing at-large directors. Residents in Areas 1, 3 and 5 can see who represents them now, before those areas first elect their own directors in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": true
+  },
+  "healdsburg": {
+    "agency": "City of Healdsburg",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.healdsburg.gov/399/Election-Information",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that Healdsburg has held its first district elections. I hope everything went smoothly with the first two district seats.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Healdsburg preview shows the councilmembers for Districts 2 and 4 along with the three continuing at-large councilmembers who still represent everyone. Residents in Districts 1, 3 and 5 can see who represents them now, before those districts first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": true
+  },
+  "la-habra-city-school-district": {
+    "agency": "La Habra City School District",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.lahabraschools.org/boe/trustee-area-districting",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I’m Paul Mitchell with Redistricting Partners and RP Data. I saw that La Habra City School District has just begun electing its board by trustee area. I hope the first election and the changeover have gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The La Habra City School District preview shows the board members for Trustee Areas 2, 3 and 4 alongside the two continuing at-large board members. Families in Areas 1 and 5 can see who represents them now, before those areas first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": false
+  },
+  "laguna-hills": {
+    "agency": "City of Laguna Hills",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://lagunahillsca.gov/431/Elections",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I’m Paul Mitchell with Redistricting Partners and RP Data. I saw that Laguna Hills is beginning its first council terms under the new district system. I hope the changeover has gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Laguna Hills preview shows the councilmembers for Districts 1, 2 and 4 along with the two continuing at-large councilmembers. Residents in Districts 3 and 5 can see who represents them now, before those districts first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending. District 2 was filled by appointment; do not describe all three seats as contested election wins.",
+    "priorClientConfirmed": false
+  },
+  "los-altos": {
+    "agency": "City of Los Altos",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.losaltosca.gov/289/City-Council",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that Los Altos has held its first district elections. I hope the move to the first two district seats has gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Los Altos preview shows the councilmembers for Districts 2 and 4 together with the continuing at-large councilmembers. Residents in Districts 1, 3 and 5 can see who represents them now, before those districts first vote in 2028. Your staff can keep the page current as the remaining at-large seat is filled.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending. Prepared roster has two continuing at-large members and one vacant at-large seat. Do not count the vacancy as a third person.",
+    "priorClientConfirmed": true
+  },
+  "ocean-view-school-district": {
+    "agency": "Ocean View School District",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.ovsd.org/boardoftrustees/board-member-election",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I’m Paul Mitchell with Redistricting Partners and RP Data. I saw that Ocean View has just held its first trustee-area elections. I hope the changeover has gone smoothly for your team.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Ocean View preview shows the board members for Trustee Areas 2, 4 and 5 alongside the two continuing at-large board members. Families in Areas 1 and 3 can see who represents them now, before those areas first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending.",
+    "priorClientConfirmed": false
+  },
+  "sonoma": {
+    "agency": "City of Sonoma",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://sonomacity.civicweb.net/document/305952/",
+    "verificationStatus": "Election phase checked against official sources and the prepared December 2026 roster.",
+    "openingParagraph": "I wanted to check in now that Sonoma’s first council terms under the new district lines are underway. I hope the changeover has gone smoothly.",
+    "emailParagraph": "Through RP Data, we’ve put together a lookup tool that can help residents understand who represents them during this transition. They can enter an address and see their district, their representatives and how to get in touch.",
+    "specificParagraph": "The Sonoma preview shows the councilmembers for Districts 1, 3 and 5 along with the two continuing at-large councilmembers who still represent everyone. Residents in Districts 2 and 4 can see who represents them now, before those districts first vote in 2028.",
+    "reviewNote": "December 16 transition review: checked election sequence and continuing at-large representation against the prepared incoming roster and official agency records. Reconfirm any later appointment before sending. Districts 3 and 5 were filled by appointment; do not describe all three seats as contested election wins.",
+    "priorClientConfirmed": true
+  },
+  "foster-city": {
+    "agency": "City of Foster City",
+    "addedAt": "2026-12-16",
+    "sourceUrl": "https://www.fostercity.org/195/District-Elections",
+    "verificationStatus": "Paul reviewed and marked Ready.",
+    "reviewNote": "Preserve Paul’s saved email verbatim. Two district councilmembers and three continuing at-large members; remaining districts first vote in 2028. Use its tone as a model, not as permission to overwrite it."
   }
 }

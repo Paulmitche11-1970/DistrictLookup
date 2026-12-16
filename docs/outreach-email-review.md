@@ -18,6 +18,32 @@ specific issue raised by the client can be acknowledged in a follow-up; technica
 detail is included only when it helps the agency make a meaningful decision.
 Use the outreach voice rules in `AGENTS.md` for every future batch.
 
+Prior-client wording requires a recorded source establishing RP's work for that
+agency. Do not infer a personal relationship with today's recipient from an old
+agency engagement. For a community college with no confirmed prior engagement,
+use this introduction before its agency-specific preview description:
+
+> Over the past two redistricting cycles, Redistricting Partners has worked with
+> the Community College League and the Foundation for California Community
+> Colleges to help community college districts with redistricting.
+>
+> Through RP Data, we're building a district lookup tool to help residents see
+> which district they live in, who represents them and how to get in touch.
+> I wanted to share what we've put together for your district.
+
+This replaces the prior-work opening and the paragraph about webmaps RP created.
+It does not change the recipient's customized preview details, pricing, or edits.
+Unknown relationships remain unconfirmed; they are not evidence of nonclient
+status. Keep the research and source links in private review notes.
+
+Recent districting clients receive an opening acknowledging their first district
+election and asking how the changeover went. The preview description explains
+the actual mix of district and continuing at-large representation, including
+when remaining districts first vote. The shared agency email notes distinguish
+current transitions from future first elections, appointments, vacancies, and
+permanent at-large mayors. Importing new transition drafts leaves them in Needs
+review; it does not change existing edited, Ready, or Sent emails.
+
 The initial batch contains 25 completed-preview drafts plus a held priority
 follow-up for Kern CCD. Held drafts show their outstanding work, have no
 unverified sending link/password, and cannot be marked ready or exported.

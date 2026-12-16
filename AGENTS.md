@@ -37,3 +37,25 @@ Retain useful resident-facing distinctions such as district and at-large
 representation. Preserve Paul's edited greetings, recipients, terms, and other
 copy when applying a specific correction; never regenerate or resend an edited
 message as part of a template update.
+
+Use prior-client follow-up language only with recorded evidence: Paul's confirmed
+client list, completed RP project deliverables, a contract, working correspondence,
+or an agency source naming RP. A folder name or Foundation contact alone does not
+establish a client relationship. A former agency client also does not establish
+that Paul personally knows the current recipient. When the relationship is
+unconfirmed, use an introduction and do not imply RP created that agency's maps.
+For community colleges being introduced to RP, explain Paul's stated experience
+working with the Community College League and the Foundation for California
+Community Colleges over the past two redistricting cycles, then explain the
+resident benefit: finding their district, their representative, and contact
+information. Apply this to new/unreviewed copy; preserve Paul's edited drafts.
+
+For recent districting clients, tailor outreach to their actual election phase.
+After their first district election, ask how the changeover went and explain
+how the lookup shows district representatives alongside continuing at-large
+members. Confirm the first-election year, district numbers, continuing terms,
+and any separately elected at-large mayor. Do not count an unfilled at-large
+seat as a person, describe unopposed appointments as contested wins, or say a
+future first election already happened. A permanent mixed system is not a
+districting transition. Use agency-specific notes in `data/agency-email-notes.json`
+for new drafts, preserving saved user edits and Ready/Sent states.

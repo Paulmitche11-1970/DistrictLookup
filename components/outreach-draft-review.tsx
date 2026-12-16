@@ -317,7 +317,7 @@ export default function OutreachDraftReview() {
         <div className={styles.intro}>
           <div>
             <p className={styles.eyebrow}>
-              FIRST OUTREACH BATCH · PRIOR RP CLIENTS
+              AGENCY OUTREACH · EMAIL REVIEW
             </p>
             <h1>Make the introduction.</h1>
             <p>
@@ -479,7 +479,9 @@ export default function OutreachDraftReview() {
                     </>
                   )}
                 </span>
-                <span>Prior RP client</span>
+                <span>
+                  {seed.priorClient ? 'Prior RP client' : 'Introduction'}
+                </span>
               </div>
               {seed.holdReason && (
                 <div className={styles.holdNotice} role="note">
