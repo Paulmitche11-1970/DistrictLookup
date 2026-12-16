@@ -23,3 +23,17 @@ Paul reports known errors. Prefer agency/registrar adopted maps. Preserve and
 include cross-county portions, specifically the OC fragments of Cerritos CCD
 Area 4 and Riverside County Board of Education Area 7. OC BOE uses the current
 Registrar map linked by ocbe.us, not earlier RP litigation alternatives.
+
+## Agency outreach voice requested by Paul
+
+Write client emails around the agency's needs, residents' experience, useful
+choices, and next steps. Personalize with the agency name, its elected body,
+and established relationship. Do not describe internal development work as a
+selling point: county-edge handling, shapefile reconciliation, geometry cleanup,
+data sourcing, and routine validation belong in internal notes. Agencies expect
+their full territory to be included. Mention a technical issue only when it is
+part of the client's own conversation or affects a decision they need to make.
+Retain useful resident-facing distinctions such as district and at-large
+representation. Preserve Paul's edited greetings, recipients, terms, and other
+copy when applying a specific correction; never regenerate or resend an edited
+message as part of a template update.

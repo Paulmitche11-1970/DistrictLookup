@@ -11,6 +11,13 @@ copy, a primary contact, case-sensitive client preview password, tagged sending
 link, standard free-through-June-2027 pricing, and internal source/review notes.
 Those internal notes are never included in the email body or `.eml` file.
 
+Outreach copy focuses on residents finding their representative, agency editing
+choices, layouts, and next steps. Routine implementation work—such as preserving
+cross-county geography or reconciling source maps—stays in internal notes. A
+specific issue raised by the client can be acknowledged in a follow-up; technical
+detail is included only when it helps the agency make a meaningful decision.
+Use the outreach voice rules in `AGENTS.md` for every future batch.
+
 The initial batch contains 25 completed-preview drafts plus a held priority
 follow-up for Kern CCD. Held drafts show their outstanding work, have no
 unverified sending link/password, and cannot be marked ready or exported.
