@@ -59,3 +59,9 @@ seat as a person, describe unopposed appointments as contested wins, or say a
 future first election already happened. A permanent mixed system is not a
 districting transition. Use agency-specific notes in `data/agency-email-notes.json`
 for new drafts, preserving saved user edits and Ready/Sent states.
+
+Use Paul's December 16 outreach signature on all new and unsent emails:
+`Thanks,` followed by a blank line, `Paul Mitchell`,
+`Owner, Redistricting Partners`, and `(916) 612-8686`, each on its own line.
+Signature-only updates preserve all other copy and recipients; sent messages
+remain immutable.

@@ -44,6 +44,19 @@ current transitions from future first elections, appointments, vacancies, and
 permanent at-large mayors. Importing new transition drafts leaves them in Needs
 review; it does not change existing edited, Ready, or Sent emails.
 
+The standard signature is:
+
+```text
+Thanks,
+
+Paul Mitchell
+Owner, Redistricting Partners
+(916) 612-8686
+```
+
+Apply it to new and unsent drafts while preserving the rest of Paul's edits.
+Already sent copies retain the signature that was used when they were sent.
+
 The initial batch contains 25 completed-preview drafts plus a held priority
 follow-up for Kern CCD. Held drafts show their outstanding work, have no
 unverified sending link/password, and cannot be marked ready or exported.
