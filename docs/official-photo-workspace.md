@@ -10,4 +10,6 @@ RP staff can open `/admin/photos` from the administration hub, using existing RP
 - Normalized originals are retained privately in the agency's `photo-sources` directory, indexed by `staff_photo_sources`, for subsequent re-cropping. Abandoned imports expire after two days and are removed on the next import. Back up the persistent data directory, including these files and the agency SQLite databases.
 - Download missing-photo CSV generates a current list from the loaded rosters; saved photos leave the missing-photo queue immediately.
 
-Validation: security/crop/identity unit tests in `tests/photo-workspace.test.ts`; end-to-end checks cover uploads, image URLs, all four layouts, preview resets, unpublished edits, stale-save rejection, cross-agency source isolation, CSV export and mobile layout.
+Directory and preview-edited status reads open existing databases read-only, without initializing every agency's address index. Individual agency editors apply their migrations when opened.
+
+Validation: security/crop/identity unit tests in `tests/photo-workspace.test.ts`, plus the cold-directory regression in `tests/admin-directory-status.test.ts`; end-to-end checks cover uploads, image URLs, all four layouts, preview resets, unpublished edits, stale-save rejection, cross-agency source isolation, CSV export and mobile layout.

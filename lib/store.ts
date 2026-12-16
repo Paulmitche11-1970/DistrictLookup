@@ -273,19 +273,20 @@ export const photoTable = () =>
 export const photoDirectory = () =>
   path.join(dataDir(), isClientPreview() ? 'preview-uploads' : 'uploads');
 export function clientPreviewEdited() {
-  const db = database();
-  if (
-    !db
-      .prepare(
-        "SELECT name FROM sqlite_master WHERE type='table' AND name='client_preview_state'",
-      )
-      .get()
-  )
-    return false;
-  const row = db
-    .prepare('SELECT draft,baseline FROM client_preview_state WHERE id=1')
-    .get() as { draft: string; baseline: string } | undefined;
-  return !!row && row.draft !== row.baseline;
+  // Directory/status reads must not initialize every agency's address index.
+  // The individual agency editor applies migrations when it is opened.
+  const filename = path.join(dataDir(), 'district-lookup.sqlite');
+  const cached = databases.get(dataDir());
+  if (!cached && !existsSync(filename)) return false;
+  const db = cached || new DatabaseSync(filename, { readOnly: true });
+  try {
+    if (!db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='client_preview_state'").get()) return false;
+    const row = db.prepare('SELECT draft,baseline FROM client_preview_state WHERE id=1')
+      .get() as { draft: string; baseline: string } | undefined;
+    return !!row && row.draft !== row.baseline;
+  } finally {
+    if (!cached) db.close();
+  }
 }
 export function stateTable() {
   if (!isClientPreview()) return 'app_state';
