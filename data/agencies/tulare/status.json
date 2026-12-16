@@ -12,17 +12,15 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 1,
+  "portraitCount": 3,
   "missingPortraits": [
-    "Jose Sigala",
     "Jocelyn Limas",
-    "Steve Celentano",
-    "Patrick Isherwood"
+    "Steve Celentano"
   ],
   "addressCount": 23924,
   "pending": [
     "Agency approval before public launch; confirm incoming officials’ direct emails and 2027 mayor/vice-mayor designations.",
-    "Request official portraits for Sigala, Limas, Celentano and Isherwood, and the city logo. Nesper uses her prior healthcare-district portrait pending city approval.",
+    "Request portraits for incoming Jocelyn Limas and Steve Celentano, and approval of the city logo. Sigala and Isherwood now use official city portraits; Nesper retains her prior healthcare-district portrait.",
     "Nesper’s November 3 appointment is confirmed in city minutes via a public mirror and corroborated by local reporting; original city PDF returned HTTP 403.",
     "Current city GIS contains all five districts. A different hosted city layer contains only four and was rejected. Three sub-square-meter source slivers are retained unchanged under the existing one-square-meter application tolerance."
   ],
@@ -30,5 +28,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

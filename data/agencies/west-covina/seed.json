@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/west-covina/brian-gutierrez-official-20261216.webp",
       "phone": "(626) 939-8400",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "city_clerk@westcovina.org",
-      "staffPhone": "(626) 939-8433"
+      "staffPhone": "(626) 939-8433",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "letty-lopez-viado",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/west-covina/letty-lopez-viado-official-20261216.webp",
       "phone": "(626) 939-8400",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "city_clerk@westcovina.org",
-      "staffPhone": "(626) 939-8433"
+      "staffPhone": "(626) 939-8433",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "rosario-diaz",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/west-covina/rosario-diaz-official-20261216.webp",
       "phone": "(626) 939-8400",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "city_clerk@westcovina.org",
-      "staffPhone": "(626) 939-8433"
+      "staffPhone": "(626) 939-8433",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "ollie-cantos",
@@ -95,12 +110,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/west-covina/ollie-cantos-official-20261216.webp",
       "phone": "(626) 939-8400",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "city_clerk@westcovina.org",
-      "staffPhone": "(626) 939-8433"
+      "staffPhone": "(626) 939-8433",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "fredrick-sykes",
@@ -114,12 +134,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/west-covina/fredrick-sykes-official-20261216.webp",
       "phone": "(626) 939-8400",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "city_clerk@westcovina.org",
-      "staffPhone": "(626) 939-8433"
+      "staffPhone": "(626) 939-8433",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

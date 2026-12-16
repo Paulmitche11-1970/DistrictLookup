@@ -71,10 +71,10 @@
     "sourceCount": 80574,
     "acceptedCount": 25798,
     "byDistrict": {
-      "2": 4586,
-      "4": 5133,
       "1": 4844,
+      "2": 4586,
       "3": 5583,
+      "4": 5133,
       "5": 5652
     },
     "byCity": {
@@ -232,33 +232,33 @@
     "comparison": [
       {
         "district": "1",
-        "iouPercent": 100.0,
-        "differenceM2": 0.0,
-        "hausdorffMeters": 0.0
+        "iouPercent": 100,
+        "differenceM2": 0,
+        "hausdorffMeters": 0
       },
       {
         "district": "2",
-        "iouPercent": 100.0,
-        "differenceM2": 0.0,
-        "hausdorffMeters": 0.0
+        "iouPercent": 100,
+        "differenceM2": 0,
+        "hausdorffMeters": 0
       },
       {
         "district": "3",
-        "iouPercent": 100.0,
-        "differenceM2": 0.0,
-        "hausdorffMeters": 0.0
+        "iouPercent": 100,
+        "differenceM2": 0,
+        "hausdorffMeters": 0
       },
       {
         "district": "4",
-        "iouPercent": 100.0,
-        "differenceM2": 0.0,
-        "hausdorffMeters": 0.0
+        "iouPercent": 100,
+        "differenceM2": 0,
+        "hausdorffMeters": 0
       },
       {
         "district": "5",
-        "iouPercent": 100.0,
-        "differenceM2": 0.0,
-        "hausdorffMeters": 0.0
+        "iouPercent": 100,
+        "differenceM2": 0,
+        "hausdorffMeters": 0
       }
     ]
   },
@@ -284,5 +284,121 @@
     "Confirm 2027 board officer titles and public launch date.",
     "Confirm the eight address discrepancies between the older RP map and current county Elections layer, including 40 Alameda De La Loma; conflicting points are withheld.",
     "Approve bios, current county boundary alignment and branding before public launch."
-  ]
+  ],
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five director portraits from the official board-members page.",
+    "assets": [
+      {
+        "agency": "novato-fire-protection-district",
+        "id": "lj-silverman",
+        "path": "/portraits/novato-fire-protection-district/lj-silverman-official-20261216.webp",
+        "source": "https://www.novatofire.org/home/showpublishedimage/28/638555938665530000",
+        "sourcePage": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+        "sourceSize": [
+          1200,
+          1500
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/novato-fire-protection-district/photos/afb35f835c15bd089b5a84ba6829702f"
+      },
+      {
+        "agency": "novato-fire-protection-district",
+        "id": "michael-hadfield",
+        "path": "/portraits/novato-fire-protection-district/michael-hadfield-official-20261216.webp",
+        "source": "https://www.novatofire.org/home/showpublishedimage/2144/638555938504670000",
+        "sourcePage": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+        "sourceSize": [
+          1200,
+          1500
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/novato-fire-protection-district/photos/183089ec99c3d3ee2551b21eb50712bd"
+      },
+      {
+        "agency": "novato-fire-protection-district",
+        "id": "shane-francisco",
+        "path": "/portraits/novato-fire-protection-district/shane-francisco-official-20261216.webp",
+        "source": "https://www.novatofire.org/home/showpublishedimage/2142/638435095173570000",
+        "sourcePage": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+        "sourceSize": [
+          1200,
+          1500
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/novato-fire-protection-district/photos/566aa7c1a722c1cd8ca896e518f56af5"
+      },
+      {
+        "agency": "novato-fire-protection-district",
+        "id": "bruce-goines",
+        "path": "/portraits/novato-fire-protection-district/bruce-goines-official-20261216.webp",
+        "source": "https://www.novatofire.org/home/showpublishedimage/2006/638435095024800000",
+        "sourcePage": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+        "sourceSize": [
+          1920,
+          2247
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/novato-fire-protection-district/photos/e1f3e67559aebdb6b15c4ff0698f4e8e"
+      },
+      {
+        "agency": "novato-fire-protection-district",
+        "id": "william-davis",
+        "path": "/portraits/novato-fire-protection-district/william-davis-official-20261216.webp",
+        "source": "https://www.novatofire.org/home/showpublishedimage/539/635984085232470000",
+        "sourcePage": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+        "sourceSize": [
+          600,
+          750
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/novato-fire-protection-district/photos/1f555c28b05e9ace96680016c442bb18"
+      }
+    ]
+  }
 }

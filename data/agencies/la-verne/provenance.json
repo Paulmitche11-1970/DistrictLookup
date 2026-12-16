@@ -63,11 +63,11 @@
     "sourceCount": 12968,
     "acceptedCount": 8976,
     "byDistrict": {
-      "5": 1652,
-      "4": 2135,
       "1": 1767,
       "2": 1354,
-      "3": 2068
+      "3": 2068,
+      "4": 2135,
+      "5": 1652
     },
     "exclusions": {
       "outsideCityOrAmbiguousBoundary": 3960,
@@ -221,5 +221,121 @@
     "The agency-linked adopted Council-Approved NDC 103 map has 99.234% footprint overlap with current county city limits. Six Ramona Avenue unit points fall 1.43–6.42 meters outside this generalized published map and are withheld from lookup pending city verification. No district geometry is invented or moved.",
     "Native shared strips total 4,193.16 square meters and contain zero county address points. Invalid/conflicting duplicate locations remain excluded. City staff should verify the six documented edge addresses before public launch."
   ],
-  "portraitCredit": "Official city portrait downloads return HTTP 404. Labeled generic avatars remain in place; all five names are recorded in the missing-photo list."
+  "portraitCredit": "Official city portrait downloads return HTTP 404. Labeled generic avatars remain in place; all five names are recorded in the missing-photo list.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from the official council directory.",
+    "assets": [
+      {
+        "agency": "la-verne",
+        "id": "thomas-allison",
+        "path": "/portraits/la-verne/thomas-allison-official-20261216.webp",
+        "source": "https://www.laverneca.gov/ImageRepository/Document?documentID=5354",
+        "sourcePage": "https://www.laverneca.gov/351/City-Council",
+        "sourceSize": [
+          1545,
+          1999
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-verne/photos/df18b0b8871bb7529d4e126ac6357a85"
+      },
+      {
+        "agency": "la-verne",
+        "id": "rick-crosby",
+        "path": "/portraits/la-verne/rick-crosby-official-20261216.webp",
+        "source": "https://www.laverneca.gov/ImageRepository/Document?documentID=1019",
+        "sourcePage": "https://www.laverneca.gov/351/City-Council",
+        "sourceSize": [
+          200,
+          260
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-verne/photos/dc4eb43ad0baba131ac22a91e092d8b4"
+      },
+      {
+        "agency": "la-verne",
+        "id": "meshal-kashifalghita",
+        "path": "/portraits/la-verne/meshal-kashifalghita-official-20261216.webp",
+        "source": "https://www.laverneca.gov/ImageRepository/Document?documentID=5356",
+        "sourcePage": "https://www.laverneca.gov/351/City-Council",
+        "sourceSize": [
+          1545,
+          1999
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-verne/photos/63f8d6648f5ba12a98c29311ec2d41af"
+      },
+      {
+        "agency": "la-verne",
+        "id": "tim-hepburn",
+        "path": "/portraits/la-verne/tim-hepburn-official-20261216.webp",
+        "source": "https://www.laverneca.gov/ImageRepository/Document?documentID=5355",
+        "sourcePage": "https://www.laverneca.gov/351/City-Council",
+        "sourceSize": [
+          1545,
+          1999
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-verne/photos/2637a435653de2d91cb7166726875980"
+      },
+      {
+        "agency": "la-verne",
+        "id": "wendy-lau",
+        "path": "/portraits/la-verne/wendy-lau-official-20261216.webp",
+        "source": "https://www.laverneca.gov/ImageRepository/Document?documentID=5357",
+        "sourcePage": "https://www.laverneca.gov/351/City-Council",
+        "sourceSize": [
+          1545,
+          1999
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-verne/photos/ac0b55c4b212effec2ccf12a784e02d9"
+      }
+    ]
+  }
 }

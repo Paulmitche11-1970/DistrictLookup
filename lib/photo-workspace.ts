@@ -14,8 +14,10 @@ import { photoRectangle, replacePreparedPhoto } from './photo-framing';
 export type PhotoWorkspaceAgency = {
   id: string; name: string; kind: string; sandbox: boolean; ratio: number;
   districtLabel: string; website: string; bodyName: string; officials: Official[];
+  review?: { checkedAt: string; sourceUrl: string; note: string };
 };
 const shapes = JSON.parse(readFileSync(path.join(process.cwd(), 'data/portrait-shapes.json'), 'utf8')) as Record<string, { ratio: number }>;
+const reviews = JSON.parse(readFileSync(path.join(process.cwd(), 'data/agency-photo-reviews.json'), 'utf8')) as Record<string, PhotoWorkspaceAgency['review']>;
 function view(content: Content): PhotoWorkspaceAgency {
   const instance = currentInstance();
   return {
@@ -23,6 +25,7 @@ function view(content: Content): PhotoWorkspaceAgency {
     sandbox: !!instance.sandbox, districtLabel: instance.districtLabel || 'District',
     website: /^https?:\/\//i.test(content.agency.website || '') ? content.agency.website : '',
     bodyName: instance.bodyName || 'Board members',
+    review: reviews[instance.id],
     ratio: portraitRatio({ ...content.agency, sourcePhotoAspectRatio: shapes[instance.id]?.ratio }),
     officials: content.officials.filter(o => !o.vacant && o.name),
   };

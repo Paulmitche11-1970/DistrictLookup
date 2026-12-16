@@ -81,11 +81,11 @@
     },
     "acceptedCount": 23924,
     "byDistrict": {
-      "4": 6051,
-      "3": 4617,
+      "1": 4115,
       "2": 4266,
-      "5": 4875,
-      "1": 4115
+      "3": 4617,
+      "4": 6051,
+      "5": 4875
     },
     "exclusions": {
       "deduplicated": 38,
@@ -837,5 +837,55 @@
     "Nesper’s November 3 appointment is confirmed in city minutes via a public mirror and corroborated by local reporting; original city PDF returned HTTP 403.",
     "Current city GIS contains all five districts. A different hosted city layer contains only four and was rejected. Three sub-square-meter source slivers are retained unchanged under the existing one-square-meter application tolerance."
   ],
-  "portraitCredit": "Kathy Nesper portrait from her official Tulare Local Healthcare District profile; city portrait endpoints unavailable for other members. Four clearly labeled neutral photo placeholders."
+  "portraitCredit": "Kathy Nesper portrait from her official Tulare Local Healthcare District profile; city portrait endpoints unavailable for other members. Four clearly labeled neutral photo placeholders.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered Jose Sigala and Patrick Isherwood from the current council page. That page still shows outgoing Terry Sayre and Dennis Mederos rather than incoming Jocelyn Limas and Steve Celentano. Do not reuse the outgoing members' images; request the two incoming portraits.",
+    "assets": [
+      {
+        "agency": "tulare",
+        "id": "jose-sigala",
+        "path": "/portraits/tulare/jose-sigala-official-20261216.webp",
+        "source": "https://www.tulare.ca.gov/home/showpublishedimage/2666/637443315078130000",
+        "sourcePage": "https://www.tulare.ca.gov/government/city-council",
+        "sourceSize": [
+          1200,
+          1500
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/tulare/photos/f0508d1e8410b397e8cd60ce7c144bc9"
+      },
+      {
+        "agency": "tulare",
+        "id": "patrick-isherwood",
+        "path": "/portraits/tulare/patrick-isherwood-official-20261216.webp",
+        "source": "https://www.tulare.ca.gov/home/showpublishedimage/6424/637474414242270000",
+        "sourcePage": "https://www.tulare.ca.gov/government/city-council",
+        "sourceSize": [
+          1600,
+          2000
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/tulare/photos/06fb6dc0ca8929d8973a77d2b310b704"
+      }
+    ]
+  }
 }

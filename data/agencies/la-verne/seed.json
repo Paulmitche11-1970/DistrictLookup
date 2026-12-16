@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-verne/thomas-allison-official-20261216.webp",
       "phone": "(909) 596-8726",
       "phoneLabel": "City Hall",
       "staffName": "Debra Fritz, Deputy City Clerk",
       "staffEmail": "cityclerk@laverneca.gov",
-      "staffPhone": "(909) 596-8726"
+      "staffPhone": "(909) 596-8726",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "rick-crosby",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-verne/rick-crosby-official-20261216.webp",
       "phone": "(909) 596-8726",
       "phoneLabel": "City Hall",
       "staffName": "Debra Fritz, Deputy City Clerk",
       "staffEmail": "cityclerk@laverneca.gov",
-      "staffPhone": "(909) 596-8726"
+      "staffPhone": "(909) 596-8726",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "meshal-kashifalghita",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-verne/meshal-kashifalghita-official-20261216.webp",
       "phone": "(909) 596-8726",
       "phoneLabel": "City Hall",
       "staffName": "Debra Fritz, Deputy City Clerk",
       "staffEmail": "cityclerk@laverneca.gov",
-      "staffPhone": "(909) 596-8726"
+      "staffPhone": "(909) 596-8726",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "tim-hepburn",
@@ -95,12 +110,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-verne/tim-hepburn-official-20261216.webp",
       "phone": "(909) 596-8726",
       "phoneLabel": "City Hall",
       "staffName": "Debra Fritz, Deputy City Clerk",
       "staffEmail": "cityclerk@laverneca.gov",
-      "staffPhone": "(909) 596-8726"
+      "staffPhone": "(909) 596-8726",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "wendy-lau",
@@ -114,12 +134,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-verne/wendy-lau-official-20261216.webp",
       "phone": "(909) 596-8726",
       "phoneLabel": "City Hall",
       "staffName": "Debra Fritz, Deputy City Clerk",
       "staffEmail": "cityclerk@laverneca.gov",
-      "staffPhone": "(909) 596-8726"
+      "staffPhone": "(909) 596-8726",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

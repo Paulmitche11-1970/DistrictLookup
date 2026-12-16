@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/monterey-park/thomas-wong-official-20261216.webp",
       "phone": "(626) 307-1465",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "mpclerk@montereypark.ca.gov",
-      "staffPhone": "(626) 307-1359"
+      "staffPhone": "(626) 307-1359",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "elizabeth-yang",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/monterey-park/elizabeth-yang-official-20261216.webp",
       "phone": "(626) 307-1465",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "mpclerk@montereypark.ca.gov",
-      "staffPhone": "(626) 307-1359"
+      "staffPhone": "(626) 307-1359",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "jose-sanchez",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/monterey-park/jose-sanchez-official-20261216.webp",
       "phone": "(626) 307-1465",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "mpclerk@montereypark.ca.gov",
-      "staffPhone": "(626) 307-1359"
+      "staffPhone": "(626) 307-1359",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "henry-lo",
@@ -95,12 +110,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/monterey-park/henry-lo-official-20261216.webp",
       "phone": "(626) 307-1465",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "mpclerk@montereypark.ca.gov",
-      "staffPhone": "(626) 307-1359"
+      "staffPhone": "(626) 307-1359",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "vinh-ngo",
@@ -114,12 +134,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/monterey-park/vinh-ngo-official-20261216.webp",
       "phone": "(626) 307-1465",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "mpclerk@montereypark.ca.gov",
-      "staffPhone": "(626) 307-1359"
+      "staffPhone": "(626) 307-1359",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

@@ -53,10 +53,10 @@
     "acceptedCount": 16269,
     "byDistrict": {
       "1": 3418,
-      "5": 3668,
       "2": 3523,
+      "3": 2368,
       "4": 3292,
-      "3": 2368
+      "5": 3668
     },
     "exclusions": {
       "outsideCityOrAmbiguousBoundary": 30477,
@@ -156,5 +156,121 @@
     "Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch.",
     "One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points."
   ],
-  "portraitCredit": "Official portraits and logo are linked on the city website, but direct public downloads returned HTTP 403. Labeled photo-needed avatars are used; no access restriction was bypassed."
+  "portraitCredit": "Official portraits and logo are linked on the city website, but direct public downloads returned HTTP 403. Labeled photo-needed avatars are used; no access restriction was bypassed.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from individually named official biography pages, including incoming Steve Rhee.",
+    "assets": [
+      {
+        "agency": "arcadia",
+        "id": "david-fu",
+        "path": "/portraits/arcadia/david-fu-official-20261216.webp",
+        "source": "https://www.arcadiaca.gov/Images/Government/Government/City Council/Council Member David Fu/David Fu.jpg?t=202602041417480",
+        "sourcePage": "https://www.arcadiaca.gov/government/city_council/mayor_pro_tem_david_fu.php",
+        "sourceSize": [
+          2400,
+          2990
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/arcadia/photos/8bf901ffc80f502a5f3f4ae8b67133f8"
+      },
+      {
+        "agency": "arcadia",
+        "id": "sharon-kwan",
+        "path": "/portraits/arcadia/sharon-kwan-official-20261216.webp",
+        "source": "https://www.arcadiaca.gov/Images/Government/Government/City Council/Mayor Sharon Kwan/Sharon Kwan - Copy.jpg?t=202602041419240",
+        "sourcePage": "https://www.arcadiaca.gov/government/city_council/council_member_sharon_kwan.php",
+        "sourceSize": [
+          2400,
+          3000
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/arcadia/photos/fdd13ddad1ea3baeed0f4d6e6e9dc62d"
+      },
+      {
+        "agency": "arcadia",
+        "id": "john-han",
+        "path": "/portraits/arcadia/john-han-official-20261216.webp",
+        "source": "https://www.arcadiaca.gov/Images/Government/City Council/Council Member John Han/John Han - Copy.jpg?t=202606231246400",
+        "sourcePage": "https://www.arcadiaca.gov/government/city_council/vacant.php",
+        "sourceSize": [
+          2400,
+          3000
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/arcadia/photos/5de4d0220822893b45e008b9c76d5738"
+      },
+      {
+        "agency": "arcadia",
+        "id": "paul-cheng",
+        "path": "/portraits/arcadia/paul-cheng-official-20261216.webp",
+        "source": "https://www.arcadiaca.gov/Images/Government/Government/City Council/Council Member Paul P. Cheng/Paul P. Cheng.jpg?t=202602041408260",
+        "sourcePage": "https://www.arcadiaca.gov/government/city_council/mayor_paul_p_cheng.php",
+        "sourceSize": [
+          2400,
+          3000
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/arcadia/photos/2b6e3b4c3eb63a6cacfc80eb5b2ac1f1"
+      },
+      {
+        "agency": "arcadia",
+        "id": "steve-rhee",
+        "path": "/portraits/arcadia/steve-rhee-official-20261216.webp",
+        "source": "https://www.arcadiaca.gov/Document Center/Government/City Council/Steve Rhee.jpg?t=202612101308350",
+        "sourcePage": "https://www.arcadiaca.gov/government/city_council/council_member_steve_rhee.php",
+        "sourceSize": [
+          2400,
+          3000
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/arcadia/photos/40d4633ff06ca84de7d46c67dff8bb72"
+      }
+    ]
+  }
 }

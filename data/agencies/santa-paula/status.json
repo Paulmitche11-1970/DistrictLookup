@@ -12,23 +12,20 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 0,
+  "portraitCount": 4,
   "missingPortraits": [
-    "Gabby Ornelas",
-    "Jenny Crosswhite",
-    "Pedro A. Chavez",
-    "Merisa M. Garcia",
-    "Leslie Cornejo"
+    "Merisa M. Garcia"
   ],
   "addressCount": 6740,
   "pending": [
     "Agency approval before public launch; confirm December 8 Mayor/Vice-Mayor designations. All district members currently use Councilmember.",
-    "Request all five approved council portraits and Merisa Garcia’s city email. Short biographies can be expanded in the editor.",
+    "Request Merisa Garcia’s portrait and city email. Four other official council portraits are included; the city currently uses a generic avatar for Garcia. Short biographies can be expanded in the editor.",
     "One address at 15320 W Telegraph Road is withheld pending confirmation of the District 5 exterior expansion; 29 conflicting duplicate records are also withheld. Current county election geometry retains the expanded city footprint; original adopted Map 119 predates the West Business Park annexation."
   ],
   "currentOfficialBoundaryVerified": true,
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

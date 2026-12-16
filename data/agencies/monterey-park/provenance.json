@@ -52,11 +52,11 @@
     "sourceCount": 31394,
     "acceptedCount": 16993,
     "byDistrict": {
-      "5": 3222,
       "1": 3481,
+      "2": 3981,
       "3": 3307,
       "4": 3002,
-      "2": 3981
+      "5": 3222
     },
     "exclusions": {
       "outsideCityOrAmbiguousBoundary": 14328,
@@ -287,5 +287,121 @@
     "Five address points with different assignments between the agency-linked NDC map and county division layer are withheld for registrar review. The selected city map contains a 195.52-square-meter overlap with no county address points.",
     "Confirm final certification or any recount of District 5 before public launch: county final result lists Vinh Ngo 1,600 votes and Steven Kung 1,594. Preview uses the published winner, not the outgoing roster by assumption."
   ],
-  "portraitCredit": "Official city portraits where available; labeled grayscale placeholders identify missing photos. No private or campaign contact information inferred."
+  "portraitCredit": "Official city portraits where available; labeled grayscale placeholders identify missing photos. No private or campaign contact information inferred.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from the official city directory.",
+    "assets": [
+      {
+        "agency": "monterey-park",
+        "id": "thomas-wong",
+        "path": "/portraits/monterey-park/thomas-wong-official-20261216.webp",
+        "source": "https://www.montereypark.ca.gov/ImageRepository/Document?documentID=13844",
+        "sourcePage": "https://www.montereypark.ca.gov/m/directory/department?did=19",
+        "sourceSize": [
+          180,
+          252
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/monterey-park/photos/9aa9d3052a6e462a4b3f37c519041466"
+      },
+      {
+        "agency": "monterey-park",
+        "id": "elizabeth-yang",
+        "path": "/portraits/monterey-park/elizabeth-yang-official-20261216.webp",
+        "source": "https://www.montereypark.ca.gov/ImageRepository/Document?documentID=16988",
+        "sourcePage": "https://www.montereypark.ca.gov/m/directory/department?did=19",
+        "sourceSize": [
+          180,
+          252
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/monterey-park/photos/a57e3e1e18adef0bd5b95249e105896c"
+      },
+      {
+        "agency": "monterey-park",
+        "id": "jose-sanchez",
+        "path": "/portraits/monterey-park/jose-sanchez-official-20261216.webp",
+        "source": "https://www.montereypark.ca.gov/ImageRepository/Document?documentID=14261",
+        "sourcePage": "https://www.montereypark.ca.gov/m/directory/department?did=19",
+        "sourceSize": [
+          180,
+          252
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/monterey-park/photos/b90a6fb6cb2d8c53f7722ff8fe73abb1"
+      },
+      {
+        "agency": "monterey-park",
+        "id": "henry-lo",
+        "path": "/portraits/monterey-park/henry-lo-official-20261216.webp",
+        "source": "https://www.montereypark.ca.gov/ImageRepository/Document?documentID=10664",
+        "sourcePage": "https://www.montereypark.ca.gov/m/directory/department?did=19",
+        "sourceSize": [
+          180,
+          252
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/monterey-park/photos/ac5408edf52126faabc9ad16c4c1d93a"
+      },
+      {
+        "agency": "monterey-park",
+        "id": "vinh-ngo",
+        "path": "/portraits/monterey-park/vinh-ngo-official-20261216.webp",
+        "source": "https://www.montereypark.ca.gov/ImageRepository/Document?documentID=18263",
+        "sourcePage": "https://www.montereypark.ca.gov/m/directory/department?did=19",
+        "sourceSize": [
+          154,
+          149
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/monterey-park/photos/87cc9d250a893a75c7542f277b23067d"
+      }
+    ]
+  }
 }

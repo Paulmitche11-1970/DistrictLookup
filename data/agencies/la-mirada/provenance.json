@@ -46,11 +46,11 @@
     "sourceCount": 19115,
     "acceptedCount": 14038,
     "byDistrict": {
-      "5": 3026,
-      "3": 2899,
       "1": 2565,
+      "2": 3101,
+      "3": 2899,
       "4": 2447,
-      "2": 3101
+      "5": 3026
     },
     "exclusions": {
       "outsideCityOrAmbiguousBoundary": 5002,
@@ -137,5 +137,121 @@
     "Confirm rotating mayor / mayor pro tem titles, exact term-end months and prepared short biographies before public launch.",
     "Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies."
   ],
-  "portraitCredit": "Five official portraits and city logo pending; direct public website downloads return HTTP 403. Labeled photo-needed avatars used without bypassing source restrictions."
+  "portraitCredit": "Five official portraits and city logo pending; direct public website downloads return HTTP 403. Labeled photo-needed avatars used without bypassing source restrictions.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from the official council page; the photos are CSS background images rather than standard image elements.",
+    "assets": [
+      {
+        "agency": "la-mirada",
+        "id": "john-lewis",
+        "path": "/portraits/la-mirada/john-lewis-official-20261216.webp",
+        "source": "https://www.lamirada.gov/Images/City Hall/City Council/Lewis - Copy (4) - Copy - Copy.jpg?t=202604081445110",
+        "sourcePage": "https://www.lamirada.gov/city_hall/city_council.php",
+        "sourceSize": [
+          1212,
+          1372
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-mirada/photos/59abad03a00433ef816fce00d643df36"
+      },
+      {
+        "agency": "la-mirada",
+        "id": "michelle-velasquez-bean",
+        "path": "/portraits/la-mirada/michelle-velasquez-bean-official-20261216.webp",
+        "source": "https://www.lamirada.gov/Images/City Hall/City Council/Bean - Copy (3) - Copy.jpg?t=202604081445480",
+        "sourcePage": "https://www.lamirada.gov/city_hall/city_council.php",
+        "sourceSize": [
+          1165,
+          1346
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-mirada/photos/53ca759a8e4c33ffdd23a53944aaed08"
+      },
+      {
+        "agency": "la-mirada",
+        "id": "ed-eng",
+        "path": "/portraits/la-mirada/ed-eng-official-20261216.webp",
+        "source": "https://www.lamirada.gov/Images/City Hall/City Council/Eng - Copy.jpg?t=202607151050210",
+        "sourcePage": "https://www.lamirada.gov/city_hall/city_council.php",
+        "sourceSize": [
+          460,
+          502
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-mirada/photos/c90bf2dcca4b5c77f00b716011098767"
+      },
+      {
+        "agency": "la-mirada",
+        "id": "steve-de-ruse",
+        "path": "/portraits/la-mirada/steve-de-ruse-official-20261216.webp",
+        "source": "https://www.lamirada.gov/Images/City Hall/City Council/De Ruse - Copy - Copy.jpg?t=202607151049200",
+        "sourcePage": "https://www.lamirada.gov/city_hall/city_council.php",
+        "sourceSize": [
+          1303,
+          1402
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-mirada/photos/c67ebfd52c9d60ba7270dc339230bc73"
+      },
+      {
+        "agency": "la-mirada",
+        "id": "anthony-otero",
+        "path": "/portraits/la-mirada/anthony-otero-official-20261216.webp",
+        "source": "https://www.lamirada.gov/Images/City Hall/City Council/Otero - Copy (3) - Copy - Copy - Copy.jpg?t=202604081447340",
+        "sourcePage": "https://www.lamirada.gov/city_hall/city_council.php",
+        "sourceSize": [
+          1206,
+          1320
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/la-mirada/photos/54ced04d4635859e52e2c2fa9431142c"
+      }
+    ]
+  }
 }

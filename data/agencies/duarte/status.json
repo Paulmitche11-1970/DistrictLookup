@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board; all portraits included",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,24 +12,18 @@
   "geometryValid": true,
   "districtCount": 7,
   "officialCount": 7,
-  "portraitCount": 1,
-  "missingPortraits": [
-    "Martin Calderon",
-    "Vinh Truong",
-    "Tera Martin Del Campo",
-    "Samuel Kang",
-    "Cesar A. Garcia",
-    "Toney Lewis"
-  ],
+  "portraitCount": 7,
+  "missingPortraits": [],
   "addressCount": 5895,
   "pending": [
     "Confirm the December 8, 2026 mayor and mayor-pro-tem selections before public launch. All seven incoming council seats and new terms are verified; generic Councilmember titles avoid carrying expired officer roles forward.",
-    "Six official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided. Margaret Finlay’s portrait is supplied by SCAG’s official profile.",
+    "Verify direct councilmember email addresses; the City Clerk contact remains available. All seven portraits are now included.",
     "Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld."
   ],
   "currentOfficialBoundaryVerified": true,
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

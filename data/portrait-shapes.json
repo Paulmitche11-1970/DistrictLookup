@@ -449,7 +449,7 @@
   },
   "novato-fire-protection-district": {
     "ratio": 0.8,
-    "imageCount": 0
+    "imageCount": 5
   },
   "goleta-water-district": {
     "ratio": 1.00067,
@@ -525,15 +525,15 @@
   },
   "folsom": {
     "ratio": 0.8,
-    "imageCount": 0
+    "imageCount": 5
   },
   "coalinga": {
     "ratio": 0.71429,
     "imageCount": 5
   },
   "kingsburg": {
-    "ratio": 0.8,
-    "imageCount": 0
+    "ratio": 0.74977,
+    "imageCount": 5
   },
   "clovis": {
     "ratio": 0.71354,
@@ -548,8 +548,8 @@
     "imageCount": 3
   },
   "glenn-county": {
-    "ratio": 0.8,
-    "imageCount": 0
+    "ratio": 0.74977,
+    "imageCount": 1
   },
   "long-beach": {
     "ratio": 0.79957,
@@ -633,15 +633,15 @@
   },
   "santa-paula": {
     "ratio": 0.8,
-    "imageCount": 0
+    "imageCount": 4
   },
   "simi-valley": {
     "ratio": 0.82813,
     "imageCount": 4
   },
   "thousand-oaks": {
-    "ratio": 1,
-    "imageCount": 1
+    "ratio": 0.79964,
+    "imageCount": 5
   },
   "calleguas-water": {
     "ratio": 0.80051,
@@ -668,8 +668,8 @@
     "imageCount": 5
   },
   "tulare": {
-    "ratio": 1,
-    "imageCount": 1
+    "ratio": 0.8,
+    "imageCount": 3
   },
   "conejo-recreation": {
     "ratio": 0.8,
@@ -777,19 +777,19 @@
   },
   "la-verne": {
     "ratio": 0.8,
-    "imageCount": 0
+    "imageCount": 5
   },
   "arcadia": {
     "ratio": 0.8,
-    "imageCount": 0
+    "imageCount": 5
   },
   "lakewood": {
     "ratio": 1,
     "imageCount": 5
   },
   "la-mirada": {
-    "ratio": 0.8,
-    "imageCount": 0
+    "ratio": 0.80016,
+    "imageCount": 5
   },
   "south-pasadena": {
     "ratio": 0.66667,
@@ -800,16 +800,16 @@
     "imageCount": 7
   },
   "monterey-park": {
-    "ratio": 0.8,
-    "imageCount": 0
+    "ratio": 0.79973,
+    "imageCount": 5
   },
   "west-covina": {
     "ratio": 0.8,
-    "imageCount": 0
+    "imageCount": 5
   },
   "duarte": {
-    "ratio": 0.84783,
-    "imageCount": 1
+    "ratio": 0.8,
+    "imageCount": 7
   },
   "lowell-joint-school-district": {
     "ratio": 0.8,

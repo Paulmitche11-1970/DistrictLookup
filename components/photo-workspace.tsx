@@ -112,7 +112,7 @@ export default function PhotoWorkspace() {
   }
   function exportMissing() {
     const cell = (value: string) => '"' + (/^[=+@-]/.test(value) ? "'" : '') + value.replaceAll('"', '""') + '"';
-    const csv = [['Agency', 'Name', 'Title', 'District', 'Photo workspace'], ...missing.map(({ agency, official }) => [agency.name, official.name, official.title, seat(agency, official), window.location.origin + '/admin/photos'])]
+    const csv = [['Agency', 'Name', 'Title', 'District', 'Last photo review', 'Review notes', 'Official board or council page', 'Photo workspace'], ...missing.map(({ agency, official }) => [agency.name, official.name, official.title, seat(agency, official), agency.review?.checkedAt || '', agency.review?.note || '', agency.review?.sourceUrl || '', window.location.origin + '/admin/photos'])]
       .map(row => row.map(cell).join(',')).join('\r\n');
     const blob = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8' }));
     const link = document.createElement('a'); link.href = blob; link.download = 'RP-Data-missing-photos-' + new Date().toISOString().slice(0, 10) + '.csv'; link.click();
@@ -142,6 +142,7 @@ export default function PhotoWorkspace() {
       {view === 'agencies' ? <>
         <div className={styles.agencyGrid}>{agencyGroups.slice(0, limit).map(({ agency, missing }) => <article className={styles.agencyCard} key={agency.id}>
           <div className={styles.agencyHeading}><h2>{agency.name}</h2><span className={styles.missingBadge}>{missing.length} of {agency.officials.length} photos needed</span></div>
+          {agency.review && <div className={styles.review}><strong>Photo review · {agency.review.checkedAt}</strong><p>{agency.review.note}</p><a href={agency.review.sourceUrl} target="_blank" rel="noopener noreferrer">Official board / council page ↗</a></div>}
           <ul className={styles.missingPeople}>{missing.map(official => <li key={official.id}><div><strong>{official.name}</strong><span>{official.title} · {seat(agency, official)}</span></div>
             <button className="btn" disabled={busy} onClick={() => void open(agency, official)} aria-label={`Add photo for ${official.name}, ${agency.name}`}><ImagePlus size={16} /> Add photo</button>
           </li>)}</ul>

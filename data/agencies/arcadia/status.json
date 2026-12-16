@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board; all portraits included",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,17 +12,11 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 0,
-  "missingPortraits": [
-    "David Fu",
-    "Sharon Kwan",
-    "John Han",
-    "Paul P. Cheng",
-    "Steve Rhee"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 16269,
   "pending": [
-    "Obtain five council portraits and the city logo from the agency; source website blocks direct downloads. Labeled photo-needed avatars remain in place.",
+    "Obtain agency approval of the city logo; all five official council portraits are now included.",
     "Confirm rotating mayor / mayor pro tem titles, prepared biography summaries and contact preferences before public launch.",
     "One CAMS point at 923 S 10th Avenue lies inside the adopted District 5 polygon but 6.90 meters outside the county city-limit polygon. It is withheld pending city verification. Native district overlap is only 1.39 square meters and contains no address points."
   ],
@@ -30,5 +24,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

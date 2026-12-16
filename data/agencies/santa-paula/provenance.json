@@ -52,11 +52,11 @@
     },
     "acceptedCount": 6740,
     "byDistrict": {
-      "5": 1535,
+      "1": 1139,
       "2": 1855,
       "3": 1326,
       "4": 885,
-      "1": 1139
+      "5": 1535
     },
     "exclusions": {
       "outsideCityOrAmbiguous": 129,
@@ -189,5 +189,99 @@
     "Request all five approved council portraits and Merisa Garcia’s city email. Short biographies can be expanded in the editor.",
     "One address at 15320 W Telegraph Road is withheld pending confirmation of the District 5 exterior expansion; 29 conflicting duplicate records are also withheld. Current county election geometry retains the expanded city footprint; original adopted Map 119 predates the West Business Park annexation."
   ],
-  "portraitCredit": "Official city seal extracted from December 8 agenda. Five portraits remain unavailable and use labeled Photo needed avatars; no campaign sign is used as a headshot."
+  "portraitCredit": "Official city seal extracted from December 8 agenda. Five portraits remain unavailable and use labeled Photo needed avatars; no campaign sign is used as a headshot.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered four council portraits. Merisa Garcia's official image is a generic avatar, so she remains on the photo-needed list.",
+    "assets": [
+      {
+        "agency": "santa-paula",
+        "id": "gabby-ornelas",
+        "path": "/portraits/santa-paula/gabby-ornelas-official-20261216.webp",
+        "source": "https://santapaula.gov/ImageRepository/Document?documentId=5877",
+        "sourcePage": "https://santapaula.gov/250/City-Council",
+        "sourceSize": [
+          1080,
+          1080
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/santa-paula/photos/25f211d557eb7dfe73082d1b945187d5"
+      },
+      {
+        "agency": "santa-paula",
+        "id": "jenny-crosswhite",
+        "path": "/portraits/santa-paula/jenny-crosswhite-official-20261216.webp",
+        "source": "https://santapaula.gov/ImageRepository/Document?documentId=5876",
+        "sourcePage": "https://santapaula.gov/250/City-Council",
+        "sourceSize": [
+          1080,
+          1080
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/santa-paula/photos/456b58cd81cd446cf666f75d58e69863"
+      },
+      {
+        "agency": "santa-paula",
+        "id": "pedro-chavez",
+        "path": "/portraits/santa-paula/pedro-chavez-official-20261216.webp",
+        "source": "https://santapaula.gov/ImageRepository/Document?documentId=5873",
+        "sourcePage": "https://santapaula.gov/250/City-Council",
+        "sourceSize": [
+          1080,
+          1080
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/santa-paula/photos/9ef5716fc9f2662c7905cce79adc6021"
+      },
+      {
+        "agency": "santa-paula",
+        "id": "leslie-cornejo",
+        "path": "/portraits/santa-paula/leslie-cornejo-official-20261216.webp",
+        "source": "https://santapaula.gov/ImageRepository/Document?documentId=5875",
+        "sourcePage": "https://santapaula.gov/250/City-Council",
+        "sourceSize": [
+          1080,
+          1080
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/santa-paula/photos/a05ce7bf5b2b566a290245c05d05d373"
+      }
+    ]
+  }
 }

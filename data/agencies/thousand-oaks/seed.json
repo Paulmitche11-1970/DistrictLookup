@@ -39,11 +39,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(805) 449-2101",
-      "photo": "",
+      "photo": "/portraits/thousand-oaks/mikey-taylor-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@toaks.gov",
-      "staffPhone": "(805) 449-2151"
+      "staffPhone": "(805) 449-2151",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "kyle-rohrbach",
@@ -77,11 +82,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(805) 449-2103",
-      "photo": "",
+      "photo": "/portraits/thousand-oaks/david-newman-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@toaks.gov",
-      "staffPhone": "(805) 449-2151"
+      "staffPhone": "(805) 449-2151",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "al-adam",
@@ -96,11 +106,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(805) 449-2102",
-      "photo": "",
+      "photo": "/portraits/thousand-oaks/al-adam-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@toaks.gov",
-      "staffPhone": "(805) 449-2151"
+      "staffPhone": "(805) 449-2151",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "tie-gutierrez",
@@ -115,11 +130,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(805) 449-2104",
-      "photo": "",
+      "photo": "/portraits/thousand-oaks/tie-gutierrez-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@toaks.gov",
-      "staffPhone": "(805) 449-2151"
+      "staffPhone": "(805) 449-2151",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

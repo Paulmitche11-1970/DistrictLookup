@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/arcadia/david-fu-official-20261216.webp",
       "phone": "(626) 574-5403",
       "phoneLabel": "City Hall",
       "staffName": "Linda Rodriguez, City Clerk",
       "staffEmail": "lrodriguez@arcadiaca.gov",
-      "staffPhone": "(626) 574-5454"
+      "staffPhone": "(626) 574-5454",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "sharon-kwan",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/arcadia/sharon-kwan-official-20261216.webp",
       "phone": "(626) 574-5403",
       "phoneLabel": "City Hall",
       "staffName": "Linda Rodriguez, City Clerk",
       "staffEmail": "lrodriguez@arcadiaca.gov",
-      "staffPhone": "(626) 574-5454"
+      "staffPhone": "(626) 574-5454",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "john-han",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/arcadia/john-han-official-20261216.webp",
       "phone": "(626) 574-5403",
       "phoneLabel": "City Hall",
       "staffName": "Linda Rodriguez, City Clerk",
       "staffEmail": "lrodriguez@arcadiaca.gov",
-      "staffPhone": "(626) 574-5454"
+      "staffPhone": "(626) 574-5454",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "paul-cheng",
@@ -95,12 +110,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/arcadia/paul-cheng-official-20261216.webp",
       "phone": "(626) 574-5403",
       "phoneLabel": "City Hall",
       "staffName": "Linda Rodriguez, City Clerk",
       "staffEmail": "lrodriguez@arcadiaca.gov",
-      "staffPhone": "(626) 574-5454"
+      "staffPhone": "(626) 574-5454",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "steve-rhee",
@@ -114,12 +134,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/arcadia/steve-rhee-official-20261216.webp",
       "phone": "(626) 574-5403",
       "phoneLabel": "City Hall",
       "staffName": "Linda Rodriguez, City Clerk",
       "staffEmail": "lrodriguez@arcadiaca.gov",
-      "staffPhone": "(626) 574-5454"
+      "staffPhone": "(626) 574-5454",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

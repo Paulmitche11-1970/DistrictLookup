@@ -46,11 +46,11 @@
     "sourceCount": 15099,
     "acceptedCount": 8250,
     "byDistrict": {
-      "3": 1706,
-      "5": 1690,
-      "2": 1688,
       "1": 1446,
-      "4": 1720
+      "2": 1688,
+      "3": 1706,
+      "4": 1720,
+      "5": 1690
     },
     "byCity": {
       "Glenn County": 4187,
@@ -185,5 +185,33 @@
     "Verify individual official inboxes; the published Clerk of the Board contact is provided for all districts.",
     "Local search includes 8,250 unambiguous public parcel situs addresses, not complete rooftop coverage. Unincorporated addresses use the jurisdiction label Glenn County; no ZIP codes are inferred."
   ],
-  "portraitCredit": "Official county seal from county-published meeting minutes. All five supervisors use labeled Photo needed avatars pending agency photographs."
+  "portraitCredit": "Official county seal from county-published meeting minutes. All five supervisors use labeled Photo needed avatars pending agency photographs.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "The county board page is indexed with named portraits, but direct and ordinary browser access were blocked. Jim Yoder's photo was recovered from his Golden State Risk Management Authority board profile. Four county portraits still need retrieval or upload.",
+    "assets": [
+      {
+        "agency": "glenn-county",
+        "id": "jim-yoder",
+        "path": "/portraits/glenn-county/jim-yoder-official-20261216.webp",
+        "source": "https://streamline.imgix.net/3f4f3b4c-84eb-492e-8801-9bda4ef51a0e/b24001bb-1811-410b-8505-30d1cb00d9a2/Jim%20Yoder.png?ixlib=rb-1.1.0&w=2000&h=2000&fit=max&or=0&s=a0816e5f71e1d96ab4579962791b445e",
+        "sourcePage": "https://gsrma.specialdistrict.org/jim-yoder",
+        "sourceSize": [
+          1400,
+          1400
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.75,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/glenn-county/photos/5bb2cac5ac1c85362fd1982bee4f2267"
+      }
+    ]
+  }
 }

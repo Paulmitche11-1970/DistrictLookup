@@ -52,11 +52,11 @@
     },
     "acceptedCount": 51883,
     "byDistrict": {
-      "2": 8517,
-      "4": 12737,
-      "5": 10130,
       "1": 11016,
-      "3": 9483
+      "2": 8517,
+      "3": 9483,
+      "4": 12737,
+      "5": 10130
     },
     "exclusions": {
       "outsideCityOrAmbiguous": 17911,
@@ -188,5 +188,99 @@
     "Request approved portraits for Mikey Taylor, David Newman, Al Adam and C. Tie Gutierrez. Kyle Rohrbach has an interim TOArts portrait; confirm his new city email.",
     "Thirty-one conflicting duplicate address records are withheld. All 51,883 accepted addresses agree between current county election polygons and adopted Map 106B."
   ],
-  "portraitCredit": "City wordmark extracted from official election staff-report letterhead. Kyle Rohrbach portrait is published by TOArts alongside his name. Four unavailable city portraits use labeled Photo needed avatars."
+  "portraitCredit": "City wordmark extracted from official election staff-report letterhead. Kyle Rohrbach portrait is published by TOArts alongside his name. Four unavailable city portraits use labeled Photo needed avatars.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all four missing council portraits through named image links on the official council page. All five members now have photos.",
+    "assets": [
+      {
+        "agency": "thousand-oaks",
+        "id": "al-adam",
+        "path": "/portraits/thousand-oaks/al-adam-official-20261216.webp",
+        "source": "https://toaks.gov/corecode/uploads/user/uploaded_images/corecode/12AAdam-010_5x_35.jpg",
+        "sourcePage": "https://www.toaks.gov/index.php?section=citycouncil",
+        "sourceSize": [
+          1500,
+          2100
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/thousand-oaks/photos/e6046ba170e0a0ceb21924d5493c7f79"
+      },
+      {
+        "agency": "thousand-oaks",
+        "id": "tie-gutierrez",
+        "path": "/portraits/thousand-oaks/tie-gutierrez-official-20261216.webp",
+        "source": "https://toaks.gov/corecode/uploads/user/uploaded_images/corecode/Contact%20Group%20Photos_178.jpg",
+        "sourcePage": "https://www.toaks.gov/index.php?section=citycouncil",
+        "sourceSize": [
+          300,
+          300
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.6,
+            "zoom": 1.08
+          }
+        },
+        "livePhoto": "/api/agencies/thousand-oaks/photos/126570a4acec89cb83c1290ba61baae3"
+      },
+      {
+        "agency": "thousand-oaks",
+        "id": "mikey-taylor",
+        "path": "/portraits/thousand-oaks/mikey-taylor-official-20261216.webp",
+        "source": "https://toaks.gov/corecode/uploads/user/uploaded_images/corecode/Mikey%20Taylor_36.jpg",
+        "sourcePage": "https://www.toaks.gov/index.php?section=citycouncil",
+        "sourceSize": [
+          300,
+          300
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/thousand-oaks/photos/17c9aa9748b816ff46436e416ab31fec"
+      },
+      {
+        "agency": "thousand-oaks",
+        "id": "david-newman",
+        "path": "/portraits/thousand-oaks/david-newman-official-20261216.webp",
+        "source": "https://toaks.gov/corecode/uploads/user/uploaded_images/corecode/22DNewman-0006-Edit-5x_38.jpg",
+        "sourcePage": "https://www.toaks.gov/index.php?section=citycouncil",
+        "sourceSize": [
+          1500,
+          2100
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/thousand-oaks/photos/a22e21a4ab29873e038833f1d22a5bff"
+      }
+    ]
+  }
 }

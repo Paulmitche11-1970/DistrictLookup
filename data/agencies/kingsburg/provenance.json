@@ -61,10 +61,10 @@
     "acceptedCount": 4194,
     "byDistrict": {
       "1": 800,
-      "5": 729,
       "2": 762,
+      "3": 924,
       "4": 979,
-      "3": 924
+      "5": 729
     },
     "byCity": {
       "Kingsburg": 4194
@@ -231,25 +231,25 @@
   ],
   "boundaryComparison": {
     "byDistrict": {
+      "1": {
+        "iou": 0.9107844536243274,
+        "deltaM2": 371347.9489657878
+      },
       "2": {
         "iou": 0.8618559463512515,
         "deltaM2": 227356.81271489104
-      },
-      "5": {
-        "iou": 0.9479189153126287,
-        "deltaM2": 61735.63968203595
-      },
-      "4": {
-        "iou": 0.9680921888701123,
-        "deltaM2": 46493.57882189903
       },
       "3": {
         "iou": 0.9662606417165295,
         "deltaM2": 59770.0776121255
       },
-      "1": {
-        "iou": 0.9107844536243274,
-        "deltaM2": 371347.9489657878
+      "4": {
+        "iou": 0.9680921888701123,
+        "deltaM2": 46493.57882189903
+      },
+      "5": {
+        "iou": 0.9479189153126287,
+        "deltaM2": 61735.63968203595
       }
     },
     "internalDisagreements": [
@@ -385,5 +385,121 @@
       "source": "https://www.cityofkingsburg-ca.gov/156/City-Council",
       "reason": "Official image identified; city server timed out. Retry download or request approved portrait."
     }
-  ]
+  ],
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from the official council page.",
+    "assets": [
+      {
+        "agency": "kingsburg",
+        "id": "david-silva",
+        "path": "/portraits/kingsburg/david-silva-official-20261216.webp",
+        "source": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=2459",
+        "sourcePage": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+        "sourceSize": [
+          1907,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.75,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/kingsburg/photos/2e7f21d5564fb4d0b65c24a694dfd003"
+      },
+      {
+        "agency": "kingsburg",
+        "id": "laura-north",
+        "path": "/portraits/kingsburg/laura-north-official-20261216.webp",
+        "source": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=1990",
+        "sourcePage": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+        "sourceSize": [
+          1907,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.75,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/kingsburg/photos/6e1bce023c6450374f854e7660fcf4ae"
+      },
+      {
+        "agency": "kingsburg",
+        "id": "brandon-pursell",
+        "path": "/portraits/kingsburg/brandon-pursell-official-20261216.webp",
+        "source": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=1992",
+        "sourcePage": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+        "sourceSize": [
+          1907,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.75,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/kingsburg/photos/48190d0dac5b4f8a1e4636fd7c3e4748"
+      },
+      {
+        "agency": "kingsburg",
+        "id": "staci-smith",
+        "path": "/portraits/kingsburg/staci-smith-official-20261216.webp",
+        "source": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=2458",
+        "sourcePage": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+        "sourceSize": [
+          1907,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.75,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/kingsburg/photos/7d0352fd75ec96805435348a3eabedc4"
+      },
+      {
+        "agency": "kingsburg",
+        "id": "vince-palomar",
+        "path": "/portraits/kingsburg/vince-palomar-official-20261216.webp",
+        "source": "https://www.cityofkingsburg-ca.gov/ImageRepository/Document?documentID=1991",
+        "sourcePage": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+        "sourceSize": [
+          1907,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.75,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/kingsburg/photos/f99da1df7ec4d8637ae39a54080c7f93"
+      }
+    ]
+  }
 }

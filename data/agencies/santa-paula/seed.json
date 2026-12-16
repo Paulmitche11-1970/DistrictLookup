@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/santa-paula/gabby-ornelas-official-20261216.webp",
       "phone": "(805) 933-4201",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@spcity.org",
-      "staffPhone": "(805) 933-4208"
+      "staffPhone": "(805) 933-4208",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "jenny-crosswhite",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/santa-paula/jenny-crosswhite-official-20261216.webp",
       "phone": "(805) 933-4201",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@spcity.org",
-      "staffPhone": "(805) 933-4208"
+      "staffPhone": "(805) 933-4208",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "pedro-chavez",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/santa-paula/pedro-chavez-official-20261216.webp",
       "phone": "(805) 933-4201",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@spcity.org",
-      "staffPhone": "(805) 933-4208"
+      "staffPhone": "(805) 933-4208",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "merisa-garcia",
@@ -114,12 +129,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/santa-paula/leslie-cornejo-official-20261216.webp",
       "phone": "(805) 933-4201",
       "phoneLabel": "Council office",
       "staffName": "City Clerk’s Office",
       "staffEmail": "cityclerk@spcity.org",
-      "staffPhone": "(805) 933-4208"
+      "staffPhone": "(805) 933-4208",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

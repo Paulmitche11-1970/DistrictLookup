@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-mirada/john-lewis-official-20261216.webp",
       "phone": "(562) 943-0131",
       "phoneLabel": "City Hall",
       "staffName": "Leticia Revilla, City Clerk",
       "staffEmail": "lrevilla@lamirada.gov",
-      "staffPhone": "(562) 943-0131"
+      "staffPhone": "(562) 943-0131",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "michelle-velasquez-bean",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-mirada/michelle-velasquez-bean-official-20261216.webp",
       "phone": "(562) 943-0131",
       "phoneLabel": "City Hall",
       "staffName": "Leticia Revilla, City Clerk",
       "staffEmail": "lrevilla@lamirada.gov",
-      "staffPhone": "(562) 943-0131"
+      "staffPhone": "(562) 943-0131",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "ed-eng",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-mirada/ed-eng-official-20261216.webp",
       "phone": "(562) 943-0131",
       "phoneLabel": "City Hall",
       "staffName": "Leticia Revilla, City Clerk",
       "staffEmail": "lrevilla@lamirada.gov",
-      "staffPhone": "(562) 943-0131"
+      "staffPhone": "(562) 943-0131",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "steve-de-ruse",
@@ -95,12 +110,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-mirada/steve-de-ruse-official-20261216.webp",
       "phone": "(562) 943-0131",
       "phoneLabel": "City Hall",
       "staffName": "Leticia Revilla, City Clerk",
       "staffEmail": "lrevilla@lamirada.gov",
-      "staffPhone": "(562) 943-0131"
+      "staffPhone": "(562) 943-0131",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "anthony-otero",
@@ -114,12 +134,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/la-mirada/anthony-otero-official-20261216.webp",
       "phone": "(562) 943-0131",
       "phoneLabel": "City Hall",
       "staffName": "Leticia Revilla, City Clerk",
       "staffEmail": "lrevilla@lamirada.gov",
-      "staffPhone": "(562) 943-0131"
+      "staffPhone": "(562) 943-0131",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

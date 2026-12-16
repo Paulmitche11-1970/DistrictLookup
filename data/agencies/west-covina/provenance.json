@@ -52,11 +52,11 @@
     "sourceCount": 62325,
     "acceptedCount": 25753,
     "byDistrict": {
-      "5": 5171,
+      "1": 4892,
+      "2": 5014,
       "3": 5204,
       "4": 5472,
-      "1": 4892,
-      "2": 5014
+      "5": 5171
     },
     "exclusions": {
       "outsideCityOrAmbiguousBoundary": 36509,
@@ -175,5 +175,121 @@
     "Confirm incoming mayor and mayor-pro-tem designations from the organizational meeting before public launch. The current city GIS explicitly lists Cantos and Diaz; the older website directory still shows Lopez-Viado and Cantos.",
     "One address is withheld because the county division layer disagrees with the city GIS exterior. All accepted addresses match both maps; the city map’s 0.011-square-meter shared strip contains no source address points."
   ],
-  "portraitCredit": "Official city portraits where available; labeled grayscale placeholders identify missing photos. No private or campaign contact information inferred."
+  "portraitCredit": "Official city portraits where available; labeled grayscale placeholders identify missing photos. No private or campaign contact information inferred.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from the official council directory.",
+    "assets": [
+      {
+        "agency": "west-covina",
+        "id": "brian-gutierrez",
+        "path": "/portraits/west-covina/brian-gutierrez-official-20261216.webp",
+        "source": "https://www.westcovina.gov/ImageRepository/Document?documentID=3525",
+        "sourcePage": "https://www.westcovina.gov/172/Mayor-City-Council",
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/west-covina/photos/79a304cfb7fe082f926976d03d076f12"
+      },
+      {
+        "agency": "west-covina",
+        "id": "letty-lopez-viado",
+        "path": "/portraits/west-covina/letty-lopez-viado-official-20261216.webp",
+        "source": "https://www.westcovina.gov/ImageRepository/Document?documentID=3526",
+        "sourcePage": "https://www.westcovina.gov/172/Mayor-City-Council",
+        "sourceSize": [
+          1122,
+          1402
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/west-covina/photos/a579be90b0a74d76f392195dd9d335f2"
+      },
+      {
+        "agency": "west-covina",
+        "id": "rosario-diaz",
+        "path": "/portraits/west-covina/rosario-diaz-official-20261216.webp",
+        "source": "https://www.westcovina.gov/ImageRepository/Document?documentID=3514",
+        "sourcePage": "https://www.westcovina.gov/172/Mayor-City-Council",
+        "sourceSize": [
+          2080,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/west-covina/photos/7eb831685fad518f5441c5b24dea7046"
+      },
+      {
+        "agency": "west-covina",
+        "id": "ollie-cantos",
+        "path": "/portraits/west-covina/ollie-cantos-official-20261216.webp",
+        "source": "https://www.westcovina.gov/ImageRepository/Document?documentID=3518",
+        "sourcePage": "https://www.westcovina.gov/172/Mayor-City-Council",
+        "sourceSize": [
+          2080,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/west-covina/photos/533be28b58b4602c980461ac77acacc1"
+      },
+      {
+        "agency": "west-covina",
+        "id": "fredrick-sykes",
+        "path": "/portraits/west-covina/fredrick-sykes-official-20261216.webp",
+        "source": "https://www.westcovina.gov/ImageRepository/Document?documentID=3511",
+        "sourcePage": "https://www.westcovina.gov/172/Mayor-City-Council",
+        "sourceSize": [
+          2043,
+          2600
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/west-covina/photos/47db3056f1c71f9f6563461929af720c"
+      }
+    ]
+  }
 }

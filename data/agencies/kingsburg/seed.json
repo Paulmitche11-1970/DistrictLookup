@@ -39,11 +39,16 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/kingsburg/david-silva-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Abigail Palsgaard, City Clerk",
       "staffEmail": "apalsgaard@cityofkingsburg-ca.gov",
-      "staffPhone": "(559) 897-6520"
+      "staffPhone": "(559) 897-6520",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "laura-north",
@@ -58,11 +63,16 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/kingsburg/laura-north-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Abigail Palsgaard, City Clerk",
       "staffEmail": "apalsgaard@cityofkingsburg-ca.gov",
-      "staffPhone": "(559) 897-6520"
+      "staffPhone": "(559) 897-6520",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "brandon-pursell",
@@ -77,11 +87,16 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/kingsburg/brandon-pursell-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Abigail Palsgaard, City Clerk",
       "staffEmail": "apalsgaard@cityofkingsburg-ca.gov",
-      "staffPhone": "(559) 897-6520"
+      "staffPhone": "(559) 897-6520",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "staci-smith",
@@ -96,11 +111,16 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/kingsburg/staci-smith-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Abigail Palsgaard, City Clerk",
       "staffEmail": "apalsgaard@cityofkingsburg-ca.gov",
-      "staffPhone": "(559) 897-6520"
+      "staffPhone": "(559) 897-6520",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "vince-palomar",
@@ -115,11 +135,16 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/kingsburg/vince-palomar-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Abigail Palsgaard, City Clerk",
       "staffEmail": "apalsgaard@cityofkingsburg-ca.gov",
-      "staffPhone": "(559) 897-6520"
+      "staffPhone": "(559) 897-6520",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

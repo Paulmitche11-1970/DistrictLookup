@@ -12,19 +12,18 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 0,
+  "portraitCount": 1,
   "missingPortraits": [
     "Grant Carmon",
     "Monica Rossman",
     "Tony Arendt",
-    "Jim Yoder",
     "Jake Withrow"
   ],
   "addressCount": 8250,
   "pending": [
     "Agency approval before public launch; incoming terms for Districts 2 and 4 begin in January 2027.",
     "Confirm the 2027 board chair and vice chair after the organizational meeting; all members currently use the neutral title Supervisor.",
-    "Obtain official portraits for all five supervisors. The county website blocked automated image retrieval; labeled grayscale avatars are displayed.",
+    "Obtain portraits for Carmon, Rossman, Arendt and Withrow. County photo retrieval remains blocked. Jim Yoder now uses his public Golden State Risk Management Authority board portrait.",
     "Verify individual official inboxes; the published Clerk of the Board contact is provided for all districts.",
     "Local search includes 8,250 unambiguous public parcel situs addresses, not complete rooftop coverage. Unincorporated addresses use the jurisdiction label Glenn County; no ZIP codes are inferred."
   ],
@@ -32,5 +31,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

@@ -10,7 +10,8 @@ RP staff can open `/admin/photos` from the administration hub, using existing RP
 - Saving writes a cropped WebP to agency uploads and updates matching officials in the published content, draft, and shared-preview baseline. This is a photo-only operation: it never publishes an unrelated draft. Custom client photo replacements, changed crops, successors and archived/transition boards are left intact.
 - Prepared defaults include the new photo, so a preview reset retains it. All four designs share the same official record.
 - Normalized originals are retained privately in the agency's `photo-sources` directory, indexed by `staff_photo_sources`, for subsequent re-cropping. Abandoned imports expire after two days and are removed on the next import. Back up the persistent data directory, including these files and the agency SQLite databases.
-- Download missing-photo CSV generates a current list from the loaded rosters; saved photos leave the missing-photo queue immediately.
+- Dated agency review notes distinguish unavailable incoming portraits, generic placeholders and blocked retrieval. The official board/council source is linked on each reviewed agency card.
+- Download missing-photo CSV generates a current list from the loaded rosters, including the review date, notes and official source; saved photos leave the missing-photo queue immediately.
 
 Directory and preview-edited status reads open existing databases read-only, without initializing every agency's address index. Individual agency editors apply their migrations when opened.
 

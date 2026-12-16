@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board; all portraits included",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,22 +12,16 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 0,
-  "missingPortraits": [
-    "Mike Kozlowski",
-    "Justin Raithel",
-    "Sarah Aquino",
-    "Barbara Leary",
-    "Anna Rohrbough"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 39487,
   "pending": [
-    "Provide approved council headshots where labeled Photo needed avatars appear; the city photo server denied automated retrieval.",
     "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
   ],
   "currentOfficialBoundaryVerified": true,
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

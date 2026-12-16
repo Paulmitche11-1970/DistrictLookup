@@ -39,11 +39,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(916) 461-6009",
-      "photo": "",
+      "photo": "/portraits/folsom/mike-kozlowski-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Christa Freemantle, City Clerk",
       "staffEmail": "CityClerkDept@folsom.ca.us",
-      "staffPhone": "(916) 461-6035"
+      "staffPhone": "(916) 461-6035",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "justin-raithel",
@@ -58,11 +63,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(916) 572-3205",
-      "photo": "",
+      "photo": "/portraits/folsom/justin-raithel-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Christa Freemantle, City Clerk",
       "staffEmail": "CityClerkDept@folsom.ca.us",
-      "staffPhone": "(916) 461-6035"
+      "staffPhone": "(916) 461-6035",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "sarah-aquino",
@@ -77,11 +87,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(916) 798-5380",
-      "photo": "",
+      "photo": "/portraits/folsom/sarah-aquino-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Christa Freemantle, City Clerk",
       "staffEmail": "CityClerkDept@folsom.ca.us",
-      "staffPhone": "(916) 461-6035"
+      "staffPhone": "(916) 461-6035",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "barbara-leary",
@@ -96,11 +111,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(916) 985-7948",
-      "photo": "",
+      "photo": "/portraits/folsom/barbara-leary-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Christa Freemantle, City Clerk",
       "staffEmail": "CityClerkDept@folsom.ca.us",
-      "staffPhone": "(916) 461-6035"
+      "staffPhone": "(916) 461-6035",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "anna-rohrbough",
@@ -115,11 +135,16 @@
       "selectionMethod": "elected",
       "vacant": false,
       "phone": "(425) 501-5415",
-      "photo": "",
+      "photo": "/portraits/folsom/anna-rohrbough-official-20261216.webp",
       "phoneLabel": "Council office",
       "staffName": "Christa Freemantle, City Clerk",
       "staffEmail": "CityClerkDept@folsom.ca.us",
-      "staffPhone": "(916) 461-6035"
+      "staffPhone": "(916) 461-6035",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

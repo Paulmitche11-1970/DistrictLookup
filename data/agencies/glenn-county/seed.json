@@ -95,12 +95,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/glenn-county/jim-yoder-official-20261216.webp",
       "phone": "(530) 934-6400",
       "phoneLabel": "Board office",
       "staffName": "Clerk of the Board",
       "staffEmail": "gcboard@countyofglenn.net",
-      "staffPhone": "(530) 934-6400"
+      "staffPhone": "(530) 934-6400",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "jake-withrow",

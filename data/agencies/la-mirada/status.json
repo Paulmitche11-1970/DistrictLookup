@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board; all portraits included",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,17 +12,11 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 0,
-  "missingPortraits": [
-    "John Lewis",
-    "Michelle Velasquez Bean",
-    "Ed Eng",
-    "Steve De Ruse",
-    "Anthony A. Otero"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 14038,
   "pending": [
-    "Obtain five official portraits and the city logo; labeled photo-needed avatars are in place and listed for follow-up.",
+    "Obtain agency approval of the city logo; all five official council portraits are now included.",
     "Confirm rotating mayor / mayor pro tem titles, exact term-end months and prepared short biographies before public launch.",
     "Current election page links the final standalone NDC council map, distinct from the old draft-comparison viewer. Five valid polygons have no overlaps and no county address points in city-exterior discrepancies."
   ],
@@ -30,5 +24,6 @@
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }

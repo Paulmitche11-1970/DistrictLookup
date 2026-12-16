@@ -62,11 +62,11 @@
     "source": "https://gis.folsom.ca.us/arcgisserver/rest/services/TrakitMap/Folsom_Addresses/FeatureServer/0",
     "acceptedCount": 39487,
     "byDistrict": {
-      "2": 6910,
       "1": 7980,
-      "5": 6028,
+      "2": 6910,
       "3": 11944,
-      "4": 6625
+      "4": 6625,
+      "5": 6028
     },
     "exclusions": {
       "deduplicated": 0
@@ -123,13 +123,13 @@
   },
   "addressDisagreements": [],
   "boundaryComparison": {
-    "2": {
-      "iou": 0.9985569619390245,
-      "deltaM2": 15023.0533153926
-    },
     "1": {
       "iou": 0.9992220385827197,
       "deltaM2": 18254.481921392187
+    },
+    "2": {
+      "iou": 0.9985569619390245,
+      "deltaM2": 15023.0533153926
     },
     "3": {
       "iou": 0.9991577473595514,
@@ -162,5 +162,121 @@
     "Confirm portrait crops, brief biographies, contact information and new officer designations before public launch."
   ],
   "portraitCredit": "Missing portraits use labeled grayscale avatars; no guessed identities or photos.",
-  "adoptionRecord": "Folsom Ordinance 1324, Preferred Map 2, adopted March 22, 2022."
+  "adoptionRecord": "Folsom Ordinance 1324, Preferred Map 2, adopted March 22, 2022.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all five council portraits from the official District 1–5 biography pages.",
+    "assets": [
+      {
+        "agency": "folsom",
+        "id": "mike-kozlowski",
+        "path": "/portraits/folsom/mike-kozlowski-official-20261216.webp",
+        "source": "https://www.folsom.ca.us/home/showpublishedimage/5182/638737307455070000",
+        "sourcePage": "https://www.folsom.ca.us/government/city-council-and-commissions/district-1",
+        "sourceSize": [
+          960,
+          1200
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/folsom/photos/ca5bd5aa15868eefac2721d91de478d3"
+      },
+      {
+        "agency": "folsom",
+        "id": "justin-raithel",
+        "path": "/portraits/folsom/justin-raithel-official-20261216.webp",
+        "source": "https://www.folsom.ca.us/home/showpublishedimage/5186/638737307478000000",
+        "sourcePage": "https://www.folsom.ca.us/government/city-council-and-commissions/district-2",
+        "sourceSize": [
+          960,
+          1200
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/folsom/photos/c89a04076694d49868d6df658008196e"
+      },
+      {
+        "agency": "folsom",
+        "id": "sarah-aquino",
+        "path": "/portraits/folsom/sarah-aquino-official-20261216.webp",
+        "source": "https://www.folsom.ca.us/home/showpublishedimage/3819/638066850056230000",
+        "sourcePage": "https://www.folsom.ca.us/government/city-council-and-commissions/district-3",
+        "sourceSize": [
+          1920,
+          2879
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/folsom/photos/dc8f1091a10ac3f57807427b2bcd9248"
+      },
+      {
+        "agency": "folsom",
+        "id": "barbara-leary",
+        "path": "/portraits/folsom/barbara-leary-official-20261216.webp",
+        "source": "https://www.folsom.ca.us/home/showpublishedimage/5184/638737307466970000",
+        "sourcePage": "https://www.folsom.ca.us/government/city-council-and-commissions/district-4",
+        "sourceSize": [
+          960,
+          1200
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/folsom/photos/e0f493c8e466908e8da6e0fb6bc1d29f"
+      },
+      {
+        "agency": "folsom",
+        "id": "anna-rohrbough",
+        "path": "/portraits/folsom/anna-rohrbough-official-20261216.webp",
+        "source": "https://www.folsom.ca.us/home/showpublishedimage/5188/638737307487800000",
+        "sourcePage": "https://www.folsom.ca.us/government/city-council-and-commissions/district-5",
+        "sourceSize": [
+          960,
+          1200
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/folsom/photos/b4191fbee930eb4a38a9605cf99a1c0d"
+      }
+    ]
+  }
 }

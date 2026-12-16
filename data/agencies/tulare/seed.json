@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/tulare/jose-sigala-official-20261216.webp",
       "phone": "(559) 685-2300",
       "phoneLabel": "City Council office",
       "staffName": "Melissa Wilcox, City Clerk & Public Affairs Director",
       "staffEmail": "cityclerk@tulare.ca.gov",
-      "staffPhone": "(559) 684-4200"
+      "staffPhone": "(559) 684-4200",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "jocelyn-limas",
@@ -114,12 +119,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/tulare/patrick-isherwood-official-20261216.webp",
       "phone": "(559) 685-2300",
       "phoneLabel": "City Council office",
       "staffName": "Melissa Wilcox, City Clerk & Public Affairs Director",
       "staffEmail": "cityclerk@tulare.ca.gov",
-      "staffPhone": "(559) 684-4200"
+      "staffPhone": "(559) 684-4200",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

@@ -1,0 +1,137 @@
+{
+  "riverdale-joint-unified-school-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.rjusd.org/board-of-trustees/board-info",
+    "note": "The official board page lists members but has no individual portraits. It still lists Charles Cox rather than incoming Tiffany Cantieri. Keep the verified incoming roster and request all seven headshots."
+  },
+  "duarte": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+    "note": "Recovered all six missing portraits from the official mayor and council page. All seven councilmembers now have photos."
+  },
+  "arcadia": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.arcadiaca.gov/government/city_council/index.php",
+    "note": "Recovered all five council portraits from individually named official biography pages, including incoming Steve Rhee."
+  },
+  "folsom": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.folsom.ca.us/government/city-council-and-commissions/city-councilmembers",
+    "note": "Recovered all five council portraits from the official District 1–5 biography pages."
+  },
+  "kingsburg": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.cityofkingsburg-ca.gov/156/City-Council",
+    "note": "Recovered all five council portraits from the official council page."
+  },
+  "la-mirada": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.lamirada.gov/city_hall/city_council.php",
+    "note": "Recovered all five council portraits from the official council page; the photos are CSS background images rather than standard image elements."
+  },
+  "la-verne": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.laverneca.gov/351/City-Council",
+    "note": "Recovered all five council portraits from the official council directory."
+  },
+  "monterey-park": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.montereypark.ca.gov/m/directory/department?did=19",
+    "note": "Recovered all five council portraits from the official city directory."
+  },
+  "santa-paula": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://santapaula.gov/250/City-Council",
+    "note": "Recovered four council portraits. Merisa Garcia's official image is a generic avatar, so she remains on the photo-needed list."
+  },
+  "west-covina": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.westcovina.gov/172/Mayor-City-Council",
+    "note": "Recovered all five council portraits from the official council directory."
+  },
+  "coastside-county-water-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://coastsidewater.org/board-of-directors/",
+    "note": "The official director page lists members and contact details but has no individual portraits. Request headshots for all five directors."
+  },
+  "glenn-county": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+    "note": "The county board page is indexed with named portraits, but direct and ordinary browser access were blocked. Jim Yoder's photo was recovered from his Golden State Risk Management Authority board profile. Four county portraits still need retrieval or upload."
+  },
+  "montara-water-and-sanitary-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.mwsd.net/board-of-directors",
+    "note": "The board page and linked individual biographies do not provide usable director portraits. The page also still lists an outgoing director rather than incoming Ginny McShane. Keep the incoming roster and request all five photos."
+  },
+  "novato-fire-protection-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.novatofire.org/our-district/board-of-directors/board-members",
+    "note": "Recovered all five director portraits from the official board-members page."
+  },
+  "ramona-municipal-water-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.rmwd.org/board-of-directors",
+    "note": "The official board page lists all five directors, terms and emails but has no individual portraits. Request five director headshots."
+  },
+  "central-unified-school-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.centralunified.org/about-us/board-of-trustees",
+    "note": "Indexed board text names the incoming trustees, but direct and ordinary browser access were blocked. Could not verify usable portraits for Nale, Diener, Flores or Rai; manual page review or uploads are needed."
+  },
+  "thousand-oaks": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.toaks.gov/index.php?section=citycouncil",
+    "note": "Recovered all four missing council portraits through named image links on the official council page. All five members now have photos."
+  },
+  "tulare": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.tulare.ca.gov/government/city-council",
+    "note": "Recovered Jose Sigala and Patrick Isherwood from the current council page. That page still shows outgoing Terry Sayre and Dennis Mederos rather than incoming Jocelyn Limas and Steve Celentano. Do not reuse the outgoing members' images; request the two incoming portraits."
+  },
+  "reedley": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://reedley.ca.gov/city-council/mayor/",
+    "note": "The official page names the incoming councilmembers but uses the same Photo coming soon image for Jimenez, Bracamontes and Dobbins. Those three still need real portraits."
+  },
+  "selma-unified-school-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.selmausd.org/board-of-trustees",
+    "note": "Indexed board text names all three incoming members. Direct and ordinary browser image access were blocked, and the linked board portal also presented an access challenge. Photos remain unverified; manual page review or uploads are needed."
+  },
+  "casitas-water": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.casitaswater.gov/board-members",
+    "note": "The board listing and individual Neil Cole and Mary Bergen biography pages do not include usable portraits for those two directors."
+  },
+  "los-angeles": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://clerk.lacity.gov/articles/current-elected-officials",
+    "note": "The city's official directory names Girvan and Ugarte but does not supply their portraits. Girvan's new office homepage has no headshot; Ugarte's has a group ceremony photo, not an individually labeled portrait. Request individual photos or check again as their new sites develop."
+  },
+  "parlier": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.parlier.ca.us/178/City-Council",
+    "note": "The official council page lists Flores and Solorio but does not include individual council photos. Their headshots are still needed."
+  },
+  "dinuba-unified-school-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.dinuba.k12.ca.us/about-dusd/our-board-members",
+    "note": "The indexed official page names the incoming members, but direct image retrieval was blocked. Its linked Simbli board roster still shows outgoing Ron Froese and Bev Keel-Worrell. Do not reuse those outgoing portraits; request Mills and Martinez photos."
+  },
+  "la-habra-city-school-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.lahabraschools.org/boe/board-members",
+    "note": "The official board page still shows the outgoing roster and photos, including Minerva Gomez and Adam Rogers. Incoming Monique Heredia and Gabby Garcia are not pictured; request their headshots."
+  },
+  "napa-valley-community-college-district": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.napavalley.edu/about/board-of-trustees/",
+    "note": "The official page still shows outgoing Jennifer Baker rather than incoming Emily Pastula, and Lotte Cosca's image is explicitly a placeholder. Both portraits are still needed."
+  },
+  "siskiyou-county": {
+    "checkedAt": "2026-12-16",
+    "sourceUrl": "https://www.siskiyoucounty.gov/208/Board-of-Supervisors",
+    "note": "The official board page still shows outgoing Nancy Ogren and Ray Haupt. Do not attach their photos to incoming Mario Burch or Benjamin Bishop; request the incoming supervisors' headshots."
+  }
+}

@@ -57,12 +57,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/duarte/martin-calderon-official-20261216.webp",
       "phone": "(626) 357-7931 ext. 223",
       "phoneLabel": "Council office",
       "staffName": "Frances Jimenez, City Clerk",
       "staffEmail": "fjimenez@cityofduarte.ca.gov",
-      "staffPhone": "(626) 357-7931 ext. 221"
+      "staffPhone": "(626) 357-7931 ext. 221",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "vinh-truong",
@@ -76,12 +81,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/duarte/vinh-truong-official-20261216.webp",
       "phone": "(626) 357-7931 ext. 223",
       "phoneLabel": "Council office",
       "staffName": "Frances Jimenez, City Clerk",
       "staffEmail": "fjimenez@cityofduarte.ca.gov",
-      "staffPhone": "(626) 357-7931 ext. 221"
+      "staffPhone": "(626) 357-7931 ext. 221",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "tera-martin-del-campo",
@@ -95,12 +105,17 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/duarte/tera-martin-del-campo-official-20261216.webp",
       "phone": "(626) 357-7931 ext. 223",
       "phoneLabel": "Council office",
       "staffName": "Frances Jimenez, City Clerk",
       "staffEmail": "fjimenez@cityofduarte.ca.gov",
-      "staffPhone": "(626) 357-7931 ext. 221"
+      "staffPhone": "(626) 357-7931 ext. 221",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "samuel-kang",
@@ -114,12 +129,17 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/duarte/samuel-kang-official-20261216.webp",
       "phone": "(626) 357-7931 ext. 223",
       "phoneLabel": "Council office",
       "staffName": "Frances Jimenez, City Clerk",
       "staffEmail": "fjimenez@cityofduarte.ca.gov",
-      "staffPhone": "(626) 357-7931 ext. 221"
+      "staffPhone": "(626) 357-7931 ext. 221",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "cesar-a-garcia",
@@ -133,12 +153,17 @@
       "website": "",
       "selectionMethod": "appointed",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/duarte/cesar-a-garcia-official-20261216.webp",
       "phone": "(626) 357-7931 ext. 223",
       "phoneLabel": "Council office",
       "staffName": "Frances Jimenez, City Clerk",
       "staffEmail": "fjimenez@cityofduarte.ca.gov",
-      "staffPhone": "(626) 357-7931 ext. 221"
+      "staffPhone": "(626) 357-7931 ext. 221",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "toney-lewis",
@@ -152,12 +177,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/duarte/toney-lewis-official-20261216.webp",
       "phone": "(626) 357-7931 ext. 223",
       "phoneLabel": "Council office",
       "staffName": "Frances Jimenez, City Clerk",
       "staffEmail": "fjimenez@cityofduarte.ca.gov",
-      "staffPhone": "(626) 357-7931 ext. 221"
+      "staffPhone": "(626) 357-7931 ext. 221",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],

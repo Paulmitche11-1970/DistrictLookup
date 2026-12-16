@@ -57,12 +57,12 @@
     "acceptedCount": 5895,
     "byDistrict": {
       "1": 1044,
-      "4": 710,
-      "7": 749,
-      "6": 810,
-      "5": 862,
+      "2": 667,
       "3": 1053,
-      "2": 667
+      "4": 710,
+      "5": 862,
+      "6": 810,
+      "7": 749
     },
     "exclusions": {
       "outsideCityOrAmbiguousBoundary": 2163,
@@ -254,13 +254,13 @@
       "newEvidence": "City-published county election division copy includes Royal Oaks in District 4, consistent with the city planning record.",
       "annexationAreaSquareMeters": 76398.87812523406,
       "coveredByDistrictSquareMeters": {
-        "08DU001": 0.0,
-        "08DU002": 0.0,
-        "08DU003": 0.0,
+        "08DU001": 0,
+        "08DU002": 0,
+        "08DU003": 0,
         "08DU004": 76373.34020114892,
         "08DU005": 0.0015610323481851651,
-        "08DU006": 0.0,
-        "08DU007": 0.0
+        "08DU006": 0,
+        "08DU007": 0
       },
       "percentAnnexInDistrict4": 99.96657290694338,
       "remainingUncoveredSquareMeters": 25.536363053816626,
@@ -314,5 +314,143 @@
     "Six official portraits and direct councilmember email addresses are needed; current city pages block downloads. Labeled grayscale placeholders and the verified City Clerk contact are provided. Margaret Finlay’s portrait is supplied by SCAG’s official profile.",
     "Agency approval of biography summaries and exact term-end dates before public launch. Twenty-one conflicting duplicate address records and six anomalous labels were withheld."
   ],
-  "portraitCredit": "Margaret Finlay portrait: Southern California Association of Governments official member profile. Six remaining city portrait downloads are blocked; labeled placeholders remain pending agency images."
+  "portraitCredit": "Margaret Finlay portrait: Southern California Association of Governments official member profile. Six remaining city portrait downloads are blocked; labeled placeholders remain pending agency images.",
+  "photoAudit20261216": {
+    "checkedAt": "2026-12-16",
+    "note": "Recovered all six missing portraits from the official mayor and council page. All seven councilmembers now have photos.",
+    "assets": [
+      {
+        "agency": "duarte",
+        "id": "martin-calderon",
+        "path": "/portraits/duarte/martin-calderon-official-20261216.webp",
+        "source": "https://www.cityofduarte.ca.gov/home/showpublishedimage/2898/639268122612870000",
+        "sourcePage": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+        "sourceSize": [
+          1920,
+          1439
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/duarte/photos/ab7b5bb84ae91d64a5f0fe51ccdaf835"
+      },
+      {
+        "agency": "duarte",
+        "id": "vinh-truong",
+        "path": "/portraits/duarte/vinh-truong-official-20261216.webp",
+        "source": "https://www.cityofduarte.ca.gov/home/showpublishedimage/2790/639268122736430000",
+        "sourcePage": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+        "sourceSize": [
+          1920,
+          1439
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/duarte/photos/a9f1243e0982e4e48dfd380b26fb8aa2"
+      },
+      {
+        "agency": "duarte",
+        "id": "tera-martin-del-campo",
+        "path": "/portraits/duarte/tera-martin-del-campo-official-20261216.webp",
+        "source": "https://www.cityofduarte.ca.gov/home/showpublishedimage/2159/639268124052830000",
+        "sourcePage": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+        "sourceSize": [
+          1920,
+          1439
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/duarte/photos/c558f241082ee65be6c9c849b1109689"
+      },
+      {
+        "agency": "duarte",
+        "id": "samuel-kang",
+        "path": "/portraits/duarte/samuel-kang-official-20261216.webp",
+        "source": "https://www.cityofduarte.ca.gov/home/showpublishedimage/2157/639268124180830000",
+        "sourcePage": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+        "sourceSize": [
+          1920,
+          1439
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/duarte/photos/545983392f8c3e7228200107b53f5012"
+      },
+      {
+        "agency": "duarte",
+        "id": "cesar-a-garcia",
+        "path": "/portraits/duarte/cesar-a-garcia-official-20261216.webp",
+        "source": "https://www.cityofduarte.ca.gov/home/showpublishedimage/2165/639268122890200000",
+        "sourcePage": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+        "sourceSize": [
+          1920,
+          1439
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/duarte/photos/02c3799ad3adf20cb8781df34c7f00bb"
+      },
+      {
+        "agency": "duarte",
+        "id": "toney-lewis",
+        "path": "/portraits/duarte/toney-lewis-official-20261216.webp",
+        "source": "https://www.cityofduarte.ca.gov/home/showpublishedimage/2161/639268123020330000",
+        "sourcePage": "https://www.cityofduarte.ca.gov/government/mayor-city-council",
+        "sourceSize": [
+          1920,
+          1439
+        ],
+        "checkedAt": "2026-12-16",
+        "visuallyReviewed": true,
+        "framing": {
+          "ratio": 0.8,
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1
+          }
+        },
+        "livePhoto": "/api/agencies/duarte/photos/1e3b2cf4b30f78b50cfa2555cf00a0fa"
+      }
+    ]
+  }
 }

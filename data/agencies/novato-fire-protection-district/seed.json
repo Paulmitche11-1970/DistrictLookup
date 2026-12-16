@@ -38,12 +38,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/novato-fire-protection-district/lj-silverman-official-20261216.webp",
       "phone": "(415) 878-2690",
       "phoneLabel": "District office",
       "staffName": "Board office",
       "staffEmail": "board@novatofire.org",
-      "staffPhone": "(415) 878-2690"
+      "staffPhone": "(415) 878-2690",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "michael-hadfield",
@@ -57,12 +62,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/novato-fire-protection-district/michael-hadfield-official-20261216.webp",
       "phone": "(415) 878-2690",
       "phoneLabel": "District office",
       "staffName": "Board office",
       "staffEmail": "board@novatofire.org",
-      "staffPhone": "(415) 878-2690"
+      "staffPhone": "(415) 878-2690",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "shane-francisco",
@@ -76,12 +86,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/novato-fire-protection-district/shane-francisco-official-20261216.webp",
       "phone": "(415) 878-2690",
       "phoneLabel": "District office",
       "staffName": "Board office",
       "staffEmail": "board@novatofire.org",
-      "staffPhone": "(415) 878-2690"
+      "staffPhone": "(415) 878-2690",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "bruce-goines",
@@ -95,12 +110,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/novato-fire-protection-district/bruce-goines-official-20261216.webp",
       "phone": "(415) 878-2690",
       "phoneLabel": "District office",
       "staffName": "Board office",
       "staffEmail": "board@novatofire.org",
-      "staffPhone": "(415) 878-2690"
+      "staffPhone": "(415) 878-2690",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "william-davis",
@@ -114,12 +134,17 @@
       "website": "",
       "selectionMethod": "elected",
       "vacant": false,
-      "photo": "",
+      "photo": "/portraits/novato-fire-protection-district/william-davis-official-20261216.webp",
       "phone": "(415) 878-2690",
       "phoneLabel": "District office",
       "staffName": "Board office",
       "staffEmail": "board@novatofire.org",
-      "staffPhone": "(415) 878-2690"
+      "staffPhone": "(415) 878-2690",
+      "photoCrop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ],
   "management": [],
