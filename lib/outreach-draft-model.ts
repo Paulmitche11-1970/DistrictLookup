@@ -1,5 +1,14 @@
 import { z } from 'zod';
 export const REQUIRED_OUTREACH_CC = 'info@redistrictingpartners.com';
+export function excludedOutreachRecipient(value: string) {
+  try {
+    return parseOutreachRecipient(value)
+      .email.toLowerCase()
+      .endsWith('@demographers.com');
+  } catch {
+    return false;
+  }
+}
 export type OutreachContact = {
   name: string;
   title: string;
@@ -37,7 +46,50 @@ export type OutreachDraft = {
   version: number;
   updatedAt: string;
   reviewedAt: string | null;
+  sentAt?: string;
+  outlookMessageId?: string;
+  outlookUrl?: string;
 };
+export function outreachFirstName(name: string) {
+  const clean = name.replace(/^(?:(?:Mr|Mrs|Ms|Dr|Hon)\.?\s+)+/i, '').trim();
+  return clean.includes('@') ? '' : clean.split(/\s+/)[0] || '';
+}
+const normalizeName = (name: string) =>
+  name
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z]/g, '');
+function greetingMatches(name: string, expected: string) {
+  const a = normalizeName(name),
+    b = normalizeName(expected);
+  return a === b || (a.length >= 3 && b.startsWith(a));
+}
+export function outreachGreetingIssue(body: string, name: string) {
+  const greeting = body.match(
+    /^\s*(?:Hi|Hello|Dear)\s+([^\n,!:]+)[,!:]?\s*(?:\n|$)/i,
+  );
+  const first = outreachFirstName(name);
+  if (
+    !greeting ||
+    !first ||
+    /^(there|all|team|everyone)$/i.test(greeting[1].trim())
+  )
+    return '';
+  if (greetingMatches(greeting[1], first) || greetingMatches(greeting[1], name))
+    return '';
+  return `The greeting says “${greeting[1].trim()},” but the primary contact is ${name}. Update the greeting before marking this email ready.`;
+}
+export function updateOutreachGreeting(body: string, name: string) {
+  const first = outreachFirstName(name);
+  return first
+    ? body.replace(
+        /^(\s*)(Hi|Hello|Dear)\s+[^\n,!:]+([,!:]?)(?=\s*(?:\n|$))/i,
+        (_all, space, salutation, punctuation) =>
+          `${space}${salutation} ${first}${punctuation || ','}`,
+      )
+    : body;
+}
 function safeHeader(value: string) {
   for (let i = 0; i < value.length; i++)
     if (value.charCodeAt(i) < 32 || value.charCodeAt(i) === 127) return false;
@@ -84,6 +136,8 @@ export function promoteOutreachContact(
 ): OutreachDraft {
   const selected = parseOutreachRecipient(recipient);
   const key = selected.email.toLowerCase();
+  if (excludedOutreachRecipient(selected.email))
+    throw new Error('This email domain has been excluded from outreach.');
   if (key === REQUIRED_OUTREACH_CC)
     throw new Error(
       'Keep the RP info address in CC. Choose an agency contact.',
@@ -93,7 +147,9 @@ export function promoteOutreachContact(
       (d) =>
         d.id !== draft.id &&
         [d.to, ...d.cc].some(
-          (value) => parseOutreachRecipient(value).email.toLowerCase() === key,
+          (value) =>
+            value.trim() &&
+            parseOutreachRecipient(value).email.toLowerCase() === key,
         ),
     )
   )
@@ -124,13 +180,19 @@ const recipientEmail = z
       });
       return z.NEVER;
     }
-  });
+  })
+  .refine(
+    (value) => !excludedOutreachRecipient(value),
+    'This email domain has been excluded from outreach.',
+  );
 export const outreachDraftInput = z
   .object({
-    to: recipientEmail.refine(
-      (v) => v.toLowerCase() !== REQUIRED_OUTREACH_CC,
-      'Use an agency recipient in To.',
-    ),
+    to: z
+      .union([recipientEmail, z.literal('')])
+      .refine(
+        (v) => v.toLowerCase() !== REQUIRED_OUTREACH_CC,
+        'Use an agency recipient in To.',
+      ),
     cc: z.array(recipientEmail).max(25),
     subject: z.string().trim().min(1).max(180).refine(safeHeader),
     body: z.string().trim().min(40).max(30000),
@@ -203,6 +265,15 @@ export function outreachDraftIssues(
   others: OutreachDraft[],
 ) {
   const issues: string[] = [];
+  if (!draft.to)
+    issues.push('Choose a primary contact before marking this email ready.');
+  const contact = [seed.contact, ...seed.ccCandidates].find(
+    (c) => c.email.toLowerCase() === draft.to.toLowerCase(),
+  );
+  if (contact) {
+    const greetingIssue = outreachGreetingIssue(draft.body, contact.name);
+    if (greetingIssue) issues.push(greetingIssue);
+  }
   if (seed.holdReason) return ['Preview not ready: ' + seed.holdReason];
   const links = draft.body.match(/https:\/\/[^\s<>]+/g) || [];
   if (
@@ -239,6 +310,8 @@ export function outreachDraftIssues(
 }
 export function outreachEml(draft: OutreachDraft) {
   const d = outreachDraftInput.parse(draft);
+  if (!d.to)
+    throw new Error('Choose a primary contact before exporting this email.');
   const body =
     Buffer.from(d.body.replace(/\r?\n/g, '\r\n'), 'utf8')
       .toString('base64')

@@ -217,6 +217,7 @@ const prefixes: Record<string, string> = {
   'west-sacramento': 'WESTSAC',
   'los-angeles': 'LACITY',
   'san-francisco': 'SF',
+  'kern-community-college-district': 'KERNCCD',
 };
 export const clientPreviewCookie = (id: string) => `client_preview_${id}`;
 export function clientPreviewPassword(id: string) {

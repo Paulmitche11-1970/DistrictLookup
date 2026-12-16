@@ -6,6 +6,7 @@ import {
   outreachDraftInput,
   outreachDraftIssues,
   parseOutreachRecipient,
+  excludedOutreachRecipient,
   type OutreachContact,
   type OutreachDraft,
   type OutreachDraftSeed,
@@ -29,6 +30,7 @@ export function createOutreachDraftStore(
     CREATE TABLE IF NOT EXISTS email_draft_history (id INTEGER PRIMARY KEY, agency TEXT NOT NULL, action TEXT NOT NULL, changedAt TEXT NOT NULL, previousPayload TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS email_draft_seeds (id TEXT PRIMARY KEY, position INTEGER NOT NULL, payload TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS agency_contacts (agency TEXT NOT NULL, email TEXT NOT NULL, payload TEXT NOT NULL, PRIMARY KEY(agency,email));
+    CREATE TABLE IF NOT EXISTS email_seed_history (id INTEGER PRIMARY KEY, agency TEXT NOT NULL, action TEXT NOT NULL, changedAt TEXT NOT NULL, previousPayload TEXT NOT NULL);
   `);
   function seeds() {
     return (
@@ -38,6 +40,20 @@ export function createOutreachDraftStore(
     ).map((row) => JSON.parse(row.payload) as OutreachDraftSeed);
   }
   function importSeeds(input: OutreachDraftSeed[]) {
+    input = input.map((s) => {
+      if (excludedOutreachRecipient(s.to))
+        throw new OutreachDraftError(
+          400,
+          'Choose a primary contact outside the excluded email domain.',
+        );
+      return {
+        ...s,
+        cc: s.cc.filter((e) => !excludedOutreachRecipient(e)),
+        ccCandidates: s.ccCandidates.filter(
+          (c) => !excludedOutreachRecipient(c.email),
+        ),
+      };
+    });
     if (new Set(input.map((s) => s.id)).size !== input.length)
       throw new OutreachDraftError(400, 'Import contains duplicate agencies.');
     db.exec('BEGIN IMMEDIATE');
@@ -81,6 +97,62 @@ export function createOutreachDraftStore(
     }
   }
   if (initialSeeds.length) importSeeds(initialSeeds);
+  // Remove excluded contacts from existing suggestions and original/reset copies.
+  db.exec('BEGIN IMMEDIATE');
+  try {
+    db.prepare(
+      "DELETE FROM agency_contacts WHERE lower(email) LIKE '%@demographers.com'",
+    ).run();
+    for (const seed of seeds()) {
+      const cleaned = {
+        ...seed,
+        cc: seed.cc.filter((e) => !excludedOutreachRecipient(e)),
+        ccCandidates: seed.ccCandidates.filter(
+          (c) => !excludedOutreachRecipient(c.email),
+        ),
+      };
+      if (excludedOutreachRecipient(cleaned.to)) cleaned.to = '';
+      if (excludedOutreachRecipient(cleaned.contact.email))
+        cleaned.contact = {
+          name: 'Choose a primary contact',
+          title: 'Primary recipient needed',
+          email: '',
+          source: '',
+        };
+      if (JSON.stringify(seed) !== JSON.stringify(cleaned))
+        db.prepare('UPDATE email_draft_seeds SET payload=? WHERE id=?').run(
+          JSON.stringify(cleaned),
+          seed.id,
+        );
+      const old = get(seed.id);
+      if (!old.sentAt && [old.to, ...old.cc].some(excludedOutreachRecipient)) {
+        const changed = {
+          ...old,
+          to: excludedOutreachRecipient(old.to) ? '' : old.to,
+          cc: old.cc.filter((e) => !excludedOutreachRecipient(e)),
+          status: 'draft' as const,
+          reviewedAt: null,
+          version: old.version + 1,
+          updatedAt: new Date().toISOString(),
+        };
+        db.prepare(
+          'INSERT INTO email_draft_history(agency,action,changedAt,previousPayload) VALUES(?,?,?,?)',
+        ).run(
+          seed.id,
+          'excluded-domain-removed',
+          changed.updatedAt,
+          JSON.stringify(old),
+        );
+        db.prepare(
+          'UPDATE email_drafts SET version=?,payload=? WHERE id=?',
+        ).run(changed.version, JSON.stringify(changed), seed.id);
+      }
+    }
+    db.exec('COMMIT');
+  } catch (e) {
+    db.exec('ROLLBACK');
+    throw e;
+  }
   function get(id: string) {
     const row = db
       .prepare('SELECT payload FROM email_drafts WHERE id=?')
@@ -111,7 +183,10 @@ export function createOutreachDraftStore(
       found.set(c.email.toLowerCase(), c);
     }
     return [...found.values()].filter(
-      (c) => c.email.toLowerCase() !== 'info@redistrictingpartners.com',
+      (c) =>
+        !!c.email &&
+        !excludedOutreachRecipient(c.email) &&
+        c.email.toLowerCase() !== 'info@redistrictingpartners.com',
     );
   }
   function addContacts(id: string, entries: OutreachContact[]) {
@@ -119,7 +194,7 @@ export function createOutreachDraftStore(
     const insert = db.prepare(
       'INSERT INTO agency_contacts(agency,email,payload) VALUES(?,?,?) ON CONFLICT(agency,email) DO UPDATE SET payload=excluded.payload',
     );
-    for (const c of entries)
+    for (const c of entries.filter((c) => !excludedOutreachRecipient(c.email)))
       insert.run(id, c.email.toLowerCase(), JSON.stringify(c));
   }
   function viewSeeds() {
@@ -149,6 +224,11 @@ export function createOutreachDraftStore(
     try {
       const old = get(id),
         seed = seeds().find((s) => s.id === id)!;
+      if (old.sentAt)
+        throw new OutreachDraftError(
+          409,
+          'This email has already been sent. Its sent record is preserved.',
+        );
       if (old.version !== version)
         throw new OutreachDraftError(
           409,
@@ -169,7 +249,11 @@ export function createOutreachDraftStore(
           'Save your changes, then mark the updated message ready.',
         );
       if (next.status === 'ready') {
-        const issues = outreachDraftIssues(next, seed, list());
+        const issues = outreachDraftIssues(
+          next,
+          { ...seed, ccCandidates: contacts(id) },
+          list(),
+        );
         if (issues.length) throw new OutreachDraftError(400, issues.join(' '));
       }
       // Do not let a later draft edit silently introduce a duplicate into a ready email.
@@ -195,6 +279,7 @@ export function createOutreachDraftStore(
       if (!reset) {
         const raw = input as { to: string; cc: string[] };
         for (const value of [raw.to, ...raw.cc]) {
+          if (!value.trim()) continue;
           const parsed = parseOutreachRecipient(value);
           if (parsed.email.toLowerCase() === 'info@redistrictingpartners.com')
             continue;
@@ -242,6 +327,111 @@ export function createOutreachDraftStore(
       throw error;
     }
   }
+  function markSent(
+    id: string,
+    version: number,
+    receipt: { sentAt: string; outlookMessageId: string; outlookUrl: string },
+  ) {
+    db.exec('BEGIN IMMEDIATE');
+    try {
+      const old = get(id);
+      if (old.sentAt) {
+        if (old.outlookMessageId !== receipt.outlookMessageId)
+          throw new OutreachDraftError(
+            409,
+            'A different send is already recorded for this email.',
+          );
+        db.exec('COMMIT');
+        return old;
+      }
+      if (old.version !== version || old.status !== 'ready')
+        throw new OutreachDraftError(
+          409,
+          'The reviewed draft changed. Match the sent copy before recording it.',
+        );
+      const next = { ...old, ...receipt, version: old.version + 1 };
+      db.prepare(
+        'INSERT INTO email_draft_history(agency,action,changedAt,previousPayload) VALUES(?,?,?,?)',
+      ).run(id, 'sent', new Date().toISOString(), JSON.stringify(old));
+      db.prepare('UPDATE email_drafts SET version=?,payload=? WHERE id=?').run(
+        next.version,
+        JSON.stringify(next),
+        id,
+      );
+      db.exec('COMMIT');
+      return next;
+    } catch (e) {
+      db.exec('ROLLBACK');
+      throw e;
+    }
+  }
+  function completePreview(
+    id: string,
+    version: number,
+    input: {
+      previewLink: string;
+      password: string;
+      body: string;
+      defaultBody: string;
+    },
+  ) {
+    db.exec('BEGIN IMMEDIATE');
+    try {
+      const old = get(id),
+        seed = seeds().find((s) => s.id === id)!;
+      if (old.version !== version || old.sentAt || !seed.holdReason)
+        throw new OutreachDraftError(
+          409,
+          'The held draft changed. Reload it before completing its preview.',
+        );
+      const updatedSeed = {
+        ...seed,
+        previewLink: input.previewLink,
+        password: input.password,
+        body: input.defaultBody,
+      };
+      delete updatedSeed.holdReason;
+      const parsed = outreachDraftInput.parse({
+        ...old,
+        body: input.body,
+        status: 'draft',
+      });
+      const issues = outreachDraftIssues(
+        parsed,
+        { ...updatedSeed, ccCandidates: contacts(id) },
+        [],
+      );
+      if (issues.length) throw new OutreachDraftError(400, issues.join(' '));
+      const now = new Date().toISOString();
+      const next = {
+        ...old,
+        ...parsed,
+        version: old.version + 1,
+        updatedAt: now,
+        reviewedAt: null,
+      };
+      db.prepare(
+        'INSERT INTO email_seed_history(agency,action,changedAt,previousPayload) VALUES(?,?,?,?)',
+      ).run(id, 'preview-completed', now, JSON.stringify(seed));
+      db.prepare(
+        'INSERT INTO email_draft_history(agency,action,changedAt,previousPayload) VALUES(?,?,?,?)',
+      ).run(id, 'preview-completed', now, JSON.stringify(old));
+      db.prepare('UPDATE email_draft_seeds SET payload=? WHERE id=?').run(
+        JSON.stringify(updatedSeed),
+        id,
+      );
+      db.prepare('UPDATE email_drafts SET version=?,payload=? WHERE id=?').run(
+        next.version,
+        JSON.stringify(next),
+        id,
+      );
+      db.exec('COMMIT');
+      return next;
+    } catch (e) {
+      db.exec('ROLLBACK');
+      throw e;
+    }
+  }
   return {
     get,
     list,
@@ -251,6 +441,8 @@ export function createOutreachDraftStore(
     contacts,
     addContacts,
     importSeeds,
+    markSent,
+    completePreview,
     close: () => db.close(),
   };
 }

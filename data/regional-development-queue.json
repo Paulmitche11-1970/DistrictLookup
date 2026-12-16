@@ -8857,6 +8857,30 @@
       ],
       "publicLaunchApproved": false,
       "completion": "Preview verified — incoming board"
+    },
+    {
+      "id": "kern-community-college-district",
+      "name": "Kern Community College District",
+      "category": "Community college districts",
+      "stage": "preview-ready",
+      "readyForClientPreview": true,
+      "sendingLink": "https://wheresmydistrict.com/preview/kern-community-college-district",
+      "currentAdoptionVerified": true,
+      "selectedBoundarySource": "https://redistrictingpartners.com/wp-content/uploads/2022/01/Kern-CCD-Map-4.html",
+      "rosterTargetDate": "2027-01-01",
+      "checkedAt": "2026-12-16",
+      "warnings": [
+        "Agency review and approval before public launch.",
+        "Paula Dahl and Juan Figueroa, Jr. do not yet have individual email addresses published on the official roster; board-office contact is provided.",
+        "Kern County address pins use interior points of public situs parcels wholly within one trustee area; the other counties use official address points."
+      ],
+      "nextSteps": [
+        "Agency review and approval before public launch.",
+        "Paula Dahl and Juan Figueroa, Jr. do not yet have individual email addresses published on the official roster; board-office contact is provided.",
+        "Kern County address pins use interior points of public situs parcels wholly within one trustee area; the other counties use official address points."
+      ],
+      "publicLaunchApproved": false,
+      "completion": "Preview verified — incoming board"
     }
   ]
 }

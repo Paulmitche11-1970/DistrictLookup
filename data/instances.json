@@ -4805,5 +4805,28 @@
     "previewDirectory": "/design-previews/san-francisco",
     "districtCount": 11,
     "officialCount": 12
+  },
+  {
+    "id": "kern-community-college-district",
+    "name": "Kern Community College District",
+    "shortName": "Kern CCD",
+    "kind": "college",
+    "districtLabel": "Trustee Area",
+    "bodyName": "Board of Trustees",
+    "memberName": "trustee",
+    "seedDirectory": "agencies/kern-community-college-district",
+    "bounds": [
+      -120.204152,
+      34.780609,
+      -115.638357,
+      37.745284999999996
+    ],
+    "logo": "/branding/agencies/kern-community-college-district.png",
+    "addressMode": "local",
+    "sampleAddress": "2100 Chester Av",
+    "addressNote": "Search addresses across Kern CCD’s five-county service area.",
+    "previewDirectory": "/design-previews/kern-community-college-district",
+    "districtCount": 7,
+    "officialCount": 7
   }
 ]

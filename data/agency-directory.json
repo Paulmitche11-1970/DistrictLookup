@@ -2218,5 +2218,16 @@
     "logo": "/branding/agencies/san-francisco.svg",
     "logoSource": "https://www.sf.gov/_next/static/media/CCSF_seal_2026_white.ab5a6a95.svg",
     "logoNote": "Official agency logo"
+  },
+  {
+    "id": "kern-community-college-district",
+    "name": "Kern Community College District",
+    "type": "colleges",
+    "state": "CA",
+    "status": "in-progress",
+    "website": "https://www.kccd.edu",
+    "logo": "/branding/agencies/kern-community-college-district.png",
+    "logoSource": "https://www.kccd.edu/_resources/assets/img/logo-kccd.png",
+    "logoNote": "Official district wordmark"
   }
 ]

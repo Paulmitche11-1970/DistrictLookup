@@ -1,0 +1,363 @@
+{
+  "checkedAt": "2026-12-16",
+  "rosterSource": "https://www.kccd.edu/board-trustees/index.html",
+  "rosterTargetDate": "2027-01-01",
+  "rosterNote": "Official roster includes incoming trustees Paula Dahl and Juan Figueroa, Jr. December 15 organizational slate lists Kay S. Meek as President, Kyle Carter as Vice President, and Christina Scrivner as Clerk; this supersedes an older Clerk title on the roster.",
+  "supplementalRosterSources": [
+    "https://kccd.community.highbond.com/document/974386cb-16eb-419c-b6f4-b55637fb4785"
+  ],
+  "selectedBoundarySource": "https://redistrictingpartners.com/wp-content/uploads/2022/01/Kern-CCD-Map-4.html",
+  "boundaryPage": "https://www.kccd.edu/board-trustees/trustee-area-redistricting-2020-2022.html",
+  "boundaryReview": "Selected the agency-linked Map 4 adopted February 22, 2022. Its seven polygons exactly match the current agency-linked September 2026 webmap. The archived RP final-submission shapefile differs at the Area 4/6 boundary (about 6.947 square kilometers); the agency-approved and currently published version is used. All five counties are retained.",
+  "boundaryComparison": {
+    "approved": {
+      "valid": true,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "overlaps": [],
+      "differencesFromApprovedM2": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    },
+    "current": {
+      "valid": true,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "overlaps": [],
+      "differencesFromApprovedM2": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    },
+    "local": {
+      "valid": true,
+      "districts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "overlaps": [],
+      "differencesFromApprovedM2": {
+        "1": 3.447789625840288e-05,
+        "2": 0.0,
+        "3": 3.993350004708413e-05,
+        "4": 6947015.582748245,
+        "5": 0.00023265476095022113,
+        "6": 6947015.194813143,
+        "7": 1.792424616911527e-05
+      }
+    }
+  },
+  "addressAudit": {
+    "checkedAt": "2026-12-16",
+    "sources": {
+      "kern": {
+        "source": "https://maps.co.kern.ca.us/arcgis/rest/services/Assessor/Assessor_Public/MapServer/2",
+        "records": 281416,
+        "uniqueIds": 281416,
+        "batches": 376,
+        "fields": "OID,Situs_Address",
+        "where": "Situs_Address IS NOT NULL AND Situs_Address <> ''"
+      },
+      "inyo": {
+        "source": "https://services.arcgis.com/0jRlQ17Qmni5zEMr/arcgis/rest/services/Address_Points/FeatureServer/0",
+        "records": 11356,
+        "uniqueIds": 11356,
+        "batches": 16,
+        "fields": "OBJECTID,FULL_ADDR,TOWN",
+        "where": "1=1"
+      },
+      "mono": {
+        "source": "https://gis.mono.ca.gov/webgis/rest/services/opendata/e911/MapServer/2",
+        "records": 16519,
+        "uniqueIds": 16519,
+        "batches": 23,
+        "fields": "OBJECTID,AddressLabel,AddressNum,PreMod,PreDir,PreType,StreetName,PostType,PostDir,PostMod,Unit,Community,ZipCode,Status,RetiredDate",
+        "where": "Status = 'Active' AND RetiredDate IS NULL"
+      },
+      "tulare": {
+        "source": "https://services2.arcgis.com/bYBANhmQGwSSLC0l/arcgis/rest/services/Site_Structure_Address_Points/FeatureServer/0",
+        "cachedAudit": "work/dec10u/tulare-county-address-audit.json"
+      },
+      "san-bernardino": {
+        "source": "https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0",
+        "cachedAudit": "work/dec10b/san-bernardino-county-address-audit.json"
+      }
+    },
+    "method": "Kern County public situs addresses use an interior point only for parcels wholly covered by exactly one adopted trustee area. Inyo, Mono, Tulare and San Bernardino use official address points strictly inside one area. All layers retain cross-county geography. No owner or voter records are used.",
+    "rawBySource": {
+      "kern": 281478,
+      "inyo": 11356,
+      "mono": 16519,
+      "tulare": 170619,
+      "san-bernardino": 849078
+    },
+    "acceptedCount": 320818,
+    "byDistrict": {
+      "2": 83203,
+      "6": 40179,
+      "3": 35168,
+      "1": 41141,
+      "7": 39461,
+      "4": 37659,
+      "5": 44007
+    },
+    "bySource": {
+      "inyo": 11214,
+      "kern": 255503,
+      "san-bernardino": 1710,
+      "tulare": 38335,
+      "mono": 14056
+    },
+    "exclusions": {
+      "invalidLabelOrCommunity": 10037,
+      "invalidGeometry": 13,
+      "parcelCrossesDistrictBoundary": 180,
+      "missingSitusCommunity": 32,
+      "outsideOrAmbiguousDistrict": 995639,
+      "duplicateSameDistrict": 2262,
+      "conflictingDuplicate": 69
+    },
+    "samples": [
+      {
+        "label": "4 P St",
+        "city": "Bakersfield",
+        "zip": "",
+        "lon": -119.0115403,
+        "lat": 35.3544383,
+        "district": "1",
+        "id": "208702abf41ae6b91c74"
+      },
+      {
+        "label": "5 Av",
+        "city": "Mojave",
+        "zip": "",
+        "lon": -118.1667523,
+        "lat": 35.1070489,
+        "district": "2",
+        "id": "e07d30459aedcd902f5a"
+      },
+      {
+        "label": "2401 M St",
+        "city": "Bakersfield",
+        "zip": "",
+        "lon": -119.0155936,
+        "lat": 35.3814937,
+        "district": "3",
+        "id": "bb155ed4c522a5131ce4"
+      },
+      {
+        "label": "235 7Th",
+        "city": "Mc Farland",
+        "zip": "",
+        "lon": -119.2362385,
+        "lat": 35.6764481,
+        "district": "4",
+        "id": "a0f602c92338740ff6f6"
+      },
+      {
+        "label": "105 99",
+        "city": "East Tulare County",
+        "zip": "",
+        "lon": -118.4973312,
+        "lat": 35.9239896,
+        "district": "5",
+        "id": "923d0fbca1ff2b0aff0d"
+      },
+      {
+        "label": "119 Hw",
+        "city": "Bakersfield",
+        "zip": "",
+        "lon": -119.2183968,
+        "lat": 35.2676704,
+        "district": "6",
+        "id": "b313fcd769e3a28efa61"
+      },
+      {
+        "label": "2 Real Rd",
+        "city": "Bakersfield",
+        "zip": "",
+        "lon": -119.0431986,
+        "lat": 35.3544152,
+        "district": "7",
+        "id": "5b33d0023d4a6622aab9"
+      }
+    ],
+    "crossCountySamples": [
+      {
+        "label": "1 Law Ln",
+        "city": "Shoshone",
+        "zip": "",
+        "lon": -116.2708796,
+        "lat": 35.9687056,
+        "district": "2",
+        "id": "f23f540c82c2b9526484"
+      },
+      {
+        "label": "1 Cornice",
+        "city": "Mammoth Lakes",
+        "zip": "93546",
+        "lon": -118.9733889,
+        "lat": 37.6358377,
+        "district": "2",
+        "id": "2c829d4acafc52e706d5"
+      },
+      {
+        "label": "105 99",
+        "city": "East Tulare County",
+        "zip": "",
+        "lon": -118.4973312,
+        "lat": 35.9239896,
+        "district": "5",
+        "id": "923d0fbca1ff2b0aff0d"
+      },
+      {
+        "label": "748 House",
+        "city": "Red Mountain",
+        "zip": "93558",
+        "lon": -117.6154587,
+        "lat": 35.357882,
+        "district": "2",
+        "id": "beedfe72c8947ae7693b"
+      }
+    ],
+    "campusSamples": [
+      {
+        "label": "2100 Chester Av",
+        "city": "Bakersfield",
+        "zip": "",
+        "lon": -119.0180994,
+        "lat": 35.3784612,
+        "district": "1",
+        "id": "5054131a20559c217eb2"
+      },
+      {
+        "label": "101 College Parkway",
+        "city": "Mammoth Lakes",
+        "zip": "93546",
+        "lon": -118.9588128,
+        "lat": 37.6389349,
+        "district": "2",
+        "id": "68fdb36268a9afe6efd2"
+      },
+      {
+        "label": "100 E College Ave",
+        "city": "Porterville",
+        "zip": "93257",
+        "lon": -119.0162138,
+        "lat": 36.0488983,
+        "district": "5",
+        "id": "17c875fbe2db0a9f6d47"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "kyle-carter",
+      "source": "https://www.kccd.edu/_resources/assets/img/KyleCarter_157x196.jpg",
+      "path": "/portraits/kern-community-college-district/KyleCarter_157x196.jpg",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "christina-scrivner",
+      "source": "https://www.kccd.edu/_resources/assets/img/christina-scrivner-2023-157x196.jpg",
+      "path": "/portraits/kern-community-college-district/christina-scrivner-2023-157x196.jpg",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "paula-dahl",
+      "source": "https://www.kccd.edu/_resources/assets/img/paula-dahl-157x196.png",
+      "path": "/portraits/kern-community-college-district/paula-dahl-157x196.png",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "dan-diaz",
+      "source": "https://www.kccd.edu/_resources/assets/img/dan-diaz_157x196.jpg",
+      "path": "/portraits/kern-community-college-district/dan-diaz_157x196.jpg",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "juan-figueroa",
+      "source": "https://www.kccd.edu/_resources/assets/img/juan-figueroa157x196.png",
+      "path": "/portraits/kern-community-college-district/juan-figueroa157x196.png",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "yovani-jimenez",
+      "source": "https://www.kccd.edu/_resources/assets/img/YovaniJimenez_157x196.jpg",
+      "path": "/portraits/kern-community-college-district/YovaniJimenez_157x196.jpg",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "kay-meek",
+      "source": "https://www.kccd.edu/_resources/assets/img/KayMeek_157x196.jpg",
+      "path": "/portraits/kern-community-college-district/KayMeek_157x196.jpg",
+      "size": [
+        157,
+        196
+      ]
+    },
+    {
+      "id": "logo",
+      "source": "https://www.kccd.edu/_resources/assets/img/logo-kccd.png",
+      "path": "/branding/agencies/kern-community-college-district.png",
+      "size": [
+        494,
+        96
+      ]
+    }
+  ],
+  "publicLaunchChecks": [
+    "Agency review and approval before public launch.",
+    "Paula Dahl and Juan Figueroa, Jr. do not yet have individual email addresses published on the official roster; board-office contact is provided.",
+    "Kern County address pins use interior points of public situs parcels wholly within one trustee area; the other counties use official address points."
+  ],
+  "portraitCredit": "Trustee photographs and district logo from the official Kern CCD website."
+}

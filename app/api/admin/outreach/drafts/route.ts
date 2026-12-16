@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import path from 'node:path';
+import { readFileSync } from 'node:fs';
 import { instanceFor } from '@/lib/instances';
 import boundaryIndex from '@/data/boundaries/index.json';
 import { clientPreviewPassword } from '@/lib/client-preview-token';
@@ -50,10 +51,21 @@ function failure(error: unknown) {
 export async function GET(request: Request) {
   try {
     await staff();
-    const seeds = drafts().seeds();
+    const seeds = drafts().viewSeeds();
     const query = new URL(request.url).searchParams;
     if (query.get('format') === 'eml') {
       const d = drafts().get(query.get('id') || '');
+      if (d.sentAt)
+        throw new HttpError(
+          409,
+          'This email has already been sent. Open its sent copy in Outlook.',
+        );
+      const issues = outreachDraftIssues(
+        d,
+        seeds.find((s) => s.id === d.id)!,
+        drafts().list(),
+      );
+      if (issues.length) throw new HttpError(409, issues.join(' '));
       if (seeds.find((s) => s.id === d.id)?.holdReason)
         throw new HttpError(
           409,
@@ -69,7 +81,7 @@ export async function GET(request: Request) {
     }
     const all = drafts().list();
     if (query.get('format') === 'ready') {
-      const ready = all.filter((d) => d.status === 'ready');
+      const ready = all.filter((d) => d.status === 'ready' && !d.sentAt);
       if (!ready.length)
         throw new HttpError(
           400,
@@ -133,8 +145,99 @@ export async function POST(request: Request) {
     rateLimit('rp-outreach-drafts', 400, 3600);
     const raw = await jsonBody(request, 2_000_000);
     const action = z
-      .object({ action: z.enum(['save', 'reset', 'import', 'contacts']) })
+      .object({
+        action: z.enum([
+          'save',
+          'reset',
+          'import',
+          'contacts',
+          'record-sent',
+          'complete-preview',
+        ]),
+      })
       .parse(raw).action;
+    if (action === 'record-sent') {
+      const input = z
+        .object({
+          id: z.string().max(100),
+          version: z.number().int().positive(),
+          receipt: z.object({
+            sentAt: z.iso.datetime(),
+            outlookMessageId: z.string().min(1).max(2000),
+            outlookUrl: z.url().refine((value) => {
+              const u = new URL(value);
+              return (
+                u.protocol === 'https:' &&
+                [
+                  'outlook.office.com',
+                  'outlook.office365.com',
+                  'outlook.live.com',
+                ].includes(u.hostname)
+              );
+            }),
+          }),
+        })
+        .parse(raw);
+      return Response.json(
+        {
+          draft: drafts().markSent(input.id, input.version, input.receipt),
+          seeds: drafts().viewSeeds(),
+        },
+        { headers },
+      );
+    }
+    if (action === 'complete-preview') {
+      const input = z
+        .object({
+          id: z.string().max(100),
+          version: z.number().int().positive(),
+          body: z.string().min(40).max(30000),
+          defaultBody: z.string().min(40).max(30000),
+        })
+        .parse(raw);
+      const agency = instanceFor(input.id);
+      const boundary = boundaryIndex.agencies.find((a) => a.id === input.id);
+      if (
+        !agency ||
+        agency.addressMode !== 'local' ||
+        !boundary?.currentAdoptionVerified
+      )
+        throw new HttpError(
+          409,
+          'The agency needs verified boundaries and a working address lookup first.',
+        );
+      const status = JSON.parse(
+        readFileSync(
+          path.join(process.cwd(), 'data', agency.seedDirectory, 'status.json'),
+          'utf8',
+        ),
+      );
+      if (!status.readyForClientPreview)
+        throw new HttpError(
+          409,
+          'Finish and verify the agency preview before releasing its email.',
+        );
+      const previewLink =
+        'https://wheresmydistrict.com/preview/' +
+        input.id +
+        '?' +
+        new URLSearchParams({
+          utm_source: 'rp_outreach',
+          utm_medium: 'email',
+          utm_campaign: input.id,
+        });
+      return Response.json(
+        {
+          draft: drafts().completePreview(input.id, input.version, {
+            ...input,
+            previewLink,
+            password: clientPreviewPassword(input.id),
+          }),
+          seeds: drafts().viewSeeds(),
+        },
+        { headers },
+      );
+    }
     if (action === 'contacts') {
       const input = z
         .object({

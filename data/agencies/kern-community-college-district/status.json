@@ -1,0 +1,27 @@
+{
+  "slug": "kern-community-college-district",
+  "checkedAt": "2026-12-16",
+  "lookupReady": true,
+  "readyForClientPreview": true,
+  "publicLaunchApproved": false,
+  "completion": "Preview verified — incoming board",
+  "rosterVerified": true,
+  "rosterTargetDate": "2027-01-01",
+  "rosterTiming": "Incoming trustees and officers for outreach after the December 15, 2026 organizational meeting.",
+  "geometryValid": true,
+  "districtCount": 7,
+  "officialCount": 7,
+  "portraitCount": 7,
+  "missingPortraits": [],
+  "addressCount": 320818,
+  "pending": [
+    "Agency review and approval before public launch.",
+    "Paula Dahl and Juan Figueroa, Jr. do not yet have individual email addresses published on the official roster; board-office contact is provided.",
+    "Kern County address pins use interior points of public situs parcels wholly within one trustee area; the other counties use official address points."
+  ],
+  "currentOfficialBoundaryVerified": true,
+  "localBrowserVerified": true,
+  "editorVerified": true,
+  "portraitsInspected": true,
+  "fullyComplete": false
+}

@@ -51,3 +51,24 @@ unchecked suggestions and never replace current To/CC selections or message
 text. Saving accepts comma/semicolon-separated `Name <email>` entries and
 remembers newly added recipients for that agency, even after they are removed
 from a particular draft. The heading follows the selected primary recipient.
+
+The primary recipient's full name, role, and email also appear above To and in
+the contact list. Promoting a suggested contact updates a greeting that matched
+the former recipient. Other personal copy stays intact. Named greeting mismatches
+are flagged and block review/export until corrected. Historical nicknames such
+as Don/Donald and accented names are accepted. The excluded `demographers.com`
+domain is removed from suggestions, unsent selections, and reset copies, and
+cannot be re-added through imports or saves.
+
+Staff can record an independently verified Outlook send using `record-sent`
+with the reviewed version and receipt. This does not send mail. Repeated recording
+of the same receipt is idempotent; sent records are immutable and excluded from
+ready exports, with a link to the sent Outlook copy. Delivery and bounces still
+need to be checked in the mailbox.
+
+The staff-only `complete-preview` action releases a held draft only after the
+agency has verified boundaries, local address lookup, and a ready preview status.
+It preserves current recipients and subject, checks the version, records both
+originals in history, and leaves the updated email in Needs review. Kern's
+December 2026 preview uses the incoming seven trustees and the agency-adopted map,
+with address coverage across all five counties.

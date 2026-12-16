@@ -15,6 +15,9 @@ import {
   splitOutreachRecipients,
   parseOutreachRecipient,
   promoteOutreachContact,
+  outreachFirstName,
+  outreachGreetingIssue,
+  updateOutreachGreeting,
   type OutreachContact,
   type OutreachDraft,
   type OutreachDraftSeed,
@@ -80,6 +83,9 @@ export default function OutreachDraftReview() {
     }
   }
   const primary = form ? contacts.get(recipientKey(form.to)) : undefined;
+  const greetingIssue =
+    form && primary ? outreachGreetingIssue(form.body, primary.name) : '';
+  const sent = !!saved?.sentAt;
   const candidates = [...contacts.values()].filter(
     (c) =>
       recipientKey(c.email) !== recipientKey(form?.to || '') &&
@@ -92,7 +98,8 @@ export default function OutreachDraftReview() {
       form.subject !== saved.subject ||
       form.body !== saved.body ||
       cc !== extraCc(saved));
-  const ready = drafts.filter((d) => d.status === 'ready').length;
+  const ready = drafts.filter((d) => d.status === 'ready' && !d.sentAt).length;
+  const sentCount = drafts.filter((d) => d.sentAt).length;
   const held = seeds.filter((s) => s.holdReason).length;
   const filtered = seeds.filter(
     (s) =>
@@ -100,10 +107,13 @@ export default function OutreachDraftReview() {
         .toLowerCase()
         .includes(query.toLowerCase()) &&
       (filter === 'all' ||
-        (filter === 'held'
-          ? !!s.holdReason
-          : !s.holdReason &&
-            drafts.find((d) => d.id === s.id)?.status === filter)),
+        (filter === 'sent'
+          ? !!drafts.find((d) => d.id === s.id)?.sentAt
+          : filter === 'held'
+            ? !!s.holdReason
+            : !s.holdReason &&
+              !drafts.find((d) => d.id === s.id)?.sentAt &&
+              drafts.find((d) => d.id === s.id)?.status === filter)),
   );
   function choose(next: OutreachDraft) {
     setId(next.id);
@@ -162,13 +172,21 @@ export default function OutreachDraftReview() {
     if (next) select(next.id);
   }
   function makePrimary(contact: OutreachContact) {
-    if (!form || busy) return;
+    if (!form || busy || sent) return;
     try {
       const next = promoteOutreachContact(
         { ...form, cc: [REQUIRED_OUTREACH_CC, ...splitCc(cc)] },
         contact.email,
         drafts,
       );
+      if (
+        primary &&
+        !outreachGreetingIssue(form.body, primary.name) &&
+        !/^\s*(?:Hi|Hello|Dear)\s+(?:there|all|team|everyone)[,!]/i.test(
+          form.body,
+        )
+      )
+        next.body = updateOutreachGreeting(form.body, contact.name);
       setForm(next);
       setCc(extraCc(next));
       setError('');
@@ -184,7 +202,7 @@ export default function OutreachDraftReview() {
     reset = false,
     advance = false,
   ) {
-    if (!form) return;
+    if (!form || sent) return;
     if (
       reset &&
       !window.confirm(
@@ -243,7 +261,7 @@ export default function OutreachDraftReview() {
     }
   }
   async function copy() {
-    if (!saved || dirty || seed?.holdReason) return;
+    if (!saved || dirty || seed?.holdReason || sent || greetingIssue) return;
     try {
       await navigator.clipboard.writeText(
         `To: ${saved.to}\nCc: ${saved.cc.join(', ')}\nSubject: ${saved.subject}\n\n${saved.body}`,
@@ -320,7 +338,8 @@ export default function OutreachDraftReview() {
             <strong>{drafts.length}</strong> agencies
           </span>
           <span>
-            <strong>{drafts.length - ready - held}</strong> need review
+            <strong>{drafts.length - ready - held - sentCount}</strong> need
+            review
           </span>
           {!!held && (
             <span>
@@ -330,6 +349,9 @@ export default function OutreachDraftReview() {
           <span className={styles.ready}>
             <Check size={17} />
             <strong>{ready}</strong> ready to send
+          </span>
+          <span>
+            <strong>{sentCount}</strong> sent
           </span>
           <p>
             Saved drafts stay here. Dot can handle sending, bounce checks and
@@ -374,6 +396,7 @@ export default function OutreachDraftReview() {
                 <option value="all">All agencies</option>
                 <option value="draft">Needs review</option>
                 <option value="ready">Ready to send</option>
+                <option value="sent">Sent</option>
                 <option value="held">Preview not ready</option>
               </select>
             </label>
@@ -397,11 +420,13 @@ export default function OutreachDraftReview() {
                           : styles.draftTag
                       }
                     >
-                      {s.holdReason
-                        ? 'Preview not ready'
-                        : d?.status === 'ready'
-                          ? '✓ Ready'
-                          : 'Needs review'}
+                      {d?.sentAt
+                        ? '✓ Sent'
+                        : s.holdReason
+                          ? 'Preview not ready'
+                          : d?.status === 'ready'
+                            ? '✓ Ready'
+                            : 'Needs review'}
                     </span>
                   </button>
                 );
@@ -466,7 +491,29 @@ export default function OutreachDraftReview() {
                   </p>
                 </div>
               )}
-              <fieldset disabled={busy} className={styles.fields}>
+              {sent && (
+                <div className={styles.notice} role="status">
+                  Sent{' '}
+                  {new Date(saved.sentAt!).toLocaleString('en-US', {
+                    timeZone: 'America/Los_Angeles',
+                  })}{' '}
+                  Pacific.{' '}
+                  <a
+                    href={saved.outlookUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open sent email in Outlook ↗
+                  </a>
+                </div>
+              )}
+              <fieldset disabled={busy || sent} className={styles.fields}>
+                <div className={styles.primaryContact}>
+                  <small>PRIMARY CONTACT · TO</small>
+                  <strong>{primary?.name || 'Choose a primary contact'}</strong>
+                  <span>{primary?.title || ''}</span>
+                  <span>{form.to}</span>
+                </div>
                 <label>
                   To · Primary contact
                   <input
@@ -501,6 +548,15 @@ export default function OutreachDraftReview() {
                       Choose CC recipients, or make someone the primary contact.
                       The current primary will move to CC.
                     </p>
+                    {primary && (
+                      <div className={styles.contactRow}>
+                        <span>
+                          <b>{primary.name}</b> · {primary.title}
+                          <small>{primary.email}</small>
+                        </span>
+                        <span className={styles.readyTag}>Primary · To</span>
+                      </div>
+                    )}
                     {candidates.map((c) => {
                       const inOther = drafts.find(
                         (d) =>
@@ -569,6 +625,25 @@ export default function OutreachDraftReview() {
                     }
                   />
                 </label>
+                {!!greetingIssue && !sent && (
+                  <div className={styles.error} role="alert">
+                    <p>{greetingIssue}</p>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setForm({
+                          ...form,
+                          body: updateOutreachGreeting(
+                            form.body,
+                            primary!.name,
+                          ),
+                        })
+                      }
+                    >
+                      Use “Hi {outreachFirstName(primary!.name)}”
+                    </button>
+                  </div>
+                )}
                 <div className={styles.tabs}>
                   <button
                     type="button"
@@ -603,13 +678,15 @@ export default function OutreachDraftReview() {
               <div className={styles.saveBar}>
                 <div>
                   <strong>
-                    {dirty
-                      ? 'Unsaved changes'
-                      : saved?.status === 'ready'
-                        ? 'Ready to send'
-                        : seed.holdReason
-                          ? 'Preview not ready'
-                          : 'Needs review'}
+                    {sent
+                      ? 'Sent'
+                      : dirty
+                        ? 'Unsaved changes'
+                        : saved?.status === 'ready'
+                          ? 'Ready to send'
+                          : seed.holdReason
+                            ? 'Preview not ready'
+                            : 'Needs review'}
                   </strong>
                   <small>
                     {dirty
@@ -620,26 +697,41 @@ export default function OutreachDraftReview() {
                   </small>
                 </div>
                 <button
-                  disabled={busy || !dirty}
+                  disabled={busy || sent || !dirty}
                   onClick={() => persist('draft')}
                 >
                   Save changes
                 </button>
                 {saved?.status === 'ready' && !dirty ? (
-                  <button disabled={busy} onClick={() => persist('draft')}>
+                  <button
+                    disabled={busy || sent}
+                    onClick={() => persist('draft')}
+                  >
                     Return to needs review
                   </button>
                 ) : (
                   <>
                     <button
                       className={styles.primary}
-                      disabled={busy || dirty || !!seed.holdReason}
+                      disabled={
+                        busy ||
+                        sent ||
+                        dirty ||
+                        !!seed.holdReason ||
+                        !!greetingIssue
+                      }
                       onClick={() => persist('ready')}
                     >
                       <Check size={17} /> Mark ready
                     </button>
                     <button
-                      disabled={busy || dirty || !!seed.holdReason}
+                      disabled={
+                        busy ||
+                        sent ||
+                        dirty ||
+                        !!seed.holdReason ||
+                        !!greetingIssue
+                      }
                       onClick={() => persist('ready', false, true)}
                     >
                       Ready & next <ArrowRight size={15} />
@@ -649,18 +741,33 @@ export default function OutreachDraftReview() {
               </div>
               <div className={styles.handoff}>
                 <button
-                  disabled={busy || dirty || !!seed.holdReason}
+                  disabled={
+                    busy ||
+                    sent ||
+                    dirty ||
+                    !!seed.holdReason ||
+                    !!greetingIssue
+                  }
                   onClick={copy}
                 >
                   <Copy size={16} /> Copy email
                 </button>
                 <button
-                  disabled={busy || dirty || !!seed.holdReason}
+                  disabled={
+                    busy ||
+                    sent ||
+                    dirty ||
+                    !!seed.holdReason ||
+                    !!greetingIssue
+                  }
                   onClick={() => download('eml')}
                 >
                   <Mail size={16} /> Download .eml draft
                 </button>
-                <button disabled={busy} onClick={() => persist('draft', true)}>
+                <button
+                  disabled={busy || sent}
+                  onClick={() => persist('draft', true)}
+                >
                   Restore original
                 </button>
                 <small>

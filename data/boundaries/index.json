@@ -1389,9 +1389,9 @@
       "category": "Community colleges",
       "status": "imported",
       "mapAvailable": true,
-      "source": "Kern CCD 2021/Kern CCD 2022 Final Map Submission Folder/Kern CCD Map 4.shp",
+      "source": "https://redistrictingpartners.com/wp-content/uploads/2022/01/Kern-CCD-Map-4.html",
       "shapefile": "Kern CCD Map 4.shp",
-      "selectionNote": "Selected final/adopted source from RP file inventory; current adoption still requires confirmation.",
+      "selectionNote": "Selected the agency-linked Map 4 adopted February 22, 2022. Its seven polygons exactly match the current agency-linked September 2026 webmap. The archived RP final-submission shapefile differs at the Area 4/6 boundary (about 6.947 square kilometers); the agency-approved and currently published version is used. All five counties are retained.",
       "districts": [
         "1",
         "2",
@@ -1404,13 +1404,17 @@
       "districtField": "DISTRICT",
       "sourceRecords": 7,
       "excludedRecords": 0,
-      "warnings": [],
+      "warnings": [
+        "Agency review and approval before public launch.",
+        "Paula Dahl and Juan Figueroa, Jr. do not yet have individual email addresses published on the official roster; board-office contact is provided.",
+        "Kern County address pins use interior points of public situs parcels wholly within one trustee area; the other counties use official address points."
+      ],
       "localRosterCount": 7,
-      "currentAdoptionVerified": false,
-      "sourceCrs": "EPSG:4269",
+      "currentAdoptionVerified": true,
+      "sourceCrs": "EPSG:4326",
       "bounds": [
-        -120.194152,
-        34.790609,
+        -120.19415199999999,
+        34.790608999999996,
         -115.648357,
         37.735285
       ],
@@ -1418,14 +1422,15 @@
         "1": 1,
         "2": 1,
         "3": 1,
-        "4": 1,
+        "4": 2,
         "5": 1,
         "6": 1,
         "7": 1
       },
       "overlaps": [],
-      "mapSha256": "e83c3f28704fd99b652c0d8bef7902cd8d863b532a5db7b4e0600dc9441d1496",
-      "compressedBytes": 118870
+      "mapSha256": "75fd07dea3ab9e71e30d480f9312fbcba984c74b77317f195d42269b80a4cddf",
+      "compressedBytes": 143221,
+      "previousSource": "Kern CCD 2021/Kern CCD 2022 Final Map Submission Folder/Kern CCD Map 4.shp"
     },
     {
       "id": "long-beach-community-college-district",

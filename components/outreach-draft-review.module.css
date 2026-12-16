@@ -329,6 +329,26 @@
   border-bottom: 1px solid #e8eff1;
   padding: 10px 0;
 }
+.primaryContact {
+  display: grid;
+  gap: 5px;
+  background: #edf6f5;
+  border-left: 3px solid #146c75;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+.primaryContact small {
+  color: #426b72;
+  font-size: 11px;
+  letter-spacing: 0.07em;
+}
+.primaryContact strong {
+  font-size: 18px;
+}
+.primaryContact span {
+  font-size: 13px;
+}
 .contactRow label {
   flex: 1;
   min-width: 0;

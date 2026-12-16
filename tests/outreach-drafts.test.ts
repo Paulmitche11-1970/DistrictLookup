@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync } from 'node:fs';
 import path from 'node:path';
 import { createOutreachDraftStore } from '../lib/outreach-draft-store';
+import { DatabaseSync } from 'node:sqlite';
 import {
   defaultOutreachDraft,
   outreachDraftInput,
@@ -12,6 +13,8 @@ import {
   splitOutreachRecipients,
   promoteOutreachContact,
   REQUIRED_OUTREACH_CC,
+  outreachGreetingIssue,
+  updateOutreachGreeting,
   type OutreachDraftSeed,
 } from '../lib/outreach-draft-model';
 function seed(id = 'sample'): OutreachDraftSeed {
@@ -38,6 +41,165 @@ function seed(id = 'sample'): OutreachDraftSeed {
     body: `Hello,\nPlease review https://wheresmydistrict.com/preview/${id}\nPassword: ${id}Preview\nThank you,\nPaul`,
   };
 }
+void test('Greeting checks follow the current primary and preserve personal copy', () => {
+  const text =
+    'Hi Allena,\n\nA personal opening Paul edited.\nThank you,\nPaul';
+  assert.match(
+    outreachGreetingIssue(text, 'Neetu Balram'),
+    /primary contact is Neetu Balram/,
+  );
+  assert.equal(outreachGreetingIssue(text, 'Allena Baker'), '');
+  assert.equal(outreachGreetingIssue('Hi Don,\nA note.', 'Donald Rocha'), '');
+  assert.equal(outreachGreetingIssue('Hi Renee,\nA note.', 'Renée Baker'), '');
+  assert.equal(outreachGreetingIssue('Hello,\nA note.', 'Neetu Balram'), '');
+  assert.equal(
+    updateOutreachGreeting(text, 'Neetu Balram'),
+    text.replace('Hi Allena,', 'Hi Neetu,'),
+  );
+  const s = seed();
+  s.contact.name = 'Allena Baker';
+  s.body = text + '\n' + s.previewLink + '\n' + s.password;
+  const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
+  const store = createOutreachDraftStore(dir, [s]);
+  store.addContacts(s.id, [
+    {
+      name: 'Neetu Balram',
+      email: 'neetu@city.example',
+      title: 'Communications',
+      source: '',
+    },
+  ]);
+  let d = store.get(s.id);
+  d = store.save(d.id, d.version, { ...d, to: 'neetu@city.example' });
+  assert.throws(
+    () => store.save(d.id, d.version, { ...d, status: 'ready' }),
+    /greeting/,
+  );
+  d = store.save(d.id, d.version, {
+    ...d,
+    body: updateOutreachGreeting(d.body, 'Neetu Balram'),
+  });
+  assert.equal(
+    store.save(d.id, d.version, { ...d, status: 'ready' }).status,
+    'ready',
+  );
+  store.close();
+});
+void test('Excluded domains are removed from existing suggestions and reset copies and cannot return', () => {
+  const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
+  let store = createOutreachDraftStore(dir, [seed()]);
+  store.close();
+  const db = new DatabaseSync(path.join(dir, 'outreach-drafts.sqlite'));
+  const old = seed();
+  const excluded = {
+    name: 'Former competitor',
+    email: 'old@DEMOGRAPHERS.COM',
+    title: 'Consultant',
+    source: 'https://city.example',
+  };
+  old.cc = [excluded.email];
+  old.ccCandidates = [excluded];
+  db.prepare('UPDATE email_draft_seeds SET payload=?').run(JSON.stringify(old));
+  const d = defaultOutreachDraft(seed());
+  d.cc.push(excluded.email);
+  db.prepare('UPDATE email_drafts SET payload=?').run(JSON.stringify(d));
+  db.prepare('INSERT INTO agency_contacts VALUES(?,?,?)').run(
+    old.id,
+    excluded.email.toLowerCase(),
+    JSON.stringify(excluded),
+  );
+  db.close();
+  store = createOutreachDraftStore(dir);
+  assert.equal(store.contacts(old.id).length, 1);
+  assert.ok(
+    !store
+      .get(old.id)
+      .cc.some((x) => x.toLowerCase().endsWith('@demographers.com')),
+  );
+  assert.equal(store.get(old.id).version, 2);
+  const reset = store.save(old.id, 2, {}, true);
+  assert.equal(reset.cc.length, 1);
+  assert.throws(
+    () => store.save(old.id, reset.version, { ...reset, cc: [excluded.email] }),
+    /excluded/,
+  );
+  store.addContacts(old.id, [excluded]);
+  assert.equal(store.contacts(old.id).length, 1);
+  store.close();
+});
+void test('Confirmed sent records are idempotent, immutable and survive reload', () => {
+  const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
+  let store = createOutreachDraftStore(dir, [seed()]);
+  let d = store.get('sample');
+  assert.throws(
+    () =>
+      store.markSent(d.id, d.version, {
+        sentAt: '2026-12-16T21:00:00Z',
+        outlookMessageId: 'test-id',
+        outlookUrl: 'https://outlook.office.com/mail/id/test-id',
+      }),
+    /reviewed draft changed/,
+  );
+  d = store.save(d.id, d.version, { ...d, status: 'ready' });
+  const receipt = {
+    sentAt: '2026-12-16T21:00:00Z',
+    outlookMessageId: 'test-id',
+    outlookUrl: 'https://outlook.office.com/mail/id/test-id',
+  };
+  const sent = store.markSent(d.id, d.version, receipt);
+  assert.deepEqual(store.markSent(d.id, d.version, receipt), sent);
+  assert.throws(
+    () => store.save(sent.id, sent.version, { ...sent, status: 'draft' }),
+    /already been sent/,
+  );
+  assert.throws(
+    () => store.save(sent.id, sent.version, {}, true),
+    /already been sent/,
+  );
+  store.close();
+  store = createOutreachDraftStore(dir);
+  assert.deepEqual(store.get(sent.id), sent);
+  store.close();
+});
+void test('Completing a held preview preserves edited recipients and requires fresh review', () => {
+  const s = seed();
+  s.holdReason = 'Awaiting lookup';
+  s.previewLink = '';
+  s.password = '';
+  const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
+  const store = createOutreachDraftStore(dir, [s]);
+  let d = store.get(s.id);
+  d = store.save(d.id, d.version, {
+    ...d,
+    to: 'new@city.example',
+    cc: ['colleague@city.example'],
+    subject: 'Paul’s subject',
+  });
+  const body = seed().body + '\nPaul’s personal opening.';
+  assert.throws(
+    () =>
+      store.completePreview(d.id, 1, {
+        previewLink: seed().previewLink,
+        password: seed().password,
+        body,
+        defaultBody: seed().body,
+      }),
+    /changed/,
+  );
+  const completed = store.completePreview(d.id, d.version, {
+    previewLink: seed().previewLink,
+    password: seed().password,
+    body,
+    defaultBody: seed().body,
+  });
+  assert.equal(completed.to, d.to);
+  assert.deepEqual(completed.cc, d.cc);
+  assert.equal(completed.subject, d.subject);
+  assert.equal(completed.status, 'draft');
+  assert.equal(store.seeds()[0].holdReason, undefined);
+  assert.equal(completed.body, body);
+  store.close();
+});
 void test('Promoting a CC preserves the edited message, swaps recipients, and persists the selected contact', () => {
   const dir = mkdtempSync(path.join(process.cwd(), '.test-build/drafts-'));
   let store = createOutreachDraftStore(dir, [seed()]);
