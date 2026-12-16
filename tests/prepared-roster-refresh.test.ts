@@ -24,6 +24,36 @@ const row = (db: DatabaseSync, table: string) => db.prepare(`SELECT * FROM ${tab
   draft: string; published: string; baseline?: string; revision: number; published_revision: number; published_at: string;
 };
 
+void test('Calleguas portrait refresh fills four missing photos across live and preview while retaining custom edits', () => {
+  const change = manifest['calleguas-water'];
+  const content = JSON.parse(readFileSync('data/agencies/calleguas-water/seed.json', 'utf8')) as Content;
+  content.officials = structuredClone(change.before.officials);
+  const custom = structuredClone(content);
+  custom.officials.find(o => o.id === 'raul-avila')!.photo = '/client-portrait.webp';
+  custom.officials.find(o => o.id === 'reddy-pakala')!.bio = '<p>Client biography</p>';
+  custom.agency.heading = 'Unpublished client heading';
+  const db = fixture();
+  try {
+    const raw = JSON.stringify(content), edited = JSON.stringify(custom);
+    db.prepare('UPDATE app_state SET draft=?,published=?').run(edited, raw);
+    db.prepare('UPDATE client_preview_state SET draft=?,published=?,baseline=?').run(edited, edited, raw);
+    for (const table of ['app_state', 'client_preview_state'] as const) {
+      refreshPreparedRoster(db, 'calleguas-water', table);
+      const saved = row(db, table);
+      const draft = JSON.parse(saved.draft) as Content;
+      assert.equal(draft.officials.find(o => o.id === 'raul-avila')!.photo, '/client-portrait.webp');
+      assert.equal(draft.officials.find(o => o.id === 'reddy-pakala')!.bio, '<p>Client biography</p>');
+      assert.equal(draft.agency.heading, 'Unpublished client heading');
+      assert.equal(draft.officials.filter(o => o.photo).length, 5);
+      const defaults = JSON.parse(saved.baseline || saved.published) as Content;
+      assert.deepEqual(defaults.officials, change.after.officials);
+      assert.equal(defaults.agency.heading, content.agency.heading);
+      refreshPreparedRoster(db, 'calleguas-water', table);
+      assert.deepEqual(row(db, table), saved);
+    }
+  } finally { db.close(); }
+});
+
 void test('Refreshes live and preview defaults, archives the previous state and rejects stale editor saves', () => {
   const db = fixture();
   try {

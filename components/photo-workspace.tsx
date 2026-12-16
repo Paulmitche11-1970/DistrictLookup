@@ -24,6 +24,8 @@ export default function PhotoWorkspace() {
   const [query, setQuery] = useState('');
   const [agencyId, setAgencyId] = useState('');
   const [missingOnly, setMissingOnly] = useState(true);
+  const [view, setView] = useState<'agencies' | 'people'>('agencies');
+  const [minimumMissing, setMinimumMissing] = useState(2);
   const [limit, setLimit] = useState(36);
   const [editor, setEditor] = useState<Editor | null>(null);
   const [crop, setCrop] = useState<PhotoCrop>({ ...defaultPhotoCrop });
@@ -41,7 +43,11 @@ export default function PhotoWorkspace() {
     (!agencyId ? !agency.sandbox : agency.id === agencyId) &&
     (!missingOnly || !official.photo) &&
     `${agency.name} ${official.name} ${official.title} ${seat(agency, official)}`.toLowerCase().includes(query.toLowerCase().trim()));
-  useEffect(() => setLimit(36), [query, agencyId, missingOnly]);
+  const agencyGroups = agencies.map(agency => ({ agency, missing: agency.officials.filter(o => !o.photo) }))
+    .filter(({ agency, missing }) => (!agencyId ? !agency.sandbox : agency.id === agencyId) && missing.length >= minimumMissing &&
+      `${agency.name} ${missing.map(o => `${o.name} ${o.title} ${seat(agency, o)}`).join(' ')}`.toLowerCase().includes(query.toLowerCase().trim()))
+    .sort((a, b) => b.missing.length - a.missing.length || a.agency.name.localeCompare(b.agency.name));
+  useEffect(() => setLimit(36), [query, agencyId, missingOnly, view, minimumMissing]);
   async function open(agency: PhotoWorkspaceAgency, official: Official) {
     setBusy(true); setError(''); setNotice('');
     try {
@@ -118,14 +124,36 @@ export default function PhotoWorkspace() {
       <div className={styles.intro}><div><p className="eyebrow">THE PEOPLE BEHIND THE DISTRICTS</p><h1>Official photos</h1><p>Add a missing face. We’ll match the photo shape to the rest of the board.</p></div>
         <button className="btn" onClick={exportMissing} disabled={loading}><Download size={16} /> Download missing-photo list</button></div>
       <div className={styles.stats} aria-live="polite"><div><strong>{loading ? '—' : missing.length}</strong><span>Photos still needed</span></div><div><strong>{loading ? '—' : new Set(missing.map(e => e.agency.id)).size}</strong><span>Agencies needing photos</span></div><div><strong>4 layouts</strong><span>One photo updates them all</span></div></div>
+      <div className={styles.viewSwitch} role="group" aria-label="Photo workspace view">
+        <button type="button" aria-pressed={view === 'agencies'} onClick={() => setView('agencies')}>By agency</button>
+        <button type="button" aria-pressed={view === 'people'} onClick={() => setView('people')}>By person</button>
+      </div>
       <div className={styles.filters}>
         <label className="field"><span><Search size={15} /> Search people or agencies</span><input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Name, agency, or district…" /></label>
         <label className="field">Agency<select aria-label="Agency" value={agencyId} onChange={e => setAgencyId(e.target.value)}><option value="">All agencies</option>{agencies.map(a => <option key={a.id} value={a.id}>{a.name}{a.sandbox ? ' (test city)' : ''}</option>)}</select></label>
-        <label className={styles.toggle}><input type="checkbox" checked={missingOnly} onChange={e => setMissingOnly(e.target.checked)} /> Missing photos only</label>
+        {view === 'people' ? <label className={styles.toggle}><input type="checkbox" checked={missingOnly} onChange={e => setMissingOnly(e.target.checked)} /> Missing photos only</label>
+          : <label className="field">Photos missing<select aria-label="Minimum missing photos" value={minimumMissing} onChange={e => setMinimumMissing(Number(e.target.value))}><option value={1}>1 or more</option><option value={2}>2 or more</option><option value={3}>3 or more</option><option value={5}>5 or more</option></select></label>}
       </div>
       {notice && <p className={styles.success} role="status"><Check size={18} />{notice}</p>}
       {error && !editor && <p className="notice error" role="alert">{error}</p>}
-      <p className="small muted" role="status">{loading ? 'Loading agency rosters…' : `${filtered.length} ${filtered.length === 1 ? 'official' : 'officials'} shown${missingOnly ? ' needing a photo' : ''}.`}</p>
+      <p className="small muted" role="status">{loading ? 'Loading agency rosters…' : view === 'agencies'
+        ? `${agencyGroups.length} ${agencyGroups.length === 1 ? 'agency' : 'agencies'} with ${minimumMissing} or more missing photos. Largest photo gaps first.`
+        : `${filtered.length} ${filtered.length === 1 ? 'official' : 'officials'} shown${missingOnly ? ' needing a photo' : ''}.`}</p>
+      {view === 'agencies' ? <>
+        <div className={styles.agencyGrid}>{agencyGroups.slice(0, limit).map(({ agency, missing }) => <article className={styles.agencyCard} key={agency.id}>
+          <div className={styles.agencyHeading}><h2>{agency.name}</h2><span className={styles.missingBadge}>{missing.length} of {agency.officials.length} photos needed</span></div>
+          <ul className={styles.missingPeople}>{missing.map(official => <li key={official.id}><div><strong>{official.name}</strong><span>{official.title} · {seat(agency, official)}</span></div>
+            <button className="btn" disabled={busy} onClick={() => void open(agency, official)} aria-label={`Add photo for ${official.name}, ${agency.name}`}><ImagePlus size={16} /> Add photo</button>
+          </li>)}</ul>
+          <div className={styles.cardActions}>
+            <a className="btn" href={'https://www.google.com/search?' + new URLSearchParams({ q: `${agency.name} ${agency.bodyName} photos` })} target="_blank" rel="noopener noreferrer"><Search size={16} /> Find board photos</a>
+            {agency.website && <a className="btn" href={agency.website} target="_blank" rel="noopener noreferrer">Agency website ↗</a>}
+            <button className="btn" onClick={() => { setAgencyId(agency.id); setQuery(''); setMissingOnly(false); setView('people'); }}>View all officials</button>
+          </div>
+        </article>)}</div>
+        {!loading && !agencyGroups.length && <div className={styles.empty}><Check size={32} /><h2>No agencies match these filters</h2><p>Try “1 or more” missing photos, clear your search, or choose “By person” to view existing portraits.</p></div>}
+        {agencyGroups.length > limit && <button className={'btn ' + styles.more} onClick={() => setLimit(n => n + 36)}>Show more agencies</button>}
+      </> : <>
       <div className={styles.grid}>{filtered.slice(0, limit).map(({ agency, official }) => <article className={styles.card} key={agency.id + official.id}>
         <div className={styles.person} style={shape(agency.ratio)}><Portrait official={official} className={styles.thumb} /><div><p className={styles.agency}>{agency.name}</p><h2>{official.name}</h2><p>{official.title} · {seat(agency, official)}</p></div></div>
         <div className={styles.cardActions}>
@@ -135,6 +163,7 @@ export default function PhotoWorkspace() {
       </article>)}</div>
       {!loading && !filtered.length && <div className={styles.empty}><Check size={32} /><h2>No missing photos in this selection</h2><p>Clear your search or turn off “Missing photos only” to replace an existing portrait.</p></div>}
       {filtered.length > limit && <button className={'btn ' + styles.more} onClick={() => setLimit(n => n + 36)}>Show more officials</button>}
+      </>}
     </main>
     <Dialog open={!!editor} onOpenChange={open => { if (!open && !busy) { setEditor(null); setError(''); } }}>
       <DialogContent className={styles.dialog} onPaste={pasteImage}>

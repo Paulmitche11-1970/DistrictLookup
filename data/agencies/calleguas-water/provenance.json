@@ -51,11 +51,11 @@
     },
     "acceptedCount": 225424,
     "byDistrict": {
+      "1": 44884,
       "2": 49037,
       "3": 44600,
-      "1": 44884,
-      "5": 46576,
-      "4": 40327
+      "4": 40327,
+      "5": 46576
     },
     "exclusions": {
       "outsideAgencyOrAmbiguous": 53775,
@@ -148,6 +148,54 @@
         720,
         720
       ]
+    },
+    {
+      "agency": "calleguas-water",
+      "id": "raul-avila",
+      "path": "/portraits/calleguas-water/raul-avila.webp",
+      "source": "https://www.calleguas.com/wp-content/uploads/2024/06/raul-avila-lg.png",
+      "sourceSize": [
+        300,
+        296
+      ],
+      "checkedAt": "2026-12-16",
+      "framing": "Centered 4:5 crop; no stretching or enlargement."
+    },
+    {
+      "agency": "calleguas-water",
+      "id": "thibault-robert",
+      "path": "/portraits/calleguas-water/thibault-robert.webp",
+      "source": "https://www.calleguas.com/wp-content/uploads/2024/06/thibault-robert-lg.png",
+      "sourceSize": [
+        300,
+        296
+      ],
+      "checkedAt": "2026-12-16",
+      "framing": "Centered 4:5 crop; no stretching or enlargement."
+    },
+    {
+      "agency": "calleguas-water",
+      "id": "jacque-mcmillan",
+      "path": "/portraits/calleguas-water/jacque-mcmillan.webp",
+      "source": "https://www.calleguas.com/wp-content/uploads/2024/06/jacquelynmcmillan-lg.png",
+      "sourceSize": [
+        300,
+        296
+      ],
+      "checkedAt": "2026-12-16",
+      "framing": "Centered 4:5 crop; no stretching or enlargement."
+    },
+    {
+      "agency": "calleguas-water",
+      "id": "reddy-pakala",
+      "path": "/portraits/calleguas-water/reddy-pakala.webp",
+      "source": "https://www.calleguas.com/wp-content/uploads/2025/01/Pakala.jpg",
+      "sourceSize": [
+        720,
+        720
+      ],
+      "checkedAt": "2026-12-16",
+      "framing": "Centered 4:5 crop; no stretching or enlargement."
     }
   ],
   "publicLaunchChecks": [
@@ -155,5 +203,10 @@
     "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
     "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
   ],
-  "portraitCredit": "Official Calleguas logo extracted from adopted map and official Scott Quady portrait. Four other agency photo requests returned access errors; labeled Photo needed avatars are used."
+  "portraitCredit": "Official Calleguas logo extracted from adopted map and official Scott Quady portrait. Four other agency photo requests returned access errors; labeled Photo needed avatars are used.",
+  "portraitReview": {
+    "checkedAt": "2026-12-16",
+    "source": "https://www.calleguas.com/about-us/board-of-directors/",
+    "note": "All five directors now have official portraits. Four previously omitted assets were downloaded and visually reviewed. Prior batch records do not document why they were omitted."
+  }
 }

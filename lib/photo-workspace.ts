@@ -13,7 +13,7 @@ import { photoRectangle, replacePreparedPhoto } from './photo-framing';
 
 export type PhotoWorkspaceAgency = {
   id: string; name: string; kind: string; sandbox: boolean; ratio: number;
-  districtLabel: string; officials: Official[];
+  districtLabel: string; website: string; bodyName: string; officials: Official[];
 };
 const shapes = JSON.parse(readFileSync(path.join(process.cwd(), 'data/portrait-shapes.json'), 'utf8')) as Record<string, { ratio: number }>;
 function view(content: Content): PhotoWorkspaceAgency {
@@ -21,6 +21,8 @@ function view(content: Content): PhotoWorkspaceAgency {
   return {
     id: instance.id, name: instance.name, kind: instance.kind,
     sandbox: !!instance.sandbox, districtLabel: instance.districtLabel || 'District',
+    website: /^https?:\/\//i.test(content.agency.website || '') ? content.agency.website : '',
+    bodyName: instance.bodyName || 'Board members',
     ratio: portraitRatio({ ...content.agency, sourcePhotoAspectRatio: shapes[instance.id]?.ratio }),
     officials: content.officials.filter(o => !o.vacant && o.name),
   };

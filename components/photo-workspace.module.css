@@ -12,6 +12,12 @@
 .filters { display:grid;grid-template-columns:1fr 1fr auto;gap:20px;align-items:end;margin-bottom:24px; }
 .filters label>span { display:flex;align-items:center;gap:6px; }
 .filters input:not([type=checkbox]),.filters select { background:white; }
+.viewSwitch { display:inline-flex;border:1px solid #bdd0dc;border-radius:9px;padding:4px;background:white;margin-bottom:24px;gap:4px; }
+.viewSwitch button { border:0;border-radius:6px;padding:10px 20px;background:transparent;color:#426175;font:inherit;font-size:14px;cursor:pointer; }.viewSwitch button[aria-pressed=true] { background:#176b73;color:white; }.viewSwitch button:focus-visible { outline:3px solid #1b777b;outline-offset:2px; }
+.agencyGrid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px;margin-top:16px; }
+.agencyCard { background:white;border:1px solid #dce5ed;border-radius:13px;padding:24px;min-width:0; }
+.agencyHeading { display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:18px;border-bottom:1px solid #e4ebef; }.agencyHeading h2 { font-size:22px;line-height:1.3;margin:0; }.missingBadge { font-size:12px;font-weight:600;background:#fff2dd;color:#805b20;border-radius:20px;padding:6px 12px; }
+.missingPeople { list-style:none;padding:0;margin:0 0 20px; }.missingPeople li { display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid #e4ebef; }.missingPeople li>div { min-width:0; }.missingPeople strong { display:block;font-size:15px; }.missingPeople span { display:block;font-size:12px;color:#657d8e;margin-top:5px; }.missingPeople button { flex-shrink:0;font-size:12px; }
 .toggle { display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px; }.toggle input { width:18px;height:18px;accent-color:#1b777b; }
 .grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px; }
 .card { background:white;border:1px solid #dce5ed;border-radius:13px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:20px; }
@@ -33,4 +39,6 @@
 .saveNote { background:#f0f6f8;color:#526f80;padding:14px;border-radius:8px;font-size:12px;line-height:1.6; }
 .actions { display:flex;align-items:center;justify-content:flex-end;gap:10px; }.actions>span { margin-right:auto;font-size:13px;color:#587689; }.actions .save { color:white;background:#14777c;border-color:#14777c; }
 @media(max-width:1000px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }.filters { grid-template-columns:1fr 1fr; }.intro { align-items:flex-start;flex-direction:column;gap:18px; } }
+@media(max-width:800px) { .agencyGrid { grid-template-columns:1fr; } }
+@media(max-width:620px) { .agencyCard { padding:18px; }.missingPeople li { gap:10px; }.missingPeople button { padding:8px; }.missingPeople button svg { display:none; } }
 @media(max-width:620px) { .header { padding:16px; }.main { padding:30px 16px; }.stats { padding:20px 16px;gap:10px; }.stats>div { padding:0 8px; }.stats strong { font-size:21px; }.stats span { font-size:11px; }.filters,.grid { grid-template-columns:1fr; }.imports { align-items:stretch;flex-wrap:wrap; }.imports form { flex-basis:100%; }.framing { grid-template-columns:1fr;gap:18px; }.stage { max-width:240px;margin:auto; }.controls { padding:0 4px; }.actions { flex-wrap:wrap; }.actions>span { flex-basis:100%; }.dialog { padding:18px!important; } }

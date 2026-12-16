@@ -2,7 +2,8 @@
 
 RP staff can open `/admin/photos` from the administration hub, using existing RP review access. Agency preview passwords alone do not grant access to this cross-agency workspace.
 
-- Search by official, agency or district. The default view shows missing photos; turn that filter off to replace an existing photo.
+- The default **By agency** view groups missing photos by agency, largest gaps first. It starts with agencies missing two or more portraits; choose one, two, three or five as the minimum. Each card lists the missing officials with direct photo-editor buttons, a board-photo Google search, the agency website and a link to view its full roster.
+- Choose **By person** to search individual cards by official, agency or district. Turn off “Missing photos only” to replace an existing photo. Counts and grouped cards update after saving.
 - Each official's card includes a Google search for their name and agency, opening in a separate tab.
 - Upload JPG, PNG, GIF or WebP (5 MB / 25 megapixels maximum), paste a public image URL, or paste a copied image into the open editor with Ctrl+V / ⌘V. The Paste image button can also read the clipboard when browser permission is available; keyboard paste remains the fallback. Normal text pasting in the URL field is preserved. GIFs use the first frame. URL imports validate and pin public DNS addresses, revalidate redirects, and enforce time and byte limits.
 - Preview the crop beside other board members, adjust position and zoom, then save. The frame follows the agency's shared photo shape. Smaller images are not enlarged; a larger original is preferable for sharpness.

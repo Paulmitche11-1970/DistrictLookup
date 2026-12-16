@@ -4,7 +4,7 @@
   "lookupReady": true,
   "readyForClientPreview": true,
   "publicLaunchApproved": false,
-  "completion": "Preview verified — incoming board; portraits pending",
+  "completion": "Preview verified — incoming board; all portraits included",
   "rosterVerified": true,
   "rosterTargetDate": "2027-01-01",
   "vacancies": 0,
@@ -12,22 +12,17 @@
   "geometryValid": true,
   "districtCount": 5,
   "officialCount": 5,
-  "portraitCount": 1,
-  "missingPortraits": [
-    "Raul Avila",
-    "Reddy Pakala",
-    "Thibault Robert",
-    "Jacque McMillan"
-  ],
+  "portraitCount": 5,
+  "missingPortraits": [],
   "addressCount": 225424,
   "pending": [
     "Agency approval before public launch; confirm January 2027 board officer designations.",
-    "Request approved portraits for Raul Avila, Reddy Pakala, Thibault Robert and Jacque McMillan.",
     "County election polygons checked against the agency adopted PDF. No independent machine-readable adopted geometry is available; preserve current county coastal extent. Conflicting duplicate addresses are withheld."
   ],
   "currentOfficialBoundaryVerified": true,
   "localBrowserVerified": true,
   "editorVerified": true,
   "portraitsInspected": true,
-  "fullyComplete": false
+  "fullyComplete": false,
+  "portraitsCheckedAt": "2026-12-16"
 }
