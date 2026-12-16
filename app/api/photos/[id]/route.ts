@@ -7,6 +7,7 @@ import { hasClientPreviewAccess } from '@/lib/client-preview-access';
 import { isClientPreview } from '@/lib/client-preview-scope';
 import { biographyImages } from '@/lib/biography-html';
 import { transitionPhotoAllowed } from '@/lib/transition-access';
+import { hasReviewAccess } from '@/lib/review-access';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export async function GET(
@@ -41,7 +42,7 @@ export async function GET(
       ) || prepared.management?.some((p) => p.photo === photoPrefix() + id);
   }
   if (!visible) visible = await transitionPhotoAllowed(photoPrefix() + id);
-  if (!visible) {
+  if (!visible && !(await hasReviewAccess('rp'))) {
     try {
       await requireAdmin();
     } catch {

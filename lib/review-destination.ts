@@ -25,6 +25,7 @@ export function reviewDestination(scope: ReviewScope, value?: string | null) {
       ? [
           '/',
           '/admin',
+          '/admin/photos',
           '/logs',
           ...instances.flatMap((i) => [
             '/' + i.id,

@@ -7,6 +7,7 @@ import {
   Building2,
   LayoutGrid,
   Layers,
+  ImagePlus,
   Search,
   ShieldCheck,
 } from 'lucide-react';
@@ -67,6 +68,14 @@ export default function AgencyAdministration({
         </div>
         {team && (
           <nav className={styles.tools} aria-label="RP administration tools">
+            <a href="/admin/photos">
+              <ImagePlus size={24} />
+              <div>
+                <h2>Official photos</h2>
+                <p>Fill missing portraits. Upload a photo or paste an image URL and adjust its crop.</p>
+              </div>
+              <ArrowUpRight size={20} />
+            </a>
             <a href="/admin/website">
               <LayoutGrid size={24} />
               <div>
