@@ -3,7 +3,8 @@
 RP staff can open `/admin/photos` from the administration hub, using existing RP review access. Agency preview passwords alone do not grant access to this cross-agency workspace.
 
 - Search by official, agency or district. The default view shows missing photos; turn that filter off to replace an existing photo.
-- Upload JPG, PNG, GIF or WebP (5 MB / 25 megapixels maximum), or paste a public image URL. GIFs use the first frame. URL imports validate and pin public DNS addresses, revalidate redirects, and enforce time and byte limits.
+- Each official's card includes a Google search for their name and agency, opening in a separate tab.
+- Upload JPG, PNG, GIF or WebP (5 MB / 25 megapixels maximum), paste a public image URL, or paste a copied image into the open editor with Ctrl+V / ⌘V. The Paste image button can also read the clipboard when browser permission is available; keyboard paste remains the fallback. Normal text pasting in the URL field is preserved. GIFs use the first frame. URL imports validate and pin public DNS addresses, revalidate redirects, and enforce time and byte limits.
 - Preview the crop beside other board members, adjust position and zoom, then save. The frame follows the agency's shared photo shape. Smaller images are not enlarged; a larger original is preferable for sharpness.
 - Saving writes a cropped WebP to agency uploads and updates matching officials in the published content, draft, and shared-preview baseline. This is a photo-only operation: it never publishes an unrelated draft. Custom client photo replacements, changed crops, successors and archived/transition boards are left intact.
 - Prepared defaults include the new photo, so a preview reset retains it. All four designs share the same official record.

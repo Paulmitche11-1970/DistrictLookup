@@ -1,6 +1,6 @@
 'use client';
-import { useEffect, useState, type CSSProperties } from 'react';
-import { ArrowLeft, Check, Download, ImagePlus, Link as LinkIcon, Search, Upload } from 'lucide-react';
+import { useEffect, useState, type CSSProperties, type ClipboardEvent } from 'react';
+import { ArrowLeft, Check, ClipboardPaste, Download, ImagePlus, Link as LinkIcon, Search, Upload } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Portrait } from './official-portrait';
 import { defaultPhotoCrop, portraitRatioLabel, type PhotoCrop } from '@/lib/portrait-shape';
@@ -65,6 +65,32 @@ export default function PhotoWorkspace() {
     } catch (e) { setError((e as Error).message); }
     finally { setBusy(false); }
   }
+  function pasteImage(event: ClipboardEvent<HTMLDivElement>) {
+    if (!editor) return;
+    const image = Array.from(event.clipboardData.files).find(file => file.type.startsWith('image/'));
+    // Let normal text/URL pasting continue in the URL field.
+    if (!image) return;
+    event.preventDefault();
+    if (!busy) void importPhoto(image);
+  }
+  async function readClipboardImage() {
+    if (!editor || busy) return;
+    setBusy(true); setError('');
+    try {
+      if (!navigator.clipboard?.read) throw Error('keyboard-paste');
+      const items = await navigator.clipboard.read();
+      for (const item of items) {
+        const type = item.types.find(type => ['image/png', 'image/jpeg', 'image/webp', 'image/gif'].includes(type));
+        if (!type) continue;
+        const image = await item.getType(type);
+        await importPhoto(new File([image], 'clipboard-photo.' + type.split('/')[1], { type }));
+        return;
+      }
+      setError('No image found on the clipboard. Use “Copy image” on the photo, then paste again. If you copied an image address, paste it into the URL field above.');
+    } catch {
+      setError('To paste your copied image, press Ctrl+V (⌘V on Mac) while this photo editor is open.');
+    } finally { setBusy(false); }
+  }
   async function save() {
     if (!editor?.source) return;
     setBusy(true); setError('');
@@ -102,13 +128,16 @@ export default function PhotoWorkspace() {
       <p className="small muted" role="status">{loading ? 'Loading agency rosters…' : `${filtered.length} ${filtered.length === 1 ? 'official' : 'officials'} shown${missingOnly ? ' needing a photo' : ''}.`}</p>
       <div className={styles.grid}>{filtered.slice(0, limit).map(({ agency, official }) => <article className={styles.card} key={agency.id + official.id}>
         <div className={styles.person} style={shape(agency.ratio)}><Portrait official={official} className={styles.thumb} /><div><p className={styles.agency}>{agency.name}</p><h2>{official.name}</h2><p>{official.title} · {seat(agency, official)}</p></div></div>
-        <button className="btn" disabled={busy} onClick={() => void open(agency, official)}><ImagePlus size={17} />{official.photo ? 'Replace / adjust photo' : 'Add photo'}</button>
+        <div className={styles.cardActions}>
+          <button className="btn" disabled={busy} onClick={() => void open(agency, official)}><ImagePlus size={17} />{official.photo ? 'Replace / adjust photo' : 'Add photo'}</button>
+          <a className="btn" href={'https://www.google.com/search?' + new URLSearchParams({ q: `${official.name} ${agency.name}` })} target="_blank" rel="noopener noreferrer" aria-label={`Search Google for ${official.name}, ${agency.name} (opens in a new tab)`}><Search size={16} /> Search Google</a>
+        </div>
       </article>)}</div>
       {!loading && !filtered.length && <div className={styles.empty}><Check size={32} /><h2>No missing photos in this selection</h2><p>Clear your search or turn off “Missing photos only” to replace an existing portrait.</p></div>}
       {filtered.length > limit && <button className={'btn ' + styles.more} onClick={() => setLimit(n => n + 36)}>Show more officials</button>}
     </main>
     <Dialog open={!!editor} onOpenChange={open => { if (!open && !busy) { setEditor(null); setError(''); } }}>
-      <DialogContent className={styles.dialog}>
+      <DialogContent className={styles.dialog} onPaste={pasteImage}>
         <DialogHeader><DialogTitle>{editor ? `Photo for ${editor.official.name}` : 'Official photo'}</DialogTitle><DialogDescription>{editor?.agency.name} · {editor && seat(editor.agency, editor.official)}</DialogDescription></DialogHeader>
         {editor && <>
           <div className={styles.imports}>
@@ -117,6 +146,10 @@ export default function PhotoWorkspace() {
             <form onSubmit={e => { e.preventDefault(); void importPhoto(); }}><label className="sr-only" htmlFor="photo-image-url">Direct image URL</label><input id="photo-image-url" type="url" value={url} onChange={e => setUrl(e.target.value)} placeholder="Paste a direct image URL" disabled={busy} required /><button className="btn" disabled={busy || !url.trim()}><LinkIcon size={16} /> Load image</button></form>
           </div>
           <p className="small muted">JPG, PNG, WebP or GIF · up to 5 MB. For a URL, use “Copy image address” on the original photo. GIFs use the first frame.</p>
+          <button type="button" className={styles.pasteBox} disabled={busy} onClick={() => void readClipboardImage()}>
+            <ClipboardPaste size={24} />
+            <span><strong>Paste image</strong><span>Copy a photo, then click here or press Ctrl+V (⌘V on Mac).</span></span>
+          </button>
           <div className={styles.framing}>
             <div><div className={styles.stage} style={shape(editor.agency.ratio)}><Portrait official={{ ...editor.official,
               ...(editor.source ? { photo: sourceUrl(editor.agency.id, editor.source.id), photoCrop: crop } : {}),
