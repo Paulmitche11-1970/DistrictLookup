@@ -89,6 +89,19 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: '/logs/shared/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'private, no-store, max-age=0' },
+          { key: 'Referrer-Policy', value: 'no-referrer' },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
+          {
+            key: 'Content-Security-Policy',
+            value:
+              "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
+          },
+        ],
+      },
+      {
         source: '/arpeeville/administration',
         headers: [
           { key: 'X-Frame-Options', value: 'DENY' },

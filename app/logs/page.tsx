@@ -22,6 +22,8 @@ import {
 import { activityReport } from '@/lib/activity-store';
 import { instanceFor, instances } from '@/lib/instances';
 import { designs } from '@/lib/designs';
+import { sharedLogsStatus } from '@/lib/shared-logs';
+import { LogsShare } from '@/components/logs-share';
 export const dynamic = 'force-dynamic';
 export const runtime = 'nodejs';
 export const metadata = {
@@ -117,6 +119,7 @@ export default async function Logs({
             </a>
           </div>
         </div>
+        <LogsShare initial={sharedLogsStatus()} />
         <form className="logs-filters" action="/logs" method="get">
           <label className="field">
             From
