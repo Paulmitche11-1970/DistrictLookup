@@ -1,9 +1,13 @@
 import { randomUUID } from 'node:crypto';
-import { cookies } from 'next/headers';
+import { cookies, headers } from 'next/headers';
 import { z } from 'zod';
 import { hasReviewAccess } from './review-access';
 import { recordActivity } from './activity-store';
-import { serverActivityTypes } from './activity-model';
+import {
+  serverActivityTypes,
+  isAutomatedActivityAgent,
+} from './activity-model';
+import { previewActivityAccess } from './client-preview-access';
 
 const attribution = z.object({
   id: z.uuid(),
@@ -20,6 +24,9 @@ export async function recordPreviewAction(
   target = '',
 ) {
   try {
+    if (isAutomatedActivityAgent((await headers()).get('user-agent') || ''))
+      return;
+    const preview = await previewActivityAccess(agency);
     let visit;
     try {
       const raw = (await cookies()).get('rp_activity_context')?.value;
@@ -56,7 +63,12 @@ export async function recordPreviewAction(
       address: '',
       district: '',
       device: 'Confirmed server action',
-      audience: (await hasReviewAccess('rp')) ? 'rp_staff' : 'agency_preview',
+      audience:
+        (await hasReviewAccess('rp')) || preview.staff
+          ? 'rp_staff'
+          : 'agency_preview',
+      previewAuthId: preview.authId,
+      previewPasswordAt: preview.passwordAt,
     });
   } catch {
     // A reporting failure must not undo a saved preview or confirmed request.

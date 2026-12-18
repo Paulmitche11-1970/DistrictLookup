@@ -7,6 +7,7 @@ import {
   referralSource,
   type ActivityType,
   serverActivityTypes,
+  isAutomatedActivityAgent,
 } from '@/lib/activity-model';
 import { recordActivity } from '@/lib/activity-store';
 import {
@@ -17,7 +18,7 @@ import {
 } from '@/lib/security';
 import {
   inViewerAgency,
-  hasClientPreviewAccess,
+  previewActivityAccess,
 } from '@/lib/client-preview-access';
 import { hasReviewAccess } from '@/lib/review-access';
 import { addressById, publicContent } from '@/lib/store';
@@ -65,9 +66,9 @@ export async function POST(request: Request) {
     const context = activityContext(body.path, body.design);
     if (!context)
       throw new HttpError(400, 'Only public lookup pages can be recorded.');
-    const staff = await hasReviewAccess('rp');
-    const preview =
-      !!context.agency && (await hasClientPreviewAccess(context.agency));
+    const access = await previewActivityAccess(context.agency);
+    const staff = (await hasReviewAccess('rp')) || access.staff;
+    const preview = access.valid;
     if (
       ['Preview editor', 'Implementation request'].includes(context.page) &&
       !preview &&
@@ -75,7 +76,7 @@ export async function POST(request: Request) {
     )
       throw new HttpError(401, 'Agency preview access is required.');
     const ua = request.headers.get('user-agent') || '';
-    if (/bot|crawler|spider|headless|preview|lighthouse/i.test(ua))
+    if (isAutomatedActivityAgent(ua))
       return new Response(null, { status: 204 });
     let address = '',
       district = '';
@@ -129,6 +130,8 @@ export async function POST(request: Request) {
       agency: context.agency,
       layout: context.layout,
       type: body.type,
+      previewAuthId: access.authId,
+      previewPasswordAt: access.passwordAt,
       audience: staff
         ? 'rp_staff'
         : preview

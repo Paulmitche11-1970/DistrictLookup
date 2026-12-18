@@ -292,3 +292,23 @@ export function validClientPreviewToken(
     !!expected && timingSafeEqual(Buffer.from(supplied), Buffer.from(expected))
   );
 }
+
+export function clientPreviewActivity(
+  id: string,
+  token?: string,
+  now = Date.now(),
+) {
+  const valid = validClientPreviewToken(id, token, now);
+  return {
+    valid,
+    staff: valid && token!.startsWith('staff:'),
+    authId: valid
+      ? createHash('sha256').update(`preview-activity:v1:${id}:${token}`).digest('hex')
+      : '',
+    // The signed expiry binds the password session's original issue time. This
+    // also preserves evidence for returning visitors with pre-upgrade cookies.
+    passwordAt: valid
+      ? Number(token!.split(':').at(-2)) - previewSessionSeconds * 1000
+      : 0,
+  };
+}

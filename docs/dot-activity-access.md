@@ -27,13 +27,22 @@ Deduplicate by event ID. If a query exceeds retention, `retentionClamped` is tru
 the feed cannot recover expired events. The source log retains up to 90 days.
 
 Agency totals and browsed pages cover the full selected window, not just the
-current event page. RP staff activity and non-agency traffic are excluded.
+current event page. Schema version 2 uses `interestRule: password_then_browsing`.
+Only agency-password sessions that subsequently open a layout, biography,
+preview editor or implementation page are counted. The gallery redirect alone
+does not qualify. Signed preview credentials provide the password issue time for
+returning visitors; older records need a matching earlier server login in the
+same agency and visit. Missing historical evidence is not inferred or backfilled.
+Known automated agents and both RP login and universal staff-password sessions
+are excluded. The `unconfirmed` totals are diagnostic only: never alert on them
+as client interest. General `/logs` retains raw activity separately.
 Addresses/search text, click text, referrer details, contact databases and
 implementation form contents are not exposed. Report anonymous visit IDs,
 agency/page/layout, activity time, source/campaign, audience, sign-ins, editor
 usage and implementation requests. A visit is not a known individual; browser
-or crawler activity is not proof of purchase intent. Preview sign-ins and
-confirmed saves are stronger signals than entrance views. No email-open,
+or crawler activity is not proof of purchase intent. Each confirmed event
+includes `passwordAcceptedAt` and `browsingConfirmedAt`. A password-only login
+or preview-screen hit is not client interest. No email-open,
 delivery, bounce or reply tracking is provided by this endpoint.
 
 Creating access does not schedule Dot. Give Dot the private URL and its checking

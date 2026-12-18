@@ -63,6 +63,8 @@ void test('Incremental feed excludes staff and sensitive detail, paginates a fix
     district: '1',
     device: 'Desktop',
     audience: 'agency_preview',
+    previewAuthId: 'verified-test-credential',
+    previewPasswordAt: now - 5000,
     ...overrides,
   });
   for (let i = 0; i < 205; i++) recordActivity(make(), new Date(now - 1000));

@@ -26,6 +26,9 @@ export type ActivityEvent = {
   district: string;
   device: string;
   audience?: ActivityAudience;
+  /** Server-derived identifier for a verified preview credential, never the credential itself. */
+  previewAuthId?: string;
+  previewPasswordAt?: number;
 };
 export type ActivityRow = ActivityEvent & { createdAt: number; day: string };
 let connection: DatabaseSync | undefined;
@@ -52,6 +55,16 @@ export function activityDatabase() {
       connection.exec(
         "ALTER TABLE events ADD COLUMN audience TEXT NOT NULL DEFAULT 'unknown'",
       );
+    if (!columns.some((column) => column.name === 'previewAuthId'))
+      connection.exec(
+        "ALTER TABLE events ADD COLUMN previewAuthId TEXT NOT NULL DEFAULT ''",
+      );
+    if (!columns.some((column) => column.name === 'previewPasswordAt'))
+      connection.exec(
+        'ALTER TABLE events ADD COLUMN previewPasswordAt INTEGER NOT NULL DEFAULT 0',
+      );
+    connection.exec(`CREATE INDEX IF NOT EXISTS events_preview_auth ON events(agency,previewAuthId,type,audience,createdAt);
+      CREATE INDEX IF NOT EXISTS events_preview_visit ON events(agency,visitId,type,audience,createdAt);`);
     connection
       .prepare('INSERT OR IGNORE INTO metadata(key,value) VALUES(?,?)')
       .run('startedAt', new Date().toISOString());
@@ -67,8 +80,8 @@ export function activityDatabase() {
 }
 export function recordActivity(event: ActivityEvent, now = new Date()) {
   activityDatabase()
-    .prepare(`INSERT OR IGNORE INTO events(id,visitId,createdAt,day,agency,layout,path,type,source,referrerHost,medium,campaign,target,address,district,device,audience)
-    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
+    .prepare(`INSERT OR IGNORE INTO events(id,visitId,createdAt,day,agency,layout,path,type,source,referrerHost,medium,campaign,target,address,district,device,audience,previewAuthId,previewPasswordAt)
+    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
     .run(
       event.id,
       event.visitId,
@@ -87,6 +100,8 @@ export function recordActivity(event: ActivityEvent, now = new Date()) {
       event.district,
       event.device,
       event.audience || 'unknown',
+      event.previewAuthId || '',
+      event.previewPasswordAt || 0,
     );
 }
 function where(filters: ActivityFilters) {

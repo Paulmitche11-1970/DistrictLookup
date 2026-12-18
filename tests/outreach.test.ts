@@ -54,6 +54,17 @@ void test('Existing logs migrate without loss; outreach excludes public/staff, g
     district: '',
     device: 'Desktop',
   };
+  recordActivity(
+    {
+      ...base,
+      id: randomUUID(),
+      type: 'preview_login',
+      audience: 'agency_preview',
+      path: '/galt',
+      layout: '',
+    },
+    new Date(Date.now() - 1000),
+  );
   recordActivity({ ...base, audience: 'public' });
   recordActivity({ ...base, id: randomUUID(), audience: 'rp_staff' });
   recordActivity({ ...base, id: randomUUID(), audience: 'agency_preview' });
@@ -81,7 +92,8 @@ void test('Existing logs migrate without loss; outreach excludes public/staff, g
   assert.equal(report.agencies[0].visits, 1);
   assert.equal(report.sessions.length, 1);
   assert.equal(report.pages[0].path, '/galt/classic');
-  assert.equal(outreachReport(filters, true).agencies[0].views, 2);
+  assert.equal(report.agencies[0].logins, 1);
+  assert.equal(report.sessions[0].audiences, 'agency_preview');
   assert.equal(activityRows({ ...filters, audience: 'rp_staff' }).length, 1);
   assert.equal(activityRows({ ...filters, visit: randomUUID() }).length, 0);
 });

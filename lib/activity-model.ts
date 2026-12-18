@@ -35,6 +35,10 @@ export const audienceLabels = {
 export type ActivityAudience = keyof typeof audienceLabels;
 export type ActivityType = keyof typeof activityLabels;
 export const RETENTION_DAYS = 90;
+export const isAutomatedActivityAgent = (ua: string) =>
+  /bot|crawler|spider|headless|preview|lighthouse|safelinks|proofpoint|mimecast|barracuda|urlscan/i.test(
+    ua,
+  );
 export function activityContext(path: string, design?: string) {
   if (path === '/') return { agency: '', layout: '', page: 'Agency directory' };
   if (path === '/embed')

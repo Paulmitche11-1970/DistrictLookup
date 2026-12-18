@@ -120,6 +120,12 @@ export default async function Logs({
           </div>
         </div>
         <LogsShare initial={sharedLogsStatus()} />
+        <p className="logs-note">
+          These are raw activity logs and may include automated link checks. Use
+          Outreach &amp; implementation or Dot’s read-only view for client
+          interest: those require an agency-password login followed by page
+          browsing.
+        </p>
         <form className="logs-filters" action="/logs" method="get">
           <label className="field">
             From

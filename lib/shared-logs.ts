@@ -5,8 +5,14 @@ import {
   RETENTION_DAYS,
   activityLabels,
   type ActivityType,
+  pacificDay,
 } from './activity-model';
 import { instanceFor } from './instances';
+import {
+  confirmedInterestCte,
+  interestExplanation,
+  unconfirmedInterestCounts,
+} from './confirmed-interest';
 
 // A separate capability: never creates a review/admin session or accepts those cookies.
 const hash = (value: string) =>
@@ -112,27 +118,34 @@ type SharedEvent = {
   source: string;
   medium: string;
   campaign: string;
+  passwordAt: number;
+  engagedAt: number;
 };
 export function sharedLogsReport(filters: SharedLogsFilters) {
   const db = activityDatabase();
-  const values: SQLInputValue[] = [filters.since, filters.until];
-  let where = `WHERE createdAt>=? AND createdAt<? AND agency!='' AND audience!='rp_staff'`;
+  const values: SQLInputValue[] = [
+    filters.until,
+    pacificDay(new Date(filters.until)),
+    filters.since,
+    filters.until,
+  ];
+  let where = `WHERE createdAt>=? AND createdAt<?`;
   if (filters.agency) {
     where += ' AND agency=?';
     values.push(filters.agency);
   }
   const agencies = db
-    .prepare(`SELECT agency,COUNT(DISTINCT visitId) visits,
+    .prepare(`${confirmedInterestCte} SELECT agency,COUNT(DISTINCT visitId) visits,
     SUM(type='page_view') views,SUM(type='preview_login') logins,
     SUM(type='address_lookup') lookups,SUM(type='page_view' AND path LIKE '%/administration') editors,
     SUM(type='preview_save') saves,SUM(type='implementation_request') requests,
     MAX(createdAt) lastSeen,
     GROUP_CONCAT(DISTINCT CASE WHEN layout!='' THEN layout END) layouts,
-    GROUP_CONCAT(DISTINCT source) sources FROM events ${where} GROUP BY agency ORDER BY lastSeen DESC`)
+    GROUP_CONCAT(DISTINCT source) sources FROM interest_events ${where} GROUP BY agency ORDER BY lastSeen DESC`)
     .all(...values) as AgencyActivity[];
   const pages = db
-    .prepare(`SELECT agency,path,layout,COUNT(*) views,COUNT(DISTINCT visitId) visits
-    FROM events ${where} AND type='page_view' GROUP BY agency,path,layout ORDER BY views DESC,agency,path`)
+    .prepare(`${confirmedInterestCte} SELECT agency,path,layout,COUNT(*) views,COUNT(DISTINCT visitId) visits
+    FROM interest_events ${where} AND type='page_view' GROUP BY agency,path,layout ORDER BY views DESC,agency,path`)
     .all(...values) as {
     agency: string;
     path: string;
@@ -141,18 +154,30 @@ export function sharedLogsReport(filters: SharedLogsFilters) {
     visits: number;
   }[];
   const totalEvents = (
-    db.prepare(`SELECT COUNT(*) count FROM events ${where}`).get(...values) as {
+    db
+      .prepare(
+        `${confirmedInterestCte} SELECT COUNT(*) count FROM interest_events ${where}`,
+      )
+      .get(...values) as {
       count: number;
     }
   ).count;
   // Explicit projection intentionally excludes searched addresses, contact details and click text.
   const events = db
-    .prepare(`SELECT id,visitId,createdAt,agency,path,layout,type,audience,source,medium,campaign
-    FROM events ${where} ORDER BY createdAt DESC,id DESC LIMIT 200 OFFSET ?`)
+    .prepare(`${confirmedInterestCte} SELECT id,visitId,createdAt,agency,path,layout,type,audience,source,medium,campaign,passwordAt,engagedAt
+    FROM interest_events ${where} ORDER BY createdAt DESC,id DESC LIMIT 200 OFFSET ?`)
     .all(...values, (filters.page - 1) * 200) as SharedEvent[];
   const name = (id: string) => instanceFor(id)?.name || id;
+  const unconfirmed = db
+    .prepare(`${confirmedInterestCte} ${unconfirmedInterestCounts}
+    FROM events ${where} AND audience IN ('preview_entry','agency_preview')`)
+    .get(...values) as {
+    previewEntranceViews: number;
+    passwordOnlyLogins: number;
+  };
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
+    interestRule: 'password_then_browsing',
     generatedAt: new Date().toISOString(),
     window: {
       since: new Date(filters.since).toISOString(),
@@ -160,13 +185,13 @@ export function sharedLogsReport(filters: SharedLogsFilters) {
       retentionDays: RETENTION_DAYS,
       retentionClamped: filters.retentionClamped,
     },
-    scope:
-      'Read-only agency activity. RP staff traffic excluded. No administrator access.',
-    interpretation:
-      'Visits are anonymous browser sessions, not identified people. Preview entrance views may include automated link checks. Password acceptance and editor saves are stronger engagement signals, not proof of purchase intent. Public and unclassified visits may be residents. This is not email-open or delivery tracking.',
+    scope: 'Read-only confirmed preview engagement. No administrator access.',
+    interpretation: interestExplanation,
+    unconfirmed: { ...unconfirmed, notAnInterestSignal: true },
     agencies: agencies.map((a) => ({
       ...a,
       agencyName: name(a.agency),
+      passwordVerified: true,
       lastSeen: new Date(a.lastSeen).toISOString(),
       layouts: a.layouts?.split(',') || [],
       sources: a.sources?.split(',') || [],
@@ -177,6 +202,8 @@ export function sharedLogsReport(filters: SharedLogsFilters) {
       agencyName: name(e.agency),
       createdAt: new Date(e.createdAt).toISOString(),
       activity: activityLabels[e.type] || e.type,
+      passwordAcceptedAt: new Date(e.passwordAt).toISOString(),
+      browsingConfirmedAt: new Date(e.engagedAt).toISOString(),
     })),
     pagination: {
       page: filters.page,

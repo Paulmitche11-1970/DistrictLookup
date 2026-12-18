@@ -4,6 +4,7 @@ import { outreachReport } from '@/lib/outreach-report';
 import { implementationRequests } from '@/lib/implementation-store';
 import { instances, instanceFor } from '@/lib/instances';
 import { designs } from '@/lib/designs';
+import { interestExplanation } from '@/lib/confirmed-interest';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const metadata = {
@@ -33,7 +34,7 @@ export default async function Page({
     ]),
   );
   const filters = activityFilters(params);
-  const report = outreachReport(filters, params.staff === '1');
+  const report = outreachReport(filters);
   const requests = implementationRequests().filter(
     (r) => !filters.agency || r.agency === filters.agency,
   );
@@ -105,23 +106,15 @@ export default async function Page({
               ))}
             </select>
           </label>
-          <label className="implementation-check">
-            <input
-              type="checkbox"
-              name="staff"
-              value="1"
-              defaultChecked={params.staff === '1'}
-            />{' '}
-            Include signed-in RP staff
-          </label>
           <button className="btn primary">Apply / refresh</button>
         </form>
         <div className="outreach-stats">
           <div>
-            <strong>{report.agencies.length}</strong>Agency previews visited
+            <strong>{report.agencies.length}</strong>Agencies with confirmed
+            browsing
           </div>
           <div>
-            <strong>{sum('visits')}</strong>Anonymous preview visits
+            <strong>{sum('visits')}</strong>Password-verified browsing visits
           </div>
           <div>
             <strong>{sum('views')}</strong>Pages viewed
@@ -131,19 +124,26 @@ export default async function Page({
           </div>
         </div>
         <p className="outreach-note">
-          This reports preview activity, not email opens. A visit is an
-          anonymous browser session, not a named person. RP staff are excluded
-          by default when signed in. A shared preview password identifies the
-          agency, not the individual. Names and billing contacts appear only
-          after an implementation request. Historical activity before this
-          update remains in the general logs as unclassified. Browser blocking
-          and missing referrers can limit counts.
+          {interestExplanation} Browser blocking can reduce counts. Raw traffic
+          remains available in All activity logs.
         </p>
+        <section className="logs-panel">
+          <h2>Unconfirmed activity — not client interest</h2>
+          <p>
+            {report.unconfirmed.previewEntranceViews} preview-screen views ·{' '}
+            {report.unconfirmed.passwordOnlyLogins} password logins without
+            confirmed browsing in this view.
+          </p>
+          <p>
+            Email security scans and link previews can produce these screen
+            views. They are excluded from the interest totals above.
+          </p>
+        </section>
         <section className="logs-panel">
           <h2>Agency interest</h2>
           <p>
-            Preview activity for the selected dates. Click an agency to focus
-            the report.
+            Password-verified browsing for the selected dates. Click an agency
+            to focus the report.
           </p>
           <div className="logs-table-wrap">
             <table>
@@ -151,7 +151,7 @@ export default async function Page({
                 <tr>
                   <th>Agency</th>
                   <th>Visits / page views</th>
-                  <th>Password logins</th>
+                  <th>Password verified</th>
                   <th>Layouts tried</th>
                   <th>Editor opens / saves</th>
                   <th>Latest visit · Pacific</th>
@@ -174,7 +174,6 @@ export default async function Page({
                               from: filters.from,
                               to: filters.to,
                               agency: a.id,
-                              ...(params.staff === '1' ? { staff: '1' } : {}),
                             })
                           }
                         >
@@ -184,7 +183,7 @@ export default async function Page({
                       <td>
                         {v?.visits || 0} / {v?.views || 0}
                       </td>
-                      <td>{v?.logins || 0}</td>
+                      <td>{v ? 'Verified' : '—'}</td>
                       <td>
                         {v?.layouts
                           ?.split(',')
@@ -197,9 +196,7 @@ export default async function Page({
                       <td>
                         {v?.editors || 0} / {v?.saves || 0}
                       </td>
-                      <td>
-                        {v ? time(v.lastSeen) : 'No recorded preview visit'}
-                      </td>
+                      <td>{v ? time(v.lastSeen) : 'No confirmed browsing'}</td>
                       <td>
                         {request ? (
                           <a href={'/admin/outreach/' + request.id}>
